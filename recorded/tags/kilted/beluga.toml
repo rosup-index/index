@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/beluga-release.git"
+
+[tags."release/kilted/beluga/2.1.0-1"]
+commit = "8fa37117dda625c76e867ee916566c9fc893bfd5"
+seen = "2026-12-20"
+
+[tags."release/kilted/beluga/2.1.1-1"]
+commit = "cccdbd65a864733024e3de1b02f390fc8522e83b"
+seen = "2026-12-20"
+
+[tags."release/kilted/beluga_amcl/2.1.0-1"]
+commit = "9587b1f1b58cb89ac98716ec3cd42ba0b96cdce5"
+seen = "2026-12-20"
+
+[tags."release/kilted/beluga_amcl/2.1.1-1"]
+commit = "04c0915e593301e6196a66b6b0e4a5e292112044"
+seen = "2026-12-20"
+
+[tags."release/kilted/beluga_ros/2.1.0-1"]
+commit = "6bcf26e88d06f31ff788008b9c36a4c618580c3d"
+seen = "2026-12-20"
+
+[tags."release/kilted/beluga_ros/2.1.1-1"]
+commit = "58d964010d4a344d059bc7455b1853c6c4d4dda0"
+seen = "2026-12-20"

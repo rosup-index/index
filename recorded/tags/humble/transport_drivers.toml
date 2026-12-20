@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/transport_drivers-release.git"
+
+[tags."release/humble/asio_cmake_module/1.2.0-2"]
+commit = "a4adeccffcc5169f8c20c6355549d96fd0ea0fcd"
+seen = "2026-12-20"
+
+[tags."release/humble/asio_cmake_module/1.2.0-3"]
+commit = "a101c391f2dfad92e12ed76f94d6328e705c6b8b"
+seen = "2026-12-20"
+
+[tags."release/humble/io_context/1.2.0-2"]
+commit = "0c047390d59aa0b50778cb04d29430914455c9b7"
+seen = "2026-12-20"
+
+[tags."release/humble/io_context/1.2.0-3"]
+commit = "a433e4712e509dd0dc91703f732826975e800db4"
+seen = "2026-12-20"
+
+[tags."release/humble/serial_driver/1.2.0-2"]
+commit = "043d1a6d50a65c330aab6939ab721c168f9ead53"
+seen = "2026-12-20"
+
+[tags."release/humble/serial_driver/1.2.0-3"]
+commit = "810bdf4a28a580a4f5b5ca280be93bd47c2140f7"
+seen = "2026-12-20"
+
+[tags."release/humble/udp_driver/1.2.0-2"]
+commit = "7404c661d9d33fe654fe0b1987a996d76a95088e"
+seen = "2026-12-20"
+
+[tags."release/humble/udp_driver/1.2.0-3"]
+commit = "df6586edeb4d96dbf8501b0fed120d730b0c23bf"
+seen = "2026-12-20"

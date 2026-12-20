@@ -1,0 +1,117 @@
+url = "https://github.com/ros2-gbp/nodl-release.git"
+
+[tags."release/humble/ament_nodl/2.0.1-1"]
+commit = "1223ac3ee3e65dbe4b3ef6c99917743c7677070e"
+seen = "2026-12-20"
+
+[tags."release/humble/ament_nodl/2.0.2-1"]
+commit = "bce4b1c2e23bed42225d87619a37f8862afa2ead"
+seen = "2026-12-20"
+
+[tags."release/humble/ament_nodl/2.0.3-1"]
+commit = "fdf6d4987cfdf21e5d2be81a1f0677a78d95379e"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl/2.0.1-1"]
+commit = "6fffcc7e79a3244c766a0bb1514b57fe5c3931cf"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl/2.0.2-1"]
+commit = "12d8a6c945fee96f455fbf8bafd82b0a0c8f1ea0"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl/2.0.3-1"]
+commit = "4310264dbc7d1f01ecbf20f2e91c51db8ae30c32"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_common_interfaces/2.0.1-1"]
+commit = "985d626c5287ae44520d127dbf228247360bbd97"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_common_interfaces/2.0.2-1"]
+commit = "e11fc9f85ca9d07f356b51b6873689ee9bc75a74"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_common_interfaces/2.0.3-1"]
+commit = "25aa0ac87de0b28a840c65c13d5b30bc80312da1"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_conformance/2.0.1-1"]
+commit = "47cf0a072adc02ab7c5d693bba0d43f01b1bfe54"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_conformance/2.0.2-1"]
+commit = "cf9793e45abf16b41ceb083774d14474cea37c6c"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_conformance/2.0.3-1"]
+commit = "906f1e3e993b842f3dae1382416176a8769d369c"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_docgen/2.0.1-1"]
+commit = "e749396d59b4ea8407a44a1e0b9ec23c64ff2eb7"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_docgen/2.0.2-1"]
+commit = "494858c95fff3c56567eb7d8c8a8b801de4e2ac9"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_docgen/2.0.3-1"]
+commit = "7ba35546cd918876435a54118271291618fab6de"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_generator_cpp/2.0.1-1"]
+commit = "05d51b847a38514b0a7cbba10df06b3a0638a842"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_generator_cpp/2.0.2-1"]
+commit = "05116d1f3798256eb0bc1d7718e518e3b1d12f73"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_generator_cpp/2.0.3-1"]
+commit = "05063ae6b0d4b03c3eb9338ee3b2f8851b14e263"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_observe/2.0.1-1"]
+commit = "029d896a3bef9460d1765cec4a26624f6db85840"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_observe/2.0.2-1"]
+commit = "c0b9abbe2063907221c064c03e47a513230c6213"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_observe/2.0.3-1"]
+commit = "feb174d1cb88db052c6d2ac716cc35d63c6d550b"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_python/0.3.1-3"]
+commit = "ba0378ae4a2c0c9ae5fcad598984e06497652e5e"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_schema/2.0.1-1"]
+commit = "86a7029ce26978c2fd20989aa52843ffdbd345aa"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_schema/2.0.2-1"]
+commit = "f6cce1bcf3eda5b7d6a2e356eb7858b0343d6c29"
+seen = "2026-12-20"
+
+[tags."release/humble/nodl_schema/2.0.3-1"]
+commit = "9925b7e33061a150379d4a8aa78d02b7e7fdc298"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2nodl/0.3.1-3"]
+commit = "4fbaf76a4008201cd45a27401f6ecec615ada752"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2nodl/2.0.1-1"]
+commit = "82285c5752abc6f6421a5979bd94e60dfef33768"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2nodl/2.0.2-1"]
+commit = "cb7f607018bddbaa7ad601991ab7dd38e8867b82"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2nodl/2.0.3-1"]
+commit = "e73569238adfdbe5ef11383f3508b79278190cf3"
+seen = "2026-12-20"

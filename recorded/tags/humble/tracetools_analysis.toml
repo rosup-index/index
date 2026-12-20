@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/tracetools_analysis-release.git"
+
+[tags."release/humble/ros2trace_analysis/3.0.0-4"]
+commit = "a8e3b1d8f19535b090c7f9c11baacd05a63838ce"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_analysis/3.0.0-4"]
+commit = "704228283a0d07032f1a3f67259665c9fec79c09"
+seen = "2026-12-20"

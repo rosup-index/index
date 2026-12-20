@@ -1,0 +1,313 @@
+url = "https://github.com/ros2-gbp/fuse-release.git"
+
+[tags."release/kilted/fuse/1.2.1-2"]
+commit = "0190ab04d84882614c73669b06075d0c371debab"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse/1.2.2-1"]
+commit = "e87da8e384e997ca81c8df48008ff8b0f844242c"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse/1.2.4-1"]
+commit = "ef17d723d894b4482349f6db093370133f85aa5b"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse/1.2.5-1"]
+commit = "2c66fbb73aa6db0daab73e5c1a742600336fe386"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse/1.2.6-1"]
+commit = "f7b24621fb03a54aa2a2db2177cff4aff531382a"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse/1.2.7-1"]
+commit = "e0a71db9604e9b25fb8e7071400a520611c62dac"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_constraints/1.2.1-2"]
+commit = "f4d03e4e9b8259fdab8b6c23714525e906646a93"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_constraints/1.2.2-1"]
+commit = "d43af03223742f3e80e89c4f45113f8341b92ddf"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_constraints/1.2.4-1"]
+commit = "5827519f9e6933494113f916ffc77a981bfd8fb1"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_constraints/1.2.5-1"]
+commit = "5122caaa6a79e17005b91068b8c9c30e692c6034"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_constraints/1.2.6-1"]
+commit = "3bdd37e888ca87b01365039c7176a6f65b38d675"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_constraints/1.2.7-1"]
+commit = "b3980933eb1e763ffcd9fb3a8901e9696db081f4"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_core/1.2.1-2"]
+commit = "dbe30f9541561e92e8319e011c8355ad0e92db42"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_core/1.2.2-1"]
+commit = "694fe9736550c5e3287583051e509308d647cb69"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_core/1.2.4-1"]
+commit = "b142826c186d633de4d80abc2aa2f4b463a85c62"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_core/1.2.5-1"]
+commit = "d32f6a2b3b532f17d1ab1aa2c0fbfc3433072747"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_core/1.2.6-1"]
+commit = "8c63a4b1a5ad9219205bdf7830bb01ee39c9d95a"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_core/1.2.7-1"]
+commit = "9defb12467dce73b9eff05848c8283da647e1062"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_doc/1.2.1-2"]
+commit = "3e3c0dbf49e71cdc01c8a4858465b8146c49641f"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_doc/1.2.2-1"]
+commit = "f3e173d031a750b1ae2b2931956668964391c7e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_doc/1.2.4-1"]
+commit = "42ec18673c93eabb277736c2d955888a6a637faf"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_doc/1.2.5-1"]
+commit = "f015f5d72da615fe936987f589d2e3d1e72ab283"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_doc/1.2.6-1"]
+commit = "bfbc861756980381fc1d2a52430461406bb6f180"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_doc/1.2.7-1"]
+commit = "e485cc291e625c43759f1c72f733b47a7c3f9ecd"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_graphs/1.2.1-2"]
+commit = "0e037783364c937b0829c0c2d559b557bcff8edd"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_graphs/1.2.2-1"]
+commit = "616b0a0c100ed0143a12c91120f3fda45b6aeff6"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_graphs/1.2.4-1"]
+commit = "2d41f40b860803aab968422658aa10fb50614976"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_graphs/1.2.5-1"]
+commit = "e337f1f1f968aaafb7b6536855079a62800a1729"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_graphs/1.2.6-1"]
+commit = "823a2c570feed50da877a942d0a8496c126406c7"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_graphs/1.2.7-1"]
+commit = "3d42b1d8b74289396a8f8eccb319d871324af8dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_loss/1.2.1-2"]
+commit = "605f16c7cd336a6ff150706da66c363e5bec6619"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_loss/1.2.2-1"]
+commit = "7b63dca5d649655dc55ccb436730a1a005daeab7"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_loss/1.2.4-1"]
+commit = "169e641e989232057f530de2da6f2d238d912045"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_loss/1.2.5-1"]
+commit = "4a6af23e6369e31c2ac1500f1a3435a0aba76b39"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_loss/1.2.6-1"]
+commit = "d867e66270e7a7225d30e39c22b832a80e8cba3a"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_loss/1.2.7-1"]
+commit = "6f5e97b0f6b133c0df470df965877cf4f5a1fbc0"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_models/1.2.1-2"]
+commit = "9cca0bc1d805900fd824e281f20e5043f830e1cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_models/1.2.2-1"]
+commit = "205e7d432b402bbc58eb417f0d76fe0b016ce0f4"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_models/1.2.4-1"]
+commit = "960f371e69dbee37c6d65b5d8c6bd27f59533f5d"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_models/1.2.5-1"]
+commit = "e01dc2c0679aba5baf5531a96377e21a62dfef69"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_models/1.2.6-1"]
+commit = "54be5816b0de93c1b9ca88baa7116c19983c6323"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_models/1.2.7-1"]
+commit = "e0980fff9658bede46af55e0277a3f55f772ce33"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_msgs/1.2.1-2"]
+commit = "be1a59eb920c38b67cbc07a4a211946176b70c1b"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_msgs/1.2.2-1"]
+commit = "6ceaa8742286eb6cffa8aca8e131e4ec1c521005"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_msgs/1.2.4-1"]
+commit = "5ed2566d33aff861668354cbc7e2ac668b1e5d38"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_msgs/1.2.5-1"]
+commit = "a7274e9a999b7e7e9fcd296775ace8eb0953ae15"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_msgs/1.2.6-1"]
+commit = "4248635e867dbb02484dc6d374576a1c1e9a3a9e"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_msgs/1.2.7-1"]
+commit = "5a65fcd3d7fc3b124834b302089468aa61c550b2"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_optimizers/1.2.1-2"]
+commit = "4e461498d2c8e81153b747a9109376130af95b80"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_optimizers/1.2.2-1"]
+commit = "4ce1a1e622c365ca9185c23a5c25835809b30eb9"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_optimizers/1.2.4-1"]
+commit = "efce4172448254fa17ec80d03e64c1858690e153"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_optimizers/1.2.5-1"]
+commit = "97c649523d5478db200fec1c1f92ed30d31c7bbe"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_optimizers/1.2.6-1"]
+commit = "9cef79ee9c8bbaa5a29a268b92733cb14a0d1530"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_optimizers/1.2.7-1"]
+commit = "783642d31db8bb066f1586c55193c12d1917f682"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_publishers/1.2.1-2"]
+commit = "93b95d4310309aded79fd6172a936e78b33e000b"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_publishers/1.2.2-1"]
+commit = "695a085dd03892a3ce79cd6cfd4ae4eb56b01f7c"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_publishers/1.2.4-1"]
+commit = "73603e7cc8dd7ea83a21f53d535a4f35a0841de3"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_publishers/1.2.5-1"]
+commit = "1eabae3822f55a02bc316851767b11c4b6d8c107"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_publishers/1.2.6-1"]
+commit = "b9cf935f347a2a63698989059140479fe196f190"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_publishers/1.2.7-1"]
+commit = "a16f7811042e45b2772c232da440f8dad1d2ca4d"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_tutorials/1.2.1-2"]
+commit = "c8f57c0657977e31bd4cb0c3cd0207125588d602"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_tutorials/1.2.2-1"]
+commit = "055647367d2897c6cd4f080e07424f4e8d189e9f"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_tutorials/1.2.4-1"]
+commit = "71c03b0b893a4e067ce6270999d995cf0513d113"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_tutorials/1.2.5-1"]
+commit = "51c30a428e37c4402b27440103da3231d7b52597"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_tutorials/1.2.6-1"]
+commit = "af6b9a2f7623666dee273140a43b0b491967113e"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_tutorials/1.2.7-1"]
+commit = "3c2598866a2f51858f92aff00aceb215fe7ca6d6"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_variables/1.2.1-2"]
+commit = "c98597aa8feae40d975a88cba3836fd3bcfa682f"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_variables/1.2.2-1"]
+commit = "947b210cf3480a6abd22ac641ff9f5f35eb4e89f"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_variables/1.2.4-1"]
+commit = "068388f34e0f17bbe1b1d60e3ff015393a189482"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_variables/1.2.5-1"]
+commit = "ee7d247789f17701fe4cc8aa76ec760c23da1404"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_variables/1.2.6-1"]
+commit = "e495238fe9fd432ad4237fd24b099c4579c8903c"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_variables/1.2.7-1"]
+commit = "b0762b3bc8b955716fe3457413dcc19753c8267f"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_viz/1.2.1-2"]
+commit = "48b0dd2ecff8cd3a091faf79510944a8ebadbd12"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_viz/1.2.2-1"]
+commit = "c17c53d248c8a0455d74da4b0bc94be6d6fd83e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_viz/1.2.4-1"]
+commit = "ddeba1e4ed3046d858353ba6366adbc60ae9ae19"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_viz/1.2.5-1"]
+commit = "067ebfd90491cae170ff2aa2b89da767a79b648c"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_viz/1.2.6-1"]
+commit = "2ca534a3f655aed9fb547f90230cbeb8264be7b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/fuse_viz/1.2.7-1"]
+commit = "3bd9ca55a65c4400f93d9184f0516f96bb4fc0ae"
+seen = "2026-12-20"

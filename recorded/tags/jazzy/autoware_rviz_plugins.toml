@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/autoware_rviz_plugins-release.git"
+
+[tags."release/jazzy/autoware_localization_rviz_plugin/0.7.0-1"]
+commit = "e6eaa6e72102f116e2843430515e02c84cd7ff8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_minimap_overlay_rviz_plugin/0.7.0-1"]
+commit = "23a5aee5b93f2e30172efcb102dd7d7bfd44769d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_mission_details_overlay_rviz_plugin/0.7.0-1"]
+commit = "42dffad93c9c7746a181fcb0b594d38ff7e4c07d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_overlay_rviz_plugin/0.7.0-1"]
+commit = "b81a7418148a2195a00115371e7bb517326c4a37"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_perception_rviz_plugin/0.7.0-1"]
+commit = "08ee3fb56e50260eb8dcac275b9018047b3835ea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_planning_rviz_plugin/0.7.0-1"]
+commit = "b13e2f1adaa33f48636957208c24518a3ecc853b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_polar_grid/0.7.0-1"]
+commit = "3c516fe167675a3a6de83bf0451e143b91dc86e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_string_stamped_rviz_plugin/0.7.0-1"]
+commit = "326446e65116dc9a65c4f4dd990b5c613ada49cf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_topic_text_overlay_rviz_plugin/0.7.0-1"]
+commit = "5b99e33f545f6c8a551dbb1d50b7bae28faf729e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tier4_datetime_rviz_plugin/0.7.0-1"]
+commit = "a945c3cabc887a8d14d5d83fe6c227e6e2cf4d49"
+seen = "2026-12-20"

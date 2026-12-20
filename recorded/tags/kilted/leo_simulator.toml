@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/leo_simulator-release.git"
+
+[tags."release/kilted/leo_gz_bringup/2.0.2-2"]
+commit = "bb1d566ee6f219ee69b2a4a048e58f7aeacac72f"
+seen = "2026-12-20"
+
+[tags."release/kilted/leo_gz_plugins/2.0.2-2"]
+commit = "9b5bf58a9f6c56653f1d8b6219ba403776b1a404"
+seen = "2026-12-20"
+
+[tags."release/kilted/leo_gz_worlds/2.0.2-2"]
+commit = "f86faa7d526bc931186ffa1361bbc95ed632ddee"
+seen = "2026-12-20"
+
+[tags."release/kilted/leo_simulator/2.0.2-2"]
+commit = "a9703885360f3d703865863542398e5401a47c67"
+seen = "2026-12-20"

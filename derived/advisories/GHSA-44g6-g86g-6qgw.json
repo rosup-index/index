@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-44g6-g86g-6qgw",
+  "modified": "2026-11-25T08:11:30Z",
+  "published": "2026-11-25T08:11:30Z",
+  "summary": "`RequireTls` bypass: TCP transport processes a plaintext message after closing the connection",
+  "details": "Notes: The Debian/Ubuntu packages `robotraconteur` and `python3-robotraconteur` are built from the same source and are\naffected. Only nodes that require TLS on the TCP transport are affected. The affected code was confirmed in every\nrelease tag checked, back to v0.9.0 (2019).\n\n## Severity\n\n**Medium, CVSS 3.1 5.3** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N`\n\n- PR:N: only a plaintext TCP connection to the node is needed.\n- I:L: one plaintext message is processed in violation of the node's TLS policy before the connection closes.\n  No disclosure of service data over plaintext was observed, and later requests on the connection fail.\n\n## Weaknesses\n\n- CWE-705: Incorrect Control Flow Scoping\n- CWE-693: Protection Mechanism Failure\n\n## Description\n\nA node can require TLS on its TCP transport (`TcpTransport::SetRequireTls(true)`, the `REQUIRE_TLS` node setup flag,\nor the `--robotraconteur-require-tls` option). When a plaintext connection then sends anything other than the request\nto start TLS, the transport closes the connection. It did not stop processing after closing, so the plaintext message\nwas still passed to the node.\n\nA plaintext client could therefore create a server endpoint: the service's client-connected listeners ran, and\ncredentials included in the request were checked over an unencrypted connection. Requests after that fail because the\nconnection is closing.\n\nWho can trigger it: any host that can open a TCP connection to the node.\n\n## Workarounds\n\n- Restrict network access to the Robot Raconteur TCP port to trusted hosts with a firewall.\n- Require user authentication on services in addition to TLS; authentication is still enforced.\n- Configure clients to use TLS URLs (`rrs+tcp`) so they never send credentials over plaintext.\n\n## Fix\n\n1.3.0 stops processing the message when the `RequireTls` check closes the connection.\n\nFix commit:\n\n- [`ca043b3495`](https://github.com/robotraconteur/robotraconteur/commit/ca043b34952e030c07d5f8cb37c5ca405077d662) \"TcpTransport: stop processing a message after RequireTls closes\"\n\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-44g6-g86g-6qgw"
+    }
+  ]
+}

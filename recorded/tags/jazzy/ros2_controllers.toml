@@ -1,0 +1,4621 @@
+url = "https://github.com/ros2-gbp/ros2_controllers-release.git"
+
+[tags."release/jazzy/ackermann_steering_controller/4.10.0-1"]
+commit = "bb87b47c20768420e65c87b6d70559be5f9154aa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.11.0-1"]
+commit = "94838d52c330cc3a1b453c2ad693eed11bd68846"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.12.0-1"]
+commit = "43971f50cf1ec9cf964b6c917ad46c9fc45861e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.12.1-1"]
+commit = "817f1fc7805a80e28369cb063af67ed7822efd25"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.13.0-1"]
+commit = "8f804aa29c67ff0edc790d135e8f89777a01c29f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.14.0-1"]
+commit = "19ad47bef147aa06a241b0f6e7a51e89beda8157"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.15.0-1"]
+commit = "bdc3ee58b0938bc264864f8cd14ad3d79e2d6335"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.16.0-1"]
+commit = "b1b57f24ef69a180f750886edbad4a40ead778e2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.17.0-1"]
+commit = "6ecd2ab2c711d2b5d5d2c55e9e94ab42fb61e36c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.18.0-1"]
+commit = "15979be05ec2fbf0ccc15c052a1bc218dd610396"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.19.0-1"]
+commit = "1b47857a8c3a3859d18621b790ee395bfa6d2851"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.20.0-1"]
+commit = "95cdf4cb4033517c0e9db3d4f9b9b3c058414cfb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.21.0-1"]
+commit = "c7a13110a3cdef75a6dbcf7c310d7e4f941c685c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.22.0-1"]
+commit = "c613dafe393a827aa3e0a9b85373b2ec4bd6765d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.23.0-1"]
+commit = "089a18e6b839d624240fe4980e795961f0f91037"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.24.0-1"]
+commit = "708ad49a2fdef5157791b2ec124676d677e8f428"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.25.0-1"]
+commit = "5ab765c4499baa2fdbe3ae922a375ad289e2cb47"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.26.0-1"]
+commit = "5c7471dfd628dd96225650827c7d74f1872d0544"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.27.0-1"]
+commit = "1695c1325107e6305bde87cb1f9361b402063278"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.27.1-1"]
+commit = "f52728400440398c0ddd7bf8e3dd1740c409cac2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.28.0-1"]
+commit = "ac77a377bfccac18cd592344fd04a42018578f2e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.29.0-1"]
+commit = "9fab7575835ede3fcd9950510a7ce46a020b9223"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.30.0-1"]
+commit = "bfbc22a724eab66974eb8466370f4005c2df3e28"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.30.1-1"]
+commit = "15b189772e5aa74057b372fa7478f4d6d162447f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.31.0-1"]
+commit = "94f608da3006039be600ac5e7adb15a15ab0777c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.32.0-1"]
+commit = "d9178ee1c7276e97d44b9c3d046a4288bf6edff0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.33.0-1"]
+commit = "0d79f01a6cf826a9671d5003287bb8879bdd5a1c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.33.1-1"]
+commit = "551bf8e8d30599ab68bb8e35c9706ac417752362"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.34.0-1"]
+commit = "e8a3c1df1608ffde637d7cb80823bee80c132c02"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.35.0-1"]
+commit = "60f62bd410cbd4840d0d07daf67b01d4456a5bc0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.36.0-1"]
+commit = "35bf12e103816d24ecbcdefd566e6ae84bc5e286"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.37.0-1"]
+commit = "23a1be3b87851196a74688677c1b23c9543ca8ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.38.0-1"]
+commit = "ab2fb236e39abfd40374cb8d5844c300708c97dc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.39.0-1"]
+commit = "2ce20ea1861c0bf9cb965b5463c1efcef3456d61"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.40.0-1"]
+commit = "739d7c46f3b622d8a4d6604bdae3e910ec7e3f0d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.40.1-1"]
+commit = "da4b24b670cb9e3a489c764e70599fe0a817d5e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.41.0-1"]
+commit = "401ee59b27dbb1bc26226d5165d6be93a7a17b22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.42.0-1"]
+commit = "ff2d8d9f9e98b070a10963de9b7cde093a46416b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.42.1-1"]
+commit = "ab0ab0771209aecc76d5dc6f653d8ef16804b0ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.43.0-1"]
+commit = "d094f7d1898feb72cb3e3dff4710eb5a2a0c3396"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.43.1-1"]
+commit = "21f83b9b387fcfc828739e43fbeecee77e1daa4f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.7.0-2"]
+commit = "b2ba136eabf86bfa22f339eb9999ce13e5b2de74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.8.0-1"]
+commit = "22251383a661bfe980bc13e55de1a3ae5109e903"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ackermann_steering_controller/4.9.0-1"]
+commit = "d45d0c072587d83ee9f5dc026d2965b7b40b8cac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.10.0-1"]
+commit = "74d325201ddaeab25969ece25df6ffff2a2eb5bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.11.0-1"]
+commit = "f435da8b5bd9f3d041664e10e62dacde0430a42c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.12.0-1"]
+commit = "8ee045121e722e3b5a2e45456bb587b38c0ac98b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.12.1-1"]
+commit = "e5bb9ee63caeb17d5ee0f02eccc1cc8a0da4d762"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.13.0-1"]
+commit = "58eade9693cbfe970fea0f9d93407a56a2a0bc44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.14.0-1"]
+commit = "dbd445a826312bf82bf564bd2dc48c0e32963a42"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.15.0-1"]
+commit = "883f29473a4b5adaefeaa711835d1d6dfb7b5746"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.16.0-1"]
+commit = "32ca0831c8d32dcc8a28d14e09a3f6148910b98b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.17.0-1"]
+commit = "17ccdbe4532bf3ae2e0498b279c3469f787e84be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.18.0-1"]
+commit = "87759f4bdaa9ccf820cb9f0fd65bfd0f7967b71b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.19.0-1"]
+commit = "a908d6250a4ca05fea7c18f3d3734fb807ba4323"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.20.0-1"]
+commit = "3c3a5c173f6d5a5112ebe63a0de4936d550315c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.21.0-1"]
+commit = "742f128921020e265edbc0131f7db9043ac21da8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.22.0-1"]
+commit = "7ae5224bd715ff58f4ffd6793d095a89de15cb06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.23.0-1"]
+commit = "a1411ad051057eabf38ca1bba34a4d3eb5903232"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.24.0-1"]
+commit = "0ab18f03fadff9fd17330e5a3c4b769132bea9b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.25.0-1"]
+commit = "b88c7029bdb5d99dbcb64770c3bbcac45d6e9792"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.26.0-1"]
+commit = "d384d99598ae210ec24be148626810ee31b825bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.27.0-1"]
+commit = "25e8a9f6c92a3bbbb70f5ffdcec449585f0413da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.27.1-1"]
+commit = "c0cb010893c4016df7ff821fcdb35dc7be027b58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.28.0-1"]
+commit = "ca282b923470f5cc89b8d8bf2ab56ed8965818a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.29.0-1"]
+commit = "435a7851860a9ee8f1e4df2b8752f81d0255e7b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.30.0-1"]
+commit = "6f379a14b6d4c6f3f8f6c198fab0a33990815aad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.30.1-1"]
+commit = "d6ae542b884c9e68dabf538bd07dc04a5068c462"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.31.0-1"]
+commit = "1eeeb35a908f868b1e576f9c9f619f40655b0d3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.32.0-1"]
+commit = "4a7c057aedca5c30edecabeb1854d777a4d0d2a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.33.0-1"]
+commit = "947f3b0fac30cba6f515082a3ca80a8f3b3ee3ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.33.1-1"]
+commit = "6cb2023322fbcc36bfd9b7761d5a79085a09736a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.34.0-1"]
+commit = "85658143359bd096de9e04f6364b12ef96f2243c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.35.0-1"]
+commit = "b0e4bf307ba37a1069570a36413bcfdb36835c8a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.36.0-1"]
+commit = "ebe492cdf7b753127b77a5c5f73a87b4bbba598b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.37.0-1"]
+commit = "ca129a61079da192dc9c26bc7a09471e109c2bdb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.38.0-1"]
+commit = "de2d16f91c609b8078da6ddaf29ff33ea96b22a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.39.0-1"]
+commit = "4aa9cf6d49839d669091f05a47b97802cf623fb5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.40.0-1"]
+commit = "fee4d1249cb954d09741cb6baade37217cff98d6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.40.1-1"]
+commit = "e72f3720f50010df23a164b2663902a239ba2726"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.41.0-1"]
+commit = "da21a4a252c9ab9a3b23f67ab1715e941c2c3e89"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.42.0-1"]
+commit = "1c7dfc6c59f9f26f6d5817ae918726bcf852e99b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.42.1-1"]
+commit = "5a6affc01c491a0560d540cb8c77c9692ae99692"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.43.0-1"]
+commit = "e9171a60bb75d51e24b68b5ce51e720aefcb5f0a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.43.1-1"]
+commit = "0cecb91f8a0016b14c504e54ea7b967a90505059"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.7.0-2"]
+commit = "6f11ebc60476e86c0c954931cf14706fa5255b84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.8.0-1"]
+commit = "2cf33d62d1f68fa9125135a22fbdea01ec28becd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/admittance_controller/4.9.0-1"]
+commit = "683a9a5de64e923de4a9211da03d321ec66464e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/battery_state_broadcaster/4.42.0-1"]
+commit = "c9f9b5d920d379c1f59a6179ae57973dedc14d9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/battery_state_broadcaster/4.42.1-1"]
+commit = "ce7d848cc774d83bf0600b1419fc55d61c390ce6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/battery_state_broadcaster/4.43.0-1"]
+commit = "5a07564d1d915a7817e5f07f26b9a8cc74dae22d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/battery_state_broadcaster/4.43.1-1"]
+commit = "d9616eb185eda841dcb1fcdd987f2a7a067f4553"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.10.0-1"]
+commit = "07f381dc0650be80b66961a10f7ccfa7a71b1d79"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.11.0-1"]
+commit = "92aa4c3d106f9e5a1dc44fc4538c99a19619bb02"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.12.0-1"]
+commit = "8ec6a851ea0730eddbdca14702c441d2aa150f9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.12.1-1"]
+commit = "26572a83350d5e18b655b084e43afb9cb5154d7e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.13.0-1"]
+commit = "76c02c3208509e3322865600d36f81997f991b1c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.14.0-1"]
+commit = "d617d46aa8a953f0635f397df31228ac982eff3a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.15.0-1"]
+commit = "c83baa588607985db7e33de40ae2539d9cd26175"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.16.0-1"]
+commit = "bce7243605573d6429c634c5a195a3b4025ec2d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.17.0-1"]
+commit = "f3fc3fea351297dcabff277bdce8ec8c73f90e80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.18.0-1"]
+commit = "b3deaab5180b34e4431b1fc5452dbc0cfdfeda12"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.19.0-1"]
+commit = "f81e176078b1e557ad6cf70ab9f5f584d00571fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.20.0-1"]
+commit = "c24668c866bd9ec7ccad1de14e4d7b5303960924"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.21.0-1"]
+commit = "15683a4b179d72c9775fa513d06ab4bcb4ab61af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.22.0-1"]
+commit = "0be25104dcfca3a2155680716c0b419e71e2dbf2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.23.0-1"]
+commit = "9b7f57abe72289dfcc3d8c8e58e6c45c7185daf3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.24.0-1"]
+commit = "6a11520f46940933e1afa039a4ba3ac406a38f27"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.25.0-1"]
+commit = "e4a2cc81ba3802a79f48cdbe042e4d58540e156e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.26.0-1"]
+commit = "50b5198f15db9b54761d35bd8a23a36019525741"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.27.0-1"]
+commit = "610dacc7201b6bf491c3ff276b68b3895b1bfd1f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.27.1-1"]
+commit = "97b38b49eb0d230664b1e94ff0361ba601977fd6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.28.0-1"]
+commit = "ebf640488ea2365ed743024a907be9ae9b240236"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.29.0-1"]
+commit = "10456e27a94598ee2c34bdec9d438c3453380615"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.30.0-1"]
+commit = "b55cea3e7429164bb58e0eb67ce9ce556a4bea78"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.30.1-1"]
+commit = "58a86648f12d8330150dafd91fc2eeb2ec9ef8d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.31.0-1"]
+commit = "ef8ac3b2c42f1c33520245d03f5a7295d5b4e9b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.32.0-1"]
+commit = "7213586e6fe684b4f70dfb5651d7c3078182acf5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.33.0-1"]
+commit = "926ccbdfbb4f54f1faf04e0ce4d966aaf603d4d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.33.1-1"]
+commit = "6b43f4f2aa62757680ece30482df73ce31c6f3e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.34.0-1"]
+commit = "1622a52b59b3b6dea478f54b293b260f168a05ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.35.0-1"]
+commit = "e2b312b989ceb48dda4ce44177da2386751739f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.36.0-1"]
+commit = "fa345b83828c9a1e3d503d4d2f5953def204e0b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.37.0-1"]
+commit = "96e86f76c6014846a7226340c294cdd6b22d3f63"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.38.0-1"]
+commit = "6e783d86c27afab08cfb7d97d9709076acb6710e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.39.0-1"]
+commit = "c7ee3ed38f0e8d624a8c3d5562123b4057c81fc7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.40.0-1"]
+commit = "3fdfb50dbc5157da70eb5c2c6e958c443c0922e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.40.1-1"]
+commit = "bfdda7e14f1648cae656e001688f7dde7ea36538"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.41.0-1"]
+commit = "843f462a03ec03925d65ebceb3090f229d97320c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.42.0-1"]
+commit = "3fa8cb187d25d3695c182dbbdea9c7d207ace361"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.42.1-1"]
+commit = "8c8d5d563e10a69563be861ee3219abe8b048ca3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.43.0-1"]
+commit = "9172436f99a68fda9f79e81dce0a0eb4b3fe8494"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.43.1-1"]
+commit = "728003b374a5bdf4c58a765f56a4cbb953231e7f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.7.0-2"]
+commit = "fb945562a2e717089ed96cb0b322006af23094b3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.8.0-1"]
+commit = "9543a5974ece969b5fb170f205639be880d7f6cb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/bicycle_steering_controller/4.9.0-1"]
+commit = "13ef71438fe15f21276ef9bdf06a80bce2fd930e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.31.0-1"]
+commit = "e7b541b1e7ccee7f05b6191717b3f7951f1c73b1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.32.0-1"]
+commit = "8e8994a5ba7960c2216e13e41f85e5476eec8962"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.33.0-1"]
+commit = "3012504e65796200f6efa8657600eab9a110e810"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.33.1-1"]
+commit = "3fb646df53ce72013db50c568511b1de042adbc9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.34.0-1"]
+commit = "ccbf72bf58132fe9b319fcd7d64e708e4033a1d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.35.0-1"]
+commit = "7ae59105f2168e02d216a80f3734b4d06c0eda74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.36.0-1"]
+commit = "619fa228bbc9d368de75b2256c008cb5e2901ad7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.37.0-1"]
+commit = "c6143d47dfd417f8013fea9c4fbacc191b323497"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.38.0-1"]
+commit = "ec9a46776c510ad8fe0e70b1a1b54a7c71b41d27"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.39.0-1"]
+commit = "4cbf334f66e86ff0de4c28e278e539fef572f83b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.40.0-1"]
+commit = "c77349dec10328ff1dd3ed33988fbe212ce5ed74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.40.1-1"]
+commit = "b7e3b9ea5216efa43340b6dee8ca68912d49ae73"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.41.0-1"]
+commit = "c78dc5cabdf8e62177806f44abb92bba48790e41"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.42.0-1"]
+commit = "d68b6165b1a4019fb49079a9283ddbb570fa503a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.42.1-1"]
+commit = "663da99bd7c7cb415324cc56f8a72d5d1e6cf6c0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.43.0-1"]
+commit = "f5e448dd7bc6fd63c61794faf16d40af3f288cee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chained_filter_controller/4.43.1-1"]
+commit = "7415cce3ee3bc487dbd71586d963f8b38f172ab5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.10.0-1"]
+commit = "9067e4de11f43d8942405cac67ff96df6052d0d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.11.0-1"]
+commit = "a8488a00460c1eb5190d1234693347682a10331d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.12.0-1"]
+commit = "42756663be36047de5f5e352899262cd51685b8b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.12.1-1"]
+commit = "d4ccf77438323ec457dc6c82460e646cb9a2e1c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.13.0-1"]
+commit = "e3e91813e703746d09a4aec63c97051ae7512cc0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.14.0-1"]
+commit = "e4c38d5f650209c0ae89269a53fb5dfe3292ece4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.15.0-1"]
+commit = "33741575fbffbc68cde96df5eac8d465ed224282"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.16.0-1"]
+commit = "f9b4969d4c9d73998edb73c091f01d3d2843bce9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.17.0-1"]
+commit = "d63426303ac6b6178c923356f1f2999d0d196ebf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.18.0-1"]
+commit = "bba679338515a241a8bfe9ee70557321b2fdda76"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.19.0-1"]
+commit = "e2a69881adf9a70d360db5219a1b523bd6da2c72"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.20.0-1"]
+commit = "0cff1c4f82a12d5c3ae5b1c3b616fdb04e66f327"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.21.0-1"]
+commit = "ceaefcdade5e85f8780e14d51e2d785ca48eaccb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.22.0-1"]
+commit = "84f1382eeb830e8a191c04f24dbf19bd7ce459ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.23.0-1"]
+commit = "662440edd5c89397097eccdd5859a30d8a2fc0ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.24.0-1"]
+commit = "85d81a5812c3823e15052f5d96336ace99243e63"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.25.0-1"]
+commit = "ce9fd4dd9bdbcc2db3d1c73815f1916c6159765e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.26.0-1"]
+commit = "beb9016809782df1fd89296059c557ab3e3a3ec4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.27.0-1"]
+commit = "e944b43ccf16071fb2f4dbe4ceeb564b53a095eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.27.1-1"]
+commit = "3c629d1dec153689fcdcfdcaa28cb20707fef046"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.28.0-1"]
+commit = "3934d867727528c90eed1c8a6b351dbc3fc891d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.29.0-1"]
+commit = "a17723314b33cfd795515fb08addb3d5107607ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.30.0-1"]
+commit = "321533f342d1e3873e6f230ba37c3718e56cfe74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.30.1-1"]
+commit = "8a8a642f95df9fe0130a82b070cf9b76c8e3f8e2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.31.0-1"]
+commit = "2bcb7b529646b523cccdb7f37f440b1b3861e7de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.32.0-1"]
+commit = "748b0130a2d393d5418eb79dc19c0b2d1b181c63"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.33.0-1"]
+commit = "221d7da9f3a18b575be58efbf864441cfd9d1cd1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.33.1-1"]
+commit = "0e76d86152d4cfd3cef7041b00f48c37769d6365"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.34.0-1"]
+commit = "7e57285b57cd046a772387c45cd16ab194cb5734"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.35.0-1"]
+commit = "0ee59832e11a73c4ad355e71967672beae680129"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.36.0-1"]
+commit = "e85d418a486768cfe3aa085c98d48d9db04be23c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.37.0-1"]
+commit = "220182a51706bb09550d72fb4397acac7a46318a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.38.0-1"]
+commit = "d79c833d31d985b0d1599b6a5a721462c0e9841f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.39.0-1"]
+commit = "ca8a897c9a5faddc8865ff6137c5e9526e1f05a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.40.0-1"]
+commit = "df7d3e11e2bd469e444c064c5b7b433d3121d6f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.40.1-1"]
+commit = "cfa07e9e39932fe4d844b8676782bc05ab63e1d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.41.0-1"]
+commit = "41ca881ad9e15e0237fcbb94268d0b648f903f3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.42.0-1"]
+commit = "2ad8d7648ed2bbeca83a909f535f136f914f62bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.42.1-1"]
+commit = "84d00917eed9c51e56133bb5cd720e4d2e222660"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.43.0-1"]
+commit = "6b24ee5ac58e77451f2f23245e3dd73713d1be1b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.43.1-1"]
+commit = "d750f1a263e9deafabd1bbf0a2d14411113583e1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.7.0-2"]
+commit = "8a880b58457a08d8dbc1ad69422ef4f7d7eff288"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.8.0-1"]
+commit = "72bb63f461c2e9849c7dba6eb969bdc269925b30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diff_drive_controller/4.9.0-1"]
+commit = "419c05450280d31c7c4b0cf0c6c57f8ec33eca58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.10.0-1"]
+commit = "19740f6d43724fde23ff143c0fddd104eda20131"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.11.0-1"]
+commit = "2e1d5b469e065bb330410861e73edde882d3165d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.12.0-1"]
+commit = "fd86c994686af1233522a9a06d1a417779b60c0f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.12.1-1"]
+commit = "bbdeb10db5d9cad22c54211fcbb2dc727615d994"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.13.0-1"]
+commit = "900ae399f6e84231fd5fa1b6b6067c25e70b3359"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.14.0-1"]
+commit = "b5d27cdfddd056eeb05f86bae85e36f1d637fc4f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.15.0-1"]
+commit = "392cc5de8f31b765d3c695fdb21d8bf2327bd300"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.16.0-1"]
+commit = "bc78fcc830cd50f06eae9c1f89b76e8ecc970a7a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.17.0-1"]
+commit = "df84fe7a885d930f0bf52c28789c0e1591813223"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.18.0-1"]
+commit = "b1c58611361a7529883a412dc6301e09c0db5d35"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.19.0-1"]
+commit = "76a9a3769764cd2a905eb6c42f4e54babcff36eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.20.0-1"]
+commit = "c42959c2da87b48910817a20aefc473f61e03896"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.21.0-1"]
+commit = "c31e11f7234eb4fbf9860942f3ab59bc253c8b6b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.22.0-1"]
+commit = "eaee5f761b33cda82e5100888b2d21806700a9d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.23.0-1"]
+commit = "edf03fc5cc87e6f8ed3632146841342e1fd6375e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.24.0-1"]
+commit = "d11f56dfc9089978a19a74726400196093fb3455"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.25.0-1"]
+commit = "73faa9a515bc104435a19ab6a9ea2f3371e13e50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.26.0-1"]
+commit = "1b9428024b4b4d84ff150168238e4b076657c1bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.27.0-1"]
+commit = "57b1011b2d6e6466077151b3c4cf2d76d202a057"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.27.1-1"]
+commit = "2520b1e4dce715d4baaed7a11281f50a4b92c630"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.28.0-1"]
+commit = "b84379ba82523f96ff7c428bdda2b816c90d13a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.29.0-1"]
+commit = "f56e4229608f775914c20c452da9a0e2a232ce97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.30.0-1"]
+commit = "f3e2742b63f6f5eb81113b8ba0eb59652f2b2076"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.30.1-1"]
+commit = "7ed7bd324e9411a2c8fe2a3f2c5ae82431f298fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.31.0-1"]
+commit = "67ba2d5e58cd0c6d1c0b68c7ce6b1a4806e786c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.32.0-1"]
+commit = "5141e5779956da3cdcc639a195091e91ce5ee0c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.33.0-1"]
+commit = "7f77812152c3b0f9df5685008ad5bb8c9e2fb23e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.33.1-1"]
+commit = "edcdb6f4e7752e0e568215aca569e40bb253c066"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.34.0-1"]
+commit = "aa189cc2e262afce42fa2cf7aae873c557c7471d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.35.0-1"]
+commit = "883cb0ca3968ce1935cd30ada9070f8200e8774b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.36.0-1"]
+commit = "0a10dc916edca8e2d8e5b0a5e178d36331dea6e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.37.0-1"]
+commit = "1575ed8b9262e6dcb6ba77c835144ebdc49a2d87"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.38.0-1"]
+commit = "d8212af0a3ea101430605844b214f288d483a066"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.39.0-1"]
+commit = "5fd118885ea5d6b80b28b03cf7083177d41f29fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.40.0-1"]
+commit = "38eca033a20f38bb619e75f7e96dc13edc059c8a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.40.1-1"]
+commit = "a8b7fa5bdf76c9731303672d473ad6fe89b48870"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.41.0-1"]
+commit = "aad4fefea884342b6bbf9136f4daa4d2fc96c412"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.42.0-1"]
+commit = "afbb7cf649ad1d233eef65c45605c85c2e7298a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.42.1-1"]
+commit = "80cf83a5c303738f9f6b8a5e348d2161cbe6a300"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.43.0-1"]
+commit = "b02b73b0c4be54a1b58f9e83d34f4359c02539a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.43.1-1"]
+commit = "f7b583348393e7bd19e0a66a42dc3cbc2a3fca49"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.7.0-2"]
+commit = "5f7bc4bd06b8faa02e5a9b2c0a410cb10ca6d2fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.8.0-1"]
+commit = "f383d69739d98e3a70204c3186204e07352749a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/effort_controllers/4.9.0-1"]
+commit = "1ac70dcea7abbb86f9e0f5c489ba673c6be5b1a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.10.0-1"]
+commit = "6661c63cad367083518159593c03ce3c1c638280"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.11.0-1"]
+commit = "9fa6b1f84b8b1c2134423be2811f165fe3a4f1dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.12.0-1"]
+commit = "a115bdec36284d2c518d197e0f8cd6a75cb247de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.12.1-1"]
+commit = "2af3db59b349f51b0f5ca6d7b3c1ae85f3b2c780"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.13.0-1"]
+commit = "a42294b6e8fd373998a54bd874408065fd90f636"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.14.0-1"]
+commit = "da59f670274973247ebbde2c1366602152ea9525"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.15.0-1"]
+commit = "487a68d42bb30be33be301e3f9926610e25073d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.16.0-1"]
+commit = "570804542b9c32e3f01668faae1fc6a91584482b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.17.0-1"]
+commit = "92ca6227e090b7ebac850206f27c517e8b066890"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.18.0-1"]
+commit = "157d8b124fb82ce6f6acbaf143c4e36a8a8dfafb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.19.0-1"]
+commit = "6ddecd926374be12b09264f377858d8572b8767b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.20.0-1"]
+commit = "f20588ee04e4712c6b3fa589197bcc53b821a207"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.21.0-1"]
+commit = "81905cd49ac7437d573ea71aa5a22476e5c72761"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.22.0-1"]
+commit = "b694283d63d01bb583de78f92c501ca9f6947a10"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.23.0-1"]
+commit = "f39cbb883940ae6bc907f46546d99a3526c2bff9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.24.0-1"]
+commit = "9ec6cfc03f28d5d4382e5fe99c15de25c2ec0277"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.25.0-1"]
+commit = "fc3cc23a735f7e6c65753162f8479455d3d54c5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.26.0-1"]
+commit = "7f62cdcdcb7818c1bb87a8f866c63caf1276e391"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.27.0-1"]
+commit = "b85cbe0d02cd91db7e015ab6e06caffb0c4ce4dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.27.1-1"]
+commit = "b526a14dc6731038ce0719716302d4622f4a43a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.28.0-1"]
+commit = "383d6b23a16743f16fbd05744011dc6608031aa5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.29.0-1"]
+commit = "046e38d6c847538c714e26c1193d37566c7ef4f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.30.0-1"]
+commit = "6252eb15544da15e4b58472319967b66f07f96af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.30.1-1"]
+commit = "790e967802b92f42400b3720d2ed3259bf0c5b7d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.31.0-1"]
+commit = "0351def6f9ef9e640bba2b0f5e2abf733228cdd0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.32.0-1"]
+commit = "bba4bdf50161918181534d2af439721faa9af2a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.33.0-1"]
+commit = "79f32ba600d0f04ba426ed80fc0588295a88901f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.33.1-1"]
+commit = "50d06edab1a496d8834d70cc34a7f5bb9bc2b035"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.34.0-1"]
+commit = "7a22a5d44b026cec2d683d482524290f14cff647"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.35.0-1"]
+commit = "842c596f26e931602f059830d15a8c99414b259a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.36.0-1"]
+commit = "f73384d6d1f0c95f8654568111af124079d41b2f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.37.0-1"]
+commit = "70e5c326938ea2d13e4d3c12485078574d5dbe8d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.38.0-1"]
+commit = "910612cb3c879bb27cf35fc6984d2bfbc39fcc9a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.39.0-1"]
+commit = "048affe5a59515828d1c9516970b0e8aedb6acd0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.40.0-1"]
+commit = "68311898871c94b8112cd49b204155299555764b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.40.1-1"]
+commit = "64afcfed88a1c5038e731f3b3004b54e52f67f5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.41.0-1"]
+commit = "3e788639fd319ef6742a8b404a4f3a94353dfd17"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.42.0-1"]
+commit = "7f85b015fd615a499d7e2e610d72470d2977c733"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.42.1-1"]
+commit = "47203df85852065fd0794c4a8292588efd8f6292"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.43.0-1"]
+commit = "e6b86f8a15749768c48b0e7aa05f0e33c44a529f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.43.1-1"]
+commit = "b3e97a7affdcc421b0c6786fb1ce5dcc622f607d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.7.0-2"]
+commit = "81df8b9002317ec913e47aa3fcdf918d604ffd11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.8.0-1"]
+commit = "c73a1e2a5dc25eaf947bf1d291ddb6b574b8dfd0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/force_torque_sensor_broadcaster/4.9.0-1"]
+commit = "d2b5c4cc66afa2f098b15bab34b0ea6c5778b033"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.10.0-1"]
+commit = "66fc38d1dff229b274bc92add63183762b9915c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.11.0-1"]
+commit = "cd2f9ac86d1e0f8d330d5cc2e8ab722a87e54697"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.12.0-1"]
+commit = "3b692567d339dc1aa6ed321e3253b3f9bd5cbef7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.12.1-1"]
+commit = "f5986bbc873fea257d64e820e0d902695272b2cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.13.0-1"]
+commit = "0f7055c4be26c26c84d11381cc17e89510ee67ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.14.0-1"]
+commit = "9dd395589b1a05a70c7478276c6bc44e3815801a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.15.0-1"]
+commit = "653999f494fa9bc8e3f43e6fffde06be830a87a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.16.0-1"]
+commit = "3f724499ef044c9d9964b000d8617e655429eef0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.17.0-1"]
+commit = "3d4c5a35d3fd5dbe0ea7289e8e5e8c98d56cb139"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.18.0-1"]
+commit = "17efa5fb5dc707f05904e21acb73628760e7c01d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.19.0-1"]
+commit = "b5ef173591cc96147d3e2a0acfac77b7678256bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.20.0-1"]
+commit = "f8e640b88cebabc1afc8ee2935f5add5c013af97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.21.0-1"]
+commit = "56b294bd644172109267d512cdbb449031c31558"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.22.0-1"]
+commit = "6e8e4bb6bcca079933861ee6bb719a1960fa575e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.23.0-1"]
+commit = "b9d9ef01dfa047a65c176cd24d6efbae36cafa4f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.24.0-1"]
+commit = "8ea11e106cb25b33847d458d9b75ad9753a24538"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.25.0-1"]
+commit = "773aeeb584e94973d5c553bb3234ae6c9232e5b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.26.0-1"]
+commit = "9b1792393d0a34c97b15b60755feb3988c3a4674"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.27.0-1"]
+commit = "9e442dacd073ba8f6fc31c6a740176e6e4efeda3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.27.1-1"]
+commit = "c40aaafc2bc13f2c089e466866ad6a2f12aec848"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.28.0-1"]
+commit = "c4aca34df59f6a26c7967281b9ffdbd7d516f671"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.29.0-1"]
+commit = "7bd14df76ebd8b3808868b817fdc1e2b70a77a70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.30.0-1"]
+commit = "3f794fc70c72bb14069fe3786a71099aa1bbca22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.30.1-1"]
+commit = "855435c0dc27d8cce5fbdba925c20290ec058d62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.31.0-1"]
+commit = "00bc47aa51ba3c5a57b95e33e9934a0042695c49"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.32.0-1"]
+commit = "1fd230e19b810b848ebd9ec8b68379b3b61dce3c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.33.0-1"]
+commit = "008dd7119bc53477575c99c305154816d28e4589"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.33.1-1"]
+commit = "213f789f02ceb568b8fe8e19464f84bd1c295178"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.34.0-1"]
+commit = "e222678fd51b4075030014843cbe4fcdaeb6dece"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.35.0-1"]
+commit = "6ff635325d6d668b0889d5f22067ab02ae0dfcfd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.36.0-1"]
+commit = "11a6b5bce78ce34c521b702519715651e1c123a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.37.0-1"]
+commit = "afa7a9d88b1d7945bf09517237259dde8fbb7b58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.38.0-1"]
+commit = "2222d77c1ff22a0ec497812df672326007c41a37"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.39.0-1"]
+commit = "e9328131e41d14f47e5d9f473ceeff845518e4fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.40.0-1"]
+commit = "50db20216bd1c54cb5efdb0f51423ff45bc8932a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.40.1-1"]
+commit = "aa987b3ff9aa2af53a7a97666c992b4ebd4e5d13"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.41.0-1"]
+commit = "b01abdd173f05e38704eff2d454151c18dd777df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.42.0-1"]
+commit = "1585420f27ea6c0debc5dd270c4a12d7f9eaf30b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.42.1-1"]
+commit = "fc9be81004738a8fe420b54559d3bed74767a407"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.43.0-1"]
+commit = "9d187ee056798960023e96b374fb2fe57e97b391"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.43.1-1"]
+commit = "c3152b490ae8802aadbda0bdebb7c7f9bacca919"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.7.0-2"]
+commit = "b3585073ed8a19f93ea93a8f32897e0373dfb376"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.8.0-1"]
+commit = "89632066256cfed48cdefe8f7f64f0662c7ed2a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_command_controller/4.9.0-1"]
+commit = "47f71845d1b218bd164462968c531754c7e4ed79"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.17.0-1"]
+commit = "106ab3903a75eab4c6f7dc0c76261adefebc586a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.18.0-1"]
+commit = "ed7a25b3d2c87996a7873574434342f4b75b98d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.19.0-1"]
+commit = "3994b3c71fde95f4b1ac8a09aa96502ca78f0b82"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.20.0-1"]
+commit = "1b9cab3b1b22cd3e979d83a003b502dcb9e280bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.21.0-1"]
+commit = "a36bd6d37d8047cab86cfd88376583f580bb0ba0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.22.0-1"]
+commit = "d9e7445e9cd076ebb7ae5f06d0fff50e41a7b869"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.23.0-1"]
+commit = "b49c82cf1f8003e5f32ad665b070d4544d97dda3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.24.0-1"]
+commit = "3e9d7bdc712c8ca6fe95cfec59674e0f85bcfe59"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.25.0-1"]
+commit = "15aa2561fa2e9056e30e9c6760802f24f1f0e1f9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.26.0-1"]
+commit = "eaa6c78a4eec94bf880a52b2c16e6f1636638f81"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.27.0-1"]
+commit = "1cd254acbf07f25de8d4d138bbbd349a9486e00a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.27.1-1"]
+commit = "e374fec2598e870b597431855529bf18adcea198"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.28.0-1"]
+commit = "d2e38bdefdb0ae9e492801c968a42e1ecd4af59b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.29.0-1"]
+commit = "fc669531056998e880a666609305e76a8c196872"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.30.0-1"]
+commit = "0182d79030a0b8d69a5cdd70ac4412b1308fea3a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.30.1-1"]
+commit = "3503ee622c387df27298c094c9246f9802d3b747"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.31.0-1"]
+commit = "22dda7536e2afd7af8befba27fe5d2d68cc9bff8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.32.0-1"]
+commit = "ad0f4bb329836a501eb50d8805e6c36910041bd3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.33.0-1"]
+commit = "0ee4919b495031f259300c6e80e74fbdb510ff81"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.33.1-1"]
+commit = "c44975dae1dde96cc08431f7bf4a6befc75aeac1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.34.0-1"]
+commit = "37514b75d094f9010963e204f57d5b76a4cb8d82"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.35.0-1"]
+commit = "69da07170fe03ef5a7c728ced753eac39bb4be84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.36.0-1"]
+commit = "f8972066425ff0c6117fd4bd4787cdd21cf4217f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.37.0-1"]
+commit = "6c55ea4e4f7a22823eb255328923fe648b1fe7d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.38.0-1"]
+commit = "9c828e781a32a5199df29663371319aa820a004b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.39.0-1"]
+commit = "73e845419b42a4d354aaf497046840b622effa9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.40.0-1"]
+commit = "d5b204d17b6c60ea21f88ae7b779909b51ed8aee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.40.1-1"]
+commit = "fa85d6e11c5c92e2868029c52154d8b7ebe8e78b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.41.0-1"]
+commit = "b3b888dd5dc6b6d12df46a54805117107499a33e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.42.0-1"]
+commit = "b91d4d5559d0dcc1d085a452da1f629c3fd08eb6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.42.1-1"]
+commit = "0f2ec6729d76429b3f998553d4a57008fafc612c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.43.0-1"]
+commit = "a326bc5933fa54aa7f37d4b19581fd2cb6eabad7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gpio_controllers/4.43.1-1"]
+commit = "a060237215ea256318b90bbcc7c728c17382cf42"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.23.0-1"]
+commit = "b47fa1637f4671569253b15a4f556361ba959601"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.24.0-1"]
+commit = "9a5396299724b8996fa1629f1f69a07f42aa551d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.25.0-1"]
+commit = "a59910e324ee90d98e8465631400f9cdf8a5f606"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.26.0-1"]
+commit = "b2bc23e56360550ad48969399b37519246d8e229"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.27.0-1"]
+commit = "ab088a736b6d8d5359d8d4b85fb1dcf23d6f7ca1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.27.1-1"]
+commit = "adf5c3b80e5c3aa02b8b513a6e7aa87534c9b9c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.28.0-1"]
+commit = "2b4f89543c0e449b9145546dd3ff640b04e015a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.29.0-1"]
+commit = "9b964971028d9d208530075524e51e5fecd8f6d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.30.0-1"]
+commit = "7c1e2f11f1c6e4e3d38487c316e1c772df671085"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.30.1-1"]
+commit = "62d35752b94e5f565e80ea8b08db3426a22b8026"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.31.0-1"]
+commit = "a8dc9ac5e2b1e68e91008fec0769d75c3c69e2c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.32.0-1"]
+commit = "4e31d3cc26daaa70ed34f19f9d0cc2e67ea240fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.33.0-1"]
+commit = "60d3c796b6bfbf2d50d438b834fb1054ab7ff9f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.33.1-1"]
+commit = "302b78c9ee30873947bf1d637608f638feb397cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.34.0-1"]
+commit = "2da2f16d2d3a1a3e7bb22a416d60c43bcb7a4439"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.35.0-1"]
+commit = "3837e133297f5d4d958ac4b5637b140626fc44f3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.36.0-1"]
+commit = "13c28eb1469af4c04cb46467ece5417df98a4ccd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.37.0-1"]
+commit = "22d0f17c126362325d4bfa8632d93799fed00f28"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.38.0-1"]
+commit = "7b330468ce4ab8b242efba76655d18c3e7b3124b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.39.0-1"]
+commit = "d9829d6db2ae38e30ef27fa211d69cc7c99ef4ef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.40.0-1"]
+commit = "6c89f6cd8ebfc27b72fff011a428f2135342617a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.40.1-1"]
+commit = "65ee0156b02b15664a350f2d1e003d5780a42c29"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.41.0-1"]
+commit = "62259ed5f4b799fd912129a989fa52df0b2c8b3b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.42.0-1"]
+commit = "19910551ad95b8a5fa6f33bab3dc1c060d0ada8c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.42.1-1"]
+commit = "9dc937dfd672ddc0f14c8199e23abfeb8f27c935"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.43.0-1"]
+commit = "865a7de4f72c978c6c3f2573fcfee07002984cff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gps_sensor_broadcaster/4.43.1-1"]
+commit = "fb40a9282e7a7a790d0f28c5715a58afa266104d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.10.0-1"]
+commit = "543b5d5914f0fda64b79cae8351ced18b332855c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.11.0-1"]
+commit = "7e5e24e6a771c71c286cb6e82dcd5d1055d7b2be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.12.0-1"]
+commit = "dff9dccedd9b119cc0912b4277d761d74f0c3464"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.12.1-1"]
+commit = "352c1a5e292e4945c3f42aaecbe7eab2851084df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.13.0-1"]
+commit = "53e8a2bcda17368b2fd8c515ea4fcddbf799185a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.14.0-1"]
+commit = "4e79a875c9763d1373a6e5384dc325e8d9976573"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.15.0-1"]
+commit = "5c56c44e43e51930a326461576222db52960edff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.16.0-1"]
+commit = "4a03d5e2f163df60fd556dda6f45450d43a7c9c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.17.0-1"]
+commit = "a270f677b2c6218f34ae0c193ec1af5a46723d57"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.18.0-1"]
+commit = "eece11c284fd1ff2ee2ed48b822809e6f02e6049"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.19.0-1"]
+commit = "7d806b67b14e68be4ceff1ae6d7d0721dd87c70f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.20.0-1"]
+commit = "d54e0f2197e203f439120a3c556ef4e35e1f7aaf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.21.0-1"]
+commit = "ba6e4cb7c2c3c20ef42880aff3240361718b1fe0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.22.0-1"]
+commit = "1937176f9a27860ebf9c52f6775093f87838f952"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.23.0-1"]
+commit = "c9ddfed9a47be591b99cb20e1df99ffe52f776ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.24.0-1"]
+commit = "0b327a3d0532664fbba73ccb229bef5e5685cab1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.25.0-1"]
+commit = "19552c15f034e3f51bf75d98b12e09e60d665ec1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.26.0-1"]
+commit = "c58a75188fd48d788cd477eab95ed5be76bf1153"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.27.0-1"]
+commit = "a2d1f08f73d4f2cc944b2fe6850ab35d8edf2e6c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.27.1-1"]
+commit = "8ed0b78aa1b676753a205757d0fae75e95b9ba01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.28.0-1"]
+commit = "d63efa41b1ddef7000f9879cb8ad7d25ac4a6fb9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.29.0-1"]
+commit = "a35b4f6ee134f4bf900bce17468efe92787a4675"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.30.0-1"]
+commit = "5ab91fafb6f25dfba4e0bc706185a93f62f0aadc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.30.1-1"]
+commit = "bb91d72bd5db61856b1590d48ad12cc602818b9d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.31.0-1"]
+commit = "9621a07da619614c36e2cced8c99d200c84d5f42"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.32.0-1"]
+commit = "d1cda392ab3074245126ffd15627cdfcdb4a3baf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.33.0-1"]
+commit = "bf623162ebb2fb031d91f8b24e1508fe7b0f2588"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.33.1-1"]
+commit = "db4c91b51e6b378ffec9028ef230d4283c2a6c51"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.34.0-1"]
+commit = "76429b9b8ac8f5d9136921ecdb4c7de01e45e852"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.35.0-1"]
+commit = "05064c28d631cfea9a0594cdf033ed5a1a3ea2c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.36.0-1"]
+commit = "a457e09faf3ffbd51c29bd76d170dc811245f09f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.37.0-1"]
+commit = "5a265928de894ee5bd5efdb005e82ed7b8091ee4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.38.0-1"]
+commit = "43f86e62dae6bd3b24d8658b060f4590c42eebe6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.39.0-1"]
+commit = "6f6b4c1c46e0effb54019986dbe6f2267a20e420"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.40.0-1"]
+commit = "5e7f4d42939887805e24e905b5025c871c05bb5e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.40.1-1"]
+commit = "71d33b0c93c91b124c527eb2acc67fd5f054c054"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.41.0-1"]
+commit = "d55e6826cd531bfc5688f6c8b7fcd8fc0bdaf039"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.42.0-1"]
+commit = "45b10bd67c6d707b45fc7b9cf5cba871d678add8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.42.1-1"]
+commit = "c2cff175787965cbbb674a031a6e3cb9d233cc3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.43.0-1"]
+commit = "819e8b6ab6bf9300e85c6c1f7ef4d1c8f6b26e5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.43.1-1"]
+commit = "a92a2de5b56003a66545f7b0d6fded3f5faef8d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.7.0-2"]
+commit = "f931e9f6c0e681828a7c9b9eac1a73f5d591e776"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.8.0-1"]
+commit = "e2f87708b4797936899f4795e884b4ecc293f060"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gripper_controllers/4.9.0-1"]
+commit = "907f781358cfcbf13439df5c7ceaeffebfc84499"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.10.0-1"]
+commit = "d4a2bf67c3e1413b187e371e415b584af272ebd1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.11.0-1"]
+commit = "d6b7a933db9982f46fa4b6d3001bd87aba0fd565"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.12.0-1"]
+commit = "5532f3ab38c58b700c899554f7294cbbba7f0d45"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.12.1-1"]
+commit = "7a1f6835e1704b4df41dc477bdc324350ae7088a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.13.0-1"]
+commit = "f23746fbe8efc1cb44927ac6325f2968ddf180c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.14.0-1"]
+commit = "61e0fd65de8c977a2b05ef887017054361d192f9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.15.0-1"]
+commit = "47c5f0a450772d247800b4c0b6be44869716c234"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.16.0-1"]
+commit = "cabb6f4f19b30d9beb1d5e3bca4297d130a05dad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.17.0-1"]
+commit = "4ca7eea98471304272d23e6526f0ab0c43b463e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.18.0-1"]
+commit = "0758822be8281e4c664a3e9fd7c866c67f7308df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.19.0-1"]
+commit = "07608cf65e2ae2c5cc36ca7c8cfdf8daf4dccd5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.20.0-1"]
+commit = "47434c0ad71d7f2c11ffa07eda3fef39008af46e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.21.0-1"]
+commit = "191aa9c4a836a1f05ebb8b33ea78b27d211c07ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.22.0-1"]
+commit = "6f145933b0ac989b989836bd8a4a6c1a5d36d57f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.23.0-1"]
+commit = "9e9f9e0a9133894b5196e05806257556901eacb2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.24.0-1"]
+commit = "74cfef7f6c8ffd76686b7ba3c2e866053fc7d104"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.25.0-1"]
+commit = "bf01f813b8d79ff03a4841a8d80a69ebc62fdd92"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.26.0-1"]
+commit = "b1491914e59e1d06af387694736d46c9dcd7526e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.27.0-1"]
+commit = "9f8e1e3f356a428d8792f4db1ed4aca4358451ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.27.1-1"]
+commit = "936845e37388c3c74480a31ee2f767bb5900c2ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.28.0-1"]
+commit = "fa042712ba4bfb45fca37f2566a7c3d369d84087"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.29.0-1"]
+commit = "04044d2972c5bc2f31dea25b684d5b27fd89d096"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.30.0-1"]
+commit = "e0806f20013270ae9a4114c6c30aa25f2587e342"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.30.1-1"]
+commit = "4bd2cc68bbfa5f04c47807fb64ea1c6e189272ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.31.0-1"]
+commit = "b0351310f9fa734b6c0605c35025023da12f589b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.32.0-1"]
+commit = "c9056e7c8101fb3cf7509fb023f9ff7c52bbb7f9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.33.0-1"]
+commit = "4898839f3a43481cf41890b5f40f85a850a4f922"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.33.1-1"]
+commit = "a07415d51d7020ef81fd15d667fe3eb2f2da243d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.34.0-1"]
+commit = "ae27d13dc0b0b7c50f47061c965176bf4fc05335"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.35.0-1"]
+commit = "34f6c34e4989c0eea86ca558863972827a5b4c01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.36.0-1"]
+commit = "426464a892f3bc317d9eb6660c4671ff44b9c868"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.37.0-1"]
+commit = "b40ca5144d41017b743554faca78bd94e8d1e481"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.38.0-1"]
+commit = "1d4821ce3be2ac6d05f6005525fe7a4ecd850d9f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.39.0-1"]
+commit = "31cf1e5143bed07fa7954193d6b7e0ed9d899ac5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.40.0-1"]
+commit = "d7dca39dec109864a3e6a70c0be58a87fea208c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.40.1-1"]
+commit = "49e5a9aa46b446d09d609d677535f36163164f02"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.41.0-1"]
+commit = "451d8a166b000b293b8594d5b30d758d1ed79084"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.42.0-1"]
+commit = "26f63d7f6bb1126e74d2f4524a33142720f50538"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.42.1-1"]
+commit = "1029daf74df9d47ac27ea668e9ef724f300bd911"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.43.0-1"]
+commit = "f0e3dffba2979fe176ac2d26cbe1a67e8f297010"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.43.1-1"]
+commit = "21b141e3c0025a45c3f12840825c003a5d1553b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.7.0-2"]
+commit = "a64021c34f9a4fad4b1f46d706316853624c84b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.8.0-1"]
+commit = "24fdcfebbb2b1b19272ee1c1ad40aa5bac639123"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_sensor_broadcaster/4.9.0-1"]
+commit = "8559d09646f8d1c2057a72a02966a5e56747007d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.10.0-1"]
+commit = "f8e65c7454c907c2c6c5b5f5d1a0f7c873c9093e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.11.0-1"]
+commit = "a231fc409448499973590c2709570b323fcafe7a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.12.0-1"]
+commit = "5b49932a8a53920b3d1df0a05a973e0d03012edf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.12.1-1"]
+commit = "2c09cfcfd34e594ae11a00be96def08f8e2d9c59"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.13.0-1"]
+commit = "18fb5c5754d3dce1d38a2f463f3e724ec912e2ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.14.0-1"]
+commit = "f24ed1506f66f313c62b8b16a04bd0550706582c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.15.0-1"]
+commit = "aadfffbf0b7be9d59874dbef2815a4bc4fc5d3b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.16.0-1"]
+commit = "19eaf1238a0cae76d5855a2325bdee581ba6490c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.17.0-1"]
+commit = "dac9ce8653386351509cf790c0f4d2f8c47e6aee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.18.0-1"]
+commit = "d9ff9308a616983066d4cbb6954c2524ed7645bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.19.0-1"]
+commit = "02cdf885c8fd1d69b764eff96c248171c55eee4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.20.0-1"]
+commit = "53df84c5be8c4582a0192e1eefc23165db201dbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.21.0-1"]
+commit = "1d7ea2fd4834e55af03f00ddf15d9d53cafb94e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.22.0-1"]
+commit = "c8dc47e954a5415a3dd9ba0d39a8e2aa8100c90a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.23.0-1"]
+commit = "4880fc2fabac9b3697281bea68c9adc6651b181b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.24.0-1"]
+commit = "f4f07827093f36f58b19f0f9d33712a71025fa44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.25.0-1"]
+commit = "73b1bc6c31dce2718ea3da5e3546235887ae4891"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.26.0-1"]
+commit = "2f51d0b1234a2919136a0bb7905bc91f3f217cb5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.27.0-1"]
+commit = "81c258f25e086edd1163d484d336568baf08bfd8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.27.1-1"]
+commit = "a6b541b2e240aec9c209f9229599452da28747a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.28.0-1"]
+commit = "ea8e40ca8d592dfa323b950a5202ec838135ff23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.29.0-1"]
+commit = "99bd296744a4ee7846b78b6d08803a55e1679d77"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.30.0-1"]
+commit = "42bf4e61efb24e91e577dc2c7deb4960ecdfb4cb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.30.1-1"]
+commit = "1ff4d92fb75a37337ef4036210792d7671674b90"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.31.0-1"]
+commit = "f9ad03d4cded019d197ba66958dcd483e7310028"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.32.0-1"]
+commit = "d4d0e1aec8ca032689c507ebacfc9cd3f7954805"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.33.0-1"]
+commit = "3e010244260a9f9e62253d67d961ac8c181800c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.33.1-1"]
+commit = "fa332460743e5bcd626279aceb9c07205b5ac097"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.34.0-1"]
+commit = "0bd837b9e024bd984c379a58f3a5b68571f4cc3a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.35.0-1"]
+commit = "577e82b2b178d45c3c04fdd309867f7acc12edde"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.36.0-1"]
+commit = "0cdd753a45ffc65b4454eed8c4b5fb70e8b60134"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.37.0-1"]
+commit = "ef9f6c197c12668aeb4f3d30fd57c0f4f0d9b962"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.38.0-1"]
+commit = "2f73631762d3526f9ae9c48c1b39a45340bcdbc2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.39.0-1"]
+commit = "37ad49b45ea6f100b9edb2a05f17c05bff61bc19"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.40.0-1"]
+commit = "41fa2bd60e5908039802a0b5d3b6bbdc1dac29ea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.40.1-1"]
+commit = "d7096775f8f1c82f24df12380759cac16b514f98"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.41.0-1"]
+commit = "24e941678977a001e65a3dbd27326ae2db7a7973"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.42.0-1"]
+commit = "e33621c1757162ed6da839600aa968770370fbbf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.42.1-1"]
+commit = "76fee203865af79e008fb674104b58145fa14557"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.43.0-1"]
+commit = "fe4c021b5724f1198d628f075545b525e2966df8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.43.1-1"]
+commit = "8332a2814a6f847474cabd70ef216163023fb436"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.7.0-2"]
+commit = "e393d7ad36d494f884e9ed5e59d3b022e77504d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.8.0-1"]
+commit = "db322ae1ba4e3e2083810eaddd3cf93db9df9de1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_broadcaster/4.9.0-1"]
+commit = "ea2bed31371c4970e0646282618a018d67a2e617"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.10.0-1"]
+commit = "42b0e54802f5f95758f23f917831a272d30f910b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.11.0-1"]
+commit = "3f7cc1d6cb6cceb37ad9b12b941abb41dbb1d2ed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.12.0-1"]
+commit = "ab7959db5f686b62ac552a5cc9956a43139df4ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.12.1-1"]
+commit = "1fa1d0d49085501eb85759c35cd444398e7f020e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.13.0-1"]
+commit = "feb5d53a0fb9f1a550b666c15cf7dbc2e8243bbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.14.0-1"]
+commit = "88cd4c9d6cede6c4c53d63fff4ff5fe7483f3c17"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.15.0-1"]
+commit = "90e77a0067f0a83559e8d8fc94e073eb94b85396"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.16.0-1"]
+commit = "7570747afd08960a32a415a198f4e4123ebb1d00"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.17.0-1"]
+commit = "b0f38d0cd506e72053738d48697dadd571964f8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.18.0-1"]
+commit = "ce5d40d41ec712b8e46b4e2d915b9f17875ca1be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.19.0-1"]
+commit = "ff6e51e69b967a9233e8e63e8cdb240a866c3c2a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.20.0-1"]
+commit = "8abe59d4c3af1cc93ff6b55fbf2e0c150952d090"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.21.0-1"]
+commit = "d1fb0de9ebcc99bdcf6c3d8e58370b38d38da08d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.22.0-1"]
+commit = "0317d1562aac45b43dfb67ed6bcdc2ba1a7fa14b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.23.0-1"]
+commit = "4377cb6feaa7444dbc6700cc761e27c83bf6a5a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.24.0-1"]
+commit = "c6c9ada8a94e7d01c08f79e60d8ec5ac585ebdef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.25.0-1"]
+commit = "fb1f2b82beeba50b6eb96f7b7bde8257946f795a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.26.0-1"]
+commit = "6e1f8f5c6e88796d0f2fa2ece743d42d3b017b3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.27.0-1"]
+commit = "23fccda1c5a6a6e8fa11d4a7a45da69e3d99af43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.27.1-1"]
+commit = "06691bce9b20beb9bdf731b23be7a8aa7684541f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.28.0-1"]
+commit = "8178a1f42b352a6aeb46c604351ee5a9f3e90897"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.29.0-1"]
+commit = "6e2923c92518de483eb196f661297afc832093ea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.30.0-1"]
+commit = "3f266cc308173a94f925659e59ad67bbaf603548"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.30.1-1"]
+commit = "363c59fd7236456d582a6fe3107049a9d8e6b4ed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.31.0-1"]
+commit = "a48e5d4e70c586975b30526700a574662df2a642"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.32.0-1"]
+commit = "a74ad0c804cb0114c942540e834beaa477529b08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.33.0-1"]
+commit = "6fe0abf3089fc7064dced57824fd56b60a1c30d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.33.1-1"]
+commit = "2d8d7e3b2c3ea8c7b85cab4486df34b20e4fc54f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.34.0-1"]
+commit = "7be620c05881b4ea0f5068d415d24a1428d06d9a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.35.0-1"]
+commit = "b2c92fad28d4de7380e6cabdeae980302d985663"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.36.0-1"]
+commit = "072b764ae55e608cb4afcc4cd6796eb33f71c925"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.37.0-1"]
+commit = "7bac5eebbb4721429a6cc26681beb17d7b9d8188"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.38.0-1"]
+commit = "5d73128b44b47f63c3981f18d792def58e58b7f9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.39.0-1"]
+commit = "2d80cac63e9b01401c33f06090551ec0a70d05c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.40.0-1"]
+commit = "aabb53ced26fe582393f295fe6d0951106d1cb7d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.40.1-1"]
+commit = "beeab2b2d467b1f9573b591cd0e8ff075d78fa37"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.41.0-1"]
+commit = "ac729665bbf7c97e9175c0438413a9b4096a5e4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.42.0-1"]
+commit = "ef78a3f5b51693d0844140d20192ef1d705be1d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.42.1-1"]
+commit = "166e32734778be0e9b7ce73cf191709b734154f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.43.0-1"]
+commit = "ea0357abd0dd64a6f5c6e48650d8f22159004c12"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.43.1-1"]
+commit = "5b13939aeee7c85b811d1e3536507f153a90b923"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.7.0-2"]
+commit = "0b8ee80979d5d1b7feb78cd77c7c331e7bb63fa5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.8.0-1"]
+commit = "aa8a9d718df7bab955f6e6668adeefa4c9670e4f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_trajectory_controller/4.9.0-1"]
+commit = "3cabe719ecea2c3620cf12b95cf5802f83ec6b32"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_broadcaster/4.41.0-1"]
+commit = "8d65beb62208494ca1a9df3527c554eda2e05ec8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_broadcaster/4.42.0-1"]
+commit = "09135287c4970c8cab347e082d0d1995789e00a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_broadcaster/4.42.1-1"]
+commit = "cee6b18ca3a93384211690755fad228c1251890c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_broadcaster/4.43.0-1"]
+commit = "344046262473a2f88ac182d0c7a76f3f78e493bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_broadcaster/4.43.1-1"]
+commit = "54bf7ebc755ce9d373815acb3ea3766af8d050ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.17.0-1"]
+commit = "9de8da51472e5d4250c87714afe7a1b53d187223"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.18.0-1"]
+commit = "fcc3b2e1e104e49a0f8f30baed1e873c00ed7a71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.19.0-1"]
+commit = "084c3450ad019888996bd2f70d22bf20146a5c17"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.20.0-1"]
+commit = "6345b25cd0b9685fb0784d4bc8f830e58adabd6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.21.0-1"]
+commit = "8341df9bf6cc438631f0c04f984b63b8b52c1c33"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.22.0-1"]
+commit = "317bfd895ab2a631f543cbb70a660ccec60cba4d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.23.0-1"]
+commit = "4fb6d5a953d79680f1d5d33fb42cdd65e7a4bb81"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.24.0-1"]
+commit = "49bf3315f4a82b54685d30b9c801a115043b46f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.25.0-1"]
+commit = "d57aa112e52473b8700e9ba2427a6c0493c50ae2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.26.0-1"]
+commit = "299c5ccb8e70fc30215c70707f724ef866acf492"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.27.0-1"]
+commit = "3d5e36fd94f0bc5c2ce4515bf35575cc95039355"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.27.1-1"]
+commit = "ff856f87c9cf1d7961eb13f74250ff28bcb94a09"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.28.0-1"]
+commit = "be9d719e6b2e62e25061b4e9ff311074b20aa33b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.29.0-1"]
+commit = "f2d74b1c9588a2abfb1307c7a1e1cd77cc85a0dc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.30.0-1"]
+commit = "ca97ae93721486f4c1e2bcd4e0431bc588728614"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.30.1-1"]
+commit = "7408b096337be544f09bd91b6b9fa7883796618b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.31.0-1"]
+commit = "b2361d7d7d4b6717ff8f16dc541b62c2545a1828"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.32.0-1"]
+commit = "c506c6f33e551ed58e0b83f9c437bb32e028b04a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.33.0-1"]
+commit = "d99319899b135b8a925921d4c1bd71276241d7b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.33.1-1"]
+commit = "2f7105b1998453ebf593f1ec227a481e243cd716"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.34.0-1"]
+commit = "09eb6d535c83062b1bd30c047138e11cdd204f2e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.35.0-1"]
+commit = "dbe85884541b0207dde8f765e38951ae61b558c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.36.0-1"]
+commit = "5906fbbe6719f74eb06038215d8dfcc1ffac8219"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.37.0-1"]
+commit = "53edaa2b000328c145a811dfa4b395a75b4ffae6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.38.0-1"]
+commit = "890605ddba3f51d9f41f97f4fac87623186333a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.39.0-1"]
+commit = "7bd4dcb5e6daa3c98c290d54383765ca5173a0dc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.40.0-1"]
+commit = "7b441750f2d5c7ec81732038f477f15b114a20be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.40.1-1"]
+commit = "efa0fa810d07b54d3e3cf22a26d927554c8bedf8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.41.0-1"]
+commit = "63acaf12489fc5fdf64742d7338a423e80c8d532"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.42.0-1"]
+commit = "ccdd860b681b33e2db673096864e0548d117ab73"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.42.1-1"]
+commit = "4a7eef306fe42f6c6e2ba3af8953709be3bfacc2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.43.0-1"]
+commit = "0bcf67da99948f1c9db308d0cd6e91eb37433287"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mecanum_drive_controller/4.43.1-1"]
+commit = "9dfdde1106c00e315d33c344f30aad975ec9b3ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/motion_primitives_controllers/4.38.0-1"]
+commit = "4c37cddba22b5e7d402e17bb2d951e8277ff55de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/motion_primitives_controllers/4.39.0-1"]
+commit = "d02d46ae59194344bae521b75ee8a431859fde1e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/motion_primitives_controllers/4.40.0-1"]
+commit = "5be0abcdfdc52dca8880447873b26af17fcb2b0f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/motion_primitives_controllers/4.40.1-1"]
+commit = "e41af8d045fbbeebb29ea0f2a84de9e27feb3e27"
+seen = "2026-12-20"
+
+[tags."release/jazzy/motion_primitives_controllers/4.41.0-1"]
+commit = "8ea497bacd1c485971a4155ecc7bc5ed7e13dfbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/motion_primitives_controllers/4.42.0-1"]
+commit = "c4d960ad485572ba7fe076e0e458c15a3639d570"
+seen = "2026-12-20"
+
+[tags."release/jazzy/motion_primitives_controllers/4.42.1-1"]
+commit = "ca64fef46b399bc413e3806fadf50fe63367b3cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/motion_primitives_controllers/4.43.0-1"]
+commit = "bf487be3eba1acb2e8beb31d6e90e1b248326449"
+seen = "2026-12-20"
+
+[tags."release/jazzy/motion_primitives_controllers/4.43.1-1"]
+commit = "05f37d3b976cc1aef914d30c5d42103e1934ef29"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.30.0-1"]
+commit = "5f59400724b932e16b53ed832a7265f645d848f3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.30.1-1"]
+commit = "9f46aac966ef0a2f14400f7702f5667fba410843"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.31.0-1"]
+commit = "05ab2c63e143c0e20f5cd2bf0c361787221a198e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.32.0-1"]
+commit = "872f97eb7e646e90ae06a33eed1764113fdafd6c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.33.0-1"]
+commit = "afbb7a9ef0bc18b0214839b00addb3c3219020d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.33.1-1"]
+commit = "d9fbcbce1ec7d40a757cfe566d95e6532169a2de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.34.0-1"]
+commit = "e1637a09e4d55b530f9e974a2460bd84400a1ae9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.35.0-1"]
+commit = "e8712629f0a838b1d853ccc0402b1ea3b51569fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.36.0-1"]
+commit = "42e7f642ea2f0df32db91a9f64a461741b096c0d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.37.0-1"]
+commit = "402c5b3db5049c9c6e7974d39ecbadf08f8884ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.38.0-1"]
+commit = "950d5d668f929f3b5f5463f482e72502a71f01cf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.39.0-1"]
+commit = "221e0ddc8a7beaffd6392a854e7cb9a8ed97ae84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.40.0-1"]
+commit = "7655086ae30736cd7f4e8cc12964ca2d47fc890c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.40.1-1"]
+commit = "96aba16fee7569fd17c101794cc6dd25d7851081"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.41.0-1"]
+commit = "294338ef8e00ad77375a8d4799335a8d92102e91"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.42.0-1"]
+commit = "9a9d53993fca5f641cdbedb5fbb35b56392d1a22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.42.1-1"]
+commit = "8ee693a296641ef8d2bc9050a88a1ff6f506ccbc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.43.0-1"]
+commit = "aeae1692336081d95b4d9f51cd4153847d39481c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/omni_wheel_drive_controller/4.43.1-1"]
+commit = "16f8a501d785c8ef4f79f17757d310174a98ef99"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.12.0-1"]
+commit = "8ee2e8744fff8aa50c6d0a9996eab4970d707cb0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.12.1-1"]
+commit = "ded509f547c0e8b4b2d2d020474c868205c11964"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.13.0-1"]
+commit = "0be26fb55dd638a90076daa590319c351212197e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.14.0-1"]
+commit = "12be9dbc877ca3a8690d09dacd7d531dab1c2a70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.15.0-1"]
+commit = "b8fc7bed683fe00ec3d3fbd9ae61b5b424740159"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.16.0-1"]
+commit = "276dd0b73ae4d12e877c93ebee7bbf74c7aac25a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.17.0-1"]
+commit = "e8b80a6e0e22268cb776e418815f871e989bc030"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.18.0-1"]
+commit = "fb737beb63053b6f97b9fae33e809bbdf6e1410d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.19.0-1"]
+commit = "413752e1126ce2df7abebb1654265b71f3214ba2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.20.0-1"]
+commit = "fd425e4bf15c4495b5c03989ef29410b42b99914"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.21.0-1"]
+commit = "9b03cadc505672f7a6e7f0b16350022135f513bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.22.0-1"]
+commit = "1e1d30317ad29ba36805b34c1b3fb767199c30e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.23.0-1"]
+commit = "fa0548fb4811db83f74059a8a9f1af21d05d9adf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.24.0-1"]
+commit = "aa6f01cca67ba1b31c13e13aa51861c252e1b9b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.25.0-1"]
+commit = "0a5efff6e4fc3be6e7ed0fcaa8546e93334a6405"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.26.0-1"]
+commit = "8d87efb72828043810709f381662d5af269736b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.27.0-1"]
+commit = "e36d9d5b54cd35ae318608fb359c4b8ffce7ae74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.27.1-1"]
+commit = "3b1c81c785a1f2e027722902d0976ffa9c06c59d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.28.0-1"]
+commit = "d2e2d1c87e4f34d61f7484ca5ea991ea81580fb7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.29.0-1"]
+commit = "25fca791b92d741bc6a8aa80fba401b5ad81471e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.30.0-1"]
+commit = "db477d7be72765feed6b13ade44f0fa2d43707fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.30.1-1"]
+commit = "4532789e64b26be609e692629b51e95b357fe0f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.31.0-1"]
+commit = "7321d89c44b7bf481a9ec034ee4f2d3885b1175d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.32.0-1"]
+commit = "31da82b39d0e135b464a18fb6f46413cf8bac855"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.33.0-1"]
+commit = "918c682d285ab2481bbf87e8a7877d51820c6ec1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.33.1-1"]
+commit = "021c74b8799d5ec3fb7ca9a630013d729b936156"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.34.0-1"]
+commit = "985691a7fcf136b93a3bba1a9ce77a583ee8f9fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.35.0-1"]
+commit = "7088121ff827cbd82e65367034e3659138ddc287"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.36.0-1"]
+commit = "a1a83c54cadb13866dbad37a5f1d64f80a075718"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.37.0-1"]
+commit = "9d80a4014559f675866733854f09bcb3e18ea239"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.38.0-1"]
+commit = "36f8f09f7d11bbb7cc0f826caf5c104bb4795526"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.39.0-1"]
+commit = "028b13c7c7e384f0017bd09faba1c778117c1254"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.40.0-1"]
+commit = "74a9485961a3b7a8ea0ded8df78ccef3e6baafb7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.40.1-1"]
+commit = "0483599fda96c8cac3bd8b17714f890b8854edce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.41.0-1"]
+commit = "2fd5a1d3a3ce71998b6ff5a2a11b996cdaff005c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.42.0-1"]
+commit = "bc569e311ecfdf2e72773e8de271965170699247"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.42.1-1"]
+commit = "29bec5aebe4b9cb5e7f7894e29efd77566f88f8f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.43.0-1"]
+commit = "57e9fafb8354be934ce1cbbf1e1979a9abed82cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/parallel_gripper_controller/4.43.1-1"]
+commit = "2765fe045a6c65e83973d02fa0f8e99ea12c5a0c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.10.0-1"]
+commit = "107da078900a798ff67165ebd112045bcb9d056f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.11.0-1"]
+commit = "e327db19256c8ebf338f7cc1749b6add177705e2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.12.0-1"]
+commit = "9dd761e3f192666a87ab6eec0b98d350bd2d0070"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.12.1-1"]
+commit = "ee8724caa691b10718b9a0181ce0f56384c224d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.13.0-1"]
+commit = "6dae664726d5b8343db3b195e140f02533185530"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.14.0-1"]
+commit = "316768761d9d7ef7def837cfc80ab1de94e220d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.15.0-1"]
+commit = "29162756746fb86de5553badd81db4303ff6cd1c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.16.0-1"]
+commit = "e3843f4d9ba034fb049eab5e88a21d98f1c632f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.17.0-1"]
+commit = "f0d0081ad15ad5184a2412f908ce91775287758c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.18.0-1"]
+commit = "d113cfc624e03e6d1c1458090d7e8cc7fab9d636"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.19.0-1"]
+commit = "08f9a2027ce2984d2b398a29673b3b771e20185c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.20.0-1"]
+commit = "84d3749716ea95c568b7b704b28fb935b9f79f0b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.21.0-1"]
+commit = "5d9ec8a26e0c95f808fcd5d1f0d9a0261730f90e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.22.0-1"]
+commit = "ffc5388e7f6e81869898b9273db7706da5e176f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.23.0-1"]
+commit = "c5d90adcdfc47be58f73e6130eea6188149a23f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.24.0-1"]
+commit = "406734e64946f40c9a84fcbb828cbc3fe004621e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.25.0-1"]
+commit = "4a29ac9733795fd67e7f9cc360b55553370220f2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.26.0-1"]
+commit = "2d7b2a00379c77f4ae78ad444a217f94ff826578"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.27.0-1"]
+commit = "abf8a4df59ec236f8849058be2f23145cc4c6042"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.27.1-1"]
+commit = "aeb56ece1954a592faa59a4584754e819009fa02"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.28.0-1"]
+commit = "1783a8c461db8e2b60b31726eaffe0e4b5513073"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.29.0-1"]
+commit = "9752b7b3bd8eb71235a49cf8327664467710d410"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.30.0-1"]
+commit = "a5dec026755543abb89c4adbffe6a64d83daf64b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.30.1-1"]
+commit = "acd2dd3261276d97956c3e83ba7345da64c383f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.31.0-1"]
+commit = "0ef4a470f3d5e8cfa48b55d72bba6c1ab220e4d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.32.0-1"]
+commit = "3d98919ac5d274b25f065be2dbcc0da7b8f79665"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.33.0-1"]
+commit = "bcd9204a0005e82a9905e52aec39e0dbc4118519"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.33.1-1"]
+commit = "89bb48c4f483616e7d6d61be428c9800bd90976c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.34.0-1"]
+commit = "cc79fc129083eef60037267fb730c4aaa9f832bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.35.0-1"]
+commit = "eceb73119e45246b4b78a6b4f152c822f4f6bbad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.36.0-1"]
+commit = "e23be564eb50ec6089454bf4f0fbf3ba5e90ee22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.37.0-1"]
+commit = "6cace89f63d6f924a69140c414906f807f04a27f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.38.0-1"]
+commit = "656f508629a143834b2d61c03ae9b828e6040cb5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.39.0-1"]
+commit = "7c6bfc03157e947ced8ae5634d5857a4ba5be9b3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.40.0-1"]
+commit = "5d3819635b861fd7528f4ff56c758a880fe5938b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.40.1-1"]
+commit = "52b6835cebce14041106a5f677bb46670e659baa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.41.0-1"]
+commit = "1251fc5bcc25528a2be6461311bfe5d2ae417613"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.42.0-1"]
+commit = "5698dd7414ad77ebcc0172c39dda877e4f38bae9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.42.1-1"]
+commit = "c8afdc4c7df576dc740291a42409a4f5fd5019d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.43.0-1"]
+commit = "f0539ed5c0e63953bae9035ab9c7bc83baf45fb5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.43.1-1"]
+commit = "e679562251acf7d2df2805b019534b0bfac32c3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.7.0-2"]
+commit = "94905c790547e84b212a5d0db75df62157259f06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.8.0-1"]
+commit = "feed5088e7e4b5c5b333c0b949e0caf368011b26"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pid_controller/4.9.0-1"]
+commit = "5d38a4f1d2c9983d5adf9701adec20d81405b913"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.16.0-1"]
+commit = "ee8561f446e179cf83360eed25e576f532f1b5f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.17.0-1"]
+commit = "b73b025326c6715fd40f033b5549b7aa1da7b6cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.18.0-1"]
+commit = "4d0d8fce33e8472bb3fbaf09ccd88ed529a189cf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.19.0-1"]
+commit = "994f84d4b8b599a6093bac1daf4b96f2840fba9a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.20.0-1"]
+commit = "206c3189e30ffde4303a02a087daaeb9d8c8196f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.21.0-1"]
+commit = "8cbe2a8b3210bc98767283f28ce71c3d9b1ca4d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.22.0-1"]
+commit = "594f5775d7a030d35bc4bb9880c6e9d040520475"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.23.0-1"]
+commit = "6c7011e212fa436fac4e932a195fbb4e116279c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.24.0-1"]
+commit = "3c925be988dd326b52d53978c1a31eb11a001a20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.25.0-1"]
+commit = "4c751b1d6d1d34fdc9090fa13fa5bfc7bd92c088"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.26.0-1"]
+commit = "c532863b4c5f323dfa408ae3fae85311982fc68f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.27.0-1"]
+commit = "5224b2d05d2b987493df15e74841175c78a4117e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.27.1-1"]
+commit = "62069c326aac4648c48fd3470d3f08ecde3751c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.28.0-1"]
+commit = "1c98e0accbd9513c876b9a2e07b4314ac187d1ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.29.0-1"]
+commit = "914ff4139bf1cd6e2736eb57280606caa2ac6e83"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.30.0-1"]
+commit = "d7708d9c0f77f50ba9401313cf59e679daa1efea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.30.1-1"]
+commit = "898176513015da00f83b386207715f59eac91379"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.31.0-1"]
+commit = "fc0e0d7f8991a1ddf866a7feb5b963e00024bdd8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.32.0-1"]
+commit = "28437efcbff7dc59f86f4efdce6908e450ef067d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.33.0-1"]
+commit = "06b3db5819cd8d40362819503dcd41a092b6f9c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.33.1-1"]
+commit = "c6fc2af1de6c03e99e3235297a236f42bafe405d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.34.0-1"]
+commit = "dfa9ccaabc722cabe25af8e04b71f83c44dfdf66"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.35.0-1"]
+commit = "0ccb630b362a9dc7feaf5e1a2862c4722e2eeeb8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.36.0-1"]
+commit = "aa5d6c775568dd1772536bbcc87919b9a11e0f50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.37.0-1"]
+commit = "5504cd18a79ef77fc947f957c748f2963ad0e7f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.38.0-1"]
+commit = "e721421a7e294615e56ec26c7a32f7bc8dad3682"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.39.0-1"]
+commit = "3f20a4d6d87bbb5670fcc780446f8f41c52769c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.40.0-1"]
+commit = "14836fec0ceaaa66ee03e9b01c36c7e3b9cb7a6e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.40.1-1"]
+commit = "fda272372018aa677bb24e9f50224f91fc2e4080"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.41.0-1"]
+commit = "6973619d97f04118d5feae2c4142161df52de877"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.42.0-1"]
+commit = "a4e9ee5a6145a622e67f5d71ff265e0ee0f50cfb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.42.1-1"]
+commit = "5537f3f015993aa8f6c56d6ac00afd70828e33a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.43.0-1"]
+commit = "7924b8cab61b2da21976460f8f3898ec51f0a0c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pose_broadcaster/4.43.1-1"]
+commit = "18c723621628b754176e037c1fa31b0acfd324d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.10.0-1"]
+commit = "d9177d806ae5ecf9c5fd7ed28b67ff517b03fe99"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.11.0-1"]
+commit = "f806bc676099c5d63f63b3d0141836622fb18f72"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.12.0-1"]
+commit = "f00bfc4c0beb654970080b29a1bd092c613b34bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.12.1-1"]
+commit = "33adf88fc0b83d5ac55d945cd18abfcd72bcd92c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.13.0-1"]
+commit = "69dbbcaead0f673519a53d334cbb10b3d6b5aa28"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.14.0-1"]
+commit = "a95b211afeefe9226c8de77a5a6f0ac5850aa54a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.15.0-1"]
+commit = "dabf1942eac7a7489bbec5443b17302205eaa4c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.16.0-1"]
+commit = "264d2d0ea46922ffca6fa70d428a0a70934dc75e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.17.0-1"]
+commit = "7dd3f33cdd3650ed852072abdead7e0851503b2b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.18.0-1"]
+commit = "c45c0a45b30da4a737b73744096462c09549c044"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.19.0-1"]
+commit = "8057a4b7089c2ddec9d948cf5832c380e16ca9a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.20.0-1"]
+commit = "a1db339e9479755d52d7a4bcbe3291cadf0e4ded"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.21.0-1"]
+commit = "caba51c8dbc12fc02317e996e954136005ec6134"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.22.0-1"]
+commit = "091513dc1409e5883d2b7b0d9a5fe6356ab88424"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.23.0-1"]
+commit = "abe0673a77fce5ebb8949e5808f056749b77f373"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.24.0-1"]
+commit = "f9a9e737865bcdb2c64cc8ec2308a1862f1e8fed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.25.0-1"]
+commit = "5a44e19a3e59194450baa189a94354c56e1aa91f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.26.0-1"]
+commit = "473d31199439e61597cfc31879fca313f44c6dbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.27.0-1"]
+commit = "84eeb07dfa72aef17e7cb4b2e25995724849053e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.27.1-1"]
+commit = "88d09a2d4febffab82b31edbe9abdbe605573f90"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.28.0-1"]
+commit = "a7583081d8b49353f65b0c2fa3493a54e6300ca7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.29.0-1"]
+commit = "07e92f3b5697151179b24bc26cb0a1de79a86c26"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.30.0-1"]
+commit = "ba46727e5ff693c918788796b030e34ce19520e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.30.1-1"]
+commit = "887daa2412dfc23f6ecb85cfc67eec15f067d431"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.31.0-1"]
+commit = "7de6a0278d84173b9bfa3aad2374145053f678db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.32.0-1"]
+commit = "62bccaea76d59ba8fc03b10ce2910e4ec0a5f3e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.33.0-1"]
+commit = "84b4ddc61497534273cca1b9629d69c33d22745e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.33.1-1"]
+commit = "78843a1792bddeb5e73d9abbc0c7c12f25e7adfb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.34.0-1"]
+commit = "5ee39dea20a52eda955862e44a785c08327fb1af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.35.0-1"]
+commit = "4823eef2a038acb3b2ff51336aa870300e37236a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.36.0-1"]
+commit = "e681fc361554423fe82c807b7655f1615ab1a6ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.37.0-1"]
+commit = "3a577ffacc5447ae1689116afb66a078bb7fb8b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.38.0-1"]
+commit = "af2c504ec08d8eed5c2172aa6240a04a0d035515"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.39.0-1"]
+commit = "5548f195fb6f858816e2e779aef1cc9a99ae58c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.40.0-1"]
+commit = "f61cf297b58690a6201f6903ab16c895c4872b3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.40.1-1"]
+commit = "56f46f6364227a4000abc2ea3c1f07af0da9f4d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.41.0-1"]
+commit = "4d4ebb89afd0ea50436e1ba5bfd04b67bb44d14a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.42.0-1"]
+commit = "1618aaf406b8b9b74f29dd1cfd16bc00610fbe80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.42.1-1"]
+commit = "0223169689b1ccebe5c8d66d86fdff0790d60bbf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.43.0-1"]
+commit = "332f2530ad6dec5090f9cd1212b6e4f37ce15e7e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.43.1-1"]
+commit = "2c65ef64718946db56d6271bc31811cd915ffe7c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.7.0-2"]
+commit = "79a78d16dae265de514fc11f896c2516f102127a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.8.0-1"]
+commit = "258de744c7354570bce67ec1237f4d47aaa00312"
+seen = "2026-12-20"
+
+[tags."release/jazzy/position_controllers/4.9.0-1"]
+commit = "a5848134abd80f19f93359d03f38c141aad00084"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.10.0-1"]
+commit = "bde087bd16778b26b6a44abeb4eef86e337e9863"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.11.0-1"]
+commit = "272c63445c17b75a4c0846dfe3a52a8c8bb5a8a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.12.0-1"]
+commit = "17daf3745982b4ffd7d395650aea1dea2c6e6461"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.12.1-1"]
+commit = "19944186853edc131a9450a9158951a2d2a4c408"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.13.0-1"]
+commit = "0ac00e6885a724cbef834db4b228075ee720eda9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.14.0-1"]
+commit = "8908382d49b8556271e1992fbf3d0b37b244eabd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.15.0-1"]
+commit = "08597d8db09f78c6b2bce8b0c594d79bb864b9af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.16.0-1"]
+commit = "4ca8ef67c3cc629155f99d71d08e91cbb7499087"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.17.0-1"]
+commit = "5a5abb79dff13be8bfb08dad043350aefd507155"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.18.0-1"]
+commit = "83ab2e45e49529d7f366b9e449f079e21da80b88"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.19.0-1"]
+commit = "ce2299b0cfc4bb43005625f5af601eed8f1ec600"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.20.0-1"]
+commit = "7c8f87b6f6f49948db49227dcb8e98928d719472"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.21.0-1"]
+commit = "beb9145472da2ef9106b657402fa3bef4cae173a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.22.0-1"]
+commit = "f54dd98a2306c8ffbe3d6c7cccb5b25814e4a02d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.23.0-1"]
+commit = "d7a42b7b5253e6d386d4c7b43884f7ea08445e58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.24.0-1"]
+commit = "fbd397e55c8a4fcc82df214fdf48a81a713b8209"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.25.0-1"]
+commit = "7d97d86134b2fb315bbbcf61c515afa2e1d2a338"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.26.0-1"]
+commit = "0d4465807cc17d9385ad96b259c09d74b7cd0a42"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.27.0-1"]
+commit = "36561e11c292c225b9fa3a631528bef301a8b503"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.27.1-1"]
+commit = "7f8661713797c0c2e2036b8a74ae9c5d6482046c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.28.0-1"]
+commit = "7947a3fb6505552d11cec869cfd9a6da47fcb893"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.29.0-1"]
+commit = "e18d51475e7fdc04e5f141c6d90fc0e5face9ed3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.30.0-1"]
+commit = "3e95869715f258206dc3998061dfcf5fbca13dca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.30.1-1"]
+commit = "6f7ade04691ac2846e641d420ae776400eadb114"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.31.0-1"]
+commit = "c852f6914fb1fddb53423218f9b558f1791c4fc7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.32.0-1"]
+commit = "3a91e0cd527a1418a0e3ff2a0fc48bc7ea231716"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.33.0-1"]
+commit = "70896d4a433417c34c25f5e056bd4f9ebc641bc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.33.1-1"]
+commit = "d7034b0ce08eb4752a8474f3a535b40c99a42e99"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.34.0-1"]
+commit = "be196a9ed839a4d133d265a050cf2ccb6dce76ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.35.0-1"]
+commit = "575307b00686b8d6d1c63da840791eaf89af3c82"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.36.0-1"]
+commit = "ab16418f797ba40f01ea4fd1b73f5f234fb761d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.37.0-1"]
+commit = "b18f539b5e2d7f037210d588ec298fdf892e5800"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.38.0-1"]
+commit = "af064517f9a1bdd62a06f286c9d85f69f21d8394"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.39.0-1"]
+commit = "10151fba8a206c508e234381e859f6571f136ab1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.40.0-1"]
+commit = "a96e6b4f3d66ef094d7b1eeacb808ed27b9cad7e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.40.1-1"]
+commit = "0e53e276a2681fd864b422b9afdd9a063eef9ff4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.41.0-1"]
+commit = "c4ae01bc6acc46e71727c38a3a1cf620d197ec97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.42.0-1"]
+commit = "78b249fe397f1bfd884a62d7aa3481522701f6f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.42.1-1"]
+commit = "2cc6ce333277e0a657f8f4386d476a7d99d48a9e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.43.0-1"]
+commit = "bed6d893e32de6327797aa0e9fdcda5bbf32ab24"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.43.1-1"]
+commit = "b235685a2451fe390adcd5dbe34e6c60b4984e21"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.7.0-2"]
+commit = "33b36739b422b91a9d3e0060493e26243936ad80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.8.0-1"]
+commit = "ab5b8644efd9270eb9de8dab3539a4e811524085"
+seen = "2026-12-20"
+
+[tags."release/jazzy/range_sensor_broadcaster/4.9.0-1"]
+commit = "1db4145021d67df54a29d8ae3d926065bf736aa2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.10.0-1"]
+commit = "87bf26e567ddd23fa0a4907cddaf6ebc6693df5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.11.0-1"]
+commit = "a6134020021e1e3cdbf149dbbbdadbc1098056cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.12.0-1"]
+commit = "ce17355ea8e8febdd6fe4491a8e0eb45a79f820c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.12.1-1"]
+commit = "bd69c1e1cb94c334486febf0641fd66245b93df3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.13.0-1"]
+commit = "66415b156bee053078837368107d064fe93182a5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.14.0-1"]
+commit = "dd869935a92880cea24a50284ce545ff0d234c5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.15.0-1"]
+commit = "a2a0cd64205dddcc9cd46ffda53127b2f0417451"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.16.0-1"]
+commit = "579ccb04886e598059decbb1a0c0be81e1974676"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.17.0-1"]
+commit = "0ef7de75d892e5a5149bac1113fc191efa9890d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.18.0-1"]
+commit = "0c066885a37df1e96f3d9db401509f57c8e90453"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.19.0-1"]
+commit = "ce0f04bed807cdcce217a6fd8f5e698fe333743a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.20.0-1"]
+commit = "81b6026cfbcaa3b52ac195f6fdab230598a98107"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.21.0-1"]
+commit = "79a6d4bd624fc876da733f638a86e228f382d3a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.22.0-1"]
+commit = "75b4f5443ae2905ec69128a8c3393e9a5731c4b1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.23.0-1"]
+commit = "fb3825da6cdd36e204943f29bd024e9b61b4fd72"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.24.0-1"]
+commit = "76d2439be4397fd50c8c58f9865f6ca1f588903c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.25.0-1"]
+commit = "c80030e276c30d6f2146bd7ab78e3e229c7984f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.26.0-1"]
+commit = "e47afd75b7be40d637b0761c2a6836b132c876e2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.27.0-1"]
+commit = "ae0af94aaec049cfe4230859f90e2eb79e7c90e1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.27.1-1"]
+commit = "417d01c3b1c4baa79fc5cf6bc45b04b6b00c7a85"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.28.0-1"]
+commit = "20a5669e92464a26382450a131017f70edbc6035"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.29.0-1"]
+commit = "27de90af528243f7a987edb1e88cb4182ae20250"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.30.0-1"]
+commit = "c8a3ae92a93fd410e460c16725dc56d03e8a9482"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.30.1-1"]
+commit = "8fb8c28c6e1bb2d15178ad66fdaab434e3218338"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.31.0-1"]
+commit = "681dbf01c5046466c6ed862a7f4344672508bea5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.32.0-1"]
+commit = "c54a748fd13a255cfc603abb96eb7d1a808e43e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.33.0-1"]
+commit = "b5533f8f9ac63449e108c05d25121ab4a06de07f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.33.1-1"]
+commit = "1312136caff35cddcd1eb62dfd22d4ae504955b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.34.0-1"]
+commit = "cd2c7792505e26895321a73ead80a119fe0f094a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.35.0-1"]
+commit = "776359af3114228cba38c7c34b655929a21b5502"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.36.0-1"]
+commit = "83ca07153263a23ed333ee9e05cccda3f052bfd1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.37.0-1"]
+commit = "c11801dcb9b5c67923e8249c14825904b75a1b97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.38.0-1"]
+commit = "b7193f953d9d33940923844c77765ba44331f3e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.39.0-1"]
+commit = "17585570ddb1d343c1870afa549629a049576a36"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.40.0-1"]
+commit = "887b00c996c55501b05f681954cc67f125273bd9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.40.1-1"]
+commit = "8a3e127c5d83143f32fe169568d6958a28648ce0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.41.0-1"]
+commit = "b199b4315810808bd1658d2a1241065de81c416a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.42.0-1"]
+commit = "4a59841dc4bdc3cd6f5e49a1505222de37092e5e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.42.1-1"]
+commit = "07f234f9c1b2ec4611c5db128906dea633af84f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.43.0-1"]
+commit = "83e874eadc828431697bb5e4e5db55eb49c4c0c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.43.1-1"]
+commit = "5a87fce8f4e5b69d3270058e7198d7f86491e444"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.7.0-2"]
+commit = "f48f91c2281108c37897a23fd35046e9b132eeb8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.8.0-1"]
+commit = "c3c551238381d863014ad6436104aeb01e07cd7f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers/4.9.0-1"]
+commit = "be8c38bd64ea8dd63f7e5c91b9afd5425a554513"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.10.0-1"]
+commit = "e70c2509a86115671cec1e996717ce24e10c372a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.11.0-1"]
+commit = "7f8da93ffb30ba914688ff593e82cc6f5d2ca278"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.12.0-1"]
+commit = "ebaaeeb1f60c0e7596a24c8a19464a9e07a6ae21"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.12.1-1"]
+commit = "159c2b85b517eced310b8fe58c25e02f6315f776"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.13.0-1"]
+commit = "97de9dd936bbd15f957b2e6f70add2bf90329f4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.14.0-1"]
+commit = "c493e370dbe7bf168830cb374b97cb9c3f62f92d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.15.0-1"]
+commit = "018251ed60271dde1999d95508113dbea5870f84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.16.0-1"]
+commit = "53c7bf5436277c4b80ae57910f125570aa4489c0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.17.0-1"]
+commit = "bf17a499a91de980a706112bfc6ca248ee76ed41"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.18.0-1"]
+commit = "98e60198dfdfd2e19d7fd41aeb62204b3e07ef20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.19.0-1"]
+commit = "bd6726257dc2770aa6ab78e7e835d04eb744eb7b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.20.0-1"]
+commit = "25385518a3c41685827a9e117067415919a3076f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.21.0-1"]
+commit = "109e1f8e424a4b5ca15065d16842013509ab807e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.22.0-1"]
+commit = "c9bc76af8340ecc1596366a12efd7406bfe35530"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.23.0-1"]
+commit = "98cfada1e39236799fbb8cceab4f9b9008966b3b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.24.0-1"]
+commit = "780a14af22fb2fccefec7243823b4e8623145ef3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.25.0-1"]
+commit = "87989f44499e96903eb677f1b7504095e4dc12a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.26.0-1"]
+commit = "5f51743e6c2103c89e4db2ed88b37937b812eb4d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.27.0-1"]
+commit = "6082afeab97adbd7f4ea723b740fa6f388c0edf9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.27.1-1"]
+commit = "8740047f363ae7e3345393558633568f69c32a36"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.28.0-1"]
+commit = "27ca06f7a3e476fb9375854b013aa5439eface46"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.29.0-1"]
+commit = "a2323f2c2e1522a59b890916efe16f22d332d9c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.30.0-1"]
+commit = "a076f7c58150461360aa31b4cf720c6eae9e00cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.30.1-1"]
+commit = "72c07cd6eff3e015d693d31879d58daad011d24f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.31.0-1"]
+commit = "25c37586c3de63dd394ad13d6a7bb66a9c10f5b3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.32.0-1"]
+commit = "89200c62548d8756478969aaa6dfcb83e705e7ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.33.0-1"]
+commit = "0fb7a83be0245b22740c716f8f2f74f86c49385e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.33.1-1"]
+commit = "87e66246a79e08b00a78363574ad1a5d1fd09396"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.34.0-1"]
+commit = "acf13dc3cccf993efafe451dbcb35a840a4e1fb8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.35.0-1"]
+commit = "21bdb000d9bb7695ab2b66d4699fc8ff7a26ae7a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.36.0-1"]
+commit = "4a629fb00f6819898dd90453ab82f827ec6c16af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.37.0-1"]
+commit = "0f4e9d2f8bc360102010b6ef9e2ebac046b64855"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.38.0-1"]
+commit = "f53cb1c253bc2d813fa7e9c57fc566f9a69d47c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.39.0-1"]
+commit = "d6e23e8206c83adc9b385944d437a7ffd75f3338"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.40.0-1"]
+commit = "ac237dbfdc67bf6b2f6e98b60234ddb3a5229b4d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.40.1-1"]
+commit = "1a3dc2b2f14b1348d51bf51b5e3ed4a2ba0718de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.41.0-1"]
+commit = "6d69aa4013e793e8b934dba390db24a9c20e4d30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.42.0-1"]
+commit = "33aa0672133c1c63ceef14b590b349ada9af2baf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.42.1-1"]
+commit = "0111aca795c93ae0671f0b273b5d5a47742dafb6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.43.0-1"]
+commit = "fd49b669d2786c921f0c070002a2e73a09b26397"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.43.1-1"]
+commit = "5b135ce4e2afee782c0c5976a869279037baaac2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.7.0-2"]
+commit = "c1dafe4da7443852766591622605bdf2e6765f4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.8.0-1"]
+commit = "82c4c1ce3ea86c37168db26cab9b11aa50277df1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_controllers_test_nodes/4.9.0-1"]
+commit = "a7b06155a4a125858257afc51dc630e2843fbd58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.10.0-1"]
+commit = "e82e35b8784df1daecd9363b8f81e6aa75af770f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.11.0-1"]
+commit = "257a67ced948c4656509ed622e4105e9d1c13d6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.12.0-1"]
+commit = "29b494a7fd1d541808eb84f6bc0004968c792f38"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.12.1-1"]
+commit = "40c1d3c9abfab10a10fad6fd1194feaf5aa226b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.13.0-1"]
+commit = "ec399c8a62ced0b6d57d02e1f2d58eecea71e7a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.14.0-1"]
+commit = "ca9fceacfce72b0089f9569332f41be7bce047d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.15.0-1"]
+commit = "7acfcd46130e8e23c9d16e38314b114838b2f371"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.16.0-1"]
+commit = "57a93b63d2aba82ae3aaaa7f9e274c1a883ad287"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.17.0-1"]
+commit = "6982d3ee1d733778e4d8b0c7efeb76034e1227b1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.18.0-1"]
+commit = "ac0265dba556719b2579ef7895984f35d4d7d4bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.19.0-1"]
+commit = "618ac6a7802e820bddc986a4827a16a279124186"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.20.0-1"]
+commit = "5a30a2cdbd5cb8275c4487a6bb01ae02278b978b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.21.0-1"]
+commit = "b18050f0b86895f691d890bc4421a7d14dabbc39"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.22.0-1"]
+commit = "7a78d881be7e0973665c3c352bd61715609761c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.23.0-1"]
+commit = "fa2336b80ae1b3caf621b7a0d5deda41997a161f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.24.0-1"]
+commit = "6f4f755577a8df4f3a7d3a98aa6ae612f1e71d78"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.25.0-1"]
+commit = "452f1d0ab917482232e3a9a7b35f24eec62719f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.26.0-1"]
+commit = "033bd585875ea10f770d0eb333282ed2d28692ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.27.0-1"]
+commit = "6b8b408c9d0c3094edcfa31f61204452c15b595c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.27.1-1"]
+commit = "1296ca9656facd4fc5f451bdda85524851914e69"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.28.0-1"]
+commit = "16be0368d6c2b4f33a56e8ddacb74fd79b2faebd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.29.0-1"]
+commit = "f37b726f03c62ecac2c02fffcc7be271f4dc7ade"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.30.0-1"]
+commit = "8e0eb301161bcbc691cfd5eee2dc2e97d8cc332b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.30.1-1"]
+commit = "08f4ced06a717e8781bfe52fa2009ce98615eae7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.31.0-1"]
+commit = "dc4f24d8982142267ed1a8e648c7123a9f2e36f3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.32.0-1"]
+commit = "df5f6bf81124955d423e6b4cc67c5d2752782bf1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.33.0-1"]
+commit = "70e273dcb89146e6387bf73a2135c69631c6f68e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.33.1-1"]
+commit = "1e6863d4c163deea6517122918cfc0b7e36a303b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.34.0-1"]
+commit = "76cea5ef2a7f832fe987dee5a2c13e904e1f3003"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.35.0-1"]
+commit = "a725a13ecd01754894c1c5001c675dfbfaca91cb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.36.0-1"]
+commit = "5d1ab97267988955b168df83bf0a133107d58025"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.37.0-1"]
+commit = "5c0c3e2e0c1d883c4b23b5bf2dadf9ea26b2648e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.38.0-1"]
+commit = "4a1be80bdc6a8f3f27cf4d93ff4c7780df709ff8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.39.0-1"]
+commit = "5dbee0fc5c1be4f9166a3f75bb75bdaedda4069d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.40.0-1"]
+commit = "82f5accf24f59f433a8f55cbda9970a4ecf5b544"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.40.1-1"]
+commit = "32d469933fca3d11df457c67195e8e304cd65fdc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.41.0-1"]
+commit = "ecfe331d3e20c480eb87221844a36e084e968d26"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.42.0-1"]
+commit = "6f8dff924346b7acd1df743f4aebd420feb21c16"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.42.1-1"]
+commit = "e4ac05ce31e1b53dc4158a7d4c8198ffded941fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.43.0-1"]
+commit = "fb1d26605d72288754f820dbfbfa3d55b70bfe34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.43.1-1"]
+commit = "32747aed698fbecfb6e722ca59390e67e3edfb52"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.7.0-2"]
+commit = "8eb4d735a450316de89861405a9942ada7ce314b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.8.0-1"]
+commit = "ac31df39cfb596634bed56ec2fef84b1cdab8fca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_joint_trajectory_controller/4.9.0-1"]
+commit = "c92bca8e7658080911621d5269409ab15ab71ba6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.36.0-1"]
+commit = "0c595b398d11b2ba6dfcdd53dcb8a54db83b5e95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.37.0-1"]
+commit = "c382c67e1f81767b35e576b498a6f5fd1a6025a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.38.0-1"]
+commit = "c6d8d9eed43d4442d94fa803c1f6d10bad1de747"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.39.0-1"]
+commit = "22c41e42746fda5db499b069279887e77826f861"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.40.0-1"]
+commit = "c09f023efafb3342ed5df7edcfdc553a51a7db37"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.40.1-1"]
+commit = "7ddff4592e97561ae85fbccc1b95f647b4361b8c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.41.0-1"]
+commit = "378492f2944127cd7165edcce6fe70040823bcb3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.42.0-1"]
+commit = "bfe09d826830a583f90dbb85d6ab8653caae65cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.42.1-1"]
+commit = "923d72f8bbaabf8d52b38b102b4d886e8c26284b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.43.0-1"]
+commit = "45ca46c6a11f742a4a037a8592a4f8a60bf4d6d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/state_interfaces_broadcaster/4.43.1-1"]
+commit = "2a1926f23911a1bb2987aaa76193e21ab1ccc06b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.10.0-1"]
+commit = "13cb3998390e3278bc5ce5abdab0a9fad7965b36"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.11.0-1"]
+commit = "e1fda2d391861a1781753dffd4ecd2e6133415c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.12.0-1"]
+commit = "e97ca37992f4193bc1ae4f2d9a6afba32d139df4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.12.1-1"]
+commit = "11195fef2155d4d64c448754220c86c63e6b7b1d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.13.0-1"]
+commit = "09437dbaa13a630d17243ff76ce3440bd7c7df25"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.14.0-1"]
+commit = "c5acc4f63f282e2b63e256670491bcaa70194b3c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.15.0-1"]
+commit = "ddd19cd6f378d77af04e91d250a6615a6e42bc4d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.16.0-1"]
+commit = "d680a32dcc6e7d8c097af13774d5a96cea0ee05d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.17.0-1"]
+commit = "5432adea22b407f09912022e6e41394a90c083f8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.18.0-1"]
+commit = "8ecce17fd0b3fef4c7b1fa144a856e7a178c0fdb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.19.0-1"]
+commit = "f040376bfb20240e31670dfbe614e9c7e7543da3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.20.0-1"]
+commit = "30757ebd284fabaeb3132ea70ca872cf5e3e6120"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.21.0-1"]
+commit = "f31bfc26643f23b0309923c68e5b384c0400b07a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.22.0-1"]
+commit = "86b4362c1dd250e7e02c193afde62d8d36487e13"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.23.0-1"]
+commit = "5169324776020309d5923016b020acc3fcae08e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.24.0-1"]
+commit = "9e8c13a967c555c2512151aa7542ecd147e61713"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.25.0-1"]
+commit = "73ea9b55a705a5144ab710431f0a370c66152c18"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.26.0-1"]
+commit = "5ad22ed81aa83a21310288ba0776c3cc413eb8f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.27.0-1"]
+commit = "151b3a5a928b4b57dec597feebc88a9ffe821127"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.27.1-1"]
+commit = "bd5de7a022a422b56772110443b8eb7307c63002"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.28.0-1"]
+commit = "c487cd09460bbc59eb4b23f76f9d6cb786f7c244"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.29.0-1"]
+commit = "1983f2e49495beee153dfb94a096f42a251bfae6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.30.0-1"]
+commit = "8557ace5b29d2ba5ac73b9a7684e32a5adff1eb3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.30.1-1"]
+commit = "bb2148e8616b3dec7e9d554b12b7493fcaee91d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.31.0-1"]
+commit = "21fcab1ef18a21224809c3d7695373cea8e9f45a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.32.0-1"]
+commit = "c2cb5fdd25aa2106871a7cbac22d8e7579e5851a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.33.0-1"]
+commit = "6a21bc66db4741550e55d8fe0fe9f216ea31c395"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.33.1-1"]
+commit = "6ae10029b22a15401c953ea92c782a751aab45b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.34.0-1"]
+commit = "8d67119e4cde296c1c7297f2e9672ee08330afb2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.35.0-1"]
+commit = "8d0e37e5b355df7a008f1b36a05caf0feea88844"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.36.0-1"]
+commit = "b54e1be29c31235a521d0297d1c5090981315d22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.37.0-1"]
+commit = "caea2947491dab3bc6f9c81046e967b58f163f30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.38.0-1"]
+commit = "6b63ef69f4c7a162f38aa5a5ed7851401aef83ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.39.0-1"]
+commit = "5acd2b32933bb90a9f266e593ff65158d8bc0f06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.40.0-1"]
+commit = "0800ffa06db15e8eddc640e762c47c853d078a50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.40.1-1"]
+commit = "bb52daaea8c668d0319252171c05d2aa71a90ec3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.41.0-1"]
+commit = "dbd3f96c220b1d58ab8baef5330dd262d10f3349"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.42.0-1"]
+commit = "94e13087e167876a01fa337308346f94d3addf34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.42.1-1"]
+commit = "f244a08d9ad9b8a289b4425ad6948363109d6af0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.43.0-1"]
+commit = "5b8b8fe3733f64d4087947b93987bc08aa438b06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.43.1-1"]
+commit = "9e28d39c65640e04a1b92426f0ee0701c81554bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.7.0-2"]
+commit = "613a4938b4ee9790843c27667f43d40d80edd4a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.8.0-1"]
+commit = "7b47ec587b1239fe4ae95c863fc3a4bce1e63322"
+seen = "2026-12-20"
+
+[tags."release/jazzy/steering_controllers_library/4.9.0-1"]
+commit = "868ac382f6ca7854f164d4ece0ce8c1614eecbea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.10.0-1"]
+commit = "a83417655b2e1ca5399f7eb0109e8dd2a21d891d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.11.0-1"]
+commit = "732c28f16338f12940deeb538df57cb11e20f464"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.12.0-1"]
+commit = "10a57a1c15b5aa37e94ad31fdfb6802abb8a77bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.12.1-1"]
+commit = "87282962df3e47a8fe43769b78e1bf843e5c4816"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.13.0-1"]
+commit = "32bcb31b6e40635572ef3f7815836d4f8444c691"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.14.0-1"]
+commit = "e2f589e72666e281c811bbe3e5b40b91610d4b98"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.15.0-1"]
+commit = "f7d9f7b0aafcac2e5d642ee35e2c2eb399d3fc38"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.16.0-1"]
+commit = "fde52c1af6d7cad0d75d762c02a7931da150e55e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.17.0-1"]
+commit = "9a2e3e33cdb6befe8ef53b95eeecdd8389bd97e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.18.0-1"]
+commit = "bcf09ce64166dcf2b1b98aa1607d911469e8d588"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.19.0-1"]
+commit = "074b209244f360cffcf32280d3e3f9cb09bf3b62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.20.0-1"]
+commit = "c978472d9d82504d898cfb56ce6c06d70d9847e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.21.0-1"]
+commit = "a6afae3200400e8cb0d1ba4c0e0d9e6b5c0dfebb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.22.0-1"]
+commit = "129a3e6811736c7f74a9486b7a0f4c55b23409eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.23.0-1"]
+commit = "d6333154a9191e1aa2e62ec6692afa7911c3c538"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.24.0-1"]
+commit = "406acb9bf7424345fd608a34aedaf7cd31cddc78"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.25.0-1"]
+commit = "30f76c8d13ee73dceb4c5080f68e0c9b54f43bdc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.26.0-1"]
+commit = "9fe30fae956ac0619ea13cdeebe1a600aa9c5379"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.27.0-1"]
+commit = "b115a517a9ffd57fe2c9f2e6859accd8c88f3461"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.27.1-1"]
+commit = "a5eea242fdb54e0a6b6ee93cedac07083013027a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.28.0-1"]
+commit = "faf08c2048431a4c4a86ca73f7706951e7cb133f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.29.0-1"]
+commit = "c4ba36b10098ecac45fbe1e0dec02a23472d51c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.30.0-1"]
+commit = "290a49cda6fcadc86f462cfc77c6f2b55df1571e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.30.1-1"]
+commit = "c8ae3a1f8385e5926d9ac47b1dc2ff378d2c1928"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.31.0-1"]
+commit = "444490a0a25c229034ff0c8f8a99567f10948be6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.32.0-1"]
+commit = "a2fa7c931f9a4b57f3827e206dd51c570eb7372e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.33.0-1"]
+commit = "f4d6aa79c9393436221761e8c5d0b1a836ef2ba9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.33.1-1"]
+commit = "9867f37783e5feb4249333b69adb1d09fe7f0eac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.34.0-1"]
+commit = "ae3930ce7e3ecbca2a77408ed369708e0cad5272"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.35.0-1"]
+commit = "c011a3e99aa59b92d2e28c4b4d6227b1c180df97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.36.0-1"]
+commit = "417521e5578ece67536252404996f9b5a78f938e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.37.0-1"]
+commit = "16ef137471a22208d5f2725f945ef286999a3cc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.38.0-1"]
+commit = "9416428e1c461e94971556c64a574d82533b9901"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.39.0-1"]
+commit = "8da6fa3f9f7f7548110ceb362f44e3384b6f19f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.40.0-1"]
+commit = "c44bad29d10871fc1ee3037f30b6f6ebd0b3f9a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.40.1-1"]
+commit = "087a3a5844519a6b325a49a46761c503b2c0298e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.41.0-1"]
+commit = "806cc962babc0e1a55eb4a7bd932e327783e2248"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.42.0-1"]
+commit = "47c3a0785815a5f87cd5acee47fda0a737899b21"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.42.1-1"]
+commit = "071782fa3d60c71751315e7d732dd29eb9341052"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.43.0-1"]
+commit = "c61af99773e32554263352e308959e4c676573d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.43.1-1"]
+commit = "ee7a0f28c612112d073abfa7b8a162faf89213f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.7.0-2"]
+commit = "374fa78f5d5a017987096deb5f2ae01f83ae71f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.8.0-1"]
+commit = "4179d55cfec633de778c53923c3d727f3f02b647"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_controller/4.9.0-1"]
+commit = "16470622cb0f38e932e26b32187bc431f31f5ad7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.10.0-1"]
+commit = "a8ba4c541e5d5359828fc41d553ff1b6926865e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.11.0-1"]
+commit = "1cf21f71dbd1a55d6f3445e3e92f2dc4404e3a45"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.12.0-1"]
+commit = "7e1c7d4078ac310624d7660ee3ad959db3ea834d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.12.1-1"]
+commit = "15a52fbc1655600a03100cde25a9256b1d222fa3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.13.0-1"]
+commit = "fd1fd65d118b637fc943b34898aeeba4157ec6de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.14.0-1"]
+commit = "4d785d9e1cdd773ee0525781e007cf76e8b347e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.15.0-1"]
+commit = "54690415effc7501bf2160dc11d89d319bf4b274"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.16.0-1"]
+commit = "a26f0fd5c3ea0236d61628f3d91ae63d8194dabb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.17.0-1"]
+commit = "dfbb7f708cff6031ba84d7da9ab029f116af7405"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.18.0-1"]
+commit = "79cb39400108be363efaec4ef7666615e7d0a3d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.19.0-1"]
+commit = "668ce98470f8aaa768c8cba3382d98c08cba5591"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.20.0-1"]
+commit = "5455a8517252b33a301af963a97aed4299d23e2c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.21.0-1"]
+commit = "4c21c5ecc5d8331936fc561e54580f611c38d119"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.22.0-1"]
+commit = "5ef2b493963d4733f01fec10e9aa07999fc5eac4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.23.0-1"]
+commit = "b4953387fefba86b6d801b7c4a2d4e0d125e1b0c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.24.0-1"]
+commit = "186c0b75624437d57d4d23d358d3ef897a98c705"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.25.0-1"]
+commit = "ee7b6ecbabe9ea66d55c17c76d7e9395bdc2dd3a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.26.0-1"]
+commit = "efe255314d3ecb840951c7adbac9f2fd7c48dc71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.27.0-1"]
+commit = "e1e6bb1e43a365eaceaace132561b934e3f81d1b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.27.1-1"]
+commit = "4976ded6dd32f759843daf8eba80577721c2d4bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.28.0-1"]
+commit = "d0d2a91e846264ed594b5bed6f641a20c8be773f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.29.0-1"]
+commit = "ef89e5deacfbf5da69ac822fc0036d5e3a01c51a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.30.0-1"]
+commit = "4d059813884010a3f565fd60d40e9d5f4b4ac59a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.30.1-1"]
+commit = "b9f0704994275f79a2a360e814731156193ed7d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.31.0-1"]
+commit = "d7ab8347a8bc9354bff912ed54664a8f5143a4a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.32.0-1"]
+commit = "08d978de35ac9183a796d0bd8bfea11b6b9e5511"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.33.0-1"]
+commit = "e52d81163553f91aec6a616de999eaf2423624f2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.33.1-1"]
+commit = "2d1614322f3d47d88dd34b937f1e89cea4d81dd4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.34.0-1"]
+commit = "1bde7367e8a4dcf5c3552fccf884fba20bfe2334"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.35.0-1"]
+commit = "8ccaca5ea7036c422a81be4eea4d480a9e468135"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.36.0-1"]
+commit = "ca83fda993b91d7331a80d8c9fe03618a3720d7c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.37.0-1"]
+commit = "cb1b5a6a3c3e46df8ef4dbd2fa3da3ee77e21c6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.38.0-1"]
+commit = "f7e04d583252c7b7f0107598866d3817675ae3d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.39.0-1"]
+commit = "195317c2b0e0cb4a2c07debbde942382020d8cf3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.40.0-1"]
+commit = "0bdc5caf2a2d5d438688bb43ed89cce838d2c309"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.40.1-1"]
+commit = "03b7fb26c5b4f3d92462a8816d552c53a4bbc766"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.41.0-1"]
+commit = "dbab95c6a329bbd893aeb31e138dccde888d2e56"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.42.0-1"]
+commit = "e8942934f76d893cc5a24682238caa368647f04c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.42.1-1"]
+commit = "71c94c9f2bdfc0c38accc7d7c0941e6dd4801cd5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.43.0-1"]
+commit = "5eefe0258c00dbcedaadea07a43e13be5c2d820a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.43.1-1"]
+commit = "6713d3422af5cb4d7988ceae43b14393228c6e30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.7.0-2"]
+commit = "69bc64ae940213c761d9ca1fcac7cd4de4bcc4d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.8.0-1"]
+commit = "03b9381c3d554ab34ac79f2a0944a163d299a1fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tricycle_steering_controller/4.9.0-1"]
+commit = "81511bdd7725946997481b45e159656df3df492d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.10.0-1"]
+commit = "6b1111188c0620af4df9ff64db44ddce0d60fd29"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.11.0-1"]
+commit = "0f2839f8dd63f2ab64ff8a5d808e2f3ee81198b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.12.0-1"]
+commit = "0d216308c1c0080dfadf62e617bc70798aed82a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.12.1-1"]
+commit = "b75d2bcdae1a6a80e9dfb6455cbff300cdbd6a4f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.13.0-1"]
+commit = "3090eaf6acc5a3a8db0e38367cfdfc9fe05f95db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.14.0-1"]
+commit = "8aa37491e45ece91eab46754d096a5bb0fae67d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.15.0-1"]
+commit = "31503d0479d25ebdf4bb0661200d6bc0a0752179"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.16.0-1"]
+commit = "329020003660e3c286983cc17a71570c04193b0d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.17.0-1"]
+commit = "b51c72f952d985f887b2a1a7297fbb51fe478c09"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.18.0-1"]
+commit = "17c562c93c2c005048ba3ef667609c25ad67c496"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.19.0-1"]
+commit = "d6300556d1674fb6ac4d7c96994b9e5a1fe365ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.20.0-1"]
+commit = "67b962e43b381d14c35375dcd0ac5ea5ca66143a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.21.0-1"]
+commit = "257c903b7b3e7e0756cb110548aa80ebe3cb149a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.22.0-1"]
+commit = "a6adf39dd3057e3b7066174af139ec3974e5ceb8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.23.0-1"]
+commit = "3569fd1ace0165c2e38149c52ec0eb025ce6e8a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.24.0-1"]
+commit = "4f0ad6d9ed6daa5f60746be48cc41d173899e513"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.25.0-1"]
+commit = "5f9e899b7bf68700a6a24d48f428c6b32c9b23d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.26.0-1"]
+commit = "fd997ec031a5b2e835ef24250f0096a0b190306a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.27.0-1"]
+commit = "40c295990829ea30513e11b995f60dc4efa35aee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.27.1-1"]
+commit = "6e0b041de6d1576818ee8806977bf0b403faa257"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.28.0-1"]
+commit = "0f017cee1133ecac37f3996fe22e94f5e64e7a5e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.29.0-1"]
+commit = "b2ede9362621153a953e277ceb25e05a7a9c2931"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.30.0-1"]
+commit = "419b77e1170d2120ef55f2020cf11a1bdf5e558a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.30.1-1"]
+commit = "7df05d9363cf535e534372a3d07efabea8a82e4d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.31.0-1"]
+commit = "65222d0806af0704a0db57af27eb940951427049"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.32.0-1"]
+commit = "2ad37799149614c7a48d0bd671bf79845aa9b1c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.33.0-1"]
+commit = "c9f647e5e4d5b3083cedd1e5ef1d4718be79ac51"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.33.1-1"]
+commit = "71e21879733625aaa798e7f3975315f7fe349011"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.34.0-1"]
+commit = "cacf7c9f2b2d2e8a3815e6d19912f9573848c5ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.35.0-1"]
+commit = "6749b3feb4a9625e8a70904afe23bad625755d0a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.36.0-1"]
+commit = "0e3082965de70adae27de08658109a041cd7dc2c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.37.0-1"]
+commit = "0da3c5d8f0af3ca3eca2a929c92ce1cf42b65bf9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.38.0-1"]
+commit = "1a12a6e9a4e7b6a2ed310fb2b73281d8897b62ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.39.0-1"]
+commit = "dca9e384d159949c49470d39b4a07de159f244af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.40.0-1"]
+commit = "fac6407d44eb1b9801ffc86195fc18b1b363deb5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.40.1-1"]
+commit = "fd285c2aa52910625e493c41a70dd3e9165b5b39"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.41.0-1"]
+commit = "455c24561c948b3b377f13faaf9217c67b5bfc23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.42.0-1"]
+commit = "61eb506ac5ba74a81a7d7b4500445f41bdb2ead6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.42.1-1"]
+commit = "7be09a7da918f58af2b7d3dd907646838e7ec297"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.43.0-1"]
+commit = "1a282975f3f01dcf514ada19d5790927c41ed5de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.43.1-1"]
+commit = "9b2db0792cfc8fc003e6226cff82799d85edc17f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.7.0-2"]
+commit = "e2e88a5c944c3b70d5de950f5a9f7c25d66f5402"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.8.0-1"]
+commit = "e608f101638397d9bfca024b9d3b28b50adece07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velocity_controllers/4.9.0-1"]
+commit = "144c5dea770a02a624d79c4facf5624db9839463"
+seen = "2026-12-20"

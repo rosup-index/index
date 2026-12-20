@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/cartographer_ros-release.git"
+
+[tags."release/lyrical/cartographer_ros/2.0.9003-3"]
+commit = "863bf20528ba3e142e16c8281d787084d91a1f50"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cartographer_ros_msgs/2.0.9003-3"]
+commit = "48ba45a6f4893be6ab3c6018dfe9f7dc02e61e5b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cartographer_rviz/2.0.9003-3"]
+commit = "22d47696f5cdf879ae72264c55b5364a79656e90"
+seen = "2026-12-20"

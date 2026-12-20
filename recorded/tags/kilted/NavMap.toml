@@ -1,0 +1,129 @@
+url = "https://github.com/EasyNavigation/NavMap-release.git"
+
+[tags."release/kilted/navmap_core/0.2.1-1"]
+commit = "09cf26057cb405d7991877b9323f8f88d166b30b"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_core/0.2.2-1"]
+commit = "5e6def73c099003b4f6120c5632f885702cdd697"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_core/0.2.3-1"]
+commit = "cddad37cfb9271323b544d915f4bf07102ae80bc"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_core/0.4.0-1"]
+commit = "b74b04dd8c75d76fee911b30cff50603824e7e21"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_core/0.6.0-1"]
+commit = "a14a682a3bbf9f1dcd2d29975c0b2ff03d664390"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_core/0.7.0-1"]
+commit = "2972c25e420e464d2cac65e67b426104f9e80b3b"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_examples/0.2.1-1"]
+commit = "e945981d7b9b3654cfc8bc50327c9bd64861bd32"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_examples/0.2.2-1"]
+commit = "5ccbb9395ad070d28d2ecc3533e7b280c34b38c6"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_examples/0.2.3-1"]
+commit = "af4be02bb0f62ce414ddcd9eacc31540e9723c28"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_examples/0.4.0-1"]
+commit = "2f65af364713af39741c341a045fecc7e363d564"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_examples/0.6.0-1"]
+commit = "a669062daf810c90d78c00eba22a760cde3db22f"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_examples/0.7.0-1"]
+commit = "d87525f47d50951b09ee877b0bdd06e66ca4766a"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros/0.2.1-1"]
+commit = "8e95735377af2909ff236d4add99bfd156d3d29c"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros/0.2.2-1"]
+commit = "519de11e8f2af2ca3f711c62b0071f1122ebcd13"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros/0.2.3-1"]
+commit = "1f76df119b5f2b4325d4c1964f26ab3fae77c031"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros/0.4.0-1"]
+commit = "a11e625d3a9ba6e98a36f8db49265896ae9c6142"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros/0.6.0-1"]
+commit = "33ace4502c327d4415c4d92b4993c8a83b483c1b"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros/0.7.0-1"]
+commit = "dfae8b2afe843bdc1b8b79d1a08a32a1c9936848"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros_interfaces/0.2.1-1"]
+commit = "5fed64bfb9f620b9f29be7590b9d4cfc9e6297f3"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros_interfaces/0.2.2-1"]
+commit = "46cf49a27c3fe4ad6db22a94fd84beb5c79ff99d"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros_interfaces/0.2.3-1"]
+commit = "a43cf58c1c24279ee2939aaa78a278bcb9dc1e99"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros_interfaces/0.4.0-1"]
+commit = "b896565a3b7c20b06c1c0c037e5cb07a0b172dee"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros_interfaces/0.6.0-1"]
+commit = "0732b63873f72021cbe913df361518010d88c4f0"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_ros_interfaces/0.7.0-1"]
+commit = "0ba89feb916ab615553eb666ed09fbcd09d137f3"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_rviz_plugin/0.2.1-1"]
+commit = "0d28dce1bd6c4d9cbf8d4b7788f6ae0de12edec1"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_rviz_plugin/0.2.2-1"]
+commit = "2a2970b1b0f1b529801959ad7121f127f84d8311"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_rviz_plugin/0.2.3-1"]
+commit = "72833843e8611502fe67f0eafd2cbdf204a65add"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_rviz_plugin/0.4.0-1"]
+commit = "d8fd4b2bae8cb502e8d8ab6aef8a29e19c257d26"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_rviz_plugin/0.6.0-1"]
+commit = "3bdd96dcbba745c5d4314a4949b243934015ffb0"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_rviz_plugin/0.7.0-1"]
+commit = "152e47a50f0932d5b46b9e591d2ae711a7831ffa"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_tools/0.6.0-1"]
+commit = "779e97f519da5ca866b452bfcde87556a1bfcc31"
+seen = "2026-12-20"
+
+[tags."release/kilted/navmap_tools/0.7.0-1"]
+commit = "95ef01c062bfb0f3e2c9f3283eacb6977e793fd8"
+seen = "2026-12-20"

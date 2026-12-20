@@ -1,0 +1,621 @@
+url = "https://github.com/DataspeedInc-release/dbw_ros-release.git"
+
+[tags."release/humble/dataspeed_dbw_common/2.1.0-1"]
+commit = "00f6c2415e7adc9f0bee8206078fe0a8d615d180"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_common/2.1.1-1"]
+commit = "56449df9a157c9f0e1a7e75a2cea57e078e792db"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_common/2.1.10-1"]
+commit = "045c3b60ba9a729f5ca3b278efee25229829daac"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_common/2.1.16-1"]
+commit = "f6e65048b1f1d9158c07823bc2d09505ed5b024b"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_common/2.1.3-1"]
+commit = "6c5369c75ce6c93700851623397c9f3f7cbe87a4"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_common/2.1.8-1"]
+commit = "d3615dc7a302244d7fc52b9bc33d754373f78e54"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_common/2.1.9-1"]
+commit = "5496656036c5b9920ff0ecc518d859c6bfbecf3a"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_gateway/2.1.0-1"]
+commit = "b6dc8f7f01689969ba30621e753590241e1325af"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_gateway/2.1.1-1"]
+commit = "e113117fb5578b3f9ae1b0bb567d1015abdc1a62"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_gateway/2.1.3-1"]
+commit = "bffb4a737633ca2f3980d3e271f214093053675d"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_msgs/2.1.0-1"]
+commit = "59140a212daf2695228cf6a672e4450c8fa8bfa5"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_msgs/2.1.1-1"]
+commit = "5a0bcde37b48badadb7b24cb1e840ddc27f97313"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_dbw_msgs/2.1.3-1"]
+commit = "4087d262fb2fd706be1d116f585d3d46e4d4bbf6"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc/2.1.0-1"]
+commit = "e122c908539b54e10150cbdeaa97a1867d21aa23"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc/2.1.1-1"]
+commit = "e3aee4a4f87fc0f9fae0bada268bb07a6bf4f249"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc/2.1.10-1"]
+commit = "2d8f4fb7398b9598c7817b17d023f3c28161577d"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc/2.1.16-1"]
+commit = "fac648190b4e2aeaddb7c53b9a9ca97405cc9b7d"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc/2.1.3-1"]
+commit = "4564ba22da83cc9d5a754821918beb5fb5368660"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc/2.1.8-1"]
+commit = "7ec02ac63e4a37281d89cd74f59fae1ee9e02373"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc/2.1.9-1"]
+commit = "32eb6176d0ba7934a4442396bcdb9b7cf7ce8b87"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_can/2.1.0-1"]
+commit = "19de07ecb637e39c46cba2c67660dbe7c97e3491"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_can/2.1.1-1"]
+commit = "7035c5d0481e76c7e21389246006ed8e9763523d"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_can/2.1.10-1"]
+commit = "5d448682c63443f18f1b68c6d513d9596f0f095f"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_can/2.1.16-1"]
+commit = "2b7f30f8318df10acc541f3bda677e7fd5eba344"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_can/2.1.3-1"]
+commit = "3b693051b5fd018ba824876958eca4149daad9e6"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_can/2.1.8-1"]
+commit = "ef04ecc4fb0a9dc41da23e80cb39d8e20907ccc4"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_can/2.1.9-1"]
+commit = "f097ac9a2d0af7773b4e6a00c4afb0464ca618f9"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_msgs/2.1.0-1"]
+commit = "dc621aba08ec087bbb360b39898ebd247f9b6577"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_msgs/2.1.1-1"]
+commit = "b5ff24cb81978807340573f06932e72966ddc968"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_msgs/2.1.10-1"]
+commit = "c6f088256966ade118f102404f26c81e45592cfb"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_msgs/2.1.16-1"]
+commit = "051a4f66ba9eb3ebd6d24199a4a1f9e9455357af"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_msgs/2.1.3-1"]
+commit = "944373dcd2f44b1dd17714514b1b1a7ba2fd89db"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_msgs/2.1.8-1"]
+commit = "0ff853e0cbf69a815083baba6fdf7448531b285e"
+seen = "2026-12-20"
+
+[tags."release/humble/dataspeed_ulc_msgs/2.1.9-1"]
+commit = "8d4d81cf979dc72b8fec9af0e762d60c8dcde876"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca/2.1.0-1"]
+commit = "8df817d23be4886217f7a705777955563af30be1"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca/2.1.1-1"]
+commit = "2ec1096d166093a67e91733ee147435e18a347d0"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca/2.1.10-1"]
+commit = "23b9c8d239e5dd91af7716168951a425a883c593"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca/2.1.16-1"]
+commit = "113a513aca449c0cffd94f8ca30f64eda87be574"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca/2.1.3-1"]
+commit = "dfba1bc6042f23362059d20c774fa7c31bd8ccac"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca/2.1.8-1"]
+commit = "613b00c715bc0dfb31719be0256b5d8c3e33036b"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca/2.1.9-1"]
+commit = "3afc62a86018eb105da5a8a2074431387c29630d"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_can/2.1.0-1"]
+commit = "5c82437eb8ae095d62b353e6aba7ff0ed14ce465"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_can/2.1.1-1"]
+commit = "459195423071bf964ee291403bea5b8aa48db82b"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_can/2.1.10-1"]
+commit = "5908a87570d8e3ab65730926120eab968e6ee1eb"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_can/2.1.16-1"]
+commit = "13bf18e8cd3d609ddd9be7f996bef609ffa07834"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_can/2.1.3-1"]
+commit = "1033d7a1ecc091936f5ceb15b9a68555a1ae5717"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_can/2.1.8-1"]
+commit = "dc28c007d8fed24bd5d8065f6a6ad51070089ab5"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_can/2.1.9-1"]
+commit = "bff19a0085521f2e85246d00783bdcef2bb8010c"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_description/2.1.0-1"]
+commit = "7f5913c5b6c94018b7dcbf34d390a7e9a5920e10"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_description/2.1.1-1"]
+commit = "0a45215b2639fcc2b7d3f9273a85fccba75830b4"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_description/2.1.10-1"]
+commit = "a5caa1c49764e65a401345b314f4bce5ee348a32"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_description/2.1.16-1"]
+commit = "3c101b7ab37ab777c0783ee2ee0ddbb5de563b28"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_description/2.1.3-1"]
+commit = "aa21afec8e8a6f40672e4fa042d950e7a1134d7e"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_description/2.1.8-1"]
+commit = "91cc7732bdfc443a4c73b24227fff26b3b02962d"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_description/2.1.9-1"]
+commit = "1b84ad54fe6c07118afde2e7fafedce6c95f980f"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_joystick_demo/2.1.0-1"]
+commit = "6afd1a4e034661bcd08d9fdd7761c8aa8f6e6712"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_joystick_demo/2.1.1-1"]
+commit = "26df6a2b4522d7adbd063e11821d9899ef257f6d"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_joystick_demo/2.1.10-1"]
+commit = "aeec4fcbf12f3bea40c6c55771c5294b55d6a34a"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_joystick_demo/2.1.16-1"]
+commit = "1df78c20ba71c5c6b3bac7e6407f646fd13854b9"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_joystick_demo/2.1.3-1"]
+commit = "75b8c9b0ffa6f93deb81579fb510757e4af425b0"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_joystick_demo/2.1.8-1"]
+commit = "0963aa531e8f187ec0fa4a8e1ce976d7abf5adda"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_joystick_demo/2.1.9-1"]
+commit = "ddeebb1a3a8d702df64fc2b8cf9f629d3b0ee2d3"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_msgs/2.1.0-1"]
+commit = "6849df89376926aed8d3072c56f8c83eb5cc4e57"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_msgs/2.1.1-1"]
+commit = "2a53f0b7e9b5025abc34aa01d42b7458e47b3880"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_msgs/2.1.10-1"]
+commit = "f68d890f96932252e9e719c234e83a3d356a7f67"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_msgs/2.1.16-1"]
+commit = "7ce8f1dc417de518bf5ea70cdb1f8a5f324c7661"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_msgs/2.1.3-1"]
+commit = "6ea4a9ba00a9ad8f57a0d02cde8fce726e722423"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_msgs/2.1.8-1"]
+commit = "658ea35ef10e2f929f6d47f823ef80f8c0860bc3"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_fca_msgs/2.1.9-1"]
+commit = "f2ec511f0b1fb82fe09f767ee2dd990409a1f069"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford/2.1.0-1"]
+commit = "4bf9c03136e9b8ea26764d989694702ea83ca00b"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford/2.1.1-1"]
+commit = "26b58977281cf4957448bfaebe6a6b44354b69e7"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford/2.1.10-1"]
+commit = "34219e28acd11f2c048d6cc3cda05cbfcce1aef7"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford/2.1.16-1"]
+commit = "1ad92d87a279432af2189aa5327d513f3ffa8b6d"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford/2.1.3-1"]
+commit = "a74b9b27897283f97047f93ecf3a5159db62c8a0"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford/2.1.8-1"]
+commit = "73192bbab92184e6c387bf264a11276fdd1ea307"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford/2.1.9-1"]
+commit = "100572ede14711763e85b0733c15b1403af66ed5"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_can/2.1.0-1"]
+commit = "00b2420b3f355ce2c71d92e371e9257b5af2d1aa"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_can/2.1.1-1"]
+commit = "6c67ad05880fe59da426f3365a2c0b330155bd13"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_can/2.1.10-1"]
+commit = "cbd665c8682966f65d8f6bb1518e45246436c109"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_can/2.1.16-1"]
+commit = "0b22af649e70f1c18662651a30f47d01149b761f"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_can/2.1.3-1"]
+commit = "70e5efeb34e44fc10acad39b56fc7ee334d4b1ab"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_can/2.1.8-1"]
+commit = "a2135ec33006746ae846e912ca79f0f5922ec33b"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_can/2.1.9-1"]
+commit = "b4f3c227c362b69f34eb112c18722721b2bbb491"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_description/2.1.0-1"]
+commit = "b796db24af05af9443873f9b4e33f7ce3c73a458"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_description/2.1.1-1"]
+commit = "55959870f07b9af4324387de4d0e9adb90413b6a"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_description/2.1.10-1"]
+commit = "ecca45cb802cd09b2c9b7f5a1680cea0c825cdc1"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_description/2.1.16-1"]
+commit = "7c50b03cfcdfff221cf361e84d9c846b09d3949b"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_description/2.1.3-1"]
+commit = "871ff580eaa77074f5bd06c18ba0ff097a782a6d"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_description/2.1.8-1"]
+commit = "16ebd2cdde7825861cf0e9c298900d20fc940216"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_description/2.1.9-1"]
+commit = "213d0c7825718b220e350b364e02793d00811799"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_joystick_demo/2.1.0-1"]
+commit = "4a61f498c0c13c9721e994bcaf75cf96afe7021a"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_joystick_demo/2.1.1-1"]
+commit = "830bb7ccf8b1727b31b8dc91baa787124e81f605"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_joystick_demo/2.1.10-1"]
+commit = "d43b14d07ef0d50fb00ca44d11a6c6733ab0ae12"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_joystick_demo/2.1.16-1"]
+commit = "cef8ede82afeb2525ff1b0f79673c258d4bd25b5"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_joystick_demo/2.1.3-1"]
+commit = "6237727092aa179a1fc18cd021c4a8e4247e093c"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_joystick_demo/2.1.8-1"]
+commit = "3272bc9c8351428b1d95224760d6f10638df6eb2"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_joystick_demo/2.1.9-1"]
+commit = "15d5226cc961c6029f2a6ef8765fba8385c6218b"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_msgs/2.1.0-1"]
+commit = "c22476572c9d38450e381dc9117058b2f52af96f"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_msgs/2.1.1-1"]
+commit = "661afaf9e807f42ec5eccf0c61409e41b161ad2c"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_msgs/2.1.10-1"]
+commit = "c4c55a4273fc865b8cfdc3925750a6075eee38df"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_msgs/2.1.16-1"]
+commit = "7f456f9bf267525ad15dce2d8f653b7242c2feac"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_msgs/2.1.3-1"]
+commit = "747a9e3207cefa62e9fd959039dc00c0f7f2cbb1"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_msgs/2.1.8-1"]
+commit = "79266c65962ea9d582ba7fa31d864b1f6ac891d3"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_ford_msgs/2.1.9-1"]
+commit = "f3c7f22e494a32f68bc033d31fe45421d73bfbd1"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris/2.1.0-1"]
+commit = "6fd22d10901403dbd7bfb07da73b4f0dce593648"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris/2.1.1-1"]
+commit = "d7627bc81a9f8fdd62e655691b895638bd75ab73"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris/2.1.10-1"]
+commit = "cdc625dcdea93cae686a59c4212d6a4f6abf42d1"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris/2.1.16-1"]
+commit = "c433de50d1050f2671be6531a828718bbfaebef9"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris/2.1.3-1"]
+commit = "4775ace15813503780e6f6117ef389ec1292c03c"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris/2.1.8-1"]
+commit = "f11e10d71a5e820ffba06a2bab5c13c31c2fbcd4"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris/2.1.9-1"]
+commit = "a7d79f47ee711eaa452f61d5c7a0b15ed9040a52"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_can/2.1.0-1"]
+commit = "12d51fe05c93268b860b81d8102b36857827e882"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_can/2.1.1-1"]
+commit = "971f395b7071ae93d5e748b59d059d58ab8c670f"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_can/2.1.10-1"]
+commit = "364c071c8267a47137fb0e0fc09a3e6a773a307b"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_can/2.1.16-1"]
+commit = "04ee053010e0339edf1ad9d46497ba046097bc9c"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_can/2.1.3-1"]
+commit = "4a222dccb24375ae6c1b683157913335d495703b"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_can/2.1.8-1"]
+commit = "dbebe64b79f87b6cb6efe73f3debabfa50545cac"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_can/2.1.9-1"]
+commit = "097585b896c6ee168556470e611ef0f50ce15810"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_description/2.1.0-1"]
+commit = "87186ca318b2ddb8715860502c7389aa617c472d"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_description/2.1.1-1"]
+commit = "543d01f0d41ba1db58137afc4e6ab0b478c72679"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_description/2.1.10-1"]
+commit = "33b791f444e50f00606c5a9aa225fcf12fff0a72"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_description/2.1.16-1"]
+commit = "d8d6c2ff0ed69cde5ab453dfec281c4edc81fe82"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_description/2.1.3-1"]
+commit = "d02e58189185a7bbbaa6f54009066424ffcc2852"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_description/2.1.8-1"]
+commit = "ca47844f6d657b70c468caf672042dd09f4c5dd2"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_description/2.1.9-1"]
+commit = "a680c6c2edcd641f224c5ee1c3e0e044756b6f70"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_joystick_demo/2.1.0-1"]
+commit = "651a0a00b63f9b08bd436973420bf80cd26432ad"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_joystick_demo/2.1.1-1"]
+commit = "7134c9411abd2f49cfd3b4552a056d32c93ba400"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_joystick_demo/2.1.10-1"]
+commit = "2d9288c90f842c3571d20ac631abde66a194f1b2"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_joystick_demo/2.1.16-1"]
+commit = "9716df50b9edcf908d56f3ca10ff561ec540abd4"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_joystick_demo/2.1.3-1"]
+commit = "d920cde6b5f81e0a65a14fa6504b6443a0c0c869"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_joystick_demo/2.1.8-1"]
+commit = "0af3dc3b779bb2d5b38837f7851417b7a6cdd793"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_joystick_demo/2.1.9-1"]
+commit = "ac69c7fe893c8d3e880f2d9edcba1da15862c2d5"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_msgs/2.1.0-1"]
+commit = "395d6f27b08d6c4f8fe0aaae4584c5e659f1de77"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_msgs/2.1.1-1"]
+commit = "176499d43a74166320d2451fa1c3598f54b2e1d2"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_msgs/2.1.10-1"]
+commit = "70eaa3d5d123f675c402caf49853fecbcaf3074d"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_msgs/2.1.16-1"]
+commit = "1fb08f022f0bec0d13c15339b5da42af73b0d0cf"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_msgs/2.1.3-1"]
+commit = "47d98313156b5b2b4279ca420bbab6703f5c00bd"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_msgs/2.1.8-1"]
+commit = "e7cafe19af99139e8e0536aecb9552e511dfb8de"
+seen = "2026-12-20"
+
+[tags."release/humble/dbw_polaris_msgs/2.1.9-1"]
+commit = "11a7525fa88788633db5b3d283c3234133bada84"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw/2.1.10-1"]
+commit = "0a1e6d5367ef2e9e33a1cd91aa5bab49b13c1b6c"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw/2.1.16-1"]
+commit = "92f3b37cd20b3167a249bd1477dea163c19c56ce"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw/2.1.8-1"]
+commit = "5c06d59ffc9cc955b836c6bedb4206d7d32ebf1d"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw/2.1.9-1"]
+commit = "6d5e9a6b3c5506e4b6fb061dfe1fa2c63be86141"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_can/2.1.10-1"]
+commit = "9cd86a3e60ddc4c5598befd07002d6e66e4df175"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_can/2.1.16-1"]
+commit = "92c3304a3e795cdb6080783ea966a98dec2a4d6b"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_can/2.1.8-1"]
+commit = "d3ec3a0dd14a16d1df4505c8bdb104400280b9de"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_can/2.1.9-1"]
+commit = "c5c035407322966c9d8fb6654412dd9c8ec87efe"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_joystick_demo/2.1.10-1"]
+commit = "a4897ca928c8e122cb0437562e4715dc70cf62fc"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_joystick_demo/2.1.16-1"]
+commit = "a33e59a9d856e266b181df5441ef656404d6772d"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_joystick_demo/2.1.8-1"]
+commit = "4a100ee043e1645de811b43a974b1abdc27ef4de"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_joystick_demo/2.1.9-1"]
+commit = "c822a5f6dbf021f7dbfb05dc593acf19d97a7577"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_msgs/2.1.10-1"]
+commit = "3c8e1ee3cae040094ea1b105f83c38d8e06bb7b6"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_msgs/2.1.16-1"]
+commit = "c82a8e313c938b7bc68d62f89441ef89edecbc3c"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_msgs/2.1.8-1"]
+commit = "062783ddfa0e2c9d278db8a665574cf2d5cd7b6a"
+seen = "2026-12-20"
+
+[tags."release/humble/ds_dbw_msgs/2.1.9-1"]
+commit = "a436f707c7a627cbf739e7189ca7a57c6a5e4ab1"
+seen = "2026-12-20"

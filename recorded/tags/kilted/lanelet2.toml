@@ -1,0 +1,45 @@
+url = "https://github.com/ros2-gbp/lanelet2-release.git"
+
+[tags."release/kilted/lanelet2/1.2.1-7"]
+commit = "4a3069a82b543c103149d5b769a2c18f4e951b1e"
+seen = "2026-12-20"
+
+[tags."release/kilted/lanelet2_core/1.2.1-7"]
+commit = "e5c6c50291c3c372190aafd101b1bc4e16367e35"
+seen = "2026-12-20"
+
+[tags."release/kilted/lanelet2_examples/1.2.1-7"]
+commit = "9ee3e4692c95bb5de76d22546121395965b90b1f"
+seen = "2026-12-20"
+
+[tags."release/kilted/lanelet2_io/1.2.1-7"]
+commit = "fdaee2395ce92f60afc8cd8971d2189c03877e0b"
+seen = "2026-12-20"
+
+[tags."release/kilted/lanelet2_maps/1.2.1-7"]
+commit = "520eff5d85de4a1fcb7a0a73b483f8ce3d63b432"
+seen = "2026-12-20"
+
+[tags."release/kilted/lanelet2_matching/1.2.1-7"]
+commit = "184df3ef367e856691687038b69590a04e506283"
+seen = "2026-12-20"
+
+[tags."release/kilted/lanelet2_projection/1.2.1-7"]
+commit = "e4cbaceebd49b1f16bb11dfbe635481a1692ff65"
+seen = "2026-12-20"
+
+[tags."release/kilted/lanelet2_python/1.2.1-7"]
+commit = "4d0d47101ba653801cf74ba09e64c78d51cc1d35"
+seen = "2026-12-20"
+
+[tags."release/kilted/lanelet2_routing/1.2.1-7"]
+commit = "4ce224e93ad813f8b051c7d006568dc5f368c99f"
+seen = "2026-12-20"
+
+[tags."release/kilted/lanelet2_traffic_rules/1.2.1-7"]
+commit = "21588a8e87d1227c2f161ddaa2e2bde2e06ee294"
+seen = "2026-12-20"
+
+[tags."release/kilted/lanelet2_validation/1.2.1-7"]
+commit = "b6e9b6e4580973a1bd1bcd9ddbadc1a0a20f1532"
+seen = "2026-12-20"

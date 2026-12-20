@@ -1,0 +1,657 @@
+url = "https://github.com/ros2-gbp/rosbridge_suite-release.git"
+
+[tags."release/rolling/rosapi/1.0.5-1"]
+commit = "5ed5cdb9be553daaeb32e7c073c8c32843c09a50"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.0.6-1"]
+commit = "f0c94ecd9c0d1401752ad872186dcebb3f3b41b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.1.0-1"]
+commit = "c6c3032619efada212c8d0a84ced55b0580b126a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.1.1-1"]
+commit = "b1968e492ae65198a61d9e54ed2430e217d375eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.1.2-1"]
+commit = "1128c45b6b8d5e6133d8a74ffe0c71554da11222"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.1.2-2"]
+commit = "b2de89e5b061be6eb9083d49a331abd6a6f4884d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.2.0-1"]
+commit = "b245d1add7ec428d360c4159047ad6c725f82b3f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.3.0-1"]
+commit = "6e5bc5f08bd5bf5e44638f6b3c77858b6c634b38"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.3.1-1"]
+commit = "13e70d81a52f67cd8e70c2a9532635124834d91c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.3.1-2"]
+commit = "179ad2c6f7bf6f1f85094f9976b69dbe4d4b3886"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.3.2-1"]
+commit = "ad8aaf9c2f76fcd8fd987cf146daf0a7c237ddad"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/1.3.2-2"]
+commit = "f9dab22e6c80a763cb45b888ff0a491b285837f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/2.1.0-1"]
+commit = "f30925009a43107c51ab6c068bfa44e01c57b1e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/2.2.0-1"]
+commit = "4ada2e6917abee9ffbe2a388012fa8808243bb74"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/2.3.0-1"]
+commit = "8bbdaa064681240fd6ad342a4477f508d3a6aa4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/3.0.0-1"]
+commit = "4dbb3f9e5249e23b56c7fb90b0dad8ad60055c84"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/3.0.1-1"]
+commit = "8a9656fc94b5e12dab368111d72d758d82dd206b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/3.0.2-1"]
+commit = "7042e758ad159d48d7bb9c04ba7a7b725f982868"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/4.0.0-1"]
+commit = "d3cf8ad49da82056780eae60ac3d62058cf2bd39"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/4.1.0-1"]
+commit = "4fba027d62f9073bb170087edaf9da1d0afa9615"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/4.1.0-2"]
+commit = "ccc33369d8b2f243fb7d3c7eb89352c9cfde2f6e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/4.2.0-1"]
+commit = "f2206e5fab58ccedc846ffdbb7f6de1249f07170"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/4.2.1-1"]
+commit = "b9676a6515f1345ca5f8d2acb301130f8ab8aa04"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi/4.3.0-1"]
+commit = "ba08cebd6f77d0181a7f3c5096d8a0b3b1b099f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/1.1.0-1"]
+commit = "af61559784444f1575ad5cbb204504c27b154e3f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/1.1.1-1"]
+commit = "4e01fde6c733cc000194d880269e0fd06c351f84"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/1.1.2-1"]
+commit = "c8043ffd74ae8e6067dce5bc679b536a172b8049"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/1.1.2-2"]
+commit = "2d5e411216643138c329a04588191925bd0df805"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/1.2.0-1"]
+commit = "be5b44959c2ab559fc5fe8fe931584fe4beea9c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/1.3.0-1"]
+commit = "e0d6adbf8ce01e0b0e87b8da3c6f0f09122f5582"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/1.3.1-1"]
+commit = "c247df40251f5f2f29265016ec80c8b593f9c2a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/1.3.1-2"]
+commit = "41aadbca0f7fb854d2be947f6e69309086dd0f95"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/1.3.2-1"]
+commit = "59ec3155ff44083a3d251e1fcda8e9ea11ce2b02"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/1.3.2-2"]
+commit = "73f7dfed819c6f58028e84e9b648d3a3f72528fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/2.1.0-1"]
+commit = "c3c934f159ea31a4111736a14887dc024a8c209b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/2.2.0-1"]
+commit = "4618e418893f8ee5badb96e6101307beeefc7588"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/2.3.0-1"]
+commit = "4db00cf77e9a7a365318d44b2e3b834e5ce24c44"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/3.0.0-1"]
+commit = "3fe915a803ba73df50c1de3cf669a3158fc597ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/3.0.1-1"]
+commit = "07ae093e9f24ada617359d0cdb81d792e53d9961"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/3.0.2-1"]
+commit = "28b493461b466ccf3e2ad5d402ad9526cca0fa6e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/4.0.0-1"]
+commit = "c2f968d618416ef4a326128462a3c7c59a16f198"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/4.1.0-1"]
+commit = "0966b48df3c0dc2d17db6d90ae85617b8997ddbf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/4.1.0-2"]
+commit = "392f073f7aaca7220e35bf15e90540437fb0194b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/4.2.0-1"]
+commit = "76deefb476f5dd57cdbc630e900a33c0c17b6b3f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/4.2.1-1"]
+commit = "9e288b9dbcb553e5b22fa724b97c7fa608460f3a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosapi_msgs/4.3.0-1"]
+commit = "349faeaf73d94edac118122d8028e7ab043f5f5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.0.5-1"]
+commit = "c05b632b3806b69cc4bc4194805014b989694a7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.0.6-1"]
+commit = "2a42d8d5e357f68d29f4b3b3146e1c16c56768d3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.1.0-1"]
+commit = "75398c64dbf99dd0f9eb4f3524573f77269c63f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.1.1-1"]
+commit = "0173a4467ec2cb0d84f730dcd305785ab9cd5537"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.1.2-1"]
+commit = "1196a91c1b14cfd3106e342c710cca56f574f96c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.1.2-2"]
+commit = "f0bfd6c2c9e81238ac2830d533b29478c22d40cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.2.0-1"]
+commit = "8deb947515dfea27f8da753a56e3527414fafdbb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.3.0-1"]
+commit = "1763ef44d3968478c1a3b63e0f910360e64ab4f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.3.1-1"]
+commit = "0d26df31015792d4e744b1ccc8ec0cad82c3b029"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.3.1-2"]
+commit = "3cc4eb9b48142a9593de342f52674fcd3a527c9c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.3.2-1"]
+commit = "7becda13aef86bedb8b8d18a19c8425aa72c764f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/1.3.2-2"]
+commit = "bd531295b9d1aef7e65db6c72bae7c185d99a66a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/2.1.0-1"]
+commit = "dc7b11927fb6824744ea4cf8b2be8541fea1ee1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/2.2.0-1"]
+commit = "f33ccf4fdf93a4297767e396ecd2ae3472350f33"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/2.3.0-1"]
+commit = "3605588bd071fdb9925d40ff45347f9d2633cd86"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/3.0.0-1"]
+commit = "94a0f55f0734650a3cc9ff70e0e89bc9012689e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/3.0.1-1"]
+commit = "e164fcf514f5a96889b633b13387332710dd83c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/3.0.2-1"]
+commit = "4a8e11361cb973d5826508d8e39a83fc5bdfcf39"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/4.0.0-1"]
+commit = "ad7bed5afc74d4235278eecb3843c07c80618c57"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/4.1.0-1"]
+commit = "c0ad099f997b4b948f0387cc980bb4c67c6d047e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/4.1.0-2"]
+commit = "6bf471505fb7bb2e775321918b5d5ed81b318978"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/4.2.0-1"]
+commit = "50c38f855a12a102f9afd83be9fe9badf78b9ae8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/4.2.1-1"]
+commit = "251ca692cda2e3b84163d984422c385256e77fef"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_library/4.3.0-1"]
+commit = "822afdb3981035278412031d59b8a619f7f267a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.0.5-1"]
+commit = "3fe746376d20bd9ee9cb11039877d81c2f2efd43"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.0.6-1"]
+commit = "f2268817379d22fb5331aee79241b16ab7a2b72f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.1.0-1"]
+commit = "f06abe2bdd5426d7ac6dca259d84e29736ca2903"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.1.1-1"]
+commit = "c671c8b0703331dc56932945a073adfbdebbd19e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.1.2-1"]
+commit = "558b8acda72e93764f2b1e5cbc97d2fb7d3b8e57"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.1.2-2"]
+commit = "2f73baf482128147ad68c5da49f0199805b2813c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.2.0-1"]
+commit = "cf46c443e4a00dc05121cface0927cf9f97476c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.3.0-1"]
+commit = "52a889cbe150e65360f718109041b6e7795f2202"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.3.1-1"]
+commit = "42e268f02ae293f3059b74bc47fa9c821b656b99"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.3.1-2"]
+commit = "dc53ad08ba064c434cc3e353e8da1bf64a463cde"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.3.2-1"]
+commit = "5e269e6bb5b6213b600efdc071a4ad9a768ff841"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/1.3.2-2"]
+commit = "a5f95853c53c54e0d861cff5676376a3adbc082e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/2.1.0-1"]
+commit = "5b42da05d35438cbb5ae71cfd71d01cfe4950540"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/2.2.0-1"]
+commit = "01e1085344771f023ace863a5d709ed1e1d487dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/2.3.0-1"]
+commit = "58b75bc91686cf8b8bfbbfa8d15b2003fa45c54e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/3.0.0-1"]
+commit = "0c7278e4e1047a388095977d5a226d6c680fa692"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/3.0.1-1"]
+commit = "9664a2113b9f16c610a228fe07911ab9b04960f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/3.0.2-1"]
+commit = "9d30f38f4f3a59da9df5a463c06d5a66a3aef594"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/4.0.0-1"]
+commit = "60d06785d765adbbebc7b1b7c716fc75a097f0c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/4.1.0-1"]
+commit = "b155c865e6f26a9e5c36a0ea941bd1d0737e96cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/4.1.0-2"]
+commit = "1959b1d8503092b846e28b543b5504cc0ae927ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/4.2.0-1"]
+commit = "02e5081050ee057bdfdb5dc873022c21b9b28e08"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/4.2.1-1"]
+commit = "69f6c9fb4d238544e634ed430430c9c2c96ecc60"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_msgs/4.3.0-1"]
+commit = "d521f6c9ac07776f8291d06614705f8d6ec0fd24"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.0.5-1"]
+commit = "b8310f1535595e26d222b781cb2c4a852e90b619"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.0.6-1"]
+commit = "152b8d3fc01a131d0e17b9124dffefcb9660a754"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.1.0-1"]
+commit = "be998aa7a6d9f61e79ed56e34b2ac29ff2ad1cc9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.1.1-1"]
+commit = "aa9a5cfda27b63f9ce299fa62bb64a282e3eb721"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.1.2-1"]
+commit = "9078a0114ce126261f080b1320881665b564ffc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.1.2-2"]
+commit = "7143cf48c1e15d41ea4a710d7464dbcc6b3b7d1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.2.0-1"]
+commit = "2813e61f96ca373ec84eb7b3b8e9bdef8431a557"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.3.0-1"]
+commit = "a1ab8cbd6d9e211b2d20e3c45ef20906eb39a7c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.3.1-1"]
+commit = "3f842cebeabf09b463eb94197394588ca4fa4752"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.3.1-2"]
+commit = "d3818b4847bfbb717e01478cbf564e22bd2a3c0d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.3.2-1"]
+commit = "2641c3fc0a2faa18afa66913a8bd0c7135b4e85f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/1.3.2-2"]
+commit = "b919417d664d0594c44dfcd7294381a0632c6186"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/2.1.0-1"]
+commit = "60fa72122713a10cf2510bf080d801225abcd53b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/2.2.0-1"]
+commit = "7c1ca5985c3142fb4f394ced53e5414a4622232d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/2.3.0-1"]
+commit = "adae390cf0667a8886c08113d28d06755c2490c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/3.0.0-1"]
+commit = "669d0fe973595417dc4f7dde03a83a8548b620af"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/3.0.1-1"]
+commit = "c9eebbe544c64014829cd88242ffffd38b452b3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/3.0.2-1"]
+commit = "5409f698f3a1a7bbd91e18a382e490512e04d890"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/4.0.0-1"]
+commit = "5ca06bf2e4364eccef3d70093064b9cf9a07d83e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/4.1.0-1"]
+commit = "2eedb8c4eed0c0967638fe077c2e98b95f9914fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/4.1.0-2"]
+commit = "edba1e881d232883de16103376cf6babff9e023a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/4.2.0-1"]
+commit = "97c8366a9d6a7b876138bc3a31f308e6dd7f54f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/4.2.1-1"]
+commit = "7fa23dc8ac49936fc3ce387dfd8bc44940598b33"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_server/4.3.0-1"]
+commit = "b0d78eef1c7d7e36fcb7834cd7a784470ddd06d5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.0.5-1"]
+commit = "a81c5379af46057968a3816a63454a76974c7396"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.0.6-1"]
+commit = "bc31ee6911c6e045023c6dee3a23321dc8ab6d01"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.1.0-1"]
+commit = "5e19305b56d16b5d9f8962dce3b509619ba6f56c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.1.1-1"]
+commit = "b787e9f2f72e3d23a766f11e426d0803f0d1cb95"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.1.2-1"]
+commit = "b86182e5119cd2c718cf167d1cae53a379f26b9a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.1.2-2"]
+commit = "2906f437c4d52dfba4dfabc88178fabcff8c4e36"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.2.0-1"]
+commit = "48fa5135227e38fc9fa1fb20f84ded577d2ea712"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.3.0-1"]
+commit = "d52eb9621d53db7f07963d0cc309dd2fbde5e09a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.3.1-1"]
+commit = "287d7a9209f7578133c53221f3700704af567346"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.3.1-2"]
+commit = "d2ef5e6b1e2ce1870a4443282419efc0f4479cd3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.3.2-1"]
+commit = "5c71b56718a543fdbf568ae83fb06b3aa0164a56"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/1.3.2-2"]
+commit = "4ef1885bc1236d00835567dc1c9e1ee677c59d13"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/2.1.0-1"]
+commit = "0ab0ca73172a611f545b38ef95f9fc14f346ba8a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/2.2.0-1"]
+commit = "f9087d39c024e842fb8944a8ce3ba1485b80e2a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/2.3.0-1"]
+commit = "71947ce602c036474839dcd6175830e09f0ac6dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/3.0.0-1"]
+commit = "5e9b2c2e072bfce285f29f39389e61e45e5121a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/3.0.1-1"]
+commit = "2b120a6806f3c13c5b4fe7ab12b4b55e6f283b98"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/3.0.2-1"]
+commit = "62126aca13707dc2385fe0b365840292561afd88"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/4.0.0-1"]
+commit = "17d26cabbb64edb1d87d5331f0d6d8bcc8414137"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/4.1.0-1"]
+commit = "3c1cf984b6dc218b2b1c6e225e046f93dd22f13d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/4.1.0-2"]
+commit = "a8d5a432ba2a813c8193cb64003a919cbb236433"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/4.2.0-1"]
+commit = "aa9db43c65b56a52be30ec0c6b6b3f1be8140268"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/4.2.1-1"]
+commit = "13a5aa2b2b6f0b7b6e89a0c35a2d23ee42b88b7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_suite/4.3.0-1"]
+commit = "654f4fac034bc24a7d9fa17f39f1b643d1ba8632"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/1.1.0-1"]
+commit = "c19157bbe74a7f9b0cf3547ecc147d1c86736473"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/1.1.1-1"]
+commit = "3c6b36775880b3f86beb3842e1c8bfde8bbe8ffb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/1.1.2-1"]
+commit = "6c48a76b699f63490aa8212af98746938396cda2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/1.1.2-2"]
+commit = "becfa4ae73d901c298bcb723aef931aad1dfc163"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/1.2.0-1"]
+commit = "c4f3d1195067ec67a6c347b5d24b5ca8e73df142"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/1.3.0-1"]
+commit = "223a4cc43610ebf1d5221816e4daabd86bfe9647"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/1.3.1-1"]
+commit = "c5a3cf70b82aed4387f8c21f195eb20a6b30416a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/1.3.1-2"]
+commit = "5cfe777f5de82ef0ef3e9b66a4cbd2959152a138"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/1.3.2-1"]
+commit = "edd72aea07e4c1c6f379b6e721330f6f74789fd4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/1.3.2-2"]
+commit = "fd996cb68650164c34169addc8fb596dc279b917"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/2.1.0-1"]
+commit = "e9c6ddd6adcdd60dce7d378e3f0906e040f988cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/2.2.0-1"]
+commit = "287aa18a8a412fee4ca5d06b303c10bb2ae9fed3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/2.3.0-1"]
+commit = "7f22944da896076c0cb5d3037940f9e540b351ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/3.0.0-1"]
+commit = "a2e5e38f2b194bf6c06602b9658589afd4c00d24"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/3.0.1-1"]
+commit = "fd2d1ab23ce59a5964b2a1fd2c2aa546384de026"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/3.0.2-1"]
+commit = "c705a12d529abf6d1ee1e415f1e0c9f16b742d34"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/4.0.0-1"]
+commit = "e658532a9d6b340b542125fa7857699156816166"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/4.1.0-1"]
+commit = "a44afdb3532e6705c9bb6d36a4f645b5f0bcd259"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/4.1.0-2"]
+commit = "16ea30fde48871a1a4beac8a2ca3190a956e413b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/4.2.0-1"]
+commit = "1899b59823f5b91ba8dc1ebf55b1869429a9c76a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/4.2.1-1"]
+commit = "d6eef807401a362087709fa680059f040f47f073"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbridge_test_msgs/4.3.0-1"]
+commit = "79f5a7ec565aa4ab142678a2f7dec529749f8c79"
+seen = "2026-12-20"

@@ -1,0 +1,57 @@
+url = "https://github.com/ros2-gbp/rmf_demos-release.git"
+
+[tags."release/lyrical/rmf_demos/2.8.2-4"]
+commit = "d9ae04f8e67024368120fa771944f09a3de65638"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos/2.9.0-1"]
+commit = "6a468b5f22ee2a533d2e2f3b6d67d223171e7c1c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_assets/2.8.2-4"]
+commit = "53936c1a2cc452846e97b5a1c3e05f425bd35990"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_assets/2.9.0-1"]
+commit = "98b923fc1b8248d7f46a465c2eab9dc29f0e7cd3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_bridges/2.8.2-4"]
+commit = "ef0bd4e4c9f6083e1908169847be864d3eb853bb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_bridges/2.9.0-1"]
+commit = "32e427fdcd5efa08d912e7c8230af29ef9808c02"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_fleet_adapter/2.8.2-4"]
+commit = "eda568e5142f918e426075affdb90ed1099d2cb0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_fleet_adapter/2.9.0-1"]
+commit = "9a1a15ea3037eeedfd57aae845097b0bb6093a62"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_gz/2.8.2-4"]
+commit = "dd6dc0fc7fa99e53b01e185974d50a78eaefc123"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_gz/2.9.0-1"]
+commit = "e934d86995b19d2fce17e2648659797db1355176"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_maps/2.8.2-4"]
+commit = "c0223a37c2857b0fc29c91770c34bdf0012c560b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_maps/2.9.0-1"]
+commit = "b2c1abf2c6ee4e07f73ad7ebd0682c645bd5595d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_tasks/2.8.2-4"]
+commit = "b265b6071d26089f6b7536cf0dea400ae4be35da"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_demos_tasks/2.9.0-1"]
+commit = "7939b89e102f0286796a6a941fefdbf660aeff02"
+seen = "2026-12-20"

@@ -1,0 +1,65 @@
+url = "https://github.com/ros2-gbp/graph_monitor-release.git"
+
+[tags."release/kilted/rmw_stats_shim/0.1.2-1"]
+commit = "ba0ae89b75c9db2bf006c0ce956899dcc278f5fe"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_stats_shim/0.2.1-1"]
+commit = "7f3c690635df50eb6b48d3bae6c5daf0d2c18b79"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_stats_shim/0.2.1-2"]
+commit = "9df3df9ee4be5ec765107e1c315295dac74998c8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_stats_shim/0.2.2-1"]
+commit = "8a9f88c6f0b2ba96c0280dc94179bd66f7dafc9e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_stats_shim/0.2.3-1"]
+commit = "59dd44f068ba2d56e1de966c2c6796ce66540ca0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor/0.1.2-1"]
+commit = "ca77502bd205b7d79fbc7265b5197119b80e0053"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor/0.2.1-1"]
+commit = "2cf610c6f9f56bf50ebb1c9c6edee8a2cb5e847d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor/0.2.1-2"]
+commit = "c7034174ec2639d54fa531ce9e972bf48856ba05"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor/0.2.2-1"]
+commit = "378be158f2e771640a84ed6781962b1345c6b77d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor/0.2.3-1"]
+commit = "a1bd322d7374356593e1aa5b0cb43787a11b28ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor_msgs/0.1.2-1"]
+commit = "2add662a53c3140f34fb2887041441498ab64805"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor_msgs/0.2.1-1"]
+commit = "9f42e53dca76c1307dc2eec28452dc4cf230fcff"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor_msgs/0.2.1-2"]
+commit = "0515b82816474fe597c2d1eddfcc164e4a1318b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor_msgs/0.2.2-1"]
+commit = "3e9c073508d0761fc38470b4f4b277bed9c40b33"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor_msgs/0.2.3-1"]
+commit = "4ee793548046545843c49a83030d1aa385116652"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_monitor_test/0.2.1-1"]
+commit = "59c1705ba29870d687542f5da07a00c9a13e3326"
+seen = "2026-12-20"

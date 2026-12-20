@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/fmi_adapter-release.git"
+
+[tags."release/humble/fmi_adapter/2.1.1-1"]
+commit = "602e6041cfff0fddf127e4db8ed1ca9ca04c6c03"
+seen = "2026-12-20"
+
+[tags."release/humble/fmi_adapter_examples/2.1.1-1"]
+commit = "283b188b0d72435a2a745076791bf6e56274154b"
+seen = "2026-12-20"

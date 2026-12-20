@@ -1,0 +1,201 @@
+url = "https://github.com/ros2-gbp/phidgets_drivers-release.git"
+
+[tags."release/kilted/libphidget22/2.3.3-2"]
+commit = "db3bab751d6a8646d1b216999243fc156a4407ec"
+seen = "2026-12-20"
+
+[tags."release/kilted/libphidget22/2.3.4-1"]
+commit = "8d175ec7a6422aa3d290c8b407a8b0cf8e705cec"
+seen = "2026-12-20"
+
+[tags."release/kilted/libphidget22/2.4.0-1"]
+commit = "84af87d41bd503b1c5787d2ed9ea6cc98ab73cbb"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_accelerometer/2.3.3-2"]
+commit = "5e3365819515d9522a4fb107c995bde164edfff4"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_accelerometer/2.3.4-1"]
+commit = "e90eb6c6600da53712ca1aa1013ca264c9c212f6"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_accelerometer/2.4.0-1"]
+commit = "3a6dd03883221a9c5469f2414afe956ff69b480b"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_analog_inputs/2.3.3-2"]
+commit = "c045e088f4aa6fafff050530410e1ac9ed6676b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_analog_inputs/2.3.4-1"]
+commit = "5e4af640ff83fc125927f26b85ae26e3c8f0fa56"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_analog_inputs/2.4.0-1"]
+commit = "1a6d63ceda6117324a9d9932fcff1fab30b6839a"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_analog_outputs/2.3.3-2"]
+commit = "4ab090e179175343050b4d4f35aa767e2d8b7ee7"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_analog_outputs/2.3.4-1"]
+commit = "d41eb95f7186b9171e1a8b5992fbd6d43a31f9cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_analog_outputs/2.4.0-1"]
+commit = "4603ebbfe1d963bd53d7382c8ed7cea8711b6e7c"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_api/2.3.3-2"]
+commit = "16ff5e388c74d72129f09dcaac43348c7af1fd80"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_api/2.3.4-1"]
+commit = "e388ed61fae6d71b3b5062c097e9faf69337e4cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_api/2.4.0-1"]
+commit = "fc7198fe1018bb9b2c874a2815c03afb57c05fa2"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_digital_inputs/2.3.3-2"]
+commit = "8bfb05506113e81f46e5f8ecd3ba0546be27044f"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_digital_inputs/2.3.4-1"]
+commit = "54424c72368542a06239b9a31c5ae60902b64c8d"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_digital_inputs/2.4.0-1"]
+commit = "4670f0e7e457730c5b1e1faab8adce719135bdba"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_digital_outputs/2.3.3-2"]
+commit = "1fa4eafaf5738c5f90089d6c108c0febc37d21ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_digital_outputs/2.3.4-1"]
+commit = "61239f26a0428372621d64461f827d1a8c0a084c"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_digital_outputs/2.4.0-1"]
+commit = "5f626756d98304e66f9814bf9907041d79a3de1c"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_drivers/2.3.3-2"]
+commit = "b99b761a4316d48bed8c9280416f5e3f69015464"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_drivers/2.3.4-1"]
+commit = "3db66ddfb11313894bc804323f402a9fc781e85b"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_drivers/2.4.0-1"]
+commit = "6ca032e304f31505162eb2cb6c20f0b3dc9b796c"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_gyroscope/2.3.3-2"]
+commit = "da522de21bcf658f40c326631d237affef54556c"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_gyroscope/2.3.4-1"]
+commit = "c5b3147c43ebe631d97c7262dfe2a32410df82ef"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_gyroscope/2.4.0-1"]
+commit = "18c881841d5a209c99bf12e6b17ddca4789bffe9"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_high_speed_encoder/2.3.3-2"]
+commit = "3a7ef79be1a08d631b70da7276da7c7803d4949e"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_high_speed_encoder/2.3.4-1"]
+commit = "409cb8f5b5d4b192aa6cea2e7a189032901fe244"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_high_speed_encoder/2.4.0-1"]
+commit = "97658dde92822f5e79bdad7922fcd31faa2df695"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_ik/2.3.3-2"]
+commit = "559ccfeb6438322a658551a0bfa0054f512e80c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_ik/2.3.4-1"]
+commit = "f2a25d3b39c7df70f1ce457a9ebff1ccafe9ad81"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_ik/2.4.0-1"]
+commit = "b2e845563dbc87c0b1e79caa701bb6c2a3e81a2f"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_magnetometer/2.3.3-2"]
+commit = "3d86233eb91895c9151c082c5fce75e9114aba23"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_magnetometer/2.3.4-1"]
+commit = "cf9025b49f6924f7cb559d81661aa8f4e5393b01"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_magnetometer/2.4.0-1"]
+commit = "69a5be7bef6a1721de553137420ea929fbb28fb1"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_motors/2.3.3-2"]
+commit = "93e78c776959cb76a95d7496836970eb0b481ccf"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_motors/2.3.4-1"]
+commit = "0d8ccfbc6714b6e18943430d5e50d63c37802c9e"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_motors/2.4.0-1"]
+commit = "fc4ce7ba6ac54a0465dce934a5723ddddd4330e3"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_msgs/2.3.3-2"]
+commit = "db17649b5a3af20de91a922a1fe54a5dd5a9295b"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_msgs/2.3.4-1"]
+commit = "57a098745be3118d2d0d7a4dd1c51ffd02993033"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_msgs/2.4.0-1"]
+commit = "f2a9c99161affa3c28b5ff9e5c6e30d72e130228"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_spatial/2.3.3-2"]
+commit = "fb9b6e888152dd0fc6415f8ff4e1c23604028439"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_spatial/2.3.4-1"]
+commit = "08f8781ad6d8d47b0e5387f2930742996c6ede8f"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_spatial/2.4.0-1"]
+commit = "e0c20991884b62476903387289bfa25d38fa2963"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_stepper/2.3.4-1"]
+commit = "e3832be54ee90abef2b1686e837ded98e7dc1f30"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_stepper/2.4.0-1"]
+commit = "a6edb3ddb357d64a92a8d086022553b7e19012ec"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_temperature/2.3.3-2"]
+commit = "32ea95c5d59c39a8e2aace7e50b82041bf79a3d0"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_temperature/2.3.4-1"]
+commit = "c97fc423fb3d5d7579b05e5de48bb04a7b81bdf6"
+seen = "2026-12-20"
+
+[tags."release/kilted/phidgets_temperature/2.4.0-1"]
+commit = "a83b846c58a663ef81ffefb4f419b076d0bee6fb"
+seen = "2026-12-20"

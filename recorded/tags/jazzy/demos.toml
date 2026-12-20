@@ -1,0 +1,841 @@
+url = "https://github.com/ros2-gbp/demos-release.git"
+
+[tags."release/jazzy/action_tutorials_cpp/0.33.10-1"]
+commit = "3a2503c59051f3d1cd5370f8b8be5522a62e18a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_cpp/0.33.11-1"]
+commit = "9601c66a4709f2245a9e296d1e6dc9ba1d1e4f3b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_cpp/0.33.2-2"]
+commit = "2c04f59eeb71df6d50f22658d87e6370cc0d834a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_cpp/0.33.3-1"]
+commit = "5cd661068ab1cbaf504791d43f860f820894a8da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_cpp/0.33.4-1"]
+commit = "921bfebbda26dcc7087ea9ef5e7c63219860426b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_cpp/0.33.5-1"]
+commit = "16e74e57597f92e713c0e1bea3b2461ac157728a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_cpp/0.33.6-1"]
+commit = "a0cc27e0cc5655e61b582181a568fa54f9915d44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_cpp/0.33.7-1"]
+commit = "0e61977a4b38d5bf14187a83c4d0106efcbaa868"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_cpp/0.33.8-1"]
+commit = "6699e781a121b8f4878a42fbcc6b6a1b5e71304b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_cpp/0.33.9-1"]
+commit = "5ac4fb9e12fd68ceb1cc587711812feae11b046b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_interfaces/0.33.10-1"]
+commit = "5a72be09de2f9450f761979d0a9da0bd457867c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_interfaces/0.33.11-1"]
+commit = "2957730ee9dab3d56141d416c9f14c33c8bd73ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_interfaces/0.33.2-2"]
+commit = "70a10a17f2be16d6b2958b81fc5097ff11382c36"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_interfaces/0.33.3-1"]
+commit = "153db557f6bf10f4e5a8b89a0d297ca63bc92c1c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_interfaces/0.33.4-1"]
+commit = "9f4a74303f417ee9b148c2123a7caf06e93d84de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_interfaces/0.33.5-1"]
+commit = "3396948e639360943d85de860254c74bff6c6ebe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_interfaces/0.33.6-1"]
+commit = "87f620453a683cd68046753918ab9dbe5fd2c292"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_interfaces/0.33.7-1"]
+commit = "17add7773898e66bfbdd49ec421adc526dd1b56f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_interfaces/0.33.8-1"]
+commit = "cd3dae378bc7c382e937ed81c5c864bf531b2cad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_interfaces/0.33.9-1"]
+commit = "1369c68dc85734012fcfd765b008531f2b4e8efb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_py/0.33.10-1"]
+commit = "6d7f6312e9acfafd3c0ff0b21b0497e3f77914eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_py/0.33.11-1"]
+commit = "1ef4b79b81d3891e2e8fabc065de2082d4634abd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_py/0.33.2-2"]
+commit = "4a549ef44fdec6e026cd043adf6014f2c96002c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_py/0.33.3-1"]
+commit = "80dc988a8975b49ac24389dbc1b56a160d199e00"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_py/0.33.4-1"]
+commit = "9fe78fa9ead21d853aa4236e31c8b2f252a370c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_py/0.33.5-1"]
+commit = "f99ed6007497efa72297e0fe3c73f9977b960921"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_py/0.33.6-1"]
+commit = "8ad0c613a902cd1077d1e6211baa7a86494e647f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_py/0.33.7-1"]
+commit = "56091d94094d310aed6cb39e93d711f5644bff03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_py/0.33.8-1"]
+commit = "486dadc9b112d5fd0cc119046280c4ba05b6bdda"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_tutorials_py/0.33.9-1"]
+commit = "4139e02e845ec2c2ba8601207749f0e2ae66fc6b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition/0.33.10-1"]
+commit = "ca8b0d1ef5fbe5ffd3bb7f307d823be104237873"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition/0.33.11-1"]
+commit = "83fe0e09c82e52c2ccf16b30f4b9ed8449c2c7ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition/0.33.2-2"]
+commit = "fb64cfa6c5c1a54272fd0fb66cfc8c89ca421503"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition/0.33.3-1"]
+commit = "21ae1aeed42d78a4903b5aee67403aa7f85d9725"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition/0.33.4-1"]
+commit = "deb73b233cbb746b766ab0c88cca5a9dfcffb3a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition/0.33.5-1"]
+commit = "7f05ecd2969c5de03f143c16abb5f7caf3d6cb53"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition/0.33.6-1"]
+commit = "b9a09c8615caef5f427758b8889acf8f57cbcba4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition/0.33.7-1"]
+commit = "f1c28b629fd3d29afcf8bd58c9ea345d970746e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition/0.33.8-1"]
+commit = "f953e73528c45c22360c13397f00182ad77da0bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition/0.33.9-1"]
+commit = "1b1949b298496e9081e98d32c61504de623d11d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp/0.33.10-1"]
+commit = "aadfa11345523bc44df33bc3696c5e3f9771d660"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp/0.33.11-1"]
+commit = "85c14333033a217113e235abebaa118af60e886f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp/0.33.2-2"]
+commit = "d6e444aa05d7ced8934880c8d4ad443f7d18728c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp/0.33.3-1"]
+commit = "95330cc8030d98497110e9f3839486ba387020ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp/0.33.4-1"]
+commit = "bd715f2561120dca20102b8364013325adfc80d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp/0.33.5-1"]
+commit = "8503f7f2390884f988816073ae52c0c14d475e3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp/0.33.6-1"]
+commit = "73c1c599c337ed3fe81c93661b1e712e04ee4599"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp/0.33.7-1"]
+commit = "f829651e3ef19983e013eab1da18a75f09491b92"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp/0.33.8-1"]
+commit = "99df4e763f4ccb148fe254a164ff520e54069840"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp/0.33.9-1"]
+commit = "7d3717de81f393ead0e86a5a2bc1007670095e88"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp_native/0.33.10-1"]
+commit = "e4b5ca4dc29d8cebf2bf6ca688b5b026919e33cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp_native/0.33.11-1"]
+commit = "10ae430b41c2ea9c5e0a01ed940f53349b929d6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp_native/0.33.2-2"]
+commit = "f97f2c22cb56e4cb2f96bf5a4c19a91f906f9e07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp_native/0.33.3-1"]
+commit = "b0ccdb3d2b37db75dcbe183b4e42c5ad2e0929ea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp_native/0.33.4-1"]
+commit = "9e72479129ef53e4e5f013d5943795c8fe21311e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp_native/0.33.5-1"]
+commit = "a45980e89dc5ee078670097e3ef3bbb0a9288b7e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp_native/0.33.6-1"]
+commit = "44e89d7785a6cbfc44d105000554f8c719bea5d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp_native/0.33.7-1"]
+commit = "53b9f4c340366878293e70f626cb076ca12b5264"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp_native/0.33.8-1"]
+commit = "feefcbffe024312462c2bcd6f1c2ea230b249aae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_cpp_native/0.33.9-1"]
+commit = "a9f40984b89effb485d7535993b8042222bd8689"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_py/0.33.10-1"]
+commit = "3f2f63a9f8dd70d4cc07a117032aba2599dc8747"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_py/0.33.11-1"]
+commit = "5ca68d0e27669f453d195c432f1c5a618dea6574"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_py/0.33.2-2"]
+commit = "8803b12b6ca716bb2f11baf2260803ed9b1bd7e2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_py/0.33.3-1"]
+commit = "7b638e052d65f0491c9cc9127c76013bc8844f84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_py/0.33.4-1"]
+commit = "4c25959b5066daab3e037533b7dfc380dda62a25"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_py/0.33.5-1"]
+commit = "e02223d3cfeaf484b6e77330e9b8fa8c11019711"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_py/0.33.6-1"]
+commit = "8243412a3b2dad8b5e3c2b273ad383caea130fd3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_py/0.33.7-1"]
+commit = "57c4fac756ea0e86daf82e668e9fd3abf56db8bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_py/0.33.8-1"]
+commit = "fde61531cbde33098d34f8dff8a119a0e72c5d58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/demo_nodes_py/0.33.9-1"]
+commit = "165d8bdac3ff6d9ae2ad3a223b875e43d85f306e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_map_server/0.33.10-1"]
+commit = "54c4a335c6335ebc064c717275c58259f156f0dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_map_server/0.33.11-1"]
+commit = "83e571f44d9cb8b4f99bad9db0e1a1320c451fc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_map_server/0.33.2-2"]
+commit = "156117c7a6a605504a4b9e8c5f077caa75b4450f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_map_server/0.33.3-1"]
+commit = "40227019ca079214724746f540b7ec2e8dc9c466"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_map_server/0.33.4-1"]
+commit = "f8815b91ab5967a8d0c1ee7a981b54ca3104000c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_map_server/0.33.5-1"]
+commit = "251bec8deb312789dad96f65c31409b45df2cec3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_map_server/0.33.6-1"]
+commit = "cc76c0a7cd9dbec0466715f3a9db977c71571afe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_map_server/0.33.7-1"]
+commit = "3accd9e0a9e715772c707928488919304d7d1c55"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_map_server/0.33.8-1"]
+commit = "533b864ae5ad574c6f41b05d1dcb88f090283236"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_map_server/0.33.9-1"]
+commit = "dc979040414939b36b2b49cb3e0d64583af5485a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_robot_bringup/0.33.10-1"]
+commit = "2cece375caa6118c8314dbb21195ebab247a65af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_robot_bringup/0.33.11-1"]
+commit = "a8fb3e7e9a8cbcfdbf590f8ad06279c20c014195"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_robot_bringup/0.33.2-2"]
+commit = "31a520d9e962fff5dfe87795dd1ac521e00e87a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_robot_bringup/0.33.3-1"]
+commit = "72cf791321853b45dedcf51c021eb64fb83d9d36"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_robot_bringup/0.33.4-1"]
+commit = "c8e83973d30a27ee3ffc9fbce7d4b91ec346459b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_robot_bringup/0.33.5-1"]
+commit = "ce97419b6cd330a7b4eacf837949c369ee29e0db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_robot_bringup/0.33.6-1"]
+commit = "6884a360f02a127a745c20ed075378f3447c8a8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_robot_bringup/0.33.7-1"]
+commit = "48d882de63a456cf75d593c826bb46f4bac74523"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_robot_bringup/0.33.8-1"]
+commit = "a75636db999135ba557ad0dadbf18479b71da8d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_robot_bringup/0.33.9-1"]
+commit = "954bba1ca70d23d5bc861b9fc8ec1d3db0f7770c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_sensors/0.33.10-1"]
+commit = "44664f7f9065aee7166d0dd4a4c6cdce316aa118"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_sensors/0.33.11-1"]
+commit = "7cb3c9113f2155dd86125a8163529b0c86cb1ae0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_sensors/0.33.2-2"]
+commit = "4aa9616e3cbb3248c2d847d78afa88502614fb78"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_sensors/0.33.3-1"]
+commit = "205b4b9e7d5f2cdf341a242704cdcf78942dba23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_sensors/0.33.4-1"]
+commit = "7e3e27660fd19a184efb4e59881b2a7bc8dd57a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_sensors/0.33.5-1"]
+commit = "889f41619e9def6175f2a9281850c05867326aab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_sensors/0.33.6-1"]
+commit = "bc659ca431946bae0d31d156e8f1c0f941f152b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_sensors/0.33.7-1"]
+commit = "3ccb4be0a7047a0a4a671447b5fe5055ec3dff8b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_sensors/0.33.8-1"]
+commit = "b02189eb080e512c9ef38997b66bd9f6edec41c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dummy_sensors/0.33.9-1"]
+commit = "1b51dc6f0eff678473cd8fd6780f844169e5b07d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_tools/0.33.10-1"]
+commit = "20544e3bb2698995def214181eedca68a5516105"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_tools/0.33.11-1"]
+commit = "2f41ce02c81e0c2ea94133ade6f539a27fba4bcd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_tools/0.33.2-2"]
+commit = "4db4132049146e9814c260758d60fc4fc53d1e0b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_tools/0.33.3-1"]
+commit = "75fdd54f7eda170cad47f023895a0391cfabc489"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_tools/0.33.4-1"]
+commit = "0cc974002837ffb97c76514086a711fca8f9600d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_tools/0.33.5-1"]
+commit = "e53f2dfe1be71d79d0cddf23b4e7f61bb33ba97d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_tools/0.33.6-1"]
+commit = "99c83b655bfbd4595b7674a04b9ad5d67793b172"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_tools/0.33.7-1"]
+commit = "97ac856d6d8dfa0971128f9a6609b8ecfefb1072"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_tools/0.33.8-1"]
+commit = "a7edeb07521e64a1d0c7183c0e8ea075af91376a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_tools/0.33.9-1"]
+commit = "420ff8566185f32b35451a94fe4ad5d9bb233e1b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/intra_process_demo/0.33.10-1"]
+commit = "87214b1a1952e0bee3fff6b4bf8f9f7a6b08e0a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/intra_process_demo/0.33.11-1"]
+commit = "6a6abc9d34b9936850e1202f2ce161e0686613c0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/intra_process_demo/0.33.2-2"]
+commit = "4b326a121e7739bb77ed84170c0bc70ce40199bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/intra_process_demo/0.33.3-1"]
+commit = "9184242cc0a158d1da735bfa6151cf000586a760"
+seen = "2026-12-20"
+
+[tags."release/jazzy/intra_process_demo/0.33.4-1"]
+commit = "7565142ae5a7bdefda6b4e5021d621674da42ca0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/intra_process_demo/0.33.5-1"]
+commit = "18ef1bbb1f02523801ab16ebc13d7ef70aeb3af7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/intra_process_demo/0.33.6-1"]
+commit = "755f214ce13b572619d0459ebf1260f4ffc2d724"
+seen = "2026-12-20"
+
+[tags."release/jazzy/intra_process_demo/0.33.7-1"]
+commit = "1972681a3d981c5fff595bc98e1bc181aaf183af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/intra_process_demo/0.33.8-1"]
+commit = "7b5a7d4ad0c3e3d94c5ff0834c4c8ff785b20cb9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/intra_process_demo/0.33.9-1"]
+commit = "0d4346e614a74d1575cf0045cabce7dd93f51fbe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle/0.33.10-1"]
+commit = "9b70922fcf6fefaa44d1ddb412f074650185d56f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle/0.33.11-1"]
+commit = "f99c7aa35dffe8ec811d1afb598c119b594e0c9f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle/0.33.2-2"]
+commit = "5812e46e69b3ccfc054accb5985f49499fab335b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle/0.33.3-1"]
+commit = "7c61c18236a045a30d61cd798b4aee6510a74a22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle/0.33.4-1"]
+commit = "8a97eee798f6d52494e3b2ca858f1b9c5ffb609c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle/0.33.5-1"]
+commit = "1823823205a089832815e05640dad53767409e21"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle/0.33.6-1"]
+commit = "2d7631c0f0aeecb0c9487a6c44d0eaf125ce08ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle/0.33.7-1"]
+commit = "25651353c506dea2d931d65e7046087e62602fe3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle/0.33.8-1"]
+commit = "1a39dbc667efb2d8b5e6a962ef42912cd7782d1a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle/0.33.9-1"]
+commit = "4e3ffce5edb93c9d1a7ccb33604054c23ecc1f01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_py/0.33.10-1"]
+commit = "4a73671aae41f23a78512987b2c50d40c0ace556"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_py/0.33.11-1"]
+commit = "346c3e9127fb284c5a0d60514e7e6b78cfdb70f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_py/0.33.2-2"]
+commit = "f771394b5af4c3387f2a15bc88fe07671442440d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_py/0.33.3-1"]
+commit = "13b62b8cf475325adcaffeeb3344f6af7ad791ef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_py/0.33.4-1"]
+commit = "94f453f81ef00cf3b7eb677fc52ab7a39b4fb4a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_py/0.33.5-1"]
+commit = "400cb7ad9a3550e4a056bfe1a7249ab03f523820"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_py/0.33.6-1"]
+commit = "0f8ec639a644054c7dc063b0d7ccf3ce8a5a0583"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_py/0.33.7-1"]
+commit = "7e6eaac41236f567e1ee525d153742deee08dd15"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_py/0.33.8-1"]
+commit = "989fb9cb7db81a05eac3bc951db50a7a073594dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_py/0.33.9-1"]
+commit = "a14711ad9291a5e38cbeaa427adcc07709c09274"
+seen = "2026-12-20"
+
+[tags."release/jazzy/logging_demo/0.33.10-1"]
+commit = "257cf37aef991bb7dc92c1b0c9524c25df740e77"
+seen = "2026-12-20"
+
+[tags."release/jazzy/logging_demo/0.33.11-1"]
+commit = "42be3c9832845ba87f72419df856520ed8f0beec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/logging_demo/0.33.2-2"]
+commit = "74b4061fa377c7aa89356bc6bcf6ba94aed907d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/logging_demo/0.33.3-1"]
+commit = "6c1b23565be98e0cdf60300ee1624aaf94c546f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/logging_demo/0.33.4-1"]
+commit = "b9f19e69f1e8607359091485e1a21b78d379acf1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/logging_demo/0.33.5-1"]
+commit = "0637cc57d07f827c4eb3415d9c1f5a60af3c4d54"
+seen = "2026-12-20"
+
+[tags."release/jazzy/logging_demo/0.33.6-1"]
+commit = "702c967fd785a6b76d07a6ec3de6e97e115e9ae7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/logging_demo/0.33.7-1"]
+commit = "7775a986428ca7838df83b96f6de9336ee926b5f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/logging_demo/0.33.8-1"]
+commit = "e2724d1b7919394891712a8096d43a5fa0c33fbd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/logging_demo/0.33.9-1"]
+commit = "e2ab616123e8dd51107223b4260d38619fd42de5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_control/0.33.10-1"]
+commit = "558eaad324098b1d58f97f96d005843bed317479"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_control/0.33.11-1"]
+commit = "6b08edc594cd9abf988f702cef58236f1e2190cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_control/0.33.2-2"]
+commit = "2859eff26a901bdacc707d57e980976c537eb874"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_control/0.33.3-1"]
+commit = "21c22280f1ed2717687d2b2527aab685ea1828fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_control/0.33.4-1"]
+commit = "7aebd5e6f58a7c2fa5c0f81a3d77171d5da4aa23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_control/0.33.5-1"]
+commit = "9c41f54d091d0e65ce9ca393779b066247e4f793"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_control/0.33.6-1"]
+commit = "d80839cbad6aa5c91b1a50f288d4083d246973d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_control/0.33.7-1"]
+commit = "514b312b1a49f8081af4c4d79eb1441435820ab1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_control/0.33.8-1"]
+commit = "560fae267832b61a3686fc20d077517173ef8b42"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_control/0.33.9-1"]
+commit = "ef66b7e9e0ef0fe1b116cde49acaa74c7ecf2d1c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_msgs/0.33.10-1"]
+commit = "b77430c5921f99ee3b9acda06db41b09b3144df0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_msgs/0.33.11-1"]
+commit = "1e2b543e03a410193d18ea238988fe6628ad55d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_msgs/0.33.2-2"]
+commit = "7b21db73df64cc9b5e27f45bfe08c5e6c60f4a35"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_msgs/0.33.3-1"]
+commit = "103a6944b89aa67165d6ef1e76d5b07d8331546c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_msgs/0.33.4-1"]
+commit = "feb51dfce9be20ca78e706894a6d81bf29a4f116"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_msgs/0.33.5-1"]
+commit = "83f032490db157d7ed8370f619b4c1c66a1f357b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_msgs/0.33.6-1"]
+commit = "b702c806209915ba0df621ddcd6aa8686b0af755"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_msgs/0.33.7-1"]
+commit = "8f01aa1281166e0e61b50f4b7b621bfc65af0f3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_msgs/0.33.8-1"]
+commit = "2d93de8a29ee1f24510bbb2df86c4aa633ee867a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pendulum_msgs/0.33.9-1"]
+commit = "de0114172a4320156436f3c57737166c4b57c0dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_cpp/0.33.10-1"]
+commit = "672ad2c998360b9e4442d62d03e1ec6fed55e74d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_cpp/0.33.11-1"]
+commit = "740d068875cd3bae198f166bc04b0ba9e7b993af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_cpp/0.33.2-2"]
+commit = "632dfdd049c680cc440ea184316460944792298b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_cpp/0.33.3-1"]
+commit = "27257ca99e8de025778c047f5d261d850bc234f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_cpp/0.33.4-1"]
+commit = "f852dcbe304b496852fef35c01091e9a1ea98874"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_cpp/0.33.5-1"]
+commit = "df700e3cb17eb057da4e7abe1230ffce08ed51d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_cpp/0.33.6-1"]
+commit = "d6913fe48c8ffbaff4ca834e730d845648c9c35d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_cpp/0.33.7-1"]
+commit = "ffad220eb6dac8b846e3c93400960abda3ec7b01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_cpp/0.33.8-1"]
+commit = "cf0c21f8f8537c88bbc8b05ba55cc41196647e1c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_cpp/0.33.9-1"]
+commit = "21eeccb25922bd4da30445f9e65f00a13a53bc0b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_py/0.33.10-1"]
+commit = "46ddd30a82cc812fd48975003ca9cc2bd2785c23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_py/0.33.11-1"]
+commit = "cf66326ffd1f74b8c57fb2c95e02e26bbf94108a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_py/0.33.2-2"]
+commit = "30978668f0050c4a31ce40bed3b32147c584fe87"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_py/0.33.3-1"]
+commit = "7f1fa4a991b7995dfd1c3d58324a518c4f2e2fad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_py/0.33.4-1"]
+commit = "7660946e3fdcaa4bc82fb2749810ea5351459c29"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_py/0.33.5-1"]
+commit = "c90457e4ba8617ed1e272124b73591e8756302a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_py/0.33.6-1"]
+commit = "632eeb8cdb839ec7e6b9be0d1afede47533446d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_py/0.33.7-1"]
+commit = "d4335ba68a1a9d8fc62b3706beb8f12089ba2078"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_py/0.33.8-1"]
+commit = "de5d05193011531bcf8ad215f89e85d69e2c10bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/quality_of_service_demo_py/0.33.9-1"]
+commit = "943c0c2b430cc4252dc0926216c5e6abbfd19527"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_monitor/0.33.10-1"]
+commit = "6a08bef19ca519206ce0d087dfda11dcd89a6924"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_monitor/0.33.11-1"]
+commit = "f95ace6a9bd772e2d5ac7a4ebda7d7488a28bac8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_monitor/0.33.2-2"]
+commit = "fe5c275b31cd99626e95af09844092817d7d020d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_monitor/0.33.3-1"]
+commit = "6bfb2c1ce9d8f3647350d229fc55beecf3ae5161"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_monitor/0.33.4-1"]
+commit = "af7208b4e17f17d95c61c6f91c91bf40a0da736b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_monitor/0.33.5-1"]
+commit = "33f1dde29a4a146bde0270c8bc347b4c67c0927b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_monitor/0.33.6-1"]
+commit = "249b350bfac9a8038f13c5ee1e045f3cc43988cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_monitor/0.33.7-1"]
+commit = "404953bfc4f4596cf93e928cfcff53cbb47f2f57"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_monitor/0.33.8-1"]
+commit = "481a8867d05b63f6e465e048f55d07ae85f0bdcc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_monitor/0.33.9-1"]
+commit = "6aee2f5aca34531cd6444cef80884111ee23165f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_statistics_demo/0.33.10-1"]
+commit = "6dc439e7b9ccd408b682fe70c8ff816148ff85c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_statistics_demo/0.33.11-1"]
+commit = "070064fb54f036bccafb30552df1083fd49b1424"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_statistics_demo/0.33.2-2"]
+commit = "720ec0f976fcfbaf49ebb73d58a439eb9ce2d747"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_statistics_demo/0.33.3-1"]
+commit = "fd54e473eb43a8f25d05742b8e4639314a1e03a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_statistics_demo/0.33.4-1"]
+commit = "9f9d46f6fad31a53c63318737d5ae53dd344aa58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_statistics_demo/0.33.5-1"]
+commit = "e1907df448636e5dd94ff2d850c0113c94daa4df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_statistics_demo/0.33.6-1"]
+commit = "e1b083603190a7cd88ad723e60a2bbfcf90f8ee1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_statistics_demo/0.33.7-1"]
+commit = "72a7e265f15432da21d95ede6654ae5006601c4f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_statistics_demo/0.33.8-1"]
+commit = "8ed1b056b388a5956cf33fdb7eddab00bd896325"
+seen = "2026-12-20"
+
+[tags."release/jazzy/topic_statistics_demo/0.33.9-1"]
+commit = "b076e7a2f50634ca2b9a8418a9411d2ee4258f2c"
+seen = "2026-12-20"

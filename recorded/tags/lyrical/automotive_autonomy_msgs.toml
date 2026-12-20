@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/automotive_autonomy_msgs-release.git"
+
+[tags."release/lyrical/automotive_autonomy_msgs/3.0.4-7"]
+commit = "096d67299b5f4813bf0cc30ee6001b0a6c8eafbb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/automotive_navigation_msgs/3.0.4-7"]
+commit = "96f19f98fbcaf1ea320b0d3eb6d90fc31db4d03d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/automotive_platform_msgs/3.0.4-7"]
+commit = "e7861b28d7618f666ccbf3e31fc5fa3b00cf45f4"
+seen = "2026-12-20"

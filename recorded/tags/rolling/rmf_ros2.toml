@@ -1,0 +1,733 @@
+url = "https://github.com/ros2-gbp/rmf_ros2-release.git"
+
+[tags."release/rolling/rmf_charging_schedule/2.10.0-1"]
+commit = "b24fee0600676bdd44e697ae65b7c5e1ee37e74d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.10.1-1"]
+commit = "87335b5f4ed33797fa15b20def649912bb443520"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.11.1-1"]
+commit = "3259cd7518d69c003e582670bf03bbd404e667d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.12.0-1"]
+commit = "05277efa8b2cf98cac14421dfdeb2fbea56cc77f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.12.0-2"]
+commit = "0f294092b91d0b058b53730b69f61c70a0723ac8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.15.0-1"]
+commit = "b4cc2f7e1f9c5107c6373f3d1eed9174d421920f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.15.1-1"]
+commit = "b42f86f83331f9a50702d880b2e2c4b57d9c4db6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.4.0-1"]
+commit = "989a7a74af375a9fb04645b535fbb9f5e077204c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.5.0-1"]
+commit = "b64edcf9da95cc63da7710d036b9a6109745536a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.5.0-2"]
+commit = "481c33d021c22603883b3bda3f7d017cd609c870"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.6.0-1"]
+commit = "acbe690c3abe356648ddfcf56e927dab78935682"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.7.0-1"]
+commit = "d31cdd8cba5e3957a5bb1c718d4b8ebac9cd4c5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.7.1-1"]
+commit = "835b107be43af1e2408ea0a10948c4cd7bff9aec"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_charging_schedule/2.9.0-1"]
+commit = "9f5385290e685fad890ee032033f5d0bc9cc7c41"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/1.3.0-1"]
+commit = "27b28a3daf38722faaee4a128032b8b5a07bffb3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/1.3.0-2"]
+commit = "c99fcb763cec1ce7e3b09d7950ef870598b4ff64"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/1.3.0-3"]
+commit = "aa1488f24c61455c7307d27d572f39591657b752"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/1.3.0-4"]
+commit = "b181cbcfcd345c38af690dc419682ea40e17f8c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/1.3.0-5"]
+commit = "1849acff15201d667873e32f6871e493f0b440d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/1.3.0-6"]
+commit = "d1e383c70e0a44175d67447f7b52ea083ac5234f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/1.4.0-1"]
+commit = "6298ec8ea6ae2566d53e0cbecc822832f4096951"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/1.4.0-2"]
+commit = "a3c183f3a679231957fd0e7f83d0bed3d1e28c6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.0.0-1"]
+commit = "ee4dc7b0de8c259e91e2da4ef0bceb042e1f2d02"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.1.0-1"]
+commit = "42b818bb6631489b244f3e9322bb438ab0c811db"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.1.1-1"]
+commit = "78caafe3f431cdfc60bbe94623b17ed6c665c03e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.1.1-2"]
+commit = "f6a1626ed4cdcfd39a42f532a7b9e5c0d53c0f2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.1.2-1"]
+commit = "6cb468dd1eace09c8dcc9d1ec9fb4b96d8e1a332"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.1.2-2"]
+commit = "be92b4c35f896fb01750a0b4e68d6ace0786a7be"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.1.3-1"]
+commit = "7f8f10ac23a6c359b7b8b5dd8ec00a163c48c236"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.1.4-1"]
+commit = "4d0e90a8763f8a355356fdc6c847885d334328a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.1.5-1"]
+commit = "08d2ee1547108858f8ef5c04dfdd7777d5bca64c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.10.0-1"]
+commit = "a737d683b465176cb34a96a4e1a5400977b5e26e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.10.1-1"]
+commit = "c65f27c41c6db9a5af0f3452f154d4d8ac4aae24"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.11.1-1"]
+commit = "ef8c722edf754b26c09df2e34e35891460a8e9aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.12.0-1"]
+commit = "d353175417a49444d695370571795da346831098"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.12.0-2"]
+commit = "611cf24fcbdb6d8f83a0efca92bf1fc77f731f89"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.15.0-1"]
+commit = "ffb27b9808d54d51ce3e8873b615c31adbdd0f3b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.15.1-1"]
+commit = "c2369fb2e3810e1440977efa5c0c5bd88d6808a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.3.0-1"]
+commit = "7487c2f9eb0210b127710db3eea1650bde79db48"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.3.1-1"]
+commit = "11cead864895d647d6639135dc48af98bf294c98"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.3.2-1"]
+commit = "61637f4cc774a1298824c951e714ed8598ea392a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.4.0-1"]
+commit = "dc03145ff70cca96e4e523aa73f2385fe8197f68"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.5.0-1"]
+commit = "4b0de13efec8d6d13d947612346eb8e7e771e86e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.5.0-2"]
+commit = "fc7e4f049d98d321a550f12a595798cae728f385"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.6.0-1"]
+commit = "f0a15491d2945b4521fcdb01a82a68fbe3431583"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.7.0-1"]
+commit = "dbba5e9d41c85bc5bebe4a2f8dcf2629c281f005"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.7.1-1"]
+commit = "e3b4acb0f79fda7404ef833b474c5ef5a1d4678b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter/2.9.0-1"]
+commit = "90275ce51c474a20e71a19c2cc62e65f534bb74c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/1.3.0-1"]
+commit = "642628b6be6f1ffe9c4df0b0123438b3feef48b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/1.3.0-2"]
+commit = "3b961bb6cf2fccb3a7c1bedf4ebcafedd130ac97"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/1.3.0-3"]
+commit = "b6d2211f483f430eaa2a7abe4aecfe1a9d44796e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/1.3.0-4"]
+commit = "7177aee74a4d953d3360f6a2f6b2aad0e5c04410"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/1.3.0-5"]
+commit = "de62252c2cf821519cc2e52ff1055c66d73fbd84"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/1.3.0-6"]
+commit = "bb7f30c9d899e79d1b97b531d69c40605602cb30"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/1.4.0-1"]
+commit = "09c36272df66d8898ee2811d426ba3aa6ea75ea3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/1.4.0-2"]
+commit = "a279f91a5bece48f9eb0d5c0a11f8e6dfb79e929"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.0.0-1"]
+commit = "cab75cf5d0931c2e4a32c3cf1969397de0c6025f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.1.0-1"]
+commit = "c118e888445aba724830eaac7e03c0d899446d7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.1.1-1"]
+commit = "ae04ef193ad44f87a686f8fefc83da847517025c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.1.1-2"]
+commit = "a3b8d973f1eeb76cb7158140991ec03819d1c9a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.1.2-1"]
+commit = "e5e4cce7d7fca432c24200e46b8512ab43def479"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.1.2-2"]
+commit = "d8b02138e235845bcdb658589f1358322b0ac896"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.1.3-1"]
+commit = "5afc41501c0aa932711ed8848fcbe564457144d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.1.4-1"]
+commit = "c88ebb59cc50137b9de8f54fde4cdd6c578f83f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.1.5-1"]
+commit = "4904f78b3f7c7d18f10e8090becf846c890e3daf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.10.0-1"]
+commit = "336aca0d179e4300278be377ff4e4c850869a4c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.10.1-1"]
+commit = "d617755dcfb2de87e67ebf0faa9f11dd43b0074e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.11.1-1"]
+commit = "64135a7620a45c4874f20f29c2b729bc7b813ec0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.12.0-1"]
+commit = "ff026be6152405d85669bf5404d66894c77dbdee"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.12.0-2"]
+commit = "b390fcedcc028b65528419d6a54d34b6c44fafca"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.15.0-1"]
+commit = "5d31c2bec4384e8db042a21d1dd66a104306bd0e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.15.1-1"]
+commit = "f65f12366910b654b498d407bbe860bf1533c8ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.3.0-1"]
+commit = "0edb738c5cb303c4a2ec0a5d45e5c88e5950ec58"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.3.1-1"]
+commit = "f05743ad0b10ed21ecd4d449533f489afd9d73dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.3.2-1"]
+commit = "eab7e5d3a1ccc1fd75e90db41c59f55f4777450d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.4.0-1"]
+commit = "5c8f1c41976302e7c5cb9f6c5d28e3ed8b7f2009"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.5.0-1"]
+commit = "71bdd75443a2cc3ef105858eef80b49178b45d8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.5.0-2"]
+commit = "78ceee36fda3f6d95aea350f71ff3cec48bcb747"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.6.0-1"]
+commit = "cad117b3d03620f3c15b6701e38d3a7ddb320e95"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.7.0-1"]
+commit = "7cee9f1929abe174081f4ab644e4c713169b33c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.7.1-1"]
+commit = "a304c5813ef79237ee0996be9c5aee5fa9e1c1dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_fleet_adapter_python/2.9.0-1"]
+commit = "0a22e7f5802a0671ab0250fbaee73a7b25fd2fed"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_reservation_node/2.10.0-1"]
+commit = "6aa3b92c270ea4b657964ebb144cb42b77e39bbd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_reservation_node/2.10.1-1"]
+commit = "e3de319fa92fdbc0dba976ad3e0adb6fcd9d2202"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_reservation_node/2.11.1-1"]
+commit = "0dc08576a090a6b715e4ada890e0cadb57d76890"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_reservation_node/2.12.0-1"]
+commit = "6cfe5e3a835b0aac072cc60c47576e34b29699b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_reservation_node/2.12.0-2"]
+commit = "9c0a9cf3a2e633ef571431e91f270815372c9093"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_reservation_node/2.15.0-1"]
+commit = "0ccce2944d007380eb57d146eba38063d4c664ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_reservation_node/2.15.1-1"]
+commit = "84713beea6bda7375b32c69bfbe62b20660090e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_reservation_node/2.9.0-1"]
+commit = "83722c879bafa0b142c33af0162aaeee09337a49"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/1.3.0-1"]
+commit = "8ed65f38fe216ef86da746ecb98c2dc852eab8cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/1.3.0-2"]
+commit = "b6cc53faee7febab032d217cb6b101bd9b47f8ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/1.3.0-3"]
+commit = "d7f728a6c9c564d209fdcdee5b467c974842e79b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/1.3.0-4"]
+commit = "0c0a56385d7416480cc95fb8e100ba7519e92731"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/1.3.0-5"]
+commit = "29437ac329e065e66f1e8557acc1653fe9c61723"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/1.3.0-6"]
+commit = "8e6e66e096b1bcef4544e3d20956c223ab3b8d84"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/1.4.0-1"]
+commit = "5a71ae625ca78edd88365823362e65a80f5b5130"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/1.4.0-2"]
+commit = "e49dc12a603faea886ec583b133e5cb1454fb049"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.0.0-1"]
+commit = "332f9112ef1eb091711312e6ea96a44de96bea0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.1.0-1"]
+commit = "2826abe1d5f166f948cd616fa263dbecc605c6e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.1.1-1"]
+commit = "e5a813c2efef9f951b761882adb3025f509f2b40"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.1.1-2"]
+commit = "95fe1e229b59dd098cd03a03b257380d2affb68f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.1.2-1"]
+commit = "41879e2ef6ac9a9531378a291c722168492f7eda"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.1.2-2"]
+commit = "d9613d46d88b54b0bba4e771f0e1386b6e53f97f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.1.3-1"]
+commit = "dea5f2561bd154876bc8d858939f7217d9a886d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.1.4-1"]
+commit = "c20eccc169ffb75b466e77294f39a9eba5d4488c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.1.5-1"]
+commit = "406046d5c7869f847ee830a949222d681eccd6e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.10.0-1"]
+commit = "29b675b753bf2fe1f1c67d1e103513311b71a353"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.10.1-1"]
+commit = "e02c8971b155e1583d4e182542c2512327efe822"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.11.1-1"]
+commit = "53bc808c982435967074326a6a1d2eec8a155fc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.12.0-1"]
+commit = "7c6f19c7e445bd674c8fbb98c04fd40f7943a907"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.12.0-2"]
+commit = "a18e07d24aafb47a26b11b55a975f75a47c66f2c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.15.0-1"]
+commit = "6066ddca57e6ef547893d4f636e88db41e48665e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.15.1-1"]
+commit = "53a791bd05f92de0e6117fa532606fe0c20a88d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.3.0-1"]
+commit = "3cbde80da9c5d74908d185ec551bcdf6d4e8fe33"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.3.1-1"]
+commit = "23d0e5d522d330058536e67e4d6f067b59051237"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.3.2-1"]
+commit = "3a085217937cc34f4549c6c2ce2c0c8e37aed2fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.4.0-1"]
+commit = "f06e6009b26522216b711fd6e5ac3b62cf650e71"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.5.0-1"]
+commit = "718438c64c3bf4434353ab9051dc7527babbfaa2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.5.0-2"]
+commit = "14f5731977991ad8553217357792385647826c74"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.6.0-1"]
+commit = "a4dc49be1bb5f7927c0776046eacb4505b712d3f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.7.0-1"]
+commit = "6db98275fc60f81ed12c9d16eeebfdfdfdbb2106"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.7.1-1"]
+commit = "9f37183b93bd07ce2bacb4e6d53e00760ac2e712"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_task_ros2/2.9.0-1"]
+commit = "02070cdb92c100498e67d6b2c1d48a8cbc367315"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/1.3.0-1"]
+commit = "819dc3fccf52e7544e131027189c2a9c19e7ae3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/1.3.0-2"]
+commit = "de62f8c548cb65784ced8e3efa923a5d308fe32f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/1.3.0-3"]
+commit = "6e4ca7df387da1d5a706028825c09fd89dd5c51d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/1.3.0-4"]
+commit = "7479a9878c671fec1eacf947f872db681e57f5b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/1.3.0-5"]
+commit = "bb63bbd5fa45875094f38fba5833e43695f3b78d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/1.3.0-6"]
+commit = "012534e70c8beeec80bf9d5dc5cf6e40ec4efe9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/1.4.0-1"]
+commit = "f4451542c559a526cecdd9bf49709ab7cff134d3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/1.4.0-2"]
+commit = "1546eb23859fc33e4c8a7d2326d70200cef4af68"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.0.0-1"]
+commit = "87dd4c4c4cb8cd7ca642cc120600926afbd685a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.1.0-1"]
+commit = "4584ce98c4c9af7aea6d09eb8cd23e177a75215b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.1.1-1"]
+commit = "2cefe92771931af7f54e7c329af157e7f486f5fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.1.1-2"]
+commit = "55444e0fd3b4a8f65aa7c1f374f515f6ed077706"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.1.2-1"]
+commit = "d2b53340878e571d5980626688d9951c0feb99ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.1.2-2"]
+commit = "eb0f98b506b49e6b1bca525fe8aaa52a0f4f34ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.1.3-1"]
+commit = "2cd099ff65f3ed8aceb4558782a1cbc73310ab12"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.1.4-1"]
+commit = "2673400ca7f0865a6ec0c3e4f19a8514a4a7bdf3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.1.5-1"]
+commit = "d69199aabbd6688cbe5fc9993442d70a8f76c28c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.10.0-1"]
+commit = "3a79d2adfe9636e64b85919bf611451ec01bd226"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.10.1-1"]
+commit = "870f4eb12768fdfc1384e0945924c6fa4b9bd1a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.11.1-1"]
+commit = "34dd973c91aa86ac5ffa5ed97232a96dc8d4053e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.12.0-1"]
+commit = "97cde22308c48745a0543186ea739fd3da2dd89a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.12.0-2"]
+commit = "0ff09552264bba5fbb137f91f30924910344f912"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.15.0-1"]
+commit = "9ff741dccd3ebffee22cce582431ac4d3c548bf0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.15.1-1"]
+commit = "9c65ce860633f32000b015168b772e0fb5913359"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.3.0-1"]
+commit = "f92cdec7f6774bc976476b698e3bca29eae9315b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.3.1-1"]
+commit = "096a5877079a6e882c79db0d97e4dba25af2f8bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.3.2-1"]
+commit = "bd36efa147814623e77d5bba10b7102f41cdcd4c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.4.0-1"]
+commit = "e79c09c948a9ed8320623b62a05ee684e2de1d65"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.5.0-1"]
+commit = "a732282ad17f3544d671cd70f7762a8c3037fca6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.5.0-2"]
+commit = "a203a25cc5c1163593ab61776e657a0834247960"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.6.0-1"]
+commit = "4b9a486545888e85c89830bb3492675eecfc5a05"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.7.0-1"]
+commit = "0768898faac734d3c182ac8eb75ff43e98aedb66"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.7.1-1"]
+commit = "8fe01ade5f770221dc54219ee829cd4c0d071408"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_ros2/2.9.0-1"]
+commit = "3d48910d0986e7e6d793c79ff00311f9a97cf227"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.1.0-1"]
+commit = "672a97440f57f8b6a3e134a3e9251ddeb7f2205c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.1.1-1"]
+commit = "ebf2868b1d4eeec8cedf90f8dc781ad79d84efc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.1.1-2"]
+commit = "1eedfb19a1752b182289e9abaa13b2396854965a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.1.2-1"]
+commit = "88c8e9fa22399da4d886ca9d9e4d3fa3eabad5fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.1.2-2"]
+commit = "4f8f2e7e2d1b8cb1a4a95ac8be6f25ae8bb088fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.1.3-1"]
+commit = "f6d92bfda093fa3c9af371fd83c3b8bdff0f63f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.1.4-1"]
+commit = "b0b987cccd154be9e8efae5055903422c6cbfd05"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.1.5-1"]
+commit = "d75ef638e5708ff316be43689c4a958fcd64c2d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.10.0-1"]
+commit = "87fa45b87879446d8e55f551b5241f3ddf579bf7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.10.1-1"]
+commit = "21f0e9a1e8b7728ccbcaaf24b8a3885df9b8769e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.11.1-1"]
+commit = "d2dd389c786abac5a905e865a15d98a4cd0acb67"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.12.0-1"]
+commit = "4784099e7d747646d5dc3b52b3b14ea025da8302"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.12.0-2"]
+commit = "712e11fe6790030845294471169a902e7d8eb91b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.15.0-1"]
+commit = "862d48e549806738b100e1d54726c0d60abde5ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.15.1-1"]
+commit = "c6976ab47397122f36979ff0d4cdfd8b7cf5efaa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.3.0-1"]
+commit = "b3f06fac9f8be29b4ba94944d21210d3a3c74093"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.3.1-1"]
+commit = "6976963848eb9d80773b0748d111e69635f35065"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.3.2-1"]
+commit = "f5cf0e3750d9576e2a91b3c2676bf33c240ed951"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.4.0-1"]
+commit = "9920643b427aec7752b76ddc45e975b87b0d710a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.5.0-1"]
+commit = "b127e94edfcd8095d39aec1d2f34c381cb6dab73"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.5.0-2"]
+commit = "bec42c688baba3bf053c79903495a29b066227d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.6.0-1"]
+commit = "c8abbd55f4960df5ee2b14886263d56343a5d40c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.7.0-1"]
+commit = "a88d864d7ccb07d228d77caa47ed1345a49fd05b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.7.1-1"]
+commit = "8471b200555cffa3b38720294c78fed379cd1412"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_websocket/2.9.0-1"]
+commit = "ad0effcd86eb8e83a9f07665c316d6b964c5adba"
+seen = "2026-12-20"

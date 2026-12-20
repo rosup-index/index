@@ -1,0 +1,197 @@
+url = "https://github.com/ros2-gbp/mujoco_ros2_control-release.git"
+
+[tags."release/rolling/mujoco_3d_lidar/0.1.0-1"]
+commit = "d1d98d36d6ed92f653da519d4820f41bdde90a13"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_3d_lidar/0.1.0-2"]
+commit = "4f0a06bd471235404decc3a826b5b69c77881eb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_3d_lidar/0.1.1-1"]
+commit = "8f7ac7e4ab2e28f4b10f0252a6e052d1dbe21e81"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_3d_lidar/0.1.2-1"]
+commit = "e87a5bf6a6714f4a06667aacf468057ae99ece07"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_3d_lidar/0.1.3-1"]
+commit = "256ec3502f6295bc9d0c68fa254ada96a022f929"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_3d_lidar/0.1.4-1"]
+commit = "b5ed86b319f25254592fb8126b905daf1c6a2068"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_3d_lidar/0.1.5-1"]
+commit = "2b739f2356c93b90fe81dbd2a59bdf2f6bd61848"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.0.1-1"]
+commit = "8492ec2f22d3e581b31b739383134b36f3c809b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.0.1-2"]
+commit = "3a2a7e342aa2d0f1be93293bcedd0bb14cb472f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.0.2-1"]
+commit = "ec9346d463e7e3419963ed7e80121b238f99c093"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.0.2-2"]
+commit = "ba7a5effda15ecd346ddd19e3f1320e517ebc35a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.1.0-1"]
+commit = "49d57c9c1ea9cf304bd8b6c4242d21de0d177353"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.1.0-2"]
+commit = "5aa39d77785538682d35ba9e5fa7d790f625b508"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.1.1-1"]
+commit = "96e88d5bf42947c4dc29e1e996c6f54422b204e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.1.2-1"]
+commit = "76ca7482ddd0a90966e234db6c797315639cabb1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.1.3-1"]
+commit = "55be7f2e2cd0b415acd10732a9c9983015056672"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.1.4-1"]
+commit = "aa271dc87293661ff328744c7b869b5cb5447119"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control/0.1.5-1"]
+commit = "226be06f50a976932e33f36fe0189192c5a3eab5"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.0.1-1"]
+commit = "faa5c1bbc797cb215fadcdca89c3932da02472fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.0.1-2"]
+commit = "a844d23ee539c2e9502816f9cec92213597d6511"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.0.2-1"]
+commit = "a989807a64eeb52748955691c4221a0d1f315ac0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.0.2-2"]
+commit = "14dd45874785cf694e90d884d6c83dd7d668b647"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.1.0-1"]
+commit = "1e44938a3afc0552047f377d136be94706c4dea3"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.1.0-2"]
+commit = "9f3f695273c3bf32a35a57f25761d3ef24b8e078"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.1.1-1"]
+commit = "2b731038e0159fc04a25b85ef46f3863a1049831"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.1.2-1"]
+commit = "731eb795a1c1081b6e546254c10685948a68cf7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.1.3-1"]
+commit = "6465eb7b0510a88c1d244226ddaf8f0fb190226c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.1.4-1"]
+commit = "51195c24368923e13226df5831d570c761709357"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_demos/0.1.5-1"]
+commit = "bac2221c6d544247855f2800d94816e18654ede6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.0.1-1"]
+commit = "5bb918eb289ec1fe69603f4ac4d8b8aff351ea63"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.0.1-2"]
+commit = "a093bdb22dc374d90148ca640f664ed7848993d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.0.2-1"]
+commit = "ad2d80103710f3769494b7e4636dbe4fc11d81d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.0.2-2"]
+commit = "c4b162426ee7cafd6876cb52adfd64e6aa3aa603"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.1.0-1"]
+commit = "ef28994d5290b4eebc57da949c28e685f43ac56a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.1.0-2"]
+commit = "81053a0c5ac0f63df3e00f8110812a87cb5aeb6f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.1.1-1"]
+commit = "5dd11a517b8d0584f9cf9fc75bb6f630bbc7b1e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.1.2-1"]
+commit = "db87bb285c024d9199ddef187bf834cfea51e027"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.1.3-1"]
+commit = "68b5b83dbf929c53fd73cbd0710b16a5cc12aa92"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.1.4-1"]
+commit = "6e0b364d2e9ba2e47008a7f8458ae6b0797f5d69"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_msgs/0.1.5-1"]
+commit = "e39e98cd1962650f761f1d350ddb19787a1853e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_plugins/0.0.2-1"]
+commit = "c10fc01e47c0024252346c9ce332fa1a49551535"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_plugins/0.0.2-2"]
+commit = "04c64fe4712668831f5b384eef9a5537e5d22a18"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_plugins/0.1.0-1"]
+commit = "b5db80fbda127f99b002f19851e41b77cfe0664f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_plugins/0.1.0-2"]
+commit = "b0cc736663639b7a2776879407c81e68d6d01813"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_plugins/0.1.1-1"]
+commit = "1ef292190e7fcd51a488c54039b93ee3618fa9da"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_plugins/0.1.2-1"]
+commit = "9a3ee0bdc12f1b84e3325296e3bd4af49fceb4d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_plugins/0.1.3-1"]
+commit = "4148c99b6b66fac8fd6ef5e20151585836c81288"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_plugins/0.1.4-1"]
+commit = "678827aa8f0273d63a402ce09b6023eaf4a749ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/mujoco_ros2_control_plugins/0.1.5-1"]
+commit = "1920e3b5141a67e047324db306dc6f482ace3e38"
+seen = "2026-12-20"

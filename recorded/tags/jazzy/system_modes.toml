@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/system_modes-release.git"
+
+[tags."release/jazzy/launch_system_modes/0.9.0-6"]
+commit = "a08a9c8c80eee8713a7f490c95cd4db75d3f1805"
+seen = "2026-12-20"
+
+[tags."release/jazzy/system_modes/0.9.0-6"]
+commit = "fa0c72a8417d876e4a40d82d550d329fd85f9b8a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/system_modes_examples/0.9.0-6"]
+commit = "82dc72703a933e257875ff35ddd912ed010dc775"
+seen = "2026-12-20"
+
+[tags."release/jazzy/system_modes_msgs/0.9.0-6"]
+commit = "0ca34ba1a38941ce091a31331eb78be7520efec9"
+seen = "2026-12-20"

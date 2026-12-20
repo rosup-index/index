@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-g7rc-vx3r-pq9j",
+  "modified": "2026-12-02T11:10:27Z",
+  "published": "2026-12-02T11:10:27Z",
+  "summary": "Peer that stops reading can block every node thread through sends with no timeout",
+  "details": "Notes: All packages are listed because they ship the core library. The Debian/Ubuntu packages `robotraconteur` and\n`python3-robotraconteur` are built from the same source and are affected. The affected code is in every release tag\nchecked, back to v0.9.0 (2019).\n\nThe Go module links the core statically: its `scripts/build_native.sh` builds a pinned core commit (d8a4b228, 1.3.0 plus\ntwo later commits, in both 0.1.0 and 0.1.1). Go 0.1.2 pins core 1.3.2. To keep using an older Go release, rebuild its\nnative libraries against the fixed core with `RR_GIT_REF=v1.3.2 scripts/build_native.sh`.\n\n\n## Severity\n\n**High, CVSS 3.1 7.5** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H`\n\n- PR:N: the capability check is answered before authentication, even on services that require a valid user. The\n  callback path needs a client allowed to call the function, which is any client on a service without user\n  authentication.\n- A:H: once every thread pool thread is blocked, the node stops serving all connections, including its own\n  heartbeats, and does not recover after the attacker disconnects. The process has to be restarted.\n\n## Weaknesses\n\n- CWE-1088: Synchronous Access of Remote Resource without Timeout\n- CWE-400: Uncontrolled Resource Consumption\n\n## Description\n\nA Robot Raconteur node runs protocol handling and service code on a thread pool. Some replies and requests were sent\nwith a blocking send that waits, with no timeout, until the message has been written to the connection. If the peer\nstops reading, its socket buffers fill and the send never completes. The write completions themselves also need a\npool thread, so once every pool thread is blocked in such a send, nothing can complete: the node is wedged for good.\n\nTwo paths reached the blocking send:\n\n- **EndpointCheckCapability.** This protocol request was answered with the blocking send on a pool thread. On a\n  server it is accepted right after a connection is opened, before authentication. A peer that stops reading and\n  sends these requests with a long member name (echoed in the reply) blocks one pool thread per request. A malicious\n  server can do the same to a client.\n- **Synchronous requests and callbacks.** `ClientContext::ProcessRequest` and `ServerContext::ProcessCallbackRequest`\n  sent the request with the blocking send and only then started the request timeout. A service function that calls a\n  client callback synchronously runs on a pool thread, so a client that calls such a function more often than there\n  are pool threads and never reads blocks them all. On a client, a server that stops reading holds a synchronous call\n  past its request timeout.\n\nWho can trigger it: any host that can open a connection to the node (capability check), or any client allowed to call\na service function that calls a callback synchronously. A malicious service can also block its clients.\n\n## Workarounds\n\n- Restrict network access to Robot Raconteur ports to trusted hosts with a firewall.\n- Call client callbacks asynchronously from service code instead of synchronously from request handlers.\n- Monitor services and restart them if they stop responding.\n\n## Fix\n\n1.3.2 sends the EndpointCheckCapability reply without waiting for the write, and sends synchronous requests and\ncallbacks asynchronously, waiting for the reply or a send error within the existing request timeout. Because a peer\nmay have only one protocol request outstanding, the node now closes a connection whose peer sends another protocol\nrequest before the reply to the previous one has started to be written, so a peer that never reads cannot make the\nnode queue replies without bound.\n\nFix commits:\n\n- [`1d48204293`](https://github.com/robotraconteur/robotraconteur/commit/1d4820429dbd039d02b767a4aafe271f20a5a400) \"Send the EndpointCheckCapability reply without waiting for the write\"\n- [`bfa4eac4a5`](https://github.com/robotraconteur/robotraconteur/commit/bfa4eac4a52a3debfa83265cb4c8fb7d4d723a89) \"Bound the send of synchronous requests and callbacks by the request timeout\"\n- [`d48641601c`](https://github.com/robotraconteur/robotraconteur/commit/d48641601c6a4c2d6ca3e27d5caea440e7cd97e9) \"Close a connection whose peer sends protocol requests without reading the replies\"\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/513\n- Pull request: https://github.com/robotraconteur/robotraconteur/pull/511\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.2",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "0.1.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-g7rc-vx3r-pq9j"
+    }
+  ]
+}

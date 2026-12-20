@@ -1,0 +1,441 @@
+url = "https://github.com/ros2-gbp/ros2_control-release.git"
+
+[tags."release/lyrical/controller_interface/6.10.0-1"]
+commit = "c8c159dbab98ed9efe48c917217d27d33d86189c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_interface/6.10.1-1"]
+commit = "de53c1ac842794f4ff7642288ecdaa6b86b4771d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_interface/6.11.0-1"]
+commit = "8398980f1d359b24c31cc5c4c2e4f989c8db32aa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_interface/6.12.0-1"]
+commit = "7a40800c52ea1a8df664aa1b347025297a65126e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_interface/6.13.0-1"]
+commit = "ef72db9cf77df46075f07709af2e85c2457b38e8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_interface/6.14.0-1"]
+commit = "7c72eeae2f36e5d8065b4bc9ff05355ba660952e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_interface/6.7.0-3"]
+commit = "acc522b058dd18c87d03fdcd5a0099c504871816"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_interface/6.7.1-1"]
+commit = "a2ec6df9b0758083c736470a5437a964796145e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_interface/6.8.0-1"]
+commit = "2b529cff944243111428e850adb0ae9ab9cfae1f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_interface/6.9.0-1"]
+commit = "ac5c44ed2701a5a20fc0b3a5cd87a01c290da85a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager/6.10.0-1"]
+commit = "9c721f027f1fa50a8b97c33ac504caedc4ad5280"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager/6.10.1-1"]
+commit = "3d27dd3cdb1d2a2ba0c2868f1db9e0c91ca49fdd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager/6.11.0-1"]
+commit = "0392907a6c8b5214753bf48f88b7890c3e588cd8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager/6.12.0-1"]
+commit = "fbe670181690deefbfccd936ba6b74dc6e867994"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager/6.13.0-1"]
+commit = "357ae53f8be7ee26000b8453ca7cf1d21da0d29c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager/6.14.0-1"]
+commit = "fd593adb2da1a58d222ac2be393223c6af5ae5dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager/6.7.0-3"]
+commit = "c2f77d4ebfcf6542938ae2fc353c513c96059c84"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager/6.7.1-1"]
+commit = "c6c27b8753e15182136c92860e18608288ab5db2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager/6.8.0-1"]
+commit = "1c826a5b4e99a14ae3455ac29a084703c00523a6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager/6.9.0-1"]
+commit = "211c627d5c39f36463d00dedb9a3ec0d7c1ed403"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager_msgs/6.10.0-1"]
+commit = "b76c62789c04111162c8016e5d03d9da00b18ac9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager_msgs/6.10.1-1"]
+commit = "3c7fa1a496fab97bf2d724536da0331aa6b675e1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager_msgs/6.11.0-1"]
+commit = "dddfdd96ff2c838741d39a0256242792da1c3b33"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager_msgs/6.12.0-1"]
+commit = "43aef0f041d4b0aefd726c0d48a599417b48ccde"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager_msgs/6.13.0-1"]
+commit = "975e63d9e6a4bd95ccb2969b365669791f3cd476"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager_msgs/6.14.0-1"]
+commit = "305af6c7b651b5d216abcdb3488ab29e79b2bad9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager_msgs/6.7.0-3"]
+commit = "425e38084be23f01e3c2cc27434b281b22b90536"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager_msgs/6.7.1-1"]
+commit = "7bf29e4aa5ad64ca51496e28aba97d8095d2a2a1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager_msgs/6.8.0-1"]
+commit = "660b957f82b42f16d8b0dd482339691297f95de8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/controller_manager_msgs/6.9.0-1"]
+commit = "e3c96d3c3f72b19d0975dcf9c382ce6620acdb22"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface/6.10.0-1"]
+commit = "bce7fcc60375d7e34c0a842f174b832021ff5ea1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface/6.10.1-1"]
+commit = "0f2a5329bbdd7cca109285a24ff4e0d98b8255b4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface/6.11.0-1"]
+commit = "09fdbab25046bf86cac68dbf44bae8594310b346"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface/6.12.0-1"]
+commit = "8faa6704bbdfde3eca7a51cac2522cad446fa171"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface/6.13.0-1"]
+commit = "8a6f9b9a39752473c453705343cf2b01e472927c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface/6.14.0-1"]
+commit = "b75e2f7065879408c0d35c6b802578f78e4d4c9f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface/6.7.0-3"]
+commit = "8c7d3cced7de4cd31682af5b46a9bf0649f7595a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface/6.7.1-1"]
+commit = "2e7438fde3a3706abda20f84493916aa8b56ab8a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface/6.8.0-1"]
+commit = "26e07c52aa65fd94d602cf648e9bee57b5811062"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface/6.9.0-1"]
+commit = "28af5a54706c42dfc3f818cdbce446b25d9302ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface_testing/6.10.0-1"]
+commit = "8d7821da5dd911f3a1d280f2284a8db11b6f577d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface_testing/6.10.1-1"]
+commit = "5bb4b1fdbf8b6a21ee193fa1d6c1f0441b96a24e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface_testing/6.11.0-1"]
+commit = "644d182980805d940448a57a60a843797b26f6d3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface_testing/6.12.0-1"]
+commit = "bf79a61befca9ab31fceaffaeb55d4b73b892497"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface_testing/6.13.0-1"]
+commit = "c448008f505df11c74a71dae51a3fae44273fd4c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface_testing/6.14.0-1"]
+commit = "dcd04b7e0626b98c7a2ed9f16d74fa767feb07db"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface_testing/6.7.0-3"]
+commit = "d3c4f4eb6f7b779d60a65401b6bd51d57a317637"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface_testing/6.7.1-1"]
+commit = "edcae5d3497dd7cc79fce9fd4d5399783efc7583"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface_testing/6.8.0-1"]
+commit = "2c7d6abe7b235d68f3cd85516792e684418b2387"
+seen = "2026-12-20"
+
+[tags."release/lyrical/hardware_interface_testing/6.9.0-1"]
+commit = "33236a17352687c43646d74b2547997c5aa1dcc7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_limits/6.10.0-1"]
+commit = "4d12db68be478944df61cf425f0d571be3ecc126"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_limits/6.10.1-1"]
+commit = "5de16c10ff82b0ca8deca8869534bc935af45461"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_limits/6.11.0-1"]
+commit = "e167dfdd57dce835f28fa2c20161b387326e4c06"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_limits/6.12.0-1"]
+commit = "95b80f7b6bde4dc6974aa57f4c48da78b1e857dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_limits/6.13.0-1"]
+commit = "3c48f867464c7136afa213432b5dcbd324c1e3a9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_limits/6.14.0-1"]
+commit = "448963a37686ce06c27a3d1c8175d527cc6fc67e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_limits/6.7.0-3"]
+commit = "e0f10c65cfebca3de23e96c9e8b8f13f52b3604a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_limits/6.7.1-1"]
+commit = "2114b66eb94a3b71953e40ba756f41b5cc41b785"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_limits/6.8.0-1"]
+commit = "e549043c65cb0fcc76aeb734bf6f24d372198201"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_limits/6.9.0-1"]
+commit = "52f602f252d8f867d622f4e56af03e5b91be0ec5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control/6.10.0-1"]
+commit = "5f5578f992aa96a034f8513c008ff734917d8b35"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control/6.10.1-1"]
+commit = "3dc0aa98d1c46504db3419a11b5bc374a4328686"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control/6.11.0-1"]
+commit = "8ec79cf27fda9db7e56d9c2f0d211dba9989dc0e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control/6.12.0-1"]
+commit = "78ad7bbfa1e1f2b0419746f915d9f8c97a183c1e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control/6.13.0-1"]
+commit = "4973431f4d2fe94b609256f146c52c1138270841"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control/6.14.0-1"]
+commit = "51e49a8065d43e6237e5650c27229d7f0417bcb9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control/6.7.0-3"]
+commit = "e9df5faa817ad9bf3c025a78bb84f0210906fe53"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control/6.7.1-1"]
+commit = "c1da9e1401dcf3052dbd84c4665c49be6456e002"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control/6.8.0-1"]
+commit = "f9256f722a1ed363eaa357b77e6ff584eeb4e448"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control/6.9.0-1"]
+commit = "1aea07add88be89b0212b7c3307188e243d3a471"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control_test_assets/6.10.0-1"]
+commit = "fd5f5259d008cfe93f2186381faed75d2437b1d6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control_test_assets/6.10.1-1"]
+commit = "c6aa55819369f766619d73ca2c3b74746b0ce7ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control_test_assets/6.11.0-1"]
+commit = "2c8f7e88dbc0e4ba18f4dcd8a0f875b2b3aefdee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control_test_assets/6.12.0-1"]
+commit = "0149114bfbc587acef2a893f6243860fb3635b4c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control_test_assets/6.13.0-1"]
+commit = "9ba711e60faf118fa6a28969924a368ef3efe6ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control_test_assets/6.14.0-1"]
+commit = "e4755586c4eee1321ac8b5d55957904f7952c50e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control_test_assets/6.7.0-3"]
+commit = "99904feebefe601be092e48c97df0080d18fb676"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control_test_assets/6.7.1-1"]
+commit = "69eaf0748bc1f42db05b09d718b8f1e761dc8eda"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control_test_assets/6.8.0-1"]
+commit = "bf7076af5a897c5229aa139acf20603effc4819e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_control_test_assets/6.9.0-1"]
+commit = "346c8bab4f676958d07d7158d3f04b751976ae4a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2controlcli/6.10.0-1"]
+commit = "113e484abcd2154117e9e795a224813e1bf06edb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2controlcli/6.10.1-1"]
+commit = "2b56d1084d581600681008ffc1f8311a5031633d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2controlcli/6.11.0-1"]
+commit = "b8241d582d20e9ab3d8baac3e2c51f10335b9dbf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2controlcli/6.12.0-1"]
+commit = "4ef459ef51c5c91fa4b2e4bc436b989cdcfd7f81"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2controlcli/6.13.0-1"]
+commit = "a1d66b4e2f51ca323ed8206eefd5b2f8563efba1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2controlcli/6.14.0-1"]
+commit = "ffb8e81f4e037bf12a8a0d654985708100a89df2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2controlcli/6.7.0-3"]
+commit = "a23c190c0b4b0e1e642571e0a11b20e3966a21bf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2controlcli/6.7.1-1"]
+commit = "2a2cb133aef3f98dfb66706c31adfe4a9bd8b9a4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2controlcli/6.8.0-1"]
+commit = "6c3837f3d3465f8b0aea841dfab842572b3c37b1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2controlcli/6.9.0-1"]
+commit = "62da9d13c8c029ab42ab0c084968e0b7328ccf09"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_controller_manager/6.10.0-1"]
+commit = "7f980f9e1c66eb3c8d60a390c73a77f547331595"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_controller_manager/6.10.1-1"]
+commit = "58b20acd902085a34c433a52cd50ab24709dbf97"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_controller_manager/6.11.0-1"]
+commit = "9ca43feca1255bb82867e496c5d9febe018e2208"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_controller_manager/6.12.0-1"]
+commit = "449e3dc3ff5ffaf1076d6f0e0071ee9d992f508b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_controller_manager/6.13.0-1"]
+commit = "3119693365bfef77d3b342a9768df584b1a7a161"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_controller_manager/6.14.0-1"]
+commit = "9cd47ccd850a28e452cc465f802802c931020c20"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_controller_manager/6.7.0-3"]
+commit = "8b478be15acb977d3b81a2ddad2e8a2d99d25f3d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_controller_manager/6.7.1-1"]
+commit = "a99254ff60f074e591b48fcaa658b6a38bd61a76"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_controller_manager/6.8.0-1"]
+commit = "78cba3652e58a81c4489bfb9fb9224874aaf18f8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_controller_manager/6.9.0-1"]
+commit = "3a5c07186b90ddbaa0eb2e6f6b02b2f060df67e5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/transmission_interface/6.10.0-1"]
+commit = "3492ab1287ee722b2e16dadeefcec92c0527d922"
+seen = "2026-12-20"
+
+[tags."release/lyrical/transmission_interface/6.10.1-1"]
+commit = "1f15ce1fb315e5b4809caebb6bd899297f3399f7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/transmission_interface/6.11.0-1"]
+commit = "0bea29b80de022e3aee835e3ec562482eddf1ea4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/transmission_interface/6.12.0-1"]
+commit = "9b01b30b86ed91ad73c2c3e741942e3fccc55b52"
+seen = "2026-12-20"
+
+[tags."release/lyrical/transmission_interface/6.13.0-1"]
+commit = "3b0ca35f28b3874ac0e96c388d019a27f76cb261"
+seen = "2026-12-20"
+
+[tags."release/lyrical/transmission_interface/6.14.0-1"]
+commit = "6432febc729a8400f7ac5cc10dd441ffac672439"
+seen = "2026-12-20"
+
+[tags."release/lyrical/transmission_interface/6.7.0-3"]
+commit = "a55ba9e215b90848fa26238af24ccceb99327be2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/transmission_interface/6.7.1-1"]
+commit = "680d1392a6ebb7da876fa2def912f80099f37020"
+seen = "2026-12-20"
+
+[tags."release/lyrical/transmission_interface/6.8.0-1"]
+commit = "6c3cbceaa09189b8454a1d031ee5ce3888c50a63"
+seen = "2026-12-20"
+
+[tags."release/lyrical/transmission_interface/6.9.0-1"]
+commit = "601b9c74e40aebc7c30a3914e4bb311295861229"
+seen = "2026-12-20"

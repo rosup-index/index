@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/move_base_flex-release.git"
+
+[tags."release/lyrical/mbf_abstract_core/1.2.1-1"]
+commit = "3ca94654e5beb22b7549be4b3b28d49a10bcb0a3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mbf_abstract_nav/1.2.1-1"]
+commit = "262f901db9899274d18f67a642f3106202f18eb7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mbf_msgs/1.2.1-1"]
+commit = "ce0f9099d8920fa7bcef734ca2b0f8e3722242c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mbf_simple_core/1.2.1-1"]
+commit = "46e404dada61fd88435e4a94046aae5208352af6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mbf_simple_nav/1.2.1-1"]
+commit = "d9f27e479f2cd3c7396b0bec901a8543d2cff645"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mbf_test_utility/1.2.1-1"]
+commit = "8d6421e3eb0f71ec7c5ebae33b2230f665aedd98"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mbf_utility/1.2.1-1"]
+commit = "37f148849a41cb16802cc8901f603fe048ba187d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/move_base_flex/1.2.1-1"]
+commit = "90848d327200fd087cf322b8ec066733b15750c7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_mbf_plugins/1.2.1-1"]
+commit = "87747643ef55b69db63469d9e31b646cd8d3f283"
+seen = "2026-12-20"

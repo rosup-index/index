@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/dynamixel_workbench-release.git"
+
+[tags."release/lyrical/dynamixel_workbench/2.2.5-3"]
+commit = "5e0e54e610150d5b85c3d2ad55577d99265d5464"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamixel_workbench_toolbox/2.2.5-3"]
+commit = "3b6f68196db6beec31a4d294242dc89817856de0"
+seen = "2026-12-20"

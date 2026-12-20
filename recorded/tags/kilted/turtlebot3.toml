@@ -1,0 +1,129 @@
+url = "https://github.com/ros2-gbp/turtlebot3-release.git"
+
+[tags."release/kilted/turtlebot3/2.3.3-1"]
+commit = "3938726e55d177cfbe53b127a1c5128324eb46be"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3/2.3.4-1"]
+commit = "8ed885a14e2f9497718f3fb65706664b3fc23662"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3/2.3.6-1"]
+commit = "3a0db554c7c527df996a2e58150f224fb1e2b326"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3/2.3.7-1"]
+commit = "0e3c8c5673b621797312d9bc668661f4e3d75114"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_bringup/2.3.3-1"]
+commit = "1a3ea420a3eca659c96b8b69bdaa0d66a3f4f289"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_bringup/2.3.4-1"]
+commit = "22f8b1fdb199925d0b7f07466e3f2ab31409b8d6"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_bringup/2.3.6-1"]
+commit = "15a34537ccf837528bf99b3c50ea14e0df2b25ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_bringup/2.3.7-1"]
+commit = "d8927a705060425b20b272df0c6cf9d72247c2d0"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_cartographer/2.3.3-1"]
+commit = "6c0213bc05fd96a18484f06acb3ef582d9b18082"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_cartographer/2.3.4-1"]
+commit = "993ce19728dd967652777e6171df01f92076a575"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_cartographer/2.3.6-1"]
+commit = "a98d71d9873e4972cbc45e57b26ec6d6ca6cd07d"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_cartographer/2.3.7-1"]
+commit = "9a1dcab211ecad9938947b41fc7504c5f20055be"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_description/2.3.3-1"]
+commit = "a22bf6dd226fb8c4fa6ad1c3dbfcafb069f281ef"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_description/2.3.4-1"]
+commit = "fe2c6a08094a2444bff993bd0f671200cd5c1c03"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_description/2.3.6-1"]
+commit = "428407b8b3d3eda722ebf9949da6bec815e1c16c"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_description/2.3.7-1"]
+commit = "98647d5ed572d1db23e577a76814560e4f2e11e4"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_example/2.3.3-1"]
+commit = "4b74be5112020d37afc575890b420c3ff12c79dc"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_example/2.3.4-1"]
+commit = "6d1cfa097e2c01abbc389e559a9923d4cc0c294c"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_example/2.3.6-1"]
+commit = "0bcd98c07a56171764c6266df16f590c4519ad94"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_example/2.3.7-1"]
+commit = "6d12f7e94ff5ec15407cf063e648dbd8b65b11f2"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_navigation2/2.3.3-1"]
+commit = "bdf48f13be78c795d5fa6768df2b71986f2e972e"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_navigation2/2.3.4-1"]
+commit = "eab1fc25c620e8dbb61e3541174c95eef7c165da"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_navigation2/2.3.6-1"]
+commit = "afe7883b69ca906bf87565b7078e89e139323520"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_navigation2/2.3.7-1"]
+commit = "4e299e49c13f558ab636cfb01d63d252d438637e"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_node/2.3.3-1"]
+commit = "e9f07cbc04a2092ee55cfada755bd68a30450e17"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_node/2.3.4-1"]
+commit = "0c455af2043f01c4fc58317bf0d34d427b0ded4d"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_node/2.3.6-1"]
+commit = "3b552caffaf4078f741f18164ca230a4223eaa7c"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_node/2.3.7-1"]
+commit = "a39783cc62096ab918b543b3a4ba3a12873f44db"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_teleop/2.3.3-1"]
+commit = "9330a123b46713c0f6ec2a6ee884e0dfd1f35fc5"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_teleop/2.3.4-1"]
+commit = "3eda2cf89449f13d1dbe38587f5473d9aa94fa24"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_teleop/2.3.6-1"]
+commit = "91573ad06eda7b56714ab672d8db3c9226b0ea35"
+seen = "2026-12-20"
+
+[tags."release/kilted/turtlebot3_teleop/2.3.7-1"]
+commit = "fdd6b5d2bb70f37df1481755e090cba1c2fde99b"
+seen = "2026-12-20"

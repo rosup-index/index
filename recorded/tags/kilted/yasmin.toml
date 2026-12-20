@@ -1,0 +1,565 @@
+url = "https://github.com/ros2-gbp/yasmin-release.git"
+
+[tags."release/kilted/yasmin/3.2.0-2"]
+commit = "03a503b779d6da5ecad84636320a21c90f175ff6"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/3.3.0-1"]
+commit = "22db7998306890908a280a27352c601c9a179323"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/3.4.0-1"]
+commit = "af8529dd0f8228a0aa4225c25d916e57bca3b5dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/3.5.0-1"]
+commit = "78be1cfe379fe2e795b85368e61a78abc6cf6a20"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/3.5.1-1"]
+commit = "637c735971f44d72c269a92fefadd8518729c3b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/4.0.0-1"]
+commit = "d2d78e50334c693f65a7a4aa035be6ab3c70dbfa"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/4.0.1-1"]
+commit = "84d3bdf11e17217590a4e0b44b6be722658f279e"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/4.0.2-1"]
+commit = "5bebfba5ca73af1eea42379bddc54ae52440db2e"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/4.1.0-1"]
+commit = "7e0a0ec903425695656de1dd1096054aa5f2fd63"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/4.2.1-2"]
+commit = "6d0746a71b2c1bee62433c776ac53ec9e4671512"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/4.2.2-1"]
+commit = "f296bff4a8a5d3b406e28227842925d2b65087ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/4.2.3-1"]
+commit = "1a853af5c3ace7fd8b612fd865599a393d2e0d3d"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/4.2.4-1"]
+commit = "f5b53d60bb3c40322861ca9f3f8b2aad3d2e55c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/5.0.0-1"]
+commit = "757d513afa5da325e3d2865dee3c8c96a1e01814"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/6.0.0-1"]
+commit = "4fd4e174dbf69fd580aaa8e8ace355d8d671ee04"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/6.1.0-1"]
+commit = "9d1ee19644876adcefd04315d8ed3f1bb2e76ec5"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/6.1.1-1"]
+commit = "061794dbcba948f08552c423c6a0dcbba1f07bd8"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/6.1.2-1"]
+commit = "e065e8316d88679a81d87e592828ac73bd95b3ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin/6.1.4-1"]
+commit = "297cf1ca9516f428a9df0df37f81f9f943c7a9c8"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_cli/5.0.0-1"]
+commit = "edc835cf29524c79e13017911e1c138d7ddbce67"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_cli/6.0.0-1"]
+commit = "65aff3699829000f5a5b69aa5d76c7bcffba5b80"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_cli/6.1.0-1"]
+commit = "038337845572a6d0f49b175d2a0c8bdb4450b9c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_cli/6.1.1-1"]
+commit = "768c2644070c949ba037fd8d5d3c816fb5730111"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_cli/6.1.2-1"]
+commit = "85939368f053f0350c46cb846fdcba8ddd09cba2"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_cli/6.1.4-1"]
+commit = "23bf040ec547825cdfa498f1ac947fcc3170b4a9"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/3.2.0-2"]
+commit = "0f81c014f9a8482696456207ed8a5de149ffe282"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/3.3.0-1"]
+commit = "e026521524d517e7ef25353d525d8c320a600534"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/3.4.0-1"]
+commit = "c4c389b1f5173d5d056503972d871862eeacf567"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/3.5.0-1"]
+commit = "95f47bf00ed431c518d3380c1a0b1f373acb333b"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/3.5.1-1"]
+commit = "2c91b7dbfac9c015ddde6b8208c090814e8a4074"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/4.0.0-1"]
+commit = "ac53954c37eb9a3491e501bd6366b83442f4b11e"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/4.0.1-1"]
+commit = "ac9f4813692a44a02758f4e2fc24dc2cdf06cc96"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/4.0.2-1"]
+commit = "e56399565d2f5832bc6704122a5423ecfd78700c"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/4.1.0-1"]
+commit = "4ceda95802a2677117bb89cb6704a702f0bdab97"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/4.2.1-2"]
+commit = "dcba00046a87aedbbcb7862c37b2bc3fa03f0d06"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/4.2.2-1"]
+commit = "530de3a99e9e5a5fac2d99cc801f9b5fbe5c08f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/4.2.3-1"]
+commit = "59704aa556fb9d99d5e71594447b61b5ad57431d"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/4.2.4-1"]
+commit = "1bb360471d4c1b9b159545d0d2c721cb6ab8d7c0"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/5.0.0-1"]
+commit = "a70647a84bcccd03101fc1ade6e9b1e9502a477e"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/6.0.0-1"]
+commit = "d11839b46815d02e17c657d96010861d97598806"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/6.1.0-1"]
+commit = "b79767db2e8ab43532aa893c5d342a0ad088f336"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/6.1.1-1"]
+commit = "aca2eddcdaa7d83b6aaaad200467d75c171f3dee"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/6.1.2-1"]
+commit = "7760a4bc5811cf019b9ac3eca9eab1766d7a68aa"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_demos/6.1.4-1"]
+commit = "1666fa5804ad238b81da9f6069cd75dd3eed3f3a"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/4.0.0-1"]
+commit = "71e0055a4e55586b3e4d301af967bdd37f61951f"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/4.0.1-1"]
+commit = "8fad805784fc394513d8a654eca8e7462cab9815"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/4.0.2-1"]
+commit = "0f262068f98242d04034f06f007f6c03a5a7e9cc"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/4.1.0-1"]
+commit = "71ba3b9283e8f86c74b59c8534013fd7525c6c8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/4.2.1-2"]
+commit = "70431aa5edce3e3f74fc007a097233cd07778e2a"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/4.2.2-1"]
+commit = "14b01343fc24a6cf50cd84418f6dccec76f7ef14"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/4.2.3-1"]
+commit = "f84b7674ad981a08ef91b22e48f0226862ea4fcd"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/4.2.4-1"]
+commit = "b1d849c7cfb0296e30f6c2ff8bfe615f1d8ce0dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/5.0.0-1"]
+commit = "8b2892d4ccfad819b3266f9f9641bbab4179026f"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/6.0.0-1"]
+commit = "297418bf14beebd797d33e402029ef2e3b244657"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/6.1.0-1"]
+commit = "447954c1f7a3289c6bf506e47eb69861c7a315ef"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/6.1.1-1"]
+commit = "efec8058295ae5681b10c954738884284e682022"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/6.1.2-1"]
+commit = "1c5e3144f50f63f87fce17c307e89d71c3b13fed"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_editor/6.1.4-1"]
+commit = "0f278adae1876f4073ef0b77b17a3f341609689a"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/4.0.0-1"]
+commit = "c5a0c87b6c95753e1bca78e9e8132f0f7141d45a"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/4.0.1-1"]
+commit = "fa38127aec60ea67dc8592e282abcd6e5e6d567d"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/4.0.2-1"]
+commit = "65b9aeab178d3ea8c85063367cae27acaf917ec8"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/4.1.0-1"]
+commit = "39f27dc91502b48e49bef37605f152a2815cad39"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/4.2.1-2"]
+commit = "a0a27c13b05a3fed66ceffbd9018a07ff1d0b2f2"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/4.2.2-1"]
+commit = "6d9488b4e8b9078ebe51aa334ddeb562acc8f31d"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/4.2.3-1"]
+commit = "e61d277c79ed9efe56781f11053b1d64c107fd14"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/4.2.4-1"]
+commit = "012f02adf8f076fd87e08e57f79b7f55bc268f3f"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/5.0.0-1"]
+commit = "91a860ab309a925f991f54891cf053d6da821515"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/6.0.0-1"]
+commit = "84eca63bcb5e59518e1dbff3875c5dc910f1e689"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/6.1.0-1"]
+commit = "1bf2b942f693b7dd8e0771f632f84046b7829b13"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/6.1.1-1"]
+commit = "60147b0b86951a6e65a1ab3f6e0ea6c69ee768e0"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/6.1.2-1"]
+commit = "a3978b6c0beba2cb223ca9ea214d0ee3c819cf22"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_factory/6.1.4-1"]
+commit = "76add5add103818a311112f8225396fa6bc72140"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/3.2.0-2"]
+commit = "0c127c15e8fd201600b8adbaa05ac4e5fe648b83"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/3.3.0-1"]
+commit = "92b23d2c5ddd90742dc01435afa5e4c37954f47e"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/3.4.0-1"]
+commit = "c13c94ca60138da20b2f2de9b5cd2dc64cf92465"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/3.5.0-1"]
+commit = "a09dce6773d1fbf113634dbcfa51e0c056a7ae63"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/3.5.1-1"]
+commit = "60f170afdff93ba8ec7d1993c7628e77486de8df"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/4.0.0-1"]
+commit = "4ca8c2d4fc751ea08eeaa0c084e72ee9984a9d98"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/4.0.1-1"]
+commit = "092ffe36216d7e9a6e06a10332e3b2d4e44fd18e"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/4.0.2-1"]
+commit = "395936ca31b8e7153ffde1dbbf7637e020351d65"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/4.1.0-1"]
+commit = "47bcc830ee43609188141a52126f3ac7e5b5781e"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/4.2.1-2"]
+commit = "f91eaeb3241fe4df0464c9a28cd690e0157ceafa"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/4.2.2-1"]
+commit = "e6fb811a42208073ca7160fd68d7e6fcf8752280"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/4.2.3-1"]
+commit = "595fafa2d2df20e8cddf3df0e6b45846347e15e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/4.2.4-1"]
+commit = "354d185060b24c1c04faf246a696ac032f51d095"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/5.0.0-1"]
+commit = "93c8804f0415cb8b5dd78f7a655464981f229947"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/6.0.0-1"]
+commit = "fb24f5af9ef173c6488511eacffb717200f53607"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/6.1.0-1"]
+commit = "e5b9eca11c1675a3d08afce49686a95cfe1d862b"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/6.1.1-1"]
+commit = "162bd5f329593fb172bfa7ef12e5c5cc48f04b23"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/6.1.2-1"]
+commit = "b7d6137112783fe273088c7e5fa28d2f1b88ca07"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_msgs/6.1.4-1"]
+commit = "3e03129d1cc2b21d00c94447ac1e1b20081f767f"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_pcl/5.0.0-1"]
+commit = "1dceda54f3f185abb9df03eaaf6e32e6b41d0fe8"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_pcl/6.0.0-1"]
+commit = "9e91da1ab6546aff0f53443c2ca8a59f769e35f2"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_pcl/6.1.0-1"]
+commit = "48844122bbd1f6d7720ee37adf09b5fb34dbb998"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_pcl/6.1.1-1"]
+commit = "b5e1b4e1b3e74ed900f44624227ef15d3ec575ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_pcl/6.1.2-1"]
+commit = "af4bb97f7a360d8ece26f4d53c7b5d92f100200e"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_pcl/6.1.4-1"]
+commit = "62498a4a9f391eee4cf9882bf0dcb40488f40f49"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_plugins_manager/5.0.0-1"]
+commit = "e1b2ba7e22368192b575f82720ef7becf063aad9"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_plugins_manager/6.0.0-1"]
+commit = "87acd423d780c688fbb70deb2597b69c22ecd418"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_plugins_manager/6.1.0-1"]
+commit = "83cfcd9143e2cc3db7984354f5ebb7fa8b038938"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_plugins_manager/6.1.1-1"]
+commit = "4ad0a58d2d336548faea056e91517c35eadb52d9"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_plugins_manager/6.1.2-1"]
+commit = "d051e4c100df53d2f47e192bfcb37fcf70b40d61"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_plugins_manager/6.1.4-1"]
+commit = "eef2eb8e9fe19673eb981872f59ca65bc8abc520"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/3.2.0-2"]
+commit = "acc540da689a66d60afeb9b0eab6681267583ffd"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/3.3.0-1"]
+commit = "109c834b4fead5fffcb51973105f453d49c45ffd"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/3.4.0-1"]
+commit = "d6b98e584737c812e15a5cfa2be2e393ed2d4b54"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/3.5.0-1"]
+commit = "5faf9f4151d2305876d10dfeb48a80aa2c34c5b6"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/3.5.1-1"]
+commit = "cbc6d77cae4afd4b33d302ffb10cc5364bfa4a77"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/4.0.0-1"]
+commit = "1395f97900acc389ddc15b24eff8bfa366465a4f"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/4.0.1-1"]
+commit = "96ab72a840010aa658711b6f83852fb211295792"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/4.0.2-1"]
+commit = "d7a2d443b966e9f1601bb7984633ecadd6a9ce30"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/4.1.0-1"]
+commit = "74bdfe1d41149e5e1f52e7db3e77d5af735eaf98"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/4.2.1-2"]
+commit = "85f936c36f2bd922aa240d443636bb2fa0a38067"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/4.2.2-1"]
+commit = "675fbb24f29eb3e7079f2dd3fae8feadee9aca4f"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/4.2.3-1"]
+commit = "646d4ccb3550b156def04456024ce91119457647"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/4.2.4-1"]
+commit = "9e2d9a0a721dde6362d2e272687bbc082f4c2756"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/5.0.0-1"]
+commit = "fc6ed899778a6b1b24931a678a71a9349b3468da"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/6.0.0-1"]
+commit = "07a3a6212e1c90ced0629291164319623e86d128"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/6.1.0-1"]
+commit = "2f77fccc903a252bc167d409616ef6b1745adb40"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/6.1.1-1"]
+commit = "57c27fc881521a3b7d6565ba2af0ada286464c9f"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/6.1.2-1"]
+commit = "f5d3921ae345733604f57dbd53c3e654f4cc937d"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_ros/6.1.4-1"]
+commit = "15673644e954b6ccb7cebe8065074728cc03de68"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/3.2.0-2"]
+commit = "2b674982a02272caf92709badccf210e9f1b7d0a"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/3.3.0-1"]
+commit = "fab4cdcc11228d3f75a192e83f30e875faac1231"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/3.4.0-1"]
+commit = "aa414c5aac031294450d9478194d7810f689aa47"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/3.5.0-1"]
+commit = "a3b1941793cd20132a101bd5a4115f665aa98709"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/3.5.1-1"]
+commit = "13a63fcd981c1d6d416e41728b8eb302f72536f8"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/4.0.0-1"]
+commit = "8425999664baf6ed9cf2e963ea376f7659e5bc04"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/4.0.1-1"]
+commit = "fd934835afb9cd8da878d77d252d6ed485390fb5"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/4.0.2-1"]
+commit = "c5713b5a16815128721f461c0f130795dfb95dad"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/4.1.0-1"]
+commit = "5590d18274eeb4b692aee9e63fac53898c565d99"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/4.2.1-2"]
+commit = "c345b03ad5c3c61cfbbe36e5561dd3d65b2bd97f"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/4.2.2-1"]
+commit = "824d422db8383a7c0ede446046d4b257db0c984a"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/4.2.3-1"]
+commit = "232a46b07ab37f713f0c6b1f7be2d82aac330d14"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/4.2.4-1"]
+commit = "660d86f80f08cec9da8b68bc17ba0843a37de1a9"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/5.0.0-1"]
+commit = "a08a4c7f040ab72320c960abe126b1737c7a2e68"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/6.0.0-1"]
+commit = "f3aa5427f93c5271f5f3c5757390a3a36879ecf7"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/6.1.0-1"]
+commit = "f5250e44d39128137bedbd8dd76b255dcc004772"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/6.1.1-1"]
+commit = "c9ab8eb252f6df2919b82b1a6d334daf8d005af5"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/6.1.2-1"]
+commit = "8b6c6c91ba7c3e4aeabc6fa2b1dc20c051864ac6"
+seen = "2026-12-20"
+
+[tags."release/kilted/yasmin_viewer/6.1.4-1"]
+commit = "db7a3b5ff18afac6fa436feb50f2155a1425662c"
+seen = "2026-12-20"

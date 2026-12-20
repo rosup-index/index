@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-c363-wvv4-g7pw",
+  "modified": "2026-12-02T11:10:42Z",
+  "published": "2026-12-02T11:10:42Z",
+  "summary": "Unauthenticated peer can make the message receive loop spin forever with a long v4 Extended field",
+  "details": "Notes: All packages are listed because they ship the core library. The Debian/Ubuntu packages `robotraconteur` and\n`python3-robotraconteur` are built from the same source and are affected. The vulnerable reader was added with message\nformat version 4 in v0.9.3 and is in every later release up to and including v1.3.1.\n\nThe Go module links the core statically: its `scripts/build_native.sh` builds a pinned core commit (d8a4b228, 1.3.0 plus\ntwo later commits, in both 0.1.0 and 0.1.1). Go 0.1.2 pins core 1.3.2. To keep using an older Go release, rebuild its\nnative libraries against the fixed core with `RR_GIT_REF=v1.3.2 scripts/build_native.sh`.\n\n\n## Severity\n\n**Medium, CVSS 3.1 5.3** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L`\n\n- PR:N: the message is read before any negotiation or authentication, on the first message of a new connection.\n- A:L: each such connection keeps a node thread pool thread busy indefinitely and is never closed, even after the\n  receive timeout. Further connections compete for the same CPU rather than each taking a core, and the node keeps\n  serving other clients, more slowly. A score of 7.5 (`A:H`) is also defensible if sustained CPU exhaustion of the\n  host is considered a total loss of availability.\n\n## Weaknesses\n\n- CWE-835: Loop with Unreachable Exit Condition ('Infinite Loop')\n- CWE-400: Uncontrolled Resource Consumption\n\n## Description\n\nRobot Raconteur message format version 4 lets the message header, each message entry and each message element carry an\noptional \"Extended\" byte field. The asynchronous message reader used by the stream transports (TCP, local and USB/\nBluetooth hardware transports, with the default asynchronous message IO) read these fields only when the whole field\nwas available at once. The reader buffers at most 128 bytes of unconsumed data, and the transport reads at most\n1024 bytes per receive, so a field longer than about 1150 bytes could never be read. The reader then consumed no\nbytes, and the transport handed it the same buffered data again without reading from the socket, forever.\n\nA single message of a few kilobytes is enough, far below the message size limit that applies before authentication.\nThe loop does not check whether the connection was closed and keeps the connection alive, so neither the receive\ntimeout nor closing the transport stops it. A shorter field (over 128 bytes) can trigger the same loop when it\nhappens to straddle two receives, so a legitimate peer that uses Extended fields can also cause it by accident.\n\nWho can trigger it: any host that can reach a Robot Raconteur TCP, local or hardware transport endpoint of a client\nor server node. No authentication is needed.\n\nThe synchronous message reader is not affected. Disabling message version 4 (`disable-message4`) does not protect a\nnode, because the reader is chosen from the version of the incoming message.\n\n## Workarounds\n\n- Restrict network access to Robot Raconteur ports to trusted hosts with a firewall.\n- Monitor services for sustained CPU use and restart them if needed.\n\n## Fix\n\n1.3.2 reads Extended fields in pieces with a progress counter, the same way strings are read. As defense in depth,\nthe transport closes the connection with a protocol error if a pass over buffered data makes no progress, instead of\nhanding the same data to the reader again.\n\nFix commit:\n\n- [`09370c8271`](https://github.com/robotraconteur/robotraconteur/commit/09370c8271922b04e33f055eb3eac4c389e715e5) \"Read v4 Extended fields incrementally in the async message reader\"\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/513\n- Pull request: https://github.com/robotraconteur/robotraconteur/pull/511\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.2",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.9.3"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.9.3"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.9.3"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.9.3"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.9.3"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "0.1.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-c363-wvv4-g7pw"
+    }
+  ]
+}

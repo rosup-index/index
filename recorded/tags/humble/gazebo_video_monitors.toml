@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/gazebo_video_monitors-release.git"
+
+[tags."release/humble/gazebo_video_monitor_interfaces/0.8.0-1"]
+commit = "0c32524e40d86ebc3fb7d72b81ccaca09ea090da"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_video_monitor_interfaces/0.8.1-1"]
+commit = "6164af169c503cd3b28b619abaac88a9a65c731e"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_video_monitor_plugins/0.8.0-1"]
+commit = "6483c70a87826676e83aad2aae2ab0cffd2668f4"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_video_monitor_plugins/0.8.1-1"]
+commit = "f7c246c80e3917e4def873beab42514af1697a46"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_video_monitor_utils/0.8.0-1"]
+commit = "53212b143b6da683483a61b8c6af748a31ec7fa3"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_video_monitor_utils/0.8.1-1"]
+commit = "f49c6659093fa96e833c19c224461836e3017026"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_video_monitors/0.8.0-1"]
+commit = "e0066b3348a6c815b6f58e1bc57dfa2051ca4aeb"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_video_monitors/0.8.1-1"]
+commit = "e14ac23a85910ece7e25ba527b4a7e6bdfd79e24"
+seen = "2026-12-20"

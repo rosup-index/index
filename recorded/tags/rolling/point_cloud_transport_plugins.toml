@@ -1,0 +1,281 @@
+url = "https://github.com/ros2-gbp/point_cloud_transport_plugins-release.git"
+
+[tags."release/rolling/draco_point_cloud_transport/3.0.0-1"]
+commit = "b7895c646e092f7d80197d9138a6897dc5888d06"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/3.0.1-1"]
+commit = "5c4304e6e8fb5cf5ad40b65d61532ba08ef36917"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/3.0.2-1"]
+commit = "6ffb909277f9f741ab20bf97d59930c7fe742a6a"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/3.0.3-1"]
+commit = "bbc104fbcff55af50543db17ad308fb28bc7db57"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/3.0.3-2"]
+commit = "04f053a9e1d75e029ec4f363eaa413a3d172e5a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/5.0.0-1"]
+commit = "b1ef436a9a992f9cf052be9801deb7bfa3ab3628"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/5.0.1-1"]
+commit = "a12dad4463f8660b99afb89afb75c1163d6898f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/5.0.2-1"]
+commit = "5fedd549bc09634df25a85fa87c1ae709a7bc8ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/6.0.0-1"]
+commit = "3d74e976744faafcd55593380b09ce51729ba34a"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/6.0.1-1"]
+commit = "95631d0ae08279dd31dea914587e074391214ee3"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/6.1.0-1"]
+commit = "c83c76022757a531232ffecd0683c307efe6c678"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/6.1.0-2"]
+commit = "73707864f88f917de3e1d25ffa0b758aab879eb1"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/6.1.1-1"]
+commit = "df55252369aaaf92c348ea2ac6aa56475ebbeab5"
+seen = "2026-12-20"
+
+[tags."release/rolling/draco_point_cloud_transport/7.0.0-1"]
+commit = "518e5c7e2d6c2a51611637b860e3eca3ebc52cba"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/3.0.0-1"]
+commit = "de47e9db0da405efa7cd96528a9e9d3e07be6808"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/3.0.1-1"]
+commit = "1fc10a9b11fa041c0141cdeabd6d71bf0615486d"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/3.0.2-1"]
+commit = "bdf5ce692972a7674597123d1060d79b9ba38872"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/3.0.3-1"]
+commit = "4d9866d5e860b5705a20dde88935f3726506698b"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/3.0.3-2"]
+commit = "2fc8fd702b0f7736074c1214ed88c74cb39b0ff8"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/5.0.0-1"]
+commit = "f3a958fd07f5dacd3fd275ed6af84319cf65c7ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/5.0.1-1"]
+commit = "94dc2b693b4a5d981dfe7c8b3bfc4757ad05dd70"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/5.0.2-1"]
+commit = "846bd345011cccecb75bf68818c3b2e5a6ce5f84"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/6.0.0-1"]
+commit = "adf5bef133bd09e9cd35a100e2834780601c6560"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/6.0.1-1"]
+commit = "1adc64e84dacb1ac2555193999202344c1862020"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/6.1.0-1"]
+commit = "dff2afe10c6efb9125a06c5ab9ed11a73af1507d"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/6.1.0-2"]
+commit = "32cb6479b775e140999d529daf8989c3f568865e"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/6.1.1-1"]
+commit = "e6031800c2c2cbc1205ed289073bed8ad3e3c755"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_interfaces/7.0.0-1"]
+commit = "2116faeb26fc94a8ed21e3871681ead39f734199"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/3.0.0-1"]
+commit = "c62fad593f51217d8921ba2345961234808d4e41"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/3.0.1-1"]
+commit = "4c9daf461899b88003fbcb0b551fd385af37c1c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/3.0.2-1"]
+commit = "d010f7753ce5a2e286ef60bd4899cf492b6f6f1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/3.0.3-1"]
+commit = "148f030bc1107c7729d40cd985539e2dff873afb"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/3.0.3-2"]
+commit = "ef58a4fffb443660ecd79d941db42559076806a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/5.0.0-1"]
+commit = "77426da99faa0de7902f8e485b8bb8e734b1cb6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/5.0.1-1"]
+commit = "f1bf6dbc0fc9d6931dfd5bedbacdc74fcf0a26d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/5.0.2-1"]
+commit = "46a46c211925380cabee40b9cd348e2f12ecfdcc"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/6.0.0-1"]
+commit = "44af90cf953df9a90b1de98b03eb0a407f2cb5a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/6.0.1-1"]
+commit = "afef43705648752eeb3a8b4e1eaddb5f1280be7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/6.1.0-1"]
+commit = "bcabe916ea8d07baeaf1e6728d6fc9b282e49183"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/6.1.0-2"]
+commit = "6014a3797c8bd3e098b233095f370b0d939bf7b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/6.1.1-1"]
+commit = "ce3b8a3e33ea146788250026bb106346afa5b343"
+seen = "2026-12-20"
+
+[tags."release/rolling/point_cloud_transport_plugins/7.0.0-1"]
+commit = "821d969e4ac81c2c99cf9ce11b39720b1fcf693e"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/3.0.0-1"]
+commit = "193c287990433db1f6b50bbdc2f1d362f358c722"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/3.0.1-1"]
+commit = "6865494c5c32fc60162fe2cadeff92b637fabcde"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/3.0.2-1"]
+commit = "abc071afc6b0659eacf9e16673ee9308a1658763"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/3.0.3-1"]
+commit = "b6a3a3aad52d4ae177b45559a3cb85bd5f555e4e"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/3.0.3-2"]
+commit = "dcd7e042e11801ec36231c36a9cca11e47b3bb15"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/5.0.0-1"]
+commit = "943d6ee0fbe617528bf6d354d677b8c02f421705"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/5.0.1-1"]
+commit = "a4b413ebdd1f05fabd7b90865b8b6f29974bcb0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/5.0.2-1"]
+commit = "937d426529ee2fdcec1ddb087dd5d104e4c7340f"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/6.0.0-1"]
+commit = "51bdf4a06c76a6c25101afe162a188b0a67e4e91"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/6.0.1-1"]
+commit = "d1657e322db696c89e62db35e16da9dc7211c702"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/6.1.0-1"]
+commit = "d6b7a82dc6682e6104db10806723a8a8858ff92c"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/6.1.0-2"]
+commit = "acff863d75be52e59bf639c673b8ed1022d534f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/6.1.1-1"]
+commit = "95b84ff559fb1461d40cc2e96b6d26a900409298"
+seen = "2026-12-20"
+
+[tags."release/rolling/zlib_point_cloud_transport/7.0.0-1"]
+commit = "41c9d2318a23019494458d6fbc555d9a617626df"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/3.0.0-1"]
+commit = "3d25de54deeeaccc04912d324bcfcd4e3a14a672"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/3.0.1-1"]
+commit = "95e8395edb60452b83d59d7de893c7250abd44bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/3.0.2-1"]
+commit = "c069e2a9f33ab3b1285732a3aba5d1b9c83f352d"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/3.0.3-1"]
+commit = "9e8d4c7c762abc89084e3a7f748eef24d09f9843"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/3.0.3-2"]
+commit = "7e7a998964612f481bf37e8a33e589b642573da4"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/5.0.0-1"]
+commit = "04d708485de20185456969652a157404a954d9c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/5.0.1-1"]
+commit = "1f317c6be0f0767de5e4ecac1f926a03787cf404"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/5.0.2-1"]
+commit = "ca682dcc120b4f52631e76e05fee7cc8cb0dde1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/6.0.0-1"]
+commit = "61ccf4fb58df1ba5a75faaff3028b58982096aee"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/6.0.1-1"]
+commit = "ac0332b4016eec1370ba3db63168cca3bed12e54"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/6.1.0-1"]
+commit = "9177dc07c3c9be9b9d8e763b31ac661405a13d56"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/6.1.0-2"]
+commit = "3d7183fe8122d7e197daf53fc466a50b1f6ee985"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/6.1.1-1"]
+commit = "1b63cf8ad5f82f879b48ee47e8254b87e6a9f5c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/zstd_point_cloud_transport/7.0.0-1"]
+commit = "cc0a4503854fcda46f8787a89f6cd802edf67f32"
+seen = "2026-12-20"

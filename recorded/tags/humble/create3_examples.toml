@@ -1,0 +1,73 @@
+url = "https://github.com/ros2-gbp/create3_examples-release.git"
+
+[tags."release/humble/create3_coverage/0.0.3-1"]
+commit = "641e50925a7344373d828b9d125e8e5b6cb67981"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_coverage/0.0.4-1"]
+commit = "2db5ffaa3bb4283f98b70f85e7aac7bd0f9bce7c"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_coverage/0.0.5-1"]
+commit = "da788f6503b42d5b0a4482e16f3237cacfc8d534"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_examples_msgs/0.0.3-1"]
+commit = "adca4f29e76e1d5426be5278c10114bdad31276d"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_examples_msgs/0.0.4-1"]
+commit = "b62f84bf4316e9a5dd6fcb02581fc21a1c3c0c15"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_examples_msgs/0.0.5-1"]
+commit = "847ce51c87eb07d2bc1bcf42960fc7bee0e3ab3d"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_examples_py/0.0.3-1"]
+commit = "b17ae1f51fd8ee55971b404222b7e192c7bb1198"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_examples_py/0.0.4-1"]
+commit = "176a40ef82beb5499c13a187964d4bb5f96b6a40"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_examples_py/0.0.5-1"]
+commit = "38bbfa17b3927b678da411c1420c0da56065d9b7"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_lidar_slam/0.0.3-1"]
+commit = "3a25f24e0378a3cee2d6530298bef3dd262799c8"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_lidar_slam/0.0.4-1"]
+commit = "aec512b23d2ecc7ead16f5f4a0c6818f0121704c"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_lidar_slam/0.0.5-1"]
+commit = "8830d101bfc0dd0f9942b5f5f0ecece91b619057"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_republisher/0.0.3-1"]
+commit = "0fe594fa68a71928c51d34d513020cc1f0a3cd5b"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_republisher/0.0.4-1"]
+commit = "a71097c64a701d5cccaff9e23087515ffaaa6067"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_republisher/0.0.5-1"]
+commit = "477a9ad96f296d6f71a361418851163ceb0c94ee"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_teleop/0.0.3-1"]
+commit = "6d8b2e1068f917a6f9e78792ca8945507dda3e85"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_teleop/0.0.4-1"]
+commit = "00a1a3b979c400b1d152abac74eceee381d88487"
+seen = "2026-12-20"
+
+[tags."release/humble/create3_teleop/0.0.5-1"]
+commit = "5973ccabce0d22732926b8ca66902927aa32c984"
+seen = "2026-12-20"

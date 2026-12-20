@@ -1,0 +1,633 @@
+url = "https://github.com/ros2-gbp/ros_ign-release.git"
+
+[tags."release/jazzy/ros_gz/1.0.0-1"]
+commit = "e93b9fa0d8eb8af666447d38920b1bdd44e51944"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.10-1"]
+commit = "2efb9dc0220c58d82874183410e59e63e6eac26e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.11-1"]
+commit = "0d6e64461059952ff8fbb291cf6bb08a5ddf9f09"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.12-1"]
+commit = "188946fa781b66d3a64c4fffa001908d98c8f98d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.13-1"]
+commit = "df659dbf5376a6577becb67352fcd2fa36dd102f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.14-1"]
+commit = "e541f1bf5fff7514201577889187c038f8596af6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.15-1"]
+commit = "62284818ade887f2d7d884d203151c962c3292c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.16-1"]
+commit = "4e0c06ab099e021972fe3f8e8026d9de5e2b5a04"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.17-1"]
+commit = "721b85d852649c8b29c487473614709f8440d3bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.18-1"]
+commit = "a3ef9fdb70d8e8f7656f24b4b12cbdcd16747c50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.19-1"]
+commit = "fff31e4e54733a8e884f6f8e86ef94eb774f466d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.2-1"]
+commit = "677f70c802909bf3b0f44be9caa0d14af937729e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.20-1"]
+commit = "84231973cf533deaa9a912e074f9a58fa47fc433"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.21-1"]
+commit = "b0270a985cbf9291fe0127fe1f20b8c698f13657"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.22-1"]
+commit = "fdd925d06b955b926ae85360a652241a180f29ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.23-1"]
+commit = "ab5ec4fa5b6a3f2574a87b470a1cc75ecb5ad74d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.24-1"]
+commit = "14ba7beced2abb84669b35647c401843040ac729"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.25-1"]
+commit = "f5bbfc135cab6a5ea72e727126d4029d5621bab2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.3-1"]
+commit = "371ab0d7f82a5a016f98e43395edbd5d8540f820"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.4-1"]
+commit = "bda31df298319c5fc91977db2ca70c1b7bf65c36"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.5-1"]
+commit = "dc7aa687b2fb28a4442742706315ee43276bf210"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.6-1"]
+commit = "2044f446e72c4be1f32769d113694f95e279f501"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.7-1"]
+commit = "0da511b06930cea539a1f5c625cbd4c5ddefc12b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz/1.0.9-1"]
+commit = "acfdbd9b1cc0918a568fb1c3d762e0891216f8b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.0-1"]
+commit = "c1bb1a07fcd09caa4c499f1f3cb9cfe86b89b43e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.10-1"]
+commit = "45acfb821126b44902b2ee1f844da391cc2c843d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.11-1"]
+commit = "894da23af250fd9895f92621ce776405ed26e224"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.12-1"]
+commit = "e027e03633daf85334b44d1d2c65b453541290c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.13-1"]
+commit = "92fd6f8948d5f6283c46ad0f715b4f56fe8876c0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.14-1"]
+commit = "8620e4b6e201f5fae63f02d19732aa4cf4bc448b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.15-1"]
+commit = "464e29ddf02a4e0025df90ee104caf3260f1e375"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.16-1"]
+commit = "a7e65418f7f6f67756211046d3db81689a0efd27"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.17-1"]
+commit = "6537d16f654e38633984013f171fc72cd5cf0d73"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.18-1"]
+commit = "57be5d06274e033eb101ae6fdecf3ba8aa9c7d4d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.19-1"]
+commit = "b26aa9c64f49677c359e85337933561e7fa14514"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.2-1"]
+commit = "1d0df52da5c4db63f1aa4b96b7f08e7893c5df71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.20-1"]
+commit = "2313e9584fbeaeb62ade97da1f114a55cc8531d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.21-1"]
+commit = "ac0971fe736d16dbc0d9ddecd55dbd8a1d82473f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.22-1"]
+commit = "dd4a22432b9dde15c1eea1e4cc4abffd8bd111cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.23-1"]
+commit = "abf775f08d527fd4a1937428465edfdcc653d0fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.24-1"]
+commit = "0ff6e9261242fa1af87f62d884a1d4bb44a5c660"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.25-1"]
+commit = "7b7eeab8be1432a53ace44d2761381d5d1732ac7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.3-1"]
+commit = "06b83c1898e19e7c810ee1e4bb1139a81f8dd3e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.4-1"]
+commit = "909e4c0027ba0e9b77bb88454cf7b1cc226ac44b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.5-1"]
+commit = "60cb742def076db79571f14f8dd89c3d32a99108"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.6-1"]
+commit = "aae8467ea22f2c283a60b61d22b9e430e446e604"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.7-1"]
+commit = "c298fa31dfe59eeb416057d5b102b74b21a13a81"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_bridge/1.0.9-1"]
+commit = "ed320f70d05f2da7e6a21bd1700177553e20e181"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.0-1"]
+commit = "9bfbc65098329e8517660bd7dcf02a4ac48a3a71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.10-1"]
+commit = "80ed55a905e305de470acf3ff3666d59d246a834"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.11-1"]
+commit = "716bfe1c2c8e394d7c634d218e864ac4a9601c22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.12-1"]
+commit = "0a2bbe2c49a3f84c4c6a9359cd282f4dda62027b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.13-1"]
+commit = "66eb3e4e102053b623c7fba8e79c8ba533f0d095"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.14-1"]
+commit = "0f3225603830741d8391b85d37274017f6c0bfbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.15-1"]
+commit = "6fb4fccccbd775a13f1fb9c205fa2844504ce4e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.16-1"]
+commit = "b7d4ee92120a43df64cac426dc91594231262bbd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.17-1"]
+commit = "2d8d36e55c6615d543e718038837d06e1d04dd4d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.18-1"]
+commit = "5718b0898165c8dfc7267c17da291596d05bc155"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.19-1"]
+commit = "1eedee5dc6775e1653b04fd858dfbe50fb71a9f3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.2-1"]
+commit = "774d7872dd73910b8a53b53f5440eed4b77be0cb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.20-1"]
+commit = "6868774ae29a1e5faf31745cf2c2a5439387299f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.21-1"]
+commit = "4f386fe0ad206089e84a60f9d570390a1f16391d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.22-1"]
+commit = "4c8c929dcadfa107ee6ac04295048490f2e38219"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.23-1"]
+commit = "1078e5059ca52cad74742f823ba95818dc0a5e4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.24-1"]
+commit = "f8b4fef5c524436949fc17db33c333186f1e76f9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.25-1"]
+commit = "de9cf895f712a3d479681e9468a1d9214508c608"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.3-1"]
+commit = "128a5d717e1b14f4c573c7136d00f831406fe3fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.4-1"]
+commit = "13244388c8ca31c89d5f4cb97eaa8b407cc85bc5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.5-1"]
+commit = "5c9d07e715c9ac49727a208e5aa6203e726448c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.6-1"]
+commit = "c86edaf573223494b375dd6d473b85d8802fe93b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.7-1"]
+commit = "ea6c5487c2ecc641877a2a95d7e834a81c8506a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_image/1.0.9-1"]
+commit = "fb92b1660f9aab0b2a3286fb5c0670a064b94008"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.0-1"]
+commit = "27540ee34048ba8f0fbe0dd4b5ccab705e8a523c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.10-1"]
+commit = "bd1439bd8580edec7c860724974ed30c024ea6a5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.11-1"]
+commit = "0564e8e17e228624bec83577014f6dc14b62054c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.12-1"]
+commit = "4208e0a55a986761680884fe0b3cc0e7eebd283f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.13-1"]
+commit = "118755a7ca79f2496dc68962703d98c76b4c0f25"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.14-1"]
+commit = "ad5d81da8e742c9b98af222d094d923ffadf0b65"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.15-1"]
+commit = "43dbb83657ebbc9bb2df658a10cb2010e48e0577"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.16-1"]
+commit = "20122686ed5b2552fc61c65094210bc25fb4fdf6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.17-1"]
+commit = "aaef897957acdbb4a682042c72e28b08bd9f2e6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.18-1"]
+commit = "63873e125a5c14a8c0d77c80f14e6fa92ab12357"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.19-1"]
+commit = "f7cf113e4cd019365bf97987432376d5b3d6a174"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.2-1"]
+commit = "11f676805535649859b78e2595ea617b5c64075a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.20-1"]
+commit = "e8a6a573f22b38b1743d6099ba29864949fb9c45"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.21-1"]
+commit = "c01ba1b86fe99c68d26ef202a214d4a0d947358d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.22-1"]
+commit = "28d6b32f4c5940fe9c93f295698c2e38be91eeb3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.23-1"]
+commit = "6dafa01416d6b7f20fee85521a920db06f595085"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.24-1"]
+commit = "08a673e7ae2911e76aba91ef6b46711d8d13ba05"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.25-1"]
+commit = "b805a26d2eb63a64d83227f6682d2548ca7d2db6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.3-1"]
+commit = "04ce411181937c4209fc24607d0268850384526d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.4-1"]
+commit = "93c27925327b7280d911ec4e5a0ef6108e6cc19b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.5-1"]
+commit = "6f57a3c9f3e6c218ec76e6968c5d0189e14a0956"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.6-1"]
+commit = "46f755d3ce3917adcbe6a4fa946afcf389f7dab7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.7-1"]
+commit = "bac6f27b4bc9c64d44b7981268058c22b19d2549"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_interfaces/1.0.9-1"]
+commit = "845cb2121379909fe55dfcfa04e2587970f67dc6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.0-1"]
+commit = "10b15fb8fa355980e1f26a278c6dd8258500be03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.10-1"]
+commit = "17c64427afbcccf303ed71bff74ae93f3c1691dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.11-1"]
+commit = "2807b933b046ea115af986fe4755f3a3b43b3e1b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.12-1"]
+commit = "56ea53042012a163a213ff451534f6f207d4b337"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.13-1"]
+commit = "518dbb82ba229ea0eb504db1fd6074fb6bedbbe3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.14-1"]
+commit = "2062f12690bfa87f9dd4ad54f2602711ef6adbc0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.15-1"]
+commit = "0af4aa7506cf94990b91e104f67a93857f7b2d9d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.16-1"]
+commit = "daeb828a79091792a4e3bf6561b4cf382d676036"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.17-1"]
+commit = "b2f55a87ed6bbf6e98c5f7cce5c9d0c9c4210d04"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.18-1"]
+commit = "8a7fe0b9b6c2848f702f897116e6bba33a5240a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.19-1"]
+commit = "860c309456efb740857064dfbe37d38f03516b13"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.2-1"]
+commit = "96eae82b6a5386ba928c377d52570f742578a521"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.20-1"]
+commit = "015fb545a323cfe1792aea5b9e6cdc7f3e7d43ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.21-1"]
+commit = "e1d23981c75720df5daafe5d0fca7b218c54d21e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.22-1"]
+commit = "466f1500614f7a7a200a90d58d74fb2e1301c762"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.23-1"]
+commit = "275dbc5b049e5825ba903a7d10ea42151a08d3d6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.24-1"]
+commit = "04efca02a186dd48891388be7a51dc5a33359242"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.25-1"]
+commit = "c99eb9a12d39eda8a10cb094a449fe1b2acd2baa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.3-1"]
+commit = "d283ccec032b471ebea0b796e8895feeedccdc31"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.4-1"]
+commit = "8c3ad6b5d8dc95447333a1ae693544dc0e9cde7b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.5-1"]
+commit = "6aeeedb88e40e228db8fc15cd6e9f890aeb336e1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.6-1"]
+commit = "93577ae25457f9072b0d2187659c118ad8486bf1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.7-1"]
+commit = "0214cf28b51b1dd0f1d024e862a150b5d74c8fb9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim/1.0.9-1"]
+commit = "f858d64ffdb7d44b0e92d223415156ec73bc0765"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.0-1"]
+commit = "959d822540f9a06904afa36634bf6c0e7b4c9fa0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.10-1"]
+commit = "922f4edcda6a9117612cb87634297769ea0a0cc5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.11-1"]
+commit = "bcebaa64696914ec7bcf15e5d296ed020477c30d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.12-1"]
+commit = "6c65c76e8df8c6ce60ad47abb0fdd78aa6604c2f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.13-1"]
+commit = "bf5c22846c9a651555e763e79a1748e7360b3770"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.14-1"]
+commit = "7e43897f86a6a031ef1b8e4f4f4fb00ac1c3315c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.15-1"]
+commit = "ca1e1a771b117898caeec037a9786ffd08de9a60"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.16-1"]
+commit = "0741a4b669c80d9a0c55bcf87b3e53d23d921c68"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.17-1"]
+commit = "c4558a26b7219481b46c5464e4b66aa2a78860fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.18-1"]
+commit = "aea86e69b68f9ae2b4f0d8bcf48edf84e2dc9aa6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.19-1"]
+commit = "d83db4b5c31cadb6b69f0ccb42f6e300e6e6f4e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.2-1"]
+commit = "72008a241cc32b1d967f4bd8c6d8cc5218b51a20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.20-1"]
+commit = "7a800b5f0db809bc62c15301a7c181450e0c3dce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.21-1"]
+commit = "7422035ecde0fd93d4f2dfd2e5540d349a36d709"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.22-1"]
+commit = "8e4933b10a6f3b8b5e59b331ec282f57548c4f88"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.23-1"]
+commit = "391212ff07f42051922dab17bb56eeb7c5108699"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.24-1"]
+commit = "d24f94e24f93927d9fe742dab7b059305836a1b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.25-1"]
+commit = "e423d1c9840d80331d68e1e7b6ec9a6d6f8c6641"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.3-1"]
+commit = "c940c2d2fb069479d06f1261ceb07d84e4d2750e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.4-1"]
+commit = "87b7d4107fc8c3a76257c9eb8d8588d97a8b51a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.5-1"]
+commit = "e1bf403a7ad6ad31caf663257c26f65a233e09df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.6-1"]
+commit = "bcc22d03be46ac2b3ff9a513886f4a50bc6e0248"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.7-1"]
+commit = "3ac4f1171984ee167b716ab15696f694886cba1b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_gz_sim_demos/1.0.9-1"]
+commit = "86901117daa24498728918ffdcafde3bf3ed74e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.0-1"]
+commit = "41e10fb58e664b11d0ddaba9ec9eab434ada35a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.10-1"]
+commit = "2d6711a7ae9c86760b28c641e705ac30477be104"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.11-1"]
+commit = "22012e815f6f875c1f37a6885973999772bd96ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.12-1"]
+commit = "45c08e740ac622594266be36e8206abb376c0e23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.13-1"]
+commit = "c266c06ee5c4544bbadf9d35487a8a8239f62aaf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.14-1"]
+commit = "5114f21c798121eb37e148140aee3f868cd3c3e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.15-1"]
+commit = "72408924e8c12e532fc3193045ecdf0d6967e1bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.2-1"]
+commit = "2487d177cb224b9bd7e8dff64828af89bc2b3047"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.3-1"]
+commit = "e76dc3d5a87f19bddbacec8354d047275c6abd08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.4-1"]
+commit = "587e20cfa0441f304ccc7d93bfbd86981f1ce965"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.5-1"]
+commit = "4c177684a344bae77592a8fa519cfcd26508a871"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.6-1"]
+commit = "fd88049b7e211d350c5a568a81eb79d74f674685"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.7-1"]
+commit = "ec6a1dd40cb63d2c8cbd6d5deb420cc1179ceee0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_ros_gz_bridge/1.0.9-1"]
+commit = "20aa174066bb66241295b03f68dbab7a879a9c8a"
+seen = "2026-12-20"

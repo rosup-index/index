@@ -1,0 +1,277 @@
+url = "https://github.com/ros2-gbp/joystick_drivers-release.git"
+
+[tags."release/rolling/joy/2.4.1-2"]
+commit = "5bfdd33d5b9a34800f5d85c1c31be051e1f96cb4"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.0.0-1"]
+commit = "96e2df5855f9d0ec132179a6241270f6b424f460"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.0.0-2"]
+commit = "fbb0f569c214f7200cd9a645acde4fee310656a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.0.0-3"]
+commit = "c1da7249fb03afb77b7a5f672b25cc0f00dfc7eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.0.0-4"]
+commit = "6310b3564d196bfe00f39e200f7b651e983d8a1f"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.1.0-1"]
+commit = "9ccf7f07e540f5188626f1c875ff3b20347bec01"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.1.0-2"]
+commit = "db4b928794be7edac6512f61c33bdcbf2cef5c88"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.1.0-3"]
+commit = "46b57778239a9ffbefae8254e734a43a3e4419be"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.2.0-1"]
+commit = "e0b98538c5e342f9bf3c13dd31eb44409fb4d6d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.3.0-1"]
+commit = "77169e8b9785d99e56aacab1efe81f194bf83cd6"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.3.0-2"]
+commit = "f445427e97a65ec06798dcbe1652890fa056c1fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy/3.3.0-3"]
+commit = "23b8e1f3ff6e98b28a2f8f965e0bb10d56f84ef5"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/2.4.1-2"]
+commit = "129d90feeaa92192ff3bb568d2315f68a14b15f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.0.0-1"]
+commit = "a23290fd4ff5bdbb2b680906b2c174274f649a52"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.0.0-2"]
+commit = "348c3b815dc702a173ac5bc559c0001b351a947d"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.0.0-3"]
+commit = "945fb01e538f6c3c1ed6267325d94fcdfea8fdfb"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.0.0-4"]
+commit = "8507f0202d586e0c23850c8456b0fed891a9c012"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.1.0-1"]
+commit = "32e9a383f68a5c1995b3372d6317cbe97e0400ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.1.0-2"]
+commit = "bf1a1ced2b96d736915f7c26af39a54f6353e0eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.1.0-3"]
+commit = "fb624bfb8570e6ecd3dc0e4411cc92e558a7f834"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.2.0-1"]
+commit = "4ef58e3ae14f12fe434237993b8824e9fd30df3b"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.3.0-1"]
+commit = "79487c84b56d9a1739100655363f093df6640bcc"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.3.0-2"]
+commit = "3ba3794b6061c3c7a1ed7904cbc5d337a57c6fec"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_linux/3.3.0-3"]
+commit = "c5b2042460630861d9354349e545377e77ccb567"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/2.4.1-2"]
+commit = "a938f65c83cb9d785b5e09fbadb362da064b8912"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.0.0-1"]
+commit = "ead580ce0dc81d8432aa0d6dadfdf231f2e064b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.0.0-2"]
+commit = "22fa46f4bfdbc4d8d164eea17938e8b45b6c1d86"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.0.0-3"]
+commit = "cab853f3c545db42bbfb456a7fa7f7587dcbfc5a"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.0.0-4"]
+commit = "b034eafc2d5ceaa6f4bac412be19ac7e632d7de7"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.1.0-1"]
+commit = "76e7d6a6b10ca3997040c8efc00fdb149ccc1411"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.1.0-2"]
+commit = "2dd1de446355c629304bb8f6b7d20b2ea6ddeff6"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.1.0-3"]
+commit = "31d0cca57f0095b13998984b641d48568f840599"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.2.0-1"]
+commit = "338c1e72f21cd2aeb16afe31612fa5d49c274808"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.3.0-1"]
+commit = "cc6495f4948a70489622a57cd2e14d3847615ab8"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.3.0-2"]
+commit = "4cf8f214e4f8808ca3bb93089a81d24a31e9258f"
+seen = "2026-12-20"
+
+[tags."release/rolling/sdl2_vendor/3.3.0-3"]
+commit = "f672af16a77f8fd78245786aa0dc0165b6a41a8d"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.0.0-1"]
+commit = "238739e2447bf17c0ce497a5e57f7c99dbb60284"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.0.0-2"]
+commit = "c30105769085eee31b88102b8b6675de4df9795d"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.0.0-3"]
+commit = "2bcd09eea1354c6db8acdabdff5fe4d22218f204"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.0.0-4"]
+commit = "f6c5219328915dd926619002e23e1fa306b9da60"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.1.0-1"]
+commit = "fc56aa91d24e23ca3d86b308daeacfd930ea8255"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.1.0-2"]
+commit = "9121ed51e14e8c7d6f35c7c37dc156f7cc4c4827"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.1.0-3"]
+commit = "571bbdfb86cae9d989e2cc896e2bdaa073a988a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.2.0-1"]
+commit = "fc002f5bad5bbe2bb74d2aa56d75039cbb845e90"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.3.0-1"]
+commit = "681942eb116bb81e57c88fe37f131503026354f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.3.0-2"]
+commit = "d5e13eaca0ffde926e41a100f3a23638fece1334"
+seen = "2026-12-20"
+
+[tags."release/rolling/spacenav/3.3.0-3"]
+commit = "96aa2bc096f730559746efeceb41de95dde48bd5"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.0.0-1"]
+commit = "3500a1ec1bab55b2f70b45c8c7a696dfc605d193"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.0.0-2"]
+commit = "1793c578e93324569c39c57ffa21e97d48618e2c"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.0.0-3"]
+commit = "9c3e81b1cfbb7de81ee9fd8885a8a59bbb332fc6"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.0.0-4"]
+commit = "48733e100ef39628dbcdfe359e982db7241922f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.1.0-1"]
+commit = "759a45ed5203ecc422eb18ee3d5a858dd9e96a43"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.1.0-2"]
+commit = "333533e9115a2288d4a4ab184ecc48c69fa62034"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.1.0-3"]
+commit = "5463c3b110a518c28e8fba3d173a65b9be739835"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.2.0-1"]
+commit = "4bbd84e8fa0f1afcf9eabf5f8b67c6c4e9ec3fea"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.3.0-1"]
+commit = "9a92be3912e6709a6cdc962128e8a81bc702d8f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.3.0-2"]
+commit = "460a47897ace5cf34e38e7ad3435ddc5929bb094"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote/3.3.0-3"]
+commit = "118416a052882de4eeb8994d624e73e50309dd00"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.0.0-1"]
+commit = "c7e1a2fc1801e5f15e6c7a7722b0da518740230e"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.0.0-2"]
+commit = "b4f0ad0731cc1845633dfe883e06051504467e53"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.0.0-3"]
+commit = "0f78e42a09d06020a74a2857d35d13da6d4217cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.0.0-4"]
+commit = "ded423cb15cbdf94eeaaba29ae84dd0fc35e4333"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.1.0-1"]
+commit = "18aefacc8364f10378578e29d1b1b3879648b4ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.1.0-2"]
+commit = "d0d53f97308f170d804296f4decb60fc6b201e5f"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.1.0-3"]
+commit = "58bdbe17c3fe2f9265c207bc1cb9531a767bcc05"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.2.0-1"]
+commit = "f266a95cc2fe698d523770aa83b99d83590d0760"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.3.0-1"]
+commit = "3b56215b9a79aecd341b15bad0dfbcce03ff482e"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.3.0-2"]
+commit = "ad48e8fe2bf4366d8f0ce3e6d5b5fba311fed897"
+seen = "2026-12-20"
+
+[tags."release/rolling/wiimote_msgs/3.3.0-3"]
+commit = "80d4b0bffafeb598693a818b2e19251c44c7a0d9"
+seen = "2026-12-20"

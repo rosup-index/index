@@ -1,0 +1,81 @@
+url = "https://github.com/ros2-gbp/rcl_interfaces-release.git"
+
+[tags."release/lyrical/action_msgs/2.4.4-3"]
+commit = "c07f62f511642ac0b8c51776aef49c11ffe698b1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/action_msgs/2.4.5-1"]
+commit = "f940c6381d7a57ead0e293d092880d0d34df5efd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/builtin_interfaces/2.4.4-3"]
+commit = "8c8b520642081fb5ce395c2a68ce35c85e4a49e6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/builtin_interfaces/2.4.5-1"]
+commit = "8bfa96316270aafe8c7f3758d97e71ff6c469713"
+seen = "2026-12-20"
+
+[tags."release/lyrical/composition_interfaces/2.4.4-3"]
+commit = "9e65ffae0149e96049c32bc038c6c26d875ea11b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/composition_interfaces/2.4.5-1"]
+commit = "f1e0ca90143f3f9297bcb8b44a6bc770ee6a3c45"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lifecycle_msgs/2.4.4-3"]
+commit = "2a0205a92039cddf76513a1cbc45bf31a56a7609"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lifecycle_msgs/2.4.5-1"]
+commit = "d8a314b81fe70589342a25a7039b591e9953cdfa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_interfaces/2.4.4-3"]
+commit = "525f2c07c10b03b1b0962489639b184ef9a5cc9c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_interfaces/2.4.5-1"]
+commit = "ca9a5fa7117e79e6aafa933869afa6c367ed1f0f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosgraph_msgs/2.4.4-3"]
+commit = "dac03de0b7325c2f11dd67e418aabf41e066e169"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosgraph_msgs/2.4.5-1"]
+commit = "a55c2dc42a63a45dd45afafd5bd7f382bd20903c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/service_msgs/2.4.4-3"]
+commit = "d1bd3d10334bb749c2632ce11ba4b4bb17c4e4f8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/service_msgs/2.4.5-1"]
+commit = "42424e94149d7409ccf119ba58e0e2f95d287b47"
+seen = "2026-12-20"
+
+[tags."release/lyrical/statistics_msgs/2.4.4-3"]
+commit = "0c3376af9b1ee8e1c85993b9781befa2bc5373b7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/statistics_msgs/2.4.5-1"]
+commit = "0e8ef7791a0295225591ac6780e235a30266a078"
+seen = "2026-12-20"
+
+[tags."release/lyrical/test_msgs/2.4.4-3"]
+commit = "74f32ab7cea678a66d0fedc2e8a1b61aaf395908"
+seen = "2026-12-20"
+
+[tags."release/lyrical/test_msgs/2.4.5-1"]
+commit = "7639582470a870fdae56367c81d195a40bc23385"
+seen = "2026-12-20"
+
+[tags."release/lyrical/type_description_interfaces/2.4.4-3"]
+commit = "8d82b81f1e27f44c4614b4a985ec6d5a4dff9525"
+seen = "2026-12-20"
+
+[tags."release/lyrical/type_description_interfaces/2.4.5-1"]
+commit = "543961b4e884335e9bc20f349871a5d2aa835a1d"
+seen = "2026-12-20"

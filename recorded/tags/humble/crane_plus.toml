@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/crane_plus-release.git"
+
+[tags."release/humble/crane_plus/2.0.0-1"]
+commit = "39ac1ad7d4be34e9987ebd556985aa8b432bce31"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus/2.0.1-1"]
+commit = "2000776fbfae0026c328aa3a72359071c5484d0a"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus_control/2.0.0-1"]
+commit = "ad300571fbc4f7c1f6bff3e71891cea9f75f02d6"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus_control/2.0.1-1"]
+commit = "222de197c24a2e13e6870bd98c49bff12cbe5bea"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus_description/2.0.0-1"]
+commit = "ae5cc8073d3d74ac1d557a9dfff4c2aec4938f65"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus_description/2.0.1-1"]
+commit = "685c9e569af592ba09e89181399a19581382f1f8"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus_examples/2.0.0-1"]
+commit = "7ecad5dfc45100bcc88a535ed7246e116d86b1f8"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus_examples/2.0.1-1"]
+commit = "48a0fbcbb12a3db610c7dc1179adfc296a5b23b8"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus_gazebo/2.0.0-1"]
+commit = "624667e47932957dd009d5dc55b09b2568e2f521"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus_gazebo/2.0.1-1"]
+commit = "72c902c72ce03e1943f99e3217a6050bbb1e4350"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus_moveit_config/2.0.0-1"]
+commit = "48dcf0478bc62f453dec71e5cfb1c6dbfb70b2e5"
+seen = "2026-12-20"
+
+[tags."release/humble/crane_plus_moveit_config/2.0.1-1"]
+commit = "9252ce90510986c645947ee946c701fb436edc2e"
+seen = "2026-12-20"

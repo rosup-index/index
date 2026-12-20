@@ -1,0 +1,81 @@
+url = "https://github.com/ros2-gbp/nodl-release.git"
+
+[tags."release/kilted/ament_nodl/2.0.2-1"]
+commit = "92aa8c8cb4e2e63b63cfdcb803e0b2c06cdb4c3c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_nodl/2.0.3-1"]
+commit = "5e261b8f00b122ed2c4a48bab651053760a51d32"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl/2.0.2-1"]
+commit = "21a1045017a2404e163484bab8d51ee8a486017b"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl/2.0.3-1"]
+commit = "8ad82772b17b108927525d16c08a9b6e7b3168cf"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_common_interfaces/2.0.2-1"]
+commit = "7da19b6ce236d570b1c33083f2dca50a14b4da4d"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_common_interfaces/2.0.3-1"]
+commit = "cd3c395592127667f5c5a6cf8db1120ce081df9a"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_conformance/2.0.2-1"]
+commit = "f09462b91656495ec0c6a20fbc2134c43843e096"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_conformance/2.0.3-1"]
+commit = "2e6141c82e312e5a5e867ddcd9069575dfe3cd9d"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_docgen/2.0.2-1"]
+commit = "cfaf89258a969158be0ae36fc842d7ded6c7d359"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_docgen/2.0.3-1"]
+commit = "b03595fe20959d2f248b5071ea7d2c322992d33c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_generator_cpp/2.0.2-1"]
+commit = "2db9d4ef95e047ee91380db62613c2ba945bb5c7"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_generator_cpp/2.0.3-1"]
+commit = "ae8277696e2ac0e60d3db97fc62258da79a8d059"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_observe/2.0.2-1"]
+commit = "3492d317a1949b33b09772b9ff462325383c9627"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_observe/2.0.3-1"]
+commit = "d30f2b90b1219f81969e6840b3f5653aaf8fcd76"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_python/0.3.1-5"]
+commit = "eb6f4972505bdd44338d1a66a30a5d3031946db0"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_schema/2.0.2-1"]
+commit = "7b8bf3038a48cef42c52b06a0430d55221421c10"
+seen = "2026-12-20"
+
+[tags."release/kilted/nodl_schema/2.0.3-1"]
+commit = "e3bda9dd9d1891d6ca64a0a3755312eb780ef6fb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2nodl/0.3.1-5"]
+commit = "f8f05863b465dadba676ea50d306d78ed0b2d848"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2nodl/2.0.2-1"]
+commit = "2b6d59587f33285f854e7d5fc7e320abea3cd9a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2nodl/2.0.3-1"]
+commit = "a77e3ada4b234ddb80e86b9033ef1782e99a7043"
+seen = "2026-12-20"

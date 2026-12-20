@@ -1,0 +1,177 @@
+url = "https://github.com/ros2-gbp/examples-release.git"
+
+[tags."release/lyrical/examples_rclcpp_async_client/0.21.5-3"]
+commit = "73f15c48ee121f86381c5ffb9da1a036499ea39b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_async_client/0.21.6-1"]
+commit = "b159f55cd2a694a6ec67a2ef616683e1653006cc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_cbg_executor/0.21.5-3"]
+commit = "3892c89a84bd469441f4669f1eba368708daf047"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_cbg_executor/0.21.6-1"]
+commit = "77328b717888cc35df696e7326db78332cffaa89"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_action_client/0.21.5-3"]
+commit = "f3633680a9bfcb16e9e2378ed206bd66c323d1d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_action_client/0.21.6-1"]
+commit = "0888ddace500d7c0385a4f113a99192677a4a6ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_action_server/0.21.5-3"]
+commit = "5ebb245eb5720ba2178b607920a1bd9c7e86bbda"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_action_server/0.21.6-1"]
+commit = "32c16f49785b21c072a2fa711b8106d8b24681da"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_client/0.21.5-3"]
+commit = "38876b3294966dea190e6838c968b59aae54393f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_client/0.21.6-1"]
+commit = "e0eee1f83292996ba993d40ea611fc2d05191f96"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_composition/0.21.5-3"]
+commit = "4cc7e4c5f814380f981051335d1f5af2dad8ac5b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_composition/0.21.6-1"]
+commit = "b436213b43a07cf8f438221ad5c0db413ebc5c7f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_publisher/0.21.5-3"]
+commit = "e61ea08531fc7a053320c7dec32365be3a3489c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_publisher/0.21.6-1"]
+commit = "f0e28d6a015acec4a0b46ee077f30e71fc631c6a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_service/0.21.5-3"]
+commit = "33be48878056d67a970f0c3b442ad05236ae1186"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_service/0.21.6-1"]
+commit = "310edaf5987c6ecd3ac84ccf86dea9bc15a0bae3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_subscriber/0.21.5-3"]
+commit = "9b72026cd6fcda70eb68bf1257b0fd425622fe26"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_subscriber/0.21.6-1"]
+commit = "3c8a02ddaa6e8798e38d965f5ae3a955567fc6aa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_timer/0.21.5-3"]
+commit = "a6fb75095e9c481f1f210d1d055e90c9eba0d1f5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_minimal_timer/0.21.6-1"]
+commit = "1319ba963e58144873cf436166ec27c0b7ca92df"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_multithreaded_executor/0.21.5-3"]
+commit = "b7bf17390b4440886afb117275a81a630e0965d3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_multithreaded_executor/0.21.6-1"]
+commit = "c422790f15c9fb6f2c3487b70fc530ab653a1da9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_wait_set/0.21.5-3"]
+commit = "3988b94c6dfb1adb15eaddca6faaa5f936ee31a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclcpp_wait_set/0.21.6-1"]
+commit = "70a66f6e88535363c36c838c2e722cfbaec3f10c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_executors/0.21.5-3"]
+commit = "1851a7518753708306b072a91b015ffa38ed1894"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_executors/0.21.6-1"]
+commit = "4e50d3f0fa2348f7b578f82dd812a810d793cc6e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_guard_conditions/0.21.5-3"]
+commit = "04b72d168289813e3f6c58a7c7a5a83317777573"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_guard_conditions/0.21.6-1"]
+commit = "6e8d68241ce9c77dc1b7c90ed49d6b0a1333535e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_action_client/0.21.5-3"]
+commit = "7dbf7b073c8987b683700b7f09979b791f723329"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_action_client/0.21.6-1"]
+commit = "12bce373466bbc7d20d43ce6eed430c2d4615ceb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_action_server/0.21.5-3"]
+commit = "fbe6701386bb356b632e3512e60d0be50aea5ccf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_action_server/0.21.6-1"]
+commit = "6c61c02a6469c21e036834597afed17858a23810"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_client/0.21.5-3"]
+commit = "f50568ffb47ffb54e097e9c8e970298cf99f833e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_client/0.21.6-1"]
+commit = "ca76ca0f9641c68f14fe16315edf16a0162ed10a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_publisher/0.21.5-3"]
+commit = "1b32702778bf8e62d72b3ff527804fbb5b5b8c82"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_publisher/0.21.6-1"]
+commit = "3fd90415575027fbfb92b4e025bd28e3b5b1ae5a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_service/0.21.5-3"]
+commit = "e664b334fa3fca3ac4256ac11d3eb639cd804b29"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_service/0.21.6-1"]
+commit = "705e8c8e0c7bd17ca63dffe7189d19dfcb2e6ba5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_subscriber/0.21.5-3"]
+commit = "540ac2ce1a4d47923eda17a3aaa6184030d1af6e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_minimal_subscriber/0.21.6-1"]
+commit = "67f7b348bb693fc13d6b1e1f338f558223555b72"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_pointcloud_publisher/0.21.5-3"]
+commit = "12041244ebea05533de6bc3e4fb44a628d0c48b4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_rclpy_pointcloud_publisher/0.21.6-1"]
+commit = "562f09069e4d6a11986391ccb08b7db81b448cc5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/launch_testing_examples/0.21.5-3"]
+commit = "89613e04254aaa1f281a9413c6316e3c46d45373"
+seen = "2026-12-20"
+
+[tags."release/lyrical/launch_testing_examples/0.21.6-1"]
+commit = "e05b4911245d0f3ee63437a932135ee2a413f5b5"
+seen = "2026-12-20"

@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/joystick_drivers-release.git"
+
+[tags."release/kilted/joy/3.3.0-3"]
+commit = "38d74512323cd75bd6f04c9790e627557e25fb53"
+seen = "2026-12-20"
+
+[tags."release/kilted/joy_linux/3.3.0-3"]
+commit = "c5b819b4073c3388d1cc73069ab5e67db407eb00"
+seen = "2026-12-20"
+
+[tags."release/kilted/sdl2_vendor/3.3.0-3"]
+commit = "f3ed1089d4e4ce8d95fa5e95ba1138a259ed8b63"
+seen = "2026-12-20"
+
+[tags."release/kilted/spacenav/3.3.0-3"]
+commit = "de828643c1fb9569281f2f2f221a6fc4f1606956"
+seen = "2026-12-20"
+
+[tags."release/kilted/wiimote/3.3.0-3"]
+commit = "e016324b04642dc91bd80e5dc55f35df606f252a"
+seen = "2026-12-20"
+
+[tags."release/kilted/wiimote_msgs/3.3.0-3"]
+commit = "09c0d6ea17c65118d60d9913c431e39599b6f046"
+seen = "2026-12-20"

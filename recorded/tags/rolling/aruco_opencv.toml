@@ -1,0 +1,153 @@
+url = "https://github.com/ros2-gbp/aruco_opencv-release.git"
+
+[tags."release/rolling/aruco_opencv/4.0.0-1"]
+commit = "acdcb22c6c2778a147d0405c6ed3dcc0f3c99f18"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/4.0.1-1"]
+commit = "4bdbfe9ed2b7f3ae8ea96bf3188438e0c97b3be7"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/4.1.0-1"]
+commit = "8bb47a1cdb3f53343572f7b53020d7e1dea3982c"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/4.1.0-2"]
+commit = "5760b38eb6b0da4dd58bced202602a445a2c7904"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/4.1.0-3"]
+commit = "ad5354ac474ad372afd408ce6b03f7b1b31046aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/4.1.1-1"]
+commit = "52d6b087bb99739bd26bab9c3acaa4ea25972953"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/4.1.1-2"]
+commit = "9bf05659ec076cbbb94b292723f262ee3471c45b"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/4.2.0-1"]
+commit = "2e8655d0d3e3e18450e6572b3fc8280bee35b4f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/6.0.0-1"]
+commit = "4e1bd54cee2094f76a34295b41f3f4947de05d94"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/6.0.0-2"]
+commit = "94fa682041a43891be455e85a8ff01ef372c0361"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/6.0.1-1"]
+commit = "8a6e6a56f544b99eb6c8be848f1a5a4b9a463d9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/6.0.2-1"]
+commit = "29179b9acd4c1e8e1a33c29058afa8884d4e851a"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/6.1.0-1"]
+commit = "8a2ea5bca11198492cc2bd8cf361ec25b475b9c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/6.1.0-2"]
+commit = "7c70fb22c579a916a07155c5900c84532409c151"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/6.1.1-1"]
+commit = "4b543e6d8b77fc9a7b2b08dc79e024e86eedd10d"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/6.1.1-2"]
+commit = "260dbff3f9da8c459f4f32c1c8a2181e9f797534"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/6.1.2-1"]
+commit = "e2d873905576ce32d8fa74a49a6d6a0ff35a14f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/6.1.2-2"]
+commit = "a6cf0ccdacafdca9247b2a7f04734bb0ca6b46cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv/7.0.0-1"]
+commit = "f9099a8dce22eee16fdb1cc93a3fbfa04ae7ba5e"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/4.0.0-1"]
+commit = "4ea9dcc0617e84a56f038b147bb77110c7b25a90"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/4.0.1-1"]
+commit = "8e4a047fc8584325117ac136b3c17548bff0f6bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/4.1.0-1"]
+commit = "b1e7fbe4a4d1ca496e38d5e6ceaf6be07583addb"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/4.1.0-2"]
+commit = "9bbd62603e0df636f708ff124a3dc4a13412794c"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/4.1.0-3"]
+commit = "cb47a0f5db1668efed56c1e3673aec243c038cec"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/4.1.1-1"]
+commit = "119acd7705712c2665f7fb744adc6db870cc2301"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/4.1.1-2"]
+commit = "ec5b907733fdc34c864b6a0c078411199e0d748f"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/4.2.0-1"]
+commit = "8701efe7333b3763f8074143499525a26e323449"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/6.0.0-1"]
+commit = "f467f7ff122f06cad505b11138ac49170837967c"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/6.0.0-2"]
+commit = "ff1e3791a1334f171ea9d58d981cba0e9653a2fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/6.0.1-1"]
+commit = "447a1e7b8f67eac20c3bf6fcbf89fa8a927be379"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/6.0.2-1"]
+commit = "58bdf50fda55cb306c3c0a3467923f0199ac10f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/6.1.0-1"]
+commit = "16f7ec28ab0ee99fd9939bb8c5689d0a41b2f5e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/6.1.0-2"]
+commit = "08de2d5651f420b4b00d532398e97cc971ba8be5"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/6.1.1-1"]
+commit = "42586ac98f39dcb1e5460dd886722246507b1c9f"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/6.1.1-2"]
+commit = "a7642cafcd32ae1089e92ec7ab7e46a03ac23c4a"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/6.1.2-1"]
+commit = "c5995f033f2afecf224a4f1db3267fb67a4eb286"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/6.1.2-2"]
+commit = "14604bf5aaaa2e695d98b14dbba0ea8bf424750e"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_opencv_msgs/7.0.0-1"]
+commit = "b7cb17e255c5877ea14ec9c4adeccb20c6bf59d5"
+seen = "2026-12-20"

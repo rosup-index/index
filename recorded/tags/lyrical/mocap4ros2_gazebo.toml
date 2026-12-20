@@ -1,0 +1,17 @@
+url = "https://github.com/MOCAP4ROS2-Project/mocap4ros2_gazebo-release.git"
+
+[tags."release/lyrical/mocap4r2_gz_demos/2.0.0-1"]
+commit = "dfeb8cf588c7e344a9983c57ac60fcad793e12c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mocap4r2_gz_demos/2.0.1-1"]
+commit = "3a95e08181504f29631e5704f3412766357c75d5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mocap4r2_gz_plugin/2.0.0-1"]
+commit = "fc2284a42ed00f7e3f175cf3655984258205cb72"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mocap4r2_gz_plugin/2.0.1-1"]
+commit = "b06a9b657676fe1367733c4c18e9bd4de0d3c20c"
+seen = "2026-12-20"

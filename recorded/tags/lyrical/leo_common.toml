@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/leo_common-release.git"
+
+[tags."release/lyrical/leo/3.2.0-3"]
+commit = "108396271186f1e1cc1e4041db3c50f65e0d0f6d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_description/3.2.0-3"]
+commit = "c4383847bc9d7fee31152b44f3d0860bdd230b24"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_msgs/3.2.0-3"]
+commit = "42a69aa3f41fad519ae387ff67954a66dbdcddc9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_teleop/3.2.0-3"]
+commit = "a07e85fcf933bd100e4ac04db42046becb9ef45b"
+seen = "2026-12-20"

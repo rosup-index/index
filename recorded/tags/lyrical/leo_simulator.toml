@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/leo_simulator-release.git"
+
+[tags."release/lyrical/leo_gz_bringup/2.0.2-3"]
+commit = "781a2c3a313227ef8852deb112e22d6bd7728aa7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_gz_plugins/2.0.2-3"]
+commit = "50fdc54bc6fb63ebfc64e794e57a5c5e47e9df9d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_gz_worlds/2.0.2-3"]
+commit = "c6302844fad31aa73a5b7b1065771dcfb5fdb9e7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_simulator/2.0.2-3"]
+commit = "2f5ab4c6e01e4b582f466153182ab44d91dd208a"
+seen = "2026-12-20"

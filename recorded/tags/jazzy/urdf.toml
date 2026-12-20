@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/urdf-release.git"
+
+[tags."release/jazzy/urdf/2.10.0-3"]
+commit = "6d6d4f6455766d6b900ee8fe1b702d1f9ddc2303"
+seen = "2026-12-20"
+
+[tags."release/jazzy/urdf/2.10.1-1"]
+commit = "2de8000dbe8bc0c525cacbe755a5fc305eeae8e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/urdf/2.10.1-2"]
+commit = "dc2bd307b411b3ebebf505de4c45ca3ff03639c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/urdf_parser_plugin/2.10.0-3"]
+commit = "dad3497e5da0adf790e330ba745819f2f34c79b1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/urdf_parser_plugin/2.10.1-1"]
+commit = "bcae7322145c2a23d59b0847c6e0510ad9e56006"
+seen = "2026-12-20"
+
+[tags."release/jazzy/urdf_parser_plugin/2.10.1-2"]
+commit = "f01d3400ba2fc704f39310d5da4272a2c8ec4fdd"
+seen = "2026-12-20"

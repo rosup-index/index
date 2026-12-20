@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/image_common-release.git"
+
+[tags."release/lyrical/camera_calibration_parsers/6.4.10-1"]
+commit = "1031a00fb33d58c5f0dad394c1daf65892026cf7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_calibration_parsers/6.4.11-1"]
+commit = "fe1e63930b1edd1775419713e6f56c77a7fa7a73"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_calibration_parsers/6.4.7-3"]
+commit = "c71c7e1d848b040f8e811b7dde59e591d28a2932"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_calibration_parsers/6.4.8-1"]
+commit = "2d6e69c00029d42f455965e853c63d53c5eaaf5c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_calibration_parsers/6.4.9-1"]
+commit = "1255ea0d5ef02d7384e46dc93de60fcf7d613b16"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_info_manager/6.4.10-1"]
+commit = "d15f1e6425585b00c68be305ed2e9dd82fcb2356"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_info_manager/6.4.11-1"]
+commit = "e9cbd0bde7a8a2797e715eff33d2f336f13c8959"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_info_manager/6.4.7-3"]
+commit = "c94764bf400cd1ae889b9a96374013471af2134c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_info_manager/6.4.8-1"]
+commit = "11b01ca7d8407372266492b72318f7716476c73f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_info_manager/6.4.9-1"]
+commit = "35134f7b3f9b2dd2603d3c2c9c7b97624cf5ba0a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_info_manager_py/6.4.10-1"]
+commit = "bd0aab40b3dae2b710b2f485998e82a4cc1e8428"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_info_manager_py/6.4.11-1"]
+commit = "71c8a22e3ab297e791008d4737bd73c136231443"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_info_manager_py/6.4.7-3"]
+commit = "0dad7302f62e257800da1b65aaed9feadfe6b143"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_info_manager_py/6.4.8-1"]
+commit = "9b7f9c6c20563993ee9f230eed53e7e0de572566"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_info_manager_py/6.4.9-1"]
+commit = "40de7598b26a4ceb6bd545b31057d84bddea4d24"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_common/6.4.10-1"]
+commit = "47d2e6f784a1ec44e9e80067981f205f7d49ecff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_common/6.4.11-1"]
+commit = "1741ce648679006f720a9e086b8121fa07dcd64c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_common/6.4.7-3"]
+commit = "42184982dd9df0fa1feec20006386c32b947820f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_common/6.4.8-1"]
+commit = "7efeee3c9f29f047b904333fad32c4039594b259"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_common/6.4.9-1"]
+commit = "30e5058f2219a2ca7868980c657adc6377ff883e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport/6.4.10-1"]
+commit = "4e7230d3031907c2cdeddc807c174022e8288af5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport/6.4.11-1"]
+commit = "e9147649faf082bf9a76c7458e28d2fb1d80630f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport/6.4.7-3"]
+commit = "22dfbfe3c93598dadf268e302c9e002dfb86262b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport/6.4.8-1"]
+commit = "576ff1dc807c88891db4128ee0cd8fe1de013b56"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport/6.4.9-1"]
+commit = "9fa84d2fbcbf909e7c87d567c6a004a48a2158ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport_py/6.4.10-1"]
+commit = "46e7f688e180d6b3180f597f28cb99f02fec5fb6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport_py/6.4.11-1"]
+commit = "da33b38d3a1b762f7ff99cfde1a02d82b13a9e47"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport_py/6.4.7-3"]
+commit = "43d32e085f22b7d3eec11c9e177566c939b222d2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport_py/6.4.8-1"]
+commit = "1a71a62f6fd387802592f77cc7a89e0952eb885a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport_py/6.4.9-1"]
+commit = "8586189080880ec0f1c4d573566c03a1e8290be9"
+seen = "2026-12-20"

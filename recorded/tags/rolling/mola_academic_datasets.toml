@@ -1,0 +1,113 @@
+url = "https://github.com/ros2-gbp/mola_academic_datasets-release.git"
+
+[tags."release/rolling/kitti_metrics_eval/3.0.0-1"]
+commit = "aa9f3d17ac951fa010038c931871dc0511d402da"
+seen = "2026-12-20"
+
+[tags."release/rolling/kitti_metrics_eval/3.0.0-2"]
+commit = "beb0a3600dbc87f5aa37744191c5b9e5b1109c70"
+seen = "2026-12-20"
+
+[tags."release/rolling/kitti_metrics_eval/3.1.0-1"]
+commit = "e20906fc45c0a52abf8c2183ee41752ec6d618c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/kitti_metrics_eval/3.1.1-1"]
+commit = "adfd5cbbdd1519c9917e53e146cf875e538c47dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_academic_datasets/3.0.0-1"]
+commit = "e706efe4afdea0a635c46590ffdb9fb25807a51e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_academic_datasets/3.0.0-2"]
+commit = "a5a88f0e21b9692de066610b75723ac7a254aae4"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_academic_datasets/3.1.0-1"]
+commit = "cde670dc3e6be03cdcb9b25383951875d00363ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_academic_datasets/3.1.1-1"]
+commit = "6c8531c52195f9572cb14ecf97d0839f8339f5ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_euroc_dataset/3.0.0-1"]
+commit = "3c26034d25abeef52d5009001671e3546c244db4"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_euroc_dataset/3.0.0-2"]
+commit = "dd30f597a154cf843dc0cb2b66f5142b5dde9ca4"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_euroc_dataset/3.1.0-1"]
+commit = "74239b8ea214df27704319da977c193f0b35810e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_euroc_dataset/3.1.1-1"]
+commit = "00e8dc355630ae6f93119aac246d951c24308512"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_kitti360_dataset/3.0.0-1"]
+commit = "ae58b80d14f0f4a1c7800fc78fa71383cf089183"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_kitti360_dataset/3.0.0-2"]
+commit = "4ee326474797a08d0b280c426517e0b6b06190dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_kitti360_dataset/3.1.0-1"]
+commit = "42b72729c8add29a6ef529f70c1e219d1f74550b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_kitti360_dataset/3.1.1-1"]
+commit = "a38cb6e4392cca4efe3264057128b7c4b8a6843c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_kitti_dataset/3.0.0-1"]
+commit = "10e36d8a8b049ba613f97015c7949e283389c797"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_kitti_dataset/3.0.0-2"]
+commit = "508482352878daefec883a26fe675b15b1c2c5a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_kitti_dataset/3.1.0-1"]
+commit = "42ffa7b4d71fe6c292961feebf82c37ab1eb9e1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_kitti_dataset/3.1.1-1"]
+commit = "ed4202a091ba7f2772e165b3398858f0638481e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_mulran_dataset/3.0.0-1"]
+commit = "a7f2296e07afa750eb6bca5bf764fb48e3f68d20"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_mulran_dataset/3.0.0-2"]
+commit = "7811101caabd004e565035af3294ac10e79119c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_mulran_dataset/3.1.0-1"]
+commit = "29ecfd298b4f69e921d6c88af171699380dec47b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_mulran_dataset/3.1.1-1"]
+commit = "7980ef4068c3fd296c53a668a39fc2f104eb2cfb"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_paris_luco_dataset/3.0.0-1"]
+commit = "5d7c1fdc30ff9b746b3c9a7c29a2eb679cdfb0db"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_paris_luco_dataset/3.0.0-2"]
+commit = "1aadaca2385481798f40cd15cf147e05cb5e8518"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_paris_luco_dataset/3.1.0-1"]
+commit = "b0b7d421e2621027f5460a5dd5c9b9d6e79ce307"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_input_paris_luco_dataset/3.1.1-1"]
+commit = "73f4c2da04f1263586930f782e73ccae05c31aed"
+seen = "2026-12-20"

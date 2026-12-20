@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/iceoryx-release.git"
+
+[tags."release/kilted/iceoryx_binding_c/2.0.5-6"]
+commit = "c39dbca40afcaa66bee1ddfda35c21d154fce683"
+seen = "2026-12-20"
+
+[tags."release/kilted/iceoryx_hoofs/2.0.5-6"]
+commit = "5ac39da230d81ab976f9c1a58c0a41dad88f1de4"
+seen = "2026-12-20"
+
+[tags."release/kilted/iceoryx_introspection/2.0.5-6"]
+commit = "9bb1a80fa409157310ed346cf84dc3fb81721930"
+seen = "2026-12-20"
+
+[tags."release/kilted/iceoryx_posh/2.0.5-6"]
+commit = "8dff67fd54227446514c91009de273092aa5e5ed"
+seen = "2026-12-20"

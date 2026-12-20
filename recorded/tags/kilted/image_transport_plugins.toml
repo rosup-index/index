@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/image_transport_plugins-release.git"
+
+[tags."release/kilted/compressed_depth_image_transport/5.0.2-2"]
+commit = "1fcba89dfdc37e9e1c003fd36a376d47a1262699"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_depth_image_transport/5.1.0-1"]
+commit = "a6d6e16e0bb23ad548c316cbdd80dddc9867202d"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_depth_image_transport/5.1.1-1"]
+commit = "fbba1ab0170ac719202512bd47e95bf77a8d1917"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_depth_image_transport/5.1.2-1"]
+commit = "a5cde758398f4e90c3c0e4ccbc3c352c19dc2495"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_depth_image_transport/5.1.3-1"]
+commit = "62b3c058863060eba0c27a6cc8c5d2c7c478679e"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_depth_image_transport/6.0.0-1"]
+commit = "01ffc057631702475022ed466e9eca0c684eb6d5"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_image_transport/5.0.2-2"]
+commit = "1f54debf5baf52b24f5a4e466274905429ef7153"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_image_transport/5.1.0-1"]
+commit = "378aca46d86bd6087b0fce93a361c7efaa1e3659"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_image_transport/5.1.1-1"]
+commit = "b492d751485da396f0cc2d49e37e28d34a93ea3f"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_image_transport/5.1.2-1"]
+commit = "00b366b79d9e8529569be28d46c36c10e9b9c95c"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_image_transport/5.1.3-1"]
+commit = "c49cd3cf541116bbdb0450464f729dc75ba62761"
+seen = "2026-12-20"
+
+[tags."release/kilted/compressed_image_transport/6.0.0-1"]
+commit = "8379b75e9bbf22db9f2c186318ae15287955ec74"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_plugins/5.0.2-2"]
+commit = "b765bdac7609a120465ee47855b9168cc527f536"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_plugins/5.1.0-1"]
+commit = "eab1ab80c2b5324c1430aefbf0e9f6d421a33a52"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_plugins/5.1.1-1"]
+commit = "04455fa3428f186737baca24e7a60e2273a129a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_plugins/5.1.2-1"]
+commit = "7fa8d8ee0ac2b8337c531234f2129240a8eaa314"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_plugins/5.1.3-1"]
+commit = "c5e850f284dfdee8ac1467fe79dc6ac6d0bef2d8"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_plugins/6.0.0-1"]
+commit = "44759378a4e5fa2a58f519323d1e8678da05fd2b"
+seen = "2026-12-20"
+
+[tags."release/kilted/theora_image_transport/5.0.2-2"]
+commit = "320a23673987c639c08b70cba39859fef1bc630c"
+seen = "2026-12-20"
+
+[tags."release/kilted/theora_image_transport/5.1.0-1"]
+commit = "9c709239a9201d20a7e8c7d4f41407cc82b993e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/theora_image_transport/5.1.1-1"]
+commit = "c39b265ad16fc937f6bcadd9ebace45cabf4f36a"
+seen = "2026-12-20"
+
+[tags."release/kilted/theora_image_transport/5.1.2-1"]
+commit = "bae639120d87a0d57364e822f37fa81da789f1cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/theora_image_transport/5.1.3-1"]
+commit = "cbb90b1285be46463d1d097e30464e9e795a8c89"
+seen = "2026-12-20"
+
+[tags."release/kilted/theora_image_transport/6.0.0-1"]
+commit = "7f4f13c258213c3faafa36659ebaadd0ea92922e"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_image_transport/5.0.2-2"]
+commit = "a80feb3eae5efeabc22cda98b36800438dc73faa"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_image_transport/5.1.0-1"]
+commit = "a402bd54ce8f0a76363246b0e2558a065ca0ca17"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_image_transport/5.1.1-1"]
+commit = "095de373600cb4516a627eaf326d733ea0f56f35"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_image_transport/5.1.2-1"]
+commit = "ce3497d989ab94dda9aa8f5e33cd578f4d791b7a"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_image_transport/5.1.3-1"]
+commit = "87220b46c97b446027ed145fd4b9218f592293b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_image_transport/6.0.0-1"]
+commit = "a805dc83d8885b4df13b0ee3e63b5c871bdb2fde"
+seen = "2026-12-20"

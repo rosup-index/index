@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-665g-rjr5-4c4w",
+  "modified": "2026-11-25T08:11:39Z",
+  "published": "2026-11-25T08:11:39Z",
+  "summary": "Unbounded growth of discovered node URL lists from spoofed discovery announcements",
+  "details": "Notes: The Debian/Ubuntu packages `robotraconteur` and `python3-robotraconteur` are built from the same source and are\naffected. The unbounded append was confirmed in every release tag checked, back to v0.9.0 (2019).\n\n## Severity\n\n**Medium, CVSS 3.1 4.3** `CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L`\n\n- AV:A: discovery is a local network protocol (UDP broadcast and multicast; IPv6 announcements must use link-local or\n  site-local addresses). A node whose discovery UDP port is reachable from other networks should treat this as AV:N\n  (score 5.3).\n- PR:N: announcements are not authenticated.\n- A:L: memory use and per-packet processing time grow while the flood lasts; stored URLs expire after 60 seconds.\n  Discovery and other work that waits on the discovery lock slow down; no crash was observed.\n\n## Weaknesses\n\n- CWE-770: Allocation of Resources Without Limits or Throttling\n\n## Description\n\nRobot Raconteur nodes listen for UDP discovery announcements so they can find other nodes on the local network.\nDiscovery listening is enabled by default for both client and server node setups. When an announcement arrived for a\nnode ID that was already known, every new candidate URL in it was appended to that node's URL list, without a limit,\nand every packet scanned the whole list while holding the discovery lock. The only restriction on an announced URL\nis that its host must be loopback or, for IPv4, in the same /16 range as the sender; its port and path can be\nanything.\n\nA host on the local network could send many spoofed announcements with distinct URLs for one node ID. In a test,\n200,000 announcements stored 200,000 URLs, increased memory use by about 112 MB, and made each further packet take\nprogressively longer to process.\n\nWho can trigger it: any host that can send UDP packets to the node's discovery port, normally hosts on the same local\nnetwork. No connection or credentials are needed.\n\n## Workarounds\n\n- Disable discovery listening on nodes that do not need it (for example, clients that connect with a fixed URL).\n- Filter UDP traffic to the discovery port (48653) from untrusted hosts.\n\n## Fix\n\n1.3.0 stores at most 64 candidate URLs per discovered node. Further new URLs for that node are ignored until\nexisting ones expire, and the URL list of a first announcement is truncated to 64. Legitimate nodes announce far\nfewer URLs (about one per transport and network interface), so normal discovery is not affected. A host that floods\nthe list can still delay a new legitimate URL for the same node ID until older entries expire.\n\nFix commit:\n\n- [`b98103a5ce`](https://github.com/robotraconteur/robotraconteur/commit/b98103a5cee21008eafca16f48c49a8dfd9dce6c) \"Cap stored candidate URLs per discovered node\"\n\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-665g-rjr5-4c4w"
+    }
+  ]
+}

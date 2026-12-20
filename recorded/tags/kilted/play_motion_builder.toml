@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/play_motion_builder-release.git"
+
+[tags."release/kilted/play_motion_builder/1.4.0-1"]
+commit = "30da73326b77f0bd1ad6ac6970fa54faf5f58d43"
+seen = "2026-12-20"
+
+[tags."release/kilted/play_motion_builder/1.4.1-1"]
+commit = "30d9a0b28b0784c784309e6fd161adc7e8e8e01e"
+seen = "2026-12-20"
+
+[tags."release/kilted/play_motion_builder_msgs/1.4.0-1"]
+commit = "f93204d3076796f1f4f67ebf13e4c7e62d7db5ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/play_motion_builder_msgs/1.4.1-1"]
+commit = "90dcaf97d72f740d316a69edacb24aa770f57f8f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_play_motion_builder/1.4.0-1"]
+commit = "e8d1d22dcc85542e0e62b192beb108f2a127b04f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_play_motion_builder/1.4.1-1"]
+commit = "fbfb1a9f9bbce811a4fb0e29ed730ba49038e21f"
+seen = "2026-12-20"

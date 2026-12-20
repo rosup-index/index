@@ -1,0 +1,605 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-7rjx-37vw-389j",
+  "modified": "2026-11-11T13:51:51Z",
+  "published": "2026-11-11T13:51:51Z",
+  "summary": "Out-of-Bounds Read in Velodyne VLP16 and VLS128 Packet Decoders",
+  "details": "## Summary\r\n\r\nNebula's Velodyne packet decoding path performs out-of-bounds reads when processing a UDP datagram shorter than the expected 1206-byte Velodyne data packet.\r\n\r\nThe issue affects:\r\n\r\n- `Vlp16Decoder::unpack()`\r\n- `Vls128Decoder::unpack()`\r\n- the shared `check_and_handle_scan_complete()` helper\r\n\r\nThe same root cause was previously identified in `Vlp32Decoder::unpack()` and assigned CVE-2026-74238. The VLP16 and VLS128 implementations remain affected by the same missing packet-length validation.\r\n\r\n## Technical details\r\n\r\nVelodyne data packets are expected to be 1206 bytes (`g_packet_size = 1206`).\r\n\r\nThe UDP receive path preserves the actual datagram length, so an attacker can cause a short `std::vector<uint8_t>` to reach the decoder.\r\n\r\nBefore validating the packet length, `check_and_handle_scan_complete()` accesses fixed offsets including:\r\n\r\n- `packet[g_offset_first_azimuth]` — offset 2\r\n- `packet[g_offset_last_azimuth]` — offset 1102\r\n\r\nThe decoder subsequently accesses:\r\n\r\n- `packet[g_return_mode_index]` — offset 1204\r\n- `raw->blocks[0]` through `raw->blocks[11]` after casting `packet.data()` to `raw_packet_t *`\r\n\r\nFor packets shorter than 1206 bytes, these accesses can occur outside the bounds of the received vector. Under AddressSanitizer this can result in a heap-buffer-overflow or SEGV.\r\n\r\n## Impact\r\n\r\nAn attacker capable of sending UDP packets to the LiDAR data port can trigger a crash by sending a truncated Velodyne packet.\r\n\r\nNo authentication is required once the UDP port is reachable. Depending on memory layout, an out-of-bounds read may also expose limited memory contents.\r\n\r\nThe primary impact is denial of service.\r\n\r\n## Affected code\r\n\r\n- `src/nebula_velodyne/nebula_velodyne_decoders/src/decoders/vlp16_decoder.cpp`\r\n- `src/nebula_velodyne/nebula_velodyne_decoders/src/decoders/vls128_decoder.cpp`\r\n- `velodyne_scan_decoder.hpp`\r\n- `velodyne_driver.cpp`\r\n\r\nAffected commit:\r\n\r\n`c9721ebfb1ec929057f4371b309fc9bc759be80a`\r\n\r\n## Verification\r\n\r\nStatic analysis and call-chain review confirmed that the actual UDP datagram length is preserved and no packet-length validation occurs before the affected accesses.\r\n\r\nA minimal AddressSanitizer harness reproducing the relevant access pattern reports a heap-buffer-overflow / SEGV for undersized packet lengths.\r\n\r\nThe full ROS 2 decoder binary could not be built in the analysis environment because of the `ament` / `rclcpp` / `velodyne_msgs` dependency tree.\r\n\r\n## Suggested fix\r\n\r\nAdd a packet-length check before any fixed-offset access:\r\n\r\n```cpp\r\nif (packet.size() < static_cast<size_t>(g_packet_size)) {\r\n    return;\r\n}\r\n```\r\nThe check can be placed in the common decoding path or VelodyneDriver::parse_cloud_packet() so that VLP16, VLP32, and VLS128 are all protected.\r\n\r\n## Relationship to CVE-2026-74238\r\n\r\nThis appears to be the same underlying vulnerability class and root cause as CVE-2026-74238, which covers Vlp32Decoder::unpack().\r\n\r\nVLP16 and VLS128 were not identified in that advisory. We recommend updating the existing advisory to include these affected implementations rather than necessarily assigning a separate CVE.\r\n\r\nI am happy to test a proposed patch or provide additional reproduction details.\r\n\r\n---",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "continental_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "continental_srvs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_continental"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_continental_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_continental_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_continental_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_core_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_core_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_core_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_core_ros"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_hesai"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_hesai_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_hesai_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_hesai_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_py"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_robosense"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_robosense_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_robosense_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_robosense_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_sample"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_sample_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_sample_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_sample_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_velodyne"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_velodyne_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_velodyne_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_velodyne_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "pandar_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "robosense_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/tier4/nebula/security/advisories/GHSA-7rjx-37vw-389j"
+    }
+  ]
+}

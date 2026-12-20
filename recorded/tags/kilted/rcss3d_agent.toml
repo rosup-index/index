@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/rcss3d_agent-release.git"
+
+[tags."release/kilted/rcss3d_agent/0.4.1-4"]
+commit = "261f2aa36a4b467e573bff22e58114013b1967e0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rcss3d_agent_basic/0.4.1-4"]
+commit = "0815764422666227de5e06d4125a62944eb7056d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rcss3d_agent_msgs/0.4.1-4"]
+commit = "5fec220ae13298ddb63986d87f8889e573235e7e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rcss3d_agent_msgs_to_soccer_interfaces/0.4.1-4"]
+commit = "13c95cd7d5d695268f9ed0d8ad2ead7ef291d6e5"
+seen = "2026-12-20"

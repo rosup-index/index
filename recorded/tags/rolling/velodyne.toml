@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/velodyne-release.git"
+
+[tags."release/rolling/velodyne/2.3.0-1"]
+commit = "4eb92442085e7b728e040aae3e945fdcaa90a96a"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne/2.3.0-2"]
+commit = "2b502c4b1cfb4c000bcfb5ef26dddb3ecdd7c512"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne/2.3.0-3"]
+commit = "a4862d6b99f2a857fc3e0d5c17cac86296c51e51"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne/2.5.0-1"]
+commit = "17d1f2f3a992c2be29fffe2ba8c326c0d045d125"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne/2.5.1-1"]
+commit = "21a44ac6d9c087c9094b10413abc508222baab0e"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne/2.5.1-2"]
+commit = "1d0dfa7c268ac695b8079e26118ac038d5e46e7d"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_driver/2.3.0-1"]
+commit = "cc68de97020dce241e08dff3d3af5d54ec1315e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_driver/2.3.0-2"]
+commit = "a260be7fafdb75640be83ba4ea2d57d894df05f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_driver/2.3.0-3"]
+commit = "0c3d9f0ef24f36a7e6a11e3ef5be6c21e2990b62"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_driver/2.5.0-1"]
+commit = "2bad9fcf214eb442dfd9f3301b888c8b58962b28"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_driver/2.5.1-1"]
+commit = "785711121f89673901382a02ecc035fbc04b177c"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_driver/2.5.1-2"]
+commit = "a6520bdc8f43c8c5a6cb3461d9fe6a9417036b39"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_laserscan/2.3.0-1"]
+commit = "02bf6a563ccf6c57059502098e87d28b76258f53"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_laserscan/2.3.0-2"]
+commit = "0a95ae29d24d369d3dd34db476058e5d1b6d60e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_laserscan/2.3.0-3"]
+commit = "3b9fda8e6bcc2ed0cb44d9f36c75682e7c116716"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_laserscan/2.5.0-1"]
+commit = "d447a6b8038f8400b6155d05758869e1746fa378"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_laserscan/2.5.1-1"]
+commit = "d34c93bf4ab040a2decc9b2a5a02d55cd0ab8119"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_laserscan/2.5.1-2"]
+commit = "62a6b550581cf0712aec85744f98be5fd41f589a"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_msgs/2.3.0-1"]
+commit = "929fb68183e929267a28a1e3d84d061e0a84fc7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_msgs/2.3.0-2"]
+commit = "933080f5755b0030a992601c5ae3272dd2273f84"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_msgs/2.3.0-3"]
+commit = "3052ae81e5b6f297e86bb46cd6ec6732bd80cde2"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_msgs/2.5.0-1"]
+commit = "09847a537228b9868921dc16bf10b4420a28f113"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_msgs/2.5.1-1"]
+commit = "6b6ee9492c1e73219276508bcfd85bd4591faaff"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_msgs/2.5.1-2"]
+commit = "f4cb7fc898afb18cb819dfcd36b80be07724ab20"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_pointcloud/2.3.0-1"]
+commit = "e0e5e3ff5128a741266e86f43bda7c182f61cce2"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_pointcloud/2.3.0-2"]
+commit = "98f6c7d6f0d607c23ba7c42496bea103145328fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_pointcloud/2.3.0-3"]
+commit = "d11c91eb9d18e83ee33133cecb4fc1737d5140f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_pointcloud/2.5.0-1"]
+commit = "a89c79b4fd6fd22573f348f546eb08dc70dd75f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_pointcloud/2.5.1-1"]
+commit = "55e530db15fc3771b3ea8231616f26e812100a1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/velodyne_pointcloud/2.5.1-2"]
+commit = "53b8fe3a3952b5d4f70a6297c0e5f0bcfe0fd657"
+seen = "2026-12-20"

@@ -1,0 +1,433 @@
+url = "https://github.com/ros2-gbp/ros2_planning_system-release.git"
+
+[tags."release/jazzy/plansys2/4.0.0-1"]
+commit = "c4974cd1585f30f2bb72cb18f1271f82eb4e4a37"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bringup/2.0.12-1"]
+commit = "c4847575d227053edd3715488c2038a0b0a616f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bringup/2.0.13-1"]
+commit = "d7f28319e7a1ec933b18c056fff79aea61ba2859"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bringup/2.0.14-1"]
+commit = "2a8761d2a78b65ea28f9822fd6039cb5da499b15"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bringup/2.0.15-1"]
+commit = "de10fb881cd0df6edcd3e5cd7d685b8638ccf248"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bringup/2.0.17-1"]
+commit = "ed7342bba21c2f24bd46aa4d5e8c23dd097e4a78"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bringup/2.0.18-1"]
+commit = "4f01bfa8400fe7cae9f7483934af3d89f96701ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bringup/4.0.0-1"]
+commit = "623eef6e18c3c5dfb93a2fa4cd9f88514cc95e67"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bt_actions/2.0.12-1"]
+commit = "5b3e09f9f652bf7e0a4b1ed00820b0dfdfc7f489"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bt_actions/2.0.13-1"]
+commit = "b363654f5d40bc5203f9efa163e72de01cdfe358"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bt_actions/2.0.14-1"]
+commit = "286e4f253693ba15eeb3aa97aaa691bdc86ccb0e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bt_actions/2.0.15-1"]
+commit = "8fc150522231ff9357bf13fb0dfb444ebc3c2613"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bt_actions/2.0.17-1"]
+commit = "aa4f43675a0b6631b0d4e37a1476dbb837b3fda1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bt_actions/2.0.18-1"]
+commit = "7fc7460df48bbddcbcdc83855f0af721965c4335"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_bt_actions/4.0.0-1"]
+commit = "526009a1ef9e29078da17e1e7b1d0862be5eb9f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_core/2.0.12-1"]
+commit = "a38b2e6e2265af04bdbfb4ca75e4ec555fb4386f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_core/2.0.13-1"]
+commit = "fd675cf1483de3f97f8c4db7f7d39ce7f8cd2e24"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_core/2.0.14-1"]
+commit = "cd4a197e608b3b5bae9833ac8125d306a3461d44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_core/2.0.15-1"]
+commit = "21e5a0e92ad420d694831a41d802ff89ee6b1fc1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_core/2.0.17-1"]
+commit = "b775650c84b574749893708147ea32138396e138"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_core/2.0.18-1"]
+commit = "916afb584d135ae028e19fcd8639109652183f0c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_core/4.0.0-1"]
+commit = "6163330dd11375d7f15b3da60bb98a4ed78f44ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_domain_expert/2.0.12-1"]
+commit = "d1ac3cab1d43ae5fe58aa569e17a7783ed6d9165"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_domain_expert/2.0.13-1"]
+commit = "2939208a8a2db7bbcb375e7ebf400cd19b8426a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_domain_expert/2.0.14-1"]
+commit = "e2a2bb8400f8a6bbe58a0e5eaca0d3058ae200c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_domain_expert/2.0.15-1"]
+commit = "7b321911e4e2c36ee2dcdebfbbc74b12cb7a5cb9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_domain_expert/2.0.17-1"]
+commit = "9aef5016edd5b537ff704589673f41529e2a77ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_domain_expert/2.0.18-1"]
+commit = "e1c7fb8c9814ba93b24c0d36956c71c18291d5a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_domain_expert/4.0.0-1"]
+commit = "a0c5d83762286abe65c05aafa417fda29aa12ed2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_executor/2.0.12-1"]
+commit = "858697e39fa0637e6fbf0a03153340903241ac0c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_executor/2.0.13-1"]
+commit = "a3638e6280750d385724d09a5ec353138a28a374"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_executor/2.0.14-1"]
+commit = "a66ca6585f10ac0b54ca320dd654c3349c288117"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_executor/2.0.15-1"]
+commit = "0c3bfe974328bfc1a035c9082b5a2742702f8c11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_executor/2.0.17-1"]
+commit = "df7b9528e7680a4ca43d6151902d782e001cc0fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_executor/2.0.18-1"]
+commit = "80a2079568e81103477f0764d17715f6b129055e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_executor/4.0.0-1"]
+commit = "e4be634a5656e081f2b394d56ec06b031448ba29"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_kairos_plan_solver/4.0.0-1"]
+commit = "a01948dece743775cd1e14906d0d8d1252375c41"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_lifecycle_manager/2.0.12-1"]
+commit = "26c4e52608da0fd99413253501af115e8c2cf3be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_lifecycle_manager/2.0.13-1"]
+commit = "7a1c3969f8247eaa9c061b1c93527b3a053305cb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_lifecycle_manager/2.0.14-1"]
+commit = "0025106e1eb051411f94d034baf42b171d5388b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_lifecycle_manager/2.0.15-1"]
+commit = "9056797ab25a765b7b52f8067c7a11fb8cbc1d69"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_lifecycle_manager/2.0.17-1"]
+commit = "5cc4c00c36220034f7d5075e43e4df5703b2bb3d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_lifecycle_manager/2.0.18-1"]
+commit = "7976abbbd4969547895ee676374ad914293ab124"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_lifecycle_manager/4.0.0-1"]
+commit = "99c344b0ebd63b6771122ba178aacef21f42f704"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_msgs/2.0.12-1"]
+commit = "85006a7e0657c79f3727a51da46056ec0c72f799"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_msgs/2.0.13-1"]
+commit = "c42a512944878662af0ff06b917a53c0be688619"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_msgs/2.0.14-1"]
+commit = "12c2125fc82c42759a92f611f52ab90f34b1b58c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_msgs/2.0.15-1"]
+commit = "118c051e0e59683551d6afc5e1a4b2206694033d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_msgs/2.0.17-1"]
+commit = "34b962a2063379da20e61debdbca9687b44fafbe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_msgs/2.0.18-1"]
+commit = "df8f4361e9f7e49f30e57ad8eedd5a8b702fc83c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_msgs/4.0.0-1"]
+commit = "ad27a13b431c31eb8e886f69855c60316036dd6e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_pddl_parser/2.0.12-1"]
+commit = "adfe0b84350f9e1556c9ad8071d02d004e6d5a97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_pddl_parser/2.0.13-1"]
+commit = "222be1585f17ed67598f3e928469dad338d2bfa4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_pddl_parser/2.0.14-1"]
+commit = "d4670b8079c2b1c185fd4eb7aaec3ac9836b7b1f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_pddl_parser/2.0.15-1"]
+commit = "7a569b9b0d00d85961f5da367f59b9078b592fec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_pddl_parser/2.0.17-1"]
+commit = "9697234d9e7f4553438e08c40b0815d24fe310aa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_pddl_parser/2.0.18-1"]
+commit = "3e3e9b1b26e02c8152403d5debd759415344c8b3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_pddl_parser/4.0.0-1"]
+commit = "d7230bb080eb7abe79795f005d1b7ac245a4dc1a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_planner/2.0.12-1"]
+commit = "69ddcf05e88bad6c852b082f47e76e12025ac539"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_planner/2.0.13-1"]
+commit = "d6c43647dee901978a973be93343b8f41aa733f9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_planner/2.0.14-1"]
+commit = "d1514796dfd085bc09dc1fd5312ed9ea214e941c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_planner/2.0.15-1"]
+commit = "f3828eb3377b65c568a2332256bd8d26a1a70d40"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_planner/2.0.17-1"]
+commit = "ac35e357244af48f34a8331a424df5aa337dde74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_planner/2.0.18-1"]
+commit = "120e3c1e260735ea8574ec31516df93d5d6f62ea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_planner/4.0.0-1"]
+commit = "5858d1e37829e1ee9b421edc6c0280bf0ca5657b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_popf_plan_solver/2.0.12-1"]
+commit = "b619f88db165093b6090bea5274f3083d718ce02"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_popf_plan_solver/2.0.13-1"]
+commit = "0c764fc110edd68c844a51175b14130fd2101bcf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_popf_plan_solver/2.0.14-1"]
+commit = "3c965e1b84f5be911dc69cbe9e4cdc94d71dbc5f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_popf_plan_solver/2.0.15-1"]
+commit = "c6b9080ad22369bb98eb6397c659d8f81216a9d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_popf_plan_solver/2.0.17-1"]
+commit = "8ad72977139f0182c0437bb8adcdbd852337e554"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_popf_plan_solver/2.0.18-1"]
+commit = "c7e82e6525930d7b88dc876b2a61dee2ba387709"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_popf_plan_solver/4.0.0-1"]
+commit = "b4bd086004ea46153c413921b4b7a0a6250ac211"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_problem_expert/2.0.12-1"]
+commit = "f93a8d3a13fb5a2a57c51fe0da854c19222cfec2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_problem_expert/2.0.13-1"]
+commit = "882d285799148dbf3785a8b17292da65ded34493"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_problem_expert/2.0.14-1"]
+commit = "21a8231c0f430b684413769cbcb018fd0f440866"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_problem_expert/2.0.15-1"]
+commit = "22c2e9bb4b93b9cae258deac5adc38d742f6e62d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_problem_expert/2.0.17-1"]
+commit = "83d57b135cccbb87a0ce166b565f38447868c058"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_problem_expert/2.0.18-1"]
+commit = "548b00e413a9359bbf204f0bf50866933780a84c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_problem_expert/4.0.0-1"]
+commit = "5b1002915581006bc925d4b33cd56761df25513c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_support_py/2.0.12-1"]
+commit = "235ecb7f44d94eef745e915db83abd3d47da7837"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_support_py/2.0.13-1"]
+commit = "7d0b961fb22d52fbbde2163c741b80aec2297ce2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_support_py/2.0.14-1"]
+commit = "2f90c243fa38b85b8118a396d29c373a93e68358"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_support_py/2.0.15-1"]
+commit = "06b9f1a4fccdf682b72dd960b93ca2141aca27b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_support_py/2.0.17-1"]
+commit = "b98673172c757d27766abb77725f7d4f864481a5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_support_py/2.0.18-1"]
+commit = "831d3fa64fd45f6641c7536b178466250fd5b3e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_support_py/4.0.0-1"]
+commit = "086ee9eb00997becfd598896b89bd268cfdb706b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_terminal/2.0.12-1"]
+commit = "98d947338b81806bcd4e0e66c9c417232b06a07b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_terminal/2.0.13-1"]
+commit = "20abbdb59308e84940625374097e727eee15be1c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_terminal/2.0.14-1"]
+commit = "a4e1ae9a6a00c54c7d407a6ab0462d5f789472e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_terminal/2.0.15-1"]
+commit = "419b7c5608d7f879199f1d409ba72af6a2fc0530"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_terminal/2.0.17-1"]
+commit = "bcf4a3e38005ae644a998fe3b980c5fe8a36344f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_terminal/2.0.18-1"]
+commit = "63bd98326a2e33519fcba91026494bdd5bac249e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_terminal/4.0.0-1"]
+commit = "fe4c48a270cc3f8b3502dfaa38fd52aa54c8d9ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tests/2.0.12-1"]
+commit = "295cecbe87066c0e0204d9bb57650e172d6ab793"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tests/2.0.13-1"]
+commit = "4fcdcd6a7243ffeb662d895d652b7435a18eaf8c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tests/2.0.14-1"]
+commit = "285f7fc1e476ffc1a3f8b9e59a4ac5d231f20f7a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tests/2.0.15-1"]
+commit = "23c4aa1859ab1364e9eaab1f03eae8fe83fdaa22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tests/2.0.17-1"]
+commit = "f325374b9fd9994311e5053ce34572e858dd942e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tests/2.0.18-1"]
+commit = "1fbb2c1f21cbd75e7b943dc7f9eeca7251435254"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tests/4.0.0-1"]
+commit = "8319a65c03aec855c70b52b9501853e4d4520dc7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tools/2.0.12-1"]
+commit = "e45dd5d51bd2744908cb18914c369e037f833f02"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tools/2.0.13-1"]
+commit = "578d214a287e48de44526c1d31619fd667ad173d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tools/2.0.14-1"]
+commit = "70a50d6251df5bf447c9c77445703d3a1814353d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tools/2.0.15-1"]
+commit = "a20f948016b9611c1e4fa1eb8f8a3d51887db62b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tools/2.0.17-1"]
+commit = "a4b658edfe78af759dbdab66d090b074c21c14cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tools/2.0.18-1"]
+commit = "81b852747b855c3907c6f4627bd3c6e593381538"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tools/4.0.0-1"]
+commit = "c0fa093b5268b6ed2171f0ae33d307babcf77653"
+seen = "2026-12-20"
+
+[tags."release/jazzy/plansys2_tui_cli/4.0.0-1"]
+commit = "62d1420ff82236e4f1bcfe865721f72647aa1dd0"
+seen = "2026-12-20"

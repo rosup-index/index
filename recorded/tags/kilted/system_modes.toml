@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/system_modes-release.git"
+
+[tags."release/kilted/launch_system_modes/0.9.0-6"]
+commit = "7a0b2985055e6475911c6cd07335af34483ea06a"
+seen = "2026-12-20"
+
+[tags."release/kilted/system_modes/0.9.0-6"]
+commit = "d53a9d05d1403ed077c0c9d408dffa06e4f2bc70"
+seen = "2026-12-20"
+
+[tags."release/kilted/system_modes_examples/0.9.0-6"]
+commit = "c103c9f0bd77772f7f7067a682fcf6d7e9436c07"
+seen = "2026-12-20"
+
+[tags."release/kilted/system_modes_msgs/0.9.0-6"]
+commit = "67ed81d88f0215f09f1c69ac5fac3932c5108c26"
+seen = "2026-12-20"

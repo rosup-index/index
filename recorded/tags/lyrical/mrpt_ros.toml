@@ -1,0 +1,469 @@
+url = "https://github.com/ros2-gbp/mrpt_ros-release.git"
+
+[tags."release/lyrical/mrpt_apps/2.15.14-3"]
+commit = "5b013888231eccef86e495291715d224a4270a0d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_apps/2.15.15-1"]
+commit = "6727a93a940ec1bcca1efec2a43e149c7239061d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_apps/2.15.16-1"]
+commit = "d6b9c6f78a920ecf524e0ae7392dfb808546d13a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_apps/2.15.17-1"]
+commit = "87899ce64f44a51893e40f525ae7762baef97184"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_apps/2.15.17-2"]
+commit = "ff1b755854c5ce64169122d91b1e44aece0b6efc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_apps/2.15.18-1"]
+commit = "8463bf7c46ee190129a05a962691812b6af5b832"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_apps/2.15.19-1"]
+commit = "b274742d5f2ae138784a678c85c9d68122892d37"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_apps/2.15.20-1"]
+commit = "4e0f3f1d65822e826875ad81bbab0d92663f1387"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_apps/2.15.21-1"]
+commit = "f5f892409fd247b6d661a2841a16bb512e321b69"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libapps/2.15.14-3"]
+commit = "181fed376c07e16d5fa0d68c347dd229b22efaf4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libapps/2.15.15-1"]
+commit = "76e709907ef93b092f424d77e0066190b701e3ee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libapps/2.15.16-1"]
+commit = "b32118f405c1c7b3010d49304ab73edefc0fb869"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libapps/2.15.17-1"]
+commit = "183aa1c7d7c0dbf4ee0ba58a72a3a3f7fd7c71bf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libapps/2.15.17-2"]
+commit = "7fe8f86ebbefa1c6a4b9944f757c4e68f4bad016"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libapps/2.15.18-1"]
+commit = "446875be31b86e90f447599a64db61e3eff4deb9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libapps/2.15.19-1"]
+commit = "ab1c11267f0a6a93680c478991e7d55f28ba3d4f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libapps/2.15.20-1"]
+commit = "c48a41b936495e11931e4a704247b4bb3a868187"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libapps/2.15.21-1"]
+commit = "96fa190a5dd66309c98d9363d1f4cb1f371f566d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libbase/2.15.14-3"]
+commit = "076a155d0dd0e627d588947fbce98cf1c73b2bb4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libbase/2.15.15-1"]
+commit = "69943587ce929cafaf6fb04cea376f70e563349a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libbase/2.15.16-1"]
+commit = "a0313e7d209d5afdfbf14810ef7718acd2eee450"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libbase/2.15.17-1"]
+commit = "06dd16f0bcc6c00be851df532abb50017f0e1447"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libbase/2.15.17-2"]
+commit = "7c3ef754fe96d65ea6a016b5f05f809a701ceadb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libbase/2.15.18-1"]
+commit = "5bfb2d0c4ac24ad742f81640ec87dcfd48c7ea94"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libbase/2.15.19-1"]
+commit = "ea537f0f65edfd06ce15a589f47049cfb4bcde78"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libbase/2.15.20-1"]
+commit = "384045eead6821e25d847d653ae8318b07199946"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libbase/2.15.21-1"]
+commit = "ea3b42b3b240a15e5f3387917e98f01288648362"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libgui/2.15.14-3"]
+commit = "663a995048243ddfc31ad7bfe065a620a534ef8a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libgui/2.15.15-1"]
+commit = "77e941ff9f6be5afff8681c00071269e27f9b925"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libgui/2.15.16-1"]
+commit = "cb38a311f42e2d97fe289253357190eead48cc5e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libgui/2.15.17-1"]
+commit = "255209ce504f667327c008c3ed44eb9fbf619d0d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libgui/2.15.17-2"]
+commit = "cd856a97e237d1c433a364687c97b50461c1f18c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libgui/2.15.18-1"]
+commit = "2c42e1e3fce8b96f130623dd52ae7f80184eec7e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libgui/2.15.19-1"]
+commit = "8b25c190620761636e33a525b5b493c8d6633196"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libgui/2.15.20-1"]
+commit = "156f6aa18c89fb749ab51f2842d35d711614bc09"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libgui/2.15.21-1"]
+commit = "9252274ed748629b736106a84c6fcc30d6858504"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libhwdrivers/2.15.14-3"]
+commit = "6b31c9dd486e212b0ea0c467a1d38f87e936da4a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libhwdrivers/2.15.15-1"]
+commit = "cff25a227dd2e69abccb53e436bc79a954ec0874"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libhwdrivers/2.15.16-1"]
+commit = "33d402dc20bf715a8e789b0578a8ad8aeaa70c42"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libhwdrivers/2.15.17-1"]
+commit = "4cafae4c567b06c4ca802a19efb7adeff18877ff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libhwdrivers/2.15.17-2"]
+commit = "aaf2ca039793f9bde4595bb8d07f241a6b548575"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libhwdrivers/2.15.18-1"]
+commit = "b4f18c83114cdd1c68acdc80b18c085d73bf5436"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libhwdrivers/2.15.19-1"]
+commit = "84252e7329e75ec93fc28f5b8d4bc66a3f251c7f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libhwdrivers/2.15.20-1"]
+commit = "c5051ad05d5651c5c1a8667b72d4db37e5f746b2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libhwdrivers/2.15.21-1"]
+commit = "9edd40b112f4a66226d7d2da1a79e67485ffd0d2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmaps/2.15.14-3"]
+commit = "06507f1ffa8d9db91560a8ff483a976ad64ed3eb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmaps/2.15.15-1"]
+commit = "495ab7990a6160ccdd97a45d7019f24079867eba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmaps/2.15.16-1"]
+commit = "8fb48eccacf8d5ffa0053218da25cd058c3eb5a1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmaps/2.15.17-1"]
+commit = "65a516ffb8a525d38b3d8dd9ba70fad95d20be3f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmaps/2.15.17-2"]
+commit = "b789918d90f5ea56836e8d38853896a304c98197"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmaps/2.15.18-1"]
+commit = "f934e446144ba1e58606de6a4171fb6d14a7d63c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmaps/2.15.19-1"]
+commit = "c111752be23e26b50858687fe2ebc02769243865"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmaps/2.15.20-1"]
+commit = "4c9a094830add04470b0c688dc3d0e674d6ed145"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmaps/2.15.21-1"]
+commit = "ecb0f27fbb278dd7acbce36c666209fa1f7d33e2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmath/2.15.14-3"]
+commit = "f233a2b52d595ff17116cf61298452465d5e7af4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmath/2.15.15-1"]
+commit = "c12f1f2819f6ab86e4c28f912ca6cf7989776c43"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmath/2.15.16-1"]
+commit = "52fb0e28e1e9c6d0a846be7834384ca533cdae6a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmath/2.15.17-1"]
+commit = "6ff35914db142d715b1f6d4e1c9ea89a5b5721f8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmath/2.15.17-2"]
+commit = "65f99444d30ac3c40f2fbe7cd20030e2b56c3e16"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmath/2.15.18-1"]
+commit = "e529f0dcba1805bda543d61e2b4ec96bade859d8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmath/2.15.19-1"]
+commit = "97d90836f513098113836d0defde4e3ac54915c7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmath/2.15.20-1"]
+commit = "7d68c3d4d02d8ed34e530a72151436202344abca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libmath/2.15.21-1"]
+commit = "cc722911f8021850b30db75fb9e9efad93b245cf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libnav/2.15.14-3"]
+commit = "ddd02b6a2c7e3db8a572c81c63f8aa633c871859"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libnav/2.15.15-1"]
+commit = "24578fb520bebf2af3efe8a193227fdbe37f61cb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libnav/2.15.16-1"]
+commit = "e1dd2c7516363c6e1a18fed44680ea2099b715c1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libnav/2.15.17-1"]
+commit = "881cdfe217721f921e05e76d3d47cbd92e0bebd2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libnav/2.15.17-2"]
+commit = "879dfb2c7435623ecf95330072725262605d052f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libnav/2.15.18-1"]
+commit = "3630a38f3f2a363dac54838f8419f28e5079e3cc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libnav/2.15.19-1"]
+commit = "e82ee4d131e87ae8a445702bc9e9c9e011a798b4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libnav/2.15.20-1"]
+commit = "e6417c390c5824e911b42a1ce9554516056a5c13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libnav/2.15.21-1"]
+commit = "8c50c0f298edbf70fd51a91e38df58fac34e8b4d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libobs/2.15.14-3"]
+commit = "a3cf5195b99bdb2b367e88970225175b6f7e6f9f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libobs/2.15.15-1"]
+commit = "276c66a26ce148eac2b90fd92c5247c84a3b0c9d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libobs/2.15.16-1"]
+commit = "96c43666a7eb4e2d1f8025a1baa32551cca45702"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libobs/2.15.17-1"]
+commit = "2d45fa438b718a0b92b73b478b79e1f5bd1066db"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libobs/2.15.17-2"]
+commit = "b16952cc9e52d17767e3999b8ae3abbc9ba9ae29"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libobs/2.15.18-1"]
+commit = "b8b4ad1ab25f33b8f92424b32c30b242f5ff17fa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libobs/2.15.19-1"]
+commit = "c3b45143ad44762187c2c3c8ac26c1e3e580cb08"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libobs/2.15.20-1"]
+commit = "d482005d4e63a41d8d06028b011caad74a1091c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libobs/2.15.21-1"]
+commit = "efd3ed9ce00abd816db25a2a4e27f00877a6cb52"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libopengl/2.15.14-3"]
+commit = "747592f9036e142824e9671c9ed983b3c9881e95"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libopengl/2.15.15-1"]
+commit = "260f8f374ecbbc870e2dad234f67768c91061a6f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libopengl/2.15.16-1"]
+commit = "eee6e1fde8069d1f6bd3c29314dba39baf6bc553"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libopengl/2.15.17-1"]
+commit = "0b50f6baa9b06aea10003fd384ae42b441299ecf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libopengl/2.15.17-2"]
+commit = "f74861ae4ad568ebd7402243736bad815b925998"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libopengl/2.15.18-1"]
+commit = "3cd637f4656983774747eb35cc74b9e9647494dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libopengl/2.15.19-1"]
+commit = "2c76a4056313726b731860332955b2cebb56d563"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libopengl/2.15.20-1"]
+commit = "f63eee3c7105edd3260f3cd24b437ffcc059e862"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libopengl/2.15.21-1"]
+commit = "9b7bdb2c16e108edf30a7d264d97e62b5b7501fd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libposes/2.15.14-3"]
+commit = "47d06670ea0c5fbe424de2bbe5dbc35e03c21cf4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libposes/2.15.15-1"]
+commit = "0be178fe62f376b930036a34ebcab27709a77d33"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libposes/2.15.16-1"]
+commit = "d8d18529681893e22324fb7134fe9cf31790e895"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libposes/2.15.17-1"]
+commit = "2629c35757b32482577d88413b7a85ad77db1454"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libposes/2.15.17-2"]
+commit = "5a32dff0acd5dcde842aa25bab042a217b31da55"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libposes/2.15.18-1"]
+commit = "6be121dbc884751ae8283aad42047d12a30a03b4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libposes/2.15.19-1"]
+commit = "90d4d2cee763dd63a4bb0946b4ced7cd44bc7b98"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libposes/2.15.20-1"]
+commit = "b22d247564103a61af9392093870b42316ed3f27"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libposes/2.15.21-1"]
+commit = "dbd1a07c1120dd83ca46d4859e90b0ccb6fc6130"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libslam/2.15.14-3"]
+commit = "8ad98d9c1071e1fa81f7a2b96b68b3937b2ce9fe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libslam/2.15.15-1"]
+commit = "16905403b2163a908dc5e25942057bf7017d35d2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libslam/2.15.16-1"]
+commit = "f2cafba355444598796477760e1021d1ed331b1b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libslam/2.15.17-1"]
+commit = "63ccb66de0162e37158506ee952a55f31d44e71c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libslam/2.15.17-2"]
+commit = "f2345723298c6da4e2bc2b24b19e50b5c7077988"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libslam/2.15.18-1"]
+commit = "4a5525b05ffd3ac17c9cf781d5139e73eb848dc7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libslam/2.15.19-1"]
+commit = "6ddd2c396cda26e6e445763befcd0fbc90ef4f36"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libslam/2.15.20-1"]
+commit = "963be755ee748e221b1a7ff02fc61067f925de70"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libslam/2.15.21-1"]
+commit = "45a09e3ef880bf022c2b16611574608bf916e4c4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libtclap/2.15.14-3"]
+commit = "ba88be1deb4f44af07e06b378052125521e8b954"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libtclap/2.15.15-1"]
+commit = "1de0f3dff7b6e8a8ee408b9fad520bffae4bc1fa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libtclap/2.15.16-1"]
+commit = "ee2e58515d97ce669bed61f44e351477e77933c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libtclap/2.15.17-1"]
+commit = "2d6908b88446f02266a096b06d3c8de80d1c23f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libtclap/2.15.17-2"]
+commit = "63d26669af837567210b5d1962448203bde2ac6e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libtclap/2.15.18-1"]
+commit = "14bf1654e6c406719faebac070d0a64103b1763a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libtclap/2.15.19-1"]
+commit = "0c7041af7f5f526ba504668a1788aa39df09a575"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libtclap/2.15.20-1"]
+commit = "ff415b7e1c554fd1c13b84ec8902e403eb6cfd0b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libtclap/2.15.21-1"]
+commit = "fd1d105cf935608b1b7518f381c12c5cc092b07f"
+seen = "2026-12-20"

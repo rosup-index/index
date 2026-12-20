@@ -1,0 +1,261 @@
+url = "https://github.com/ros2-gbp/diagnostics-release.git"
+
+[tags."release/humble/diagnostic_aggregator/2.1.3-3"]
+commit = "4660f7b6b8b16b7af7a9c97ebee81e5564ec6518"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/3.0.0-1"]
+commit = "ea5aeaec704ffc85ba80b0215b058c0ce7782b34"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/3.1.0-1"]
+commit = "42ca74a38f0e94dd64f44a5799509715bf7b72b7"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/3.1.0-2"]
+commit = "d0f8e5f37a24c9545fccfbe33ad04253d00c95f4"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/3.1.1-1"]
+commit = "83bea51453e4c982a771ab200e76ff7cae0bf508"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/3.1.2-1"]
+commit = "168e9b623b3f2576254baa4a356b1da7a308f4f4"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/3.2.0-1"]
+commit = "557e7d15dc4914eaf1072eb3f1cbc8e03aba68a2"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/4.0.0-1"]
+commit = "898b50c4beeca5d13ffa5715180e66f97793b782"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/4.0.2-1"]
+commit = "9bedc275914c8b035764d05836117567333f5830"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/4.0.3-1"]
+commit = "639cc4827ff8e3e3487b6f669ed328d747e2e1bb"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/4.0.4-1"]
+commit = "3b46863f058b131cf3d84ddba61a865fd15f0cd3"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/4.0.6-1"]
+commit = "c9a524a9a8f2da1981af08c9b73f9d6b4e1ca925"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_aggregator/4.0.7-1"]
+commit = "265ad70d4995409e76f2ead69c68fc8382312d2c"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/3.1.0-1"]
+commit = "94e4fdf4e37627d9f0674f836034422283538757"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/3.1.0-2"]
+commit = "8707716a0cbe18ed93eb8a05634f0146829e81b5"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/3.1.1-1"]
+commit = "d19dd970b3bcecc91910bf603df338b13a2ea8f3"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/3.1.2-1"]
+commit = "a4973b2e8aa4a9d860589ee93c08e97182318bd5"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/3.2.0-1"]
+commit = "f05bee44f2fb15078e649e68c1e4dcc2e69df6b6"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/4.0.0-1"]
+commit = "2c347f56819140891eff7e3a25181efba2946f78"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/4.0.2-1"]
+commit = "a3fb7e00ce0bef1a163bebff7c8d29aec64681d9"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/4.0.3-1"]
+commit = "49a9fbd6b8c67e79c534735b329e5b426e1715fb"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/4.0.4-1"]
+commit = "0c826ebe923623e81be2013b5ed68fd61063d817"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/4.0.6-1"]
+commit = "6fad2483b7f728bc2b3ffbdc16265872dfefb6f1"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_common_diagnostics/4.0.7-1"]
+commit = "cc708a78da514c3caaef49148c80522c3ac35bba"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_remote_logging/4.0.3-1"]
+commit = "d37b04d0f09e11d7795941c8840e7ef36370b90d"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_remote_logging/4.0.4-1"]
+commit = "183e2b0c82bf88544d353d727171634c6e87cd55"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_remote_logging/4.0.6-1"]
+commit = "eac792c2b1fcfd7ad229d3b0ac6ffac02d0ed66b"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_remote_logging/4.0.7-1"]
+commit = "f4981385587c68ad64fb626f29e8b795fb745d76"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/2.1.3-3"]
+commit = "41b57d8d04d83d390acf7ffde4bdbe8c32dfeef5"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/3.0.0-1"]
+commit = "79def573a8299c1ba7f7998ba6271501aa8d85d6"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/3.1.0-1"]
+commit = "6d2b2a1b1fab94c8b46bff8b946bf5d5d0b4086b"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/3.1.0-2"]
+commit = "0bf2abb4875836467c90baa794b70be50c795f72"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/3.1.1-1"]
+commit = "8296472dd4daf9ed7860a1aef563eb0cb725829e"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/3.1.2-1"]
+commit = "d206dc28e6adca81d6b3482ed0898a378020a1b7"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/3.2.0-1"]
+commit = "97283703955c690817ede4b3b21bb2978b73cb8b"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/4.0.0-1"]
+commit = "98bd9637cb6e77d39bc3a6d2ea50ba09edc13771"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/4.0.2-1"]
+commit = "331d93839e553695035a5d2a4d8b2257e51b8200"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/4.0.3-1"]
+commit = "f8991f7c2b5a80d5974010e2a481e4ea72a6e1c5"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/4.0.4-1"]
+commit = "448f2663e230e73657769e7fc441e595eef0cf05"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/4.0.6-1"]
+commit = "b31256ddb7e588adc55d15d937fbae383cf56f48"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_updater/4.0.7-1"]
+commit = "6ff86ea013cb33e8587c074b6d615d9fde7aabef"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/3.1.0-1"]
+commit = "458a97c631508c48fd9291182d55724d8be4fb13"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/3.1.0-2"]
+commit = "182597d31055b7b8bbf67abc3e04dc36541537d1"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/3.1.1-1"]
+commit = "c3ecaeae2eff84278dcb5e0b106cb3d52a5e788e"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/3.1.2-1"]
+commit = "b7401c0f75f16d65348885920768f470db1487eb"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/3.2.0-1"]
+commit = "0d87bd332deb429431b70ce9fb90c53c9e4cd699"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/4.0.0-1"]
+commit = "dfb27aa7cd725434cb16083e87ec4212778b7dd1"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/4.0.2-1"]
+commit = "4423ddc45f8fdde5367b1002a94e86ce2c411764"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/4.0.3-1"]
+commit = "894c1ad4f2ba88dc9d39ac79208ea9b22f6c050a"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/4.0.4-1"]
+commit = "362690e1a6fa598a02149d0e6bc41a7d707a3fb6"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/4.0.6-1"]
+commit = "a9179adfdb8812023c1e228dbde4792e3eed08db"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostics/4.0.7-1"]
+commit = "663c32a100313a4f2a4e5241633ba456b42075c4"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/2.1.3-3"]
+commit = "187fe8dee8186df692fba653f7a598fd2244c19b"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/3.0.0-1"]
+commit = "0891579845b8658221efa68eabb23a6f72d925c5"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/3.1.0-1"]
+commit = "425f23384788866a7ba6a0d6a6624fcac901d3ab"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/3.1.0-2"]
+commit = "fc4590575b665c5559617ebacfdf144ad88715a6"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/3.1.1-1"]
+commit = "07954c1dfdae6175489cf6ea46421af7afe260ec"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/3.1.2-1"]
+commit = "3a5001087c7e14de9b84ddaf6f1344d772f6120f"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/3.2.0-1"]
+commit = "14057cf6dd97cac7cd6278805ed72e0619fe7ed9"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/4.0.0-1"]
+commit = "dfeb1458012910ae94a99aa1dcbdd3f2e0033995"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/4.0.2-1"]
+commit = "aff2f72402e6267cc32bf1ae9a2eb312c0223516"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/4.0.3-1"]
+commit = "d1269e4e6c6821f1fde53366974afaf703067c83"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/4.0.4-1"]
+commit = "f464b4341084c74a493a9efd1e39d8913eadb90b"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/4.0.6-1"]
+commit = "f37128315366fdfe6f2af872bc5d4c60253e50ed"
+seen = "2026-12-20"
+
+[tags."release/humble/self_test/4.0.7-1"]
+commit = "c2beaf057d772d2fc25bed220b1e42d926e5d779"
+seen = "2026-12-20"

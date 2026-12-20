@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/microstrain_inertial-release.git"
+
+[tags."release/kilted/microstrain_inertial_description/4.10.0-1"]
+commit = "21bf8ba03bf65b2c4ad9158ff0dcc77e1bdfebc4"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_description/4.10.1-1"]
+commit = "4144f2337f0d4bd68209655b7e0de18661896faf"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_description/4.6.0-2"]
+commit = "0ffafcc5cc3d675acb2f00f219aa9e2b22b89e0b"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_description/4.7.0-1"]
+commit = "c1847cbd2bb8a813912ccaca9db297623cd0d1d1"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_description/4.8.0-1"]
+commit = "be88ff9e121bce1e9f6e404f1769d495145fd4e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_description/4.9.0-1"]
+commit = "e07711704966bf3f3edfff267c9aa5f198568e1c"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_driver/4.10.0-1"]
+commit = "ae57d90ac66663f94a0bbddf3179f2b9faa1d45f"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_driver/4.10.1-1"]
+commit = "765c0aa36d8a1f439c14912450b5fb26680e1fc4"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_driver/4.6.0-2"]
+commit = "3695599880353549fca84acca13857b39cc0e809"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_driver/4.7.0-1"]
+commit = "ad751c40acd188b0c2e7d866c0fafa2c58882199"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_driver/4.8.0-1"]
+commit = "7f786356cfe7642007db8a6c5951e142df54f2de"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_driver/4.9.0-1"]
+commit = "d6903e91e34e1dbd65d14d09e6379556239a07de"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_examples/4.10.0-1"]
+commit = "fa9e43c3e21e2256296edcc50ca3d299327cef56"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_examples/4.10.1-1"]
+commit = "ba05166bd9aeb6f933ba588c6f4b5a7a228737f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_examples/4.6.0-2"]
+commit = "7693fa5e39c96ec96ebc232ba9dbe404427ea24a"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_examples/4.7.0-1"]
+commit = "e132256beb0413efc066775f5e691eabf3b2356f"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_examples/4.8.0-1"]
+commit = "65816af54303d6bafed6e984214ba9f2003b0733"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_examples/4.9.0-1"]
+commit = "598132377ae1b6ee984bce0bdd889287a4bcfcc0"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_msgs/4.10.0-1"]
+commit = "5d1ab1235ae96464ceddca0b27e099da99160f4b"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_msgs/4.10.1-1"]
+commit = "8e3c2180d3841ee76c4e47c91bb579bdb9ab8d34"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_msgs/4.6.0-2"]
+commit = "0e3c9e03c64da16004aec517e347e26106fa6c45"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_msgs/4.7.0-1"]
+commit = "9d0383fa129f141079ba504f7c33dc41f5965a38"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_msgs/4.8.0-1"]
+commit = "b3a59a007078e3eedfc2be2643d23679e31724a6"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_msgs/4.9.0-1"]
+commit = "117930a77fef6a93ad31b9fbfccb079d88a371e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_rqt/4.10.0-1"]
+commit = "a64e6754edf82f1d3d20575341a47a83e01b4256"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_rqt/4.10.1-1"]
+commit = "e95d45110018f0b445a0d89206632cfe81b67c16"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_rqt/4.6.0-2"]
+commit = "78228d5388bebb30859d517ebaa5c672372c1036"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_rqt/4.7.0-1"]
+commit = "2a19283b55c98ad86f3f952e3e02dd51c475ee48"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_rqt/4.8.0-1"]
+commit = "8a1ef722dc63a7ed8ea174f6693a70c7943ac572"
+seen = "2026-12-20"
+
+[tags."release/kilted/microstrain_inertial_rqt/4.9.0-1"]
+commit = "c19c45e72c5ecaec575fe2438c5a88fb4cf5fa31"
+seen = "2026-12-20"

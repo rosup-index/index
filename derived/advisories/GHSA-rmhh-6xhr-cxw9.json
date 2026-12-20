@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-rmhh-6xhr-cxw9",
+  "modified": "2026-11-25T08:11:47Z",
+  "published": "2026-11-25T08:11:47Z",
+  "summary": "Memory and CPU amplification from special requests with many entries",
+  "details": "Notes: The Debian/Ubuntu packages `robotraconteur` and `python3-robotraconteur` are built from the same source and are\naffected. The per-entry loop was confirmed in every release tag checked, back to v0.9.0 (2019).\n\n## Severity\n\n**Medium, CVSS 3.1 5.3** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L`\n\n- AV:N / PR:N: special requests (connection setup, service discovery and service definition lookup) are accepted\n  before any session or authentication.\n- A:L: one request makes the node build a reply of tens to hundreds of megabytes and spend CPU time on it; the reply\n  is then rejected as too large to send. The cost repeats for every request and connection. A crash is not expected\n  with the default message size limits. This was found by code review and was not measured in the C++ library.\n\n## Weaknesses\n\n- CWE-405: Asymmetric Resource Consumption (Amplification)\n- CWE-770: Allocation of Resources Without Limits or Throttling\n\n## Description\n\nSpecial requests are the messages a peer sends before it has a service session, for example to fetch a service\ndefinition or to connect to a service. The Robot Raconteur object protocol requires a special request to be the only\nentry in its message. The core library did not enforce this: it chose how to handle the message from its first entry\nand then answered every entry in it.\n\nFor each service-definition request entry (about 47 bytes), the node regenerated the full service definition text and\nadded it to the reply. One message within the 512 KiB pre-authentication size limit can hold about 11,000 such\nentries, so the node built a reply of about 11,000 times the size of the service definition (tens to hundreds of\nmegabytes for typical definitions), before the transport rejected it as larger than the maximum message size.\nRepeated connection-request entries in one message similarly created one endpoint each.\n\nWho can trigger it: any peer that can open a connection to a Robot Raconteur transport. No credentials are needed.\n\n## Workarounds\n\n- Restrict network access to Robot Raconteur ports to trusted hosts with a firewall.\n- User authentication and TLS do not prevent the issue, since special requests are handled before authentication.\n\n## Fix\n\n1.3.0 enforces the protocol rule: a special request message with more than one entry is rejected with a\nprotocol error and the connection is closed. The Robot Raconteur core client library sends one entry per special\nrequest, so clients built on it are not affected by\nthis change.\n\nFix commit:\n\n- [`1888804495`](https://github.com/robotraconteur/robotraconteur/commit/18888044952348076f584a3e0e10bae17210d9da) \"Close the connection for special requests with more than one entry\"\n\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-rmhh-6xhr-cxw9"
+    }
+  ]
+}

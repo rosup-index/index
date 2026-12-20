@@ -1,0 +1,193 @@
+url = "https://github.com/ros2-gbp/image_common-release.git"
+
+[tags."release/humble/camera_calibration_parsers/3.1.10-1"]
+commit = "3c456a5b4ff1ecaa350012ab2cf675071d962042"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration_parsers/3.1.11-1"]
+commit = "f408d5907b6b6ca4714245ae37cd318a8e374df3"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration_parsers/3.1.12-1"]
+commit = "f8e370269f239990e1c796f76caab6467ae0a58d"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration_parsers/3.1.13-1"]
+commit = "eafdef1f4f5f7387a33c71ba2f7efaaab643d9d7"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration_parsers/3.1.4-2"]
+commit = "fbd3f4978e1c91bc5c4d4f177308c9f80edb4f72"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration_parsers/3.1.5-1"]
+commit = "31dcaea8eccbd0b6d93bf1c013c97ade65a669df"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration_parsers/3.1.6-1"]
+commit = "42d7b6341ab6c133a085a5905c84c53bf7e053ba"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration_parsers/3.1.7-1"]
+commit = "3b29d1f2c6bbf19b5f11a3facb82842267e1295f"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration_parsers/3.1.8-1"]
+commit = "82bdf2104505377042d96caa4c572cf1e4fd9487"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration_parsers/3.1.8-2"]
+commit = "3260ec76b11b7bfbc5079f6f08ea4a33606943a0"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration_parsers/3.1.9-1"]
+commit = "4d3bfae94d46f7cd60738c6ecfeba296ef5d12c5"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.10-1"]
+commit = "8a67bc33d0c7f0a6fbc818fe15c4814e4315a173"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.11-1"]
+commit = "724197dac50594164943172ad2ee3a641b714150"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.12-1"]
+commit = "a64e20d16814398515e689479883396491705342"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.13-1"]
+commit = "d863e0e5e6583ec46c9f8e1229040a803bedbd88"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.4-2"]
+commit = "9071abc79c7b7ebb9461fae6b63bb95c7f33fa38"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.5-1"]
+commit = "cc29b54531b4fffecb62537daeabbc4541ba5f6c"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.6-1"]
+commit = "cae78a9ca52b850836e5b1386a3001a0b4b5c39c"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.7-1"]
+commit = "20a69e002980486b3289577bc277da4311f62cd2"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.8-1"]
+commit = "433347bf9fe69bf1b6a19d4975a6ae55d7267ad6"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.8-2"]
+commit = "4f69c656401a24e4d6d6054093102787409f693f"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager/3.1.9-1"]
+commit = "f0a411982737960efeaddfe8cc5efe8ef1e65eb2"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager_py/3.1.10-1"]
+commit = "a1c46324683eef1ac13ba62c9a64ad01525383be"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager_py/3.1.11-1"]
+commit = "5fbde1f455cb3e8f403e5cf6f478175d339dab6f"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager_py/3.1.12-1"]
+commit = "f4917446b33792cbfe5c3b1804fcc328def4fc9f"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_info_manager_py/3.1.13-1"]
+commit = "76e95d6a67b94508f272e29fbf52f55fde7c1c5f"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.10-1"]
+commit = "4ef8f23de8574dfcca2375023314f41f3d739f1b"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.11-1"]
+commit = "a77cd4c92630f09ba9b18a29bd80c78a202115bc"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.12-1"]
+commit = "c03bd68d17afd85e44907b0451efe3bdb628a681"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.13-1"]
+commit = "cbf9229646643772f30bc6bb10b6d97774442ea8"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.4-2"]
+commit = "8bd7e401158ae0fd20805e7fa2619b2ce72b53ba"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.5-1"]
+commit = "9b2d99fac77e9d091d0364338f18b56c81998cd6"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.6-1"]
+commit = "5ef7ba992d86d6dc203a4150ea1c98fcd7771ad7"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.7-1"]
+commit = "6d01d1281f147445d63c981449980a9bc43c44f8"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.8-1"]
+commit = "bfd4a733c047cdff456a469a8ee4eb6f186771ac"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.8-2"]
+commit = "0749b8adaf5ce27d0b7ef937761ae7ec3724134b"
+seen = "2026-12-20"
+
+[tags."release/humble/image_common/3.1.9-1"]
+commit = "074cd45db37673a0f00fb6a7ef231ebbc0f26203"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.10-1"]
+commit = "8eb05968884d59ebe5cd8d0b30e296964b1fbcf0"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.11-1"]
+commit = "7fbe2d6c279c3bec8a9d914bcd1bc4084657f250"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.12-1"]
+commit = "1e60085398f5beab9b7f43c41c7095737404b8db"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.13-1"]
+commit = "3b0a697bb7fba3c0e44cf51856574249822d54a6"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.4-2"]
+commit = "d9b4608b5510eb68beb82b715f5dd4cc157fe09e"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.5-1"]
+commit = "e71f2eddb638d7333ab195a10b02edb31113547e"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.6-1"]
+commit = "12c609eecbc94d788627d8b92f26b9aa2368df4b"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.7-1"]
+commit = "23cfacc11e87101b0f0d24d2023cb63708018596"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.8-1"]
+commit = "944151532d961133cfab55498ce2889cbce3bb7d"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.8-2"]
+commit = "e5930d81e619622324025b1f685d011b998c7cef"
+seen = "2026-12-20"
+
+[tags."release/humble/image_transport/3.1.9-1"]
+commit = "4bfb3aeeca73a54ca6c89f3037a9dbd7a6c29cf6"
+seen = "2026-12-20"

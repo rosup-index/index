@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/gazebo_ros_pkgs-release.git"
+
+[tags."release/humble/gazebo_dev/3.6.0-1"]
+commit = "4f68e192e04a826be0524ce2e9f87d6477c55a21"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_dev/3.7.0-1"]
+commit = "a8d656f7e701afdc484024ef6dec40ae0d60c38e"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_dev/3.9.0-1"]
+commit = "2bc3a3fb269561123bc25feb2dc2f84c363858bb"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_msgs/3.6.0-1"]
+commit = "841d2bc9eff54446d02bd442cd54bd91dea5203e"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_msgs/3.7.0-1"]
+commit = "857f9b2fa536c73d5b64d6b90996f6ec599e97a3"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_msgs/3.9.0-1"]
+commit = "3d2d68c8fc30072dac4f27822b8a714abd4f870d"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_plugins/3.6.0-1"]
+commit = "becf22144e366b3f353f2a36485b5de0b016865e"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_plugins/3.7.0-1"]
+commit = "7c45be953deaa1f8119c69f5f6ff897eda7d0333"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_plugins/3.9.0-1"]
+commit = "79bc1dc4cc90e0edba2251d8f9dd1d6089281e97"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_ros/3.6.0-1"]
+commit = "7c15a406d965fa7cfa33e469e165c946267fc11c"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_ros/3.7.0-1"]
+commit = "dbc0fcb5202c48c98c7dd25043757e168aa19c6b"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_ros/3.9.0-1"]
+commit = "1556c9cddff01b97315b092690a1a9cb765862ca"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_ros_pkgs/3.6.0-1"]
+commit = "3c814c273f2f59e6c1f7664c159b9e8801aad5d8"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_ros_pkgs/3.7.0-1"]
+commit = "1f593a6a96d929a3929327e1a8ad22fcf0a44fb8"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_ros_pkgs/3.9.0-1"]
+commit = "9fb7ae556416e841320c2f59ff05f13889e880cf"
+seen = "2026-12-20"

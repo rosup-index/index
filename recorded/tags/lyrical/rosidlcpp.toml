@@ -1,0 +1,105 @@
+url = "https://github.com/ros2-gbp/rosidlcpp-release.git"
+
+[tags."release/lyrical/rosidlcpp/0.5.0-3"]
+commit = "8c887f901b14dff453672040ead33ae4432aefdf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp/0.6.0-1"]
+commit = "310a5477c77439dd3e5bfd05644f6f2ba86b466b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_generator_c/0.5.0-3"]
+commit = "8b47417e74f7d0efe1cf68c2be6d8cd0d5a9bb7c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_generator_c/0.6.0-1"]
+commit = "51d947c28b5ea75cc524dd31178262a0ca67e14c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_generator_core/0.5.0-3"]
+commit = "e9bcfd12696f0435ba90a2b1916be2e66ee32895"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_generator_core/0.6.0-1"]
+commit = "1ffd1cfdc2ee6d2965f08b7612c49d502166e367"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_generator_cpp/0.5.0-3"]
+commit = "3bb4511eeaf99f5152ff0c61624e57b34fd408f6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_generator_cpp/0.6.0-1"]
+commit = "b94ee17b7b44f5aef57f9d00c526e8aba31eadc9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_generator_py/0.5.0-3"]
+commit = "0e00ffb5904225adac6043ad15fc0af746c07984"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_generator_py/0.6.0-1"]
+commit = "2d9f4cf05ac6d6a8d7fd94ff8d9c52cfb19be404"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_generator_type_description/0.5.0-3"]
+commit = "f4e37c19274e6ff4dad069c517d5e0747fc5927b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_generator_type_description/0.6.0-1"]
+commit = "82d76012b56c87e7f9319dd859fd405bcd84b25a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_parser/0.5.0-3"]
+commit = "3f108f33f5058abea5e0e26683c6245b374b9ba5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_parser/0.6.0-1"]
+commit = "fc182487c4f18d41601c0edc5f5dab0ef5780b64"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_c/0.5.0-3"]
+commit = "7e22b347f0ddff46196baef363d29f633da23660"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_c/0.6.0-1"]
+commit = "7d2302abb4dded200d4fac91325ce24d7e07d7c7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_cpp/0.5.0-3"]
+commit = "3a87e74a1cf0cf5475dc609b569982b1be1f55f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_cpp/0.6.0-1"]
+commit = "d0d11808417eeaed7232336069717379d7017254"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_fastrtps_c/0.5.0-3"]
+commit = "915a9b4d92db577699b1f7a17bc477007c3ad35b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_fastrtps_c/0.6.0-1"]
+commit = "4fcb9f40e12ebf7a62109e9af80be585e98ef2d5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_fastrtps_cpp/0.5.0-3"]
+commit = "d28076cf9dc2324acb38eda220bf5a1fae18378c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_fastrtps_cpp/0.6.0-1"]
+commit = "cc40f052645c17e2213a11c713d8b6ead78a3cff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_introspection_c/0.5.0-3"]
+commit = "aae47dfb09ccc845b5ae072a72a4ba4991472b0b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_introspection_c/0.6.0-1"]
+commit = "ee0b7a29dcb1578e63a5f05ceeba83ba7e21a674"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_introspection_cpp/0.5.0-3"]
+commit = "888ee952ee83970636604b3f6be5b22436aff70b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidlcpp_typesupport_introspection_cpp/0.6.0-1"]
+commit = "0501fcba3921ec35e4e41034490bfd09c3131dae"
+seen = "2026-12-20"

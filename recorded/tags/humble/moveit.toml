@@ -1,0 +1,1637 @@
+url = "https://github.com/ros2-gbp/moveit2-release.git"
+
+[tags."release/humble/chomp_motion_planner/2.5.0-1"]
+commit = "47440cee48e6cba62267fd420ea89790a9b68a24"
+seen = "2026-12-20"
+
+[tags."release/humble/chomp_motion_planner/2.5.1-1"]
+commit = "e6aedfb338c8028d61a9fc91fd990e4922dff4ea"
+seen = "2026-12-20"
+
+[tags."release/humble/chomp_motion_planner/2.5.10-1"]
+commit = "7d91b54701fe87f72b3cc2c4e29b252635d0fc0e"
+seen = "2026-12-20"
+
+[tags."release/humble/chomp_motion_planner/2.5.2-1"]
+commit = "b7dc6ff6230d4805b35467698b61da257e783e34"
+seen = "2026-12-20"
+
+[tags."release/humble/chomp_motion_planner/2.5.3-1"]
+commit = "2f3b97cbf2e0a7f256be1e9979fb33d95d52cef7"
+seen = "2026-12-20"
+
+[tags."release/humble/chomp_motion_planner/2.5.4-1"]
+commit = "fe386cfc5c35bcb8e91d4c36bf8f07d8c87a9056"
+seen = "2026-12-20"
+
+[tags."release/humble/chomp_motion_planner/2.5.5-1"]
+commit = "650a68df2cc8750a145079cf391cf7b7f4c3d8ca"
+seen = "2026-12-20"
+
+[tags."release/humble/chomp_motion_planner/2.5.6-1"]
+commit = "1216ba64c00daff99ea4bc5959e3c7240bcc9468"
+seen = "2026-12-20"
+
+[tags."release/humble/chomp_motion_planner/2.5.7-1"]
+commit = "0a8c9fc6b3286aaae13a6f1694f2203e3c6b0e93"
+seen = "2026-12-20"
+
+[tags."release/humble/chomp_motion_planner/2.5.8-1"]
+commit = "af9b02a4251c28cda76ae6a079d8a12f7bb2ffd9"
+seen = "2026-12-20"
+
+[tags."release/humble/chomp_motion_planner/2.5.9-1"]
+commit = "33cf5da5fe5635ee3705895bbaf2631676e28ebb"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.0-1"]
+commit = "219ceeef24365f220ad26f07cbc0ca705170587e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.1-1"]
+commit = "3109c8038f7f54a56cb82e5b989eee07e4a595a2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.10-1"]
+commit = "4792280698b3da32c82abff12ec95f02c9dd05a4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.2-1"]
+commit = "41fd48a028f0730287d8c710faf7e074e15d0239"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.3-1"]
+commit = "bc4645ede1b5135a5ff1435d7d0d725464fecb97"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.4-1"]
+commit = "3e2463d517070242103a7b5c60977e075d9f4a48"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.5-1"]
+commit = "eb62dca94321b76f42855b2c7772c95670ec174c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.6-1"]
+commit = "5db8051930acaf9ad6e463faf8bfd5859a6d8aab"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.7-1"]
+commit = "9873e277c2882f4e4398dfd36a4b1a5fd17f0ef6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.8-1"]
+commit = "5e455245be06b9ac0584b066c11c49802cc627d3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit/2.5.9-1"]
+commit = "33e15f3d43c090de778fa20b0539aeccbb71c4b0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.0-1"]
+commit = "52ba71da4f1064ca8223469779b8958c2ec081a2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.1-1"]
+commit = "a5ad3486e899792217673ff8f957aeee5bba394c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.10-1"]
+commit = "96fd5b4dc098a1308c61fc3bb54fa44e63d416f4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.2-1"]
+commit = "c80ea1dda38b108f8d56a59178d99de1851ba58c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.3-1"]
+commit = "0a9445476a124798c972a2b958282c45a00a3ab3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.4-1"]
+commit = "97135c51f79d3158ccbcd6c3812895115ba158cf"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.5-1"]
+commit = "043ad57ed8a1cf34df4fd08f1bdc5c44dbf40358"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.6-1"]
+commit = "c3d82248d325184e48b95a9ade305ab926d76da8"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.7-1"]
+commit = "1400c8983842543b927a39d4ac057666e55754a4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.8-1"]
+commit = "da8613151bbf18ade11be1ec85f7fc328afbe802"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_chomp_optimizer_adapter/2.5.9-1"]
+commit = "ac61f5f5c31dc5bd6684914b0cbf761d333dcb0d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.0-1"]
+commit = "ab80ca85574a6097e137fcfb9d13e31a67102634"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.1-1"]
+commit = "42b45b1bb24a40aeb00345dfc73617a541a61b43"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.10-1"]
+commit = "ccbe4c213e5095e8dc04d29f12c6ccbd317822c9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.2-1"]
+commit = "e8976e8481988056fa87f50382c0caea6c23da94"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.3-1"]
+commit = "2fd77b068d4c3c84e37115af3820ed6b94659895"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.4-1"]
+commit = "0af648c98498e1531da3cf79209020409ef20aae"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.5-1"]
+commit = "275d2376bb4449b908587033ee872c21826d9efd"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.6-1"]
+commit = "1cd514aeafc050bd1cfe3e93cdc7bf762d1e468b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.7-1"]
+commit = "638a53c00a829e1d31ac42ad298c713e898eaad2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.8-1"]
+commit = "e9a27a9becc8757e9e565d57b39e89130e388eaa"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_common/2.5.9-1"]
+commit = "39b249e6bd4e718f092e582d3fbe993f153112da"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.0-1"]
+commit = "bc76b24daa81a6488934412e62c86498c0a27357"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.1-1"]
+commit = "830e8af3f7a3e286940e5f0e6c247091a2544282"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.10-1"]
+commit = "e7706fa2db370beffec6894b30ff771f46f53d81"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.2-1"]
+commit = "c130c8b284eebf35dcb194cadf46057f7d1ec29c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.3-1"]
+commit = "6a45a9568e6b1fe062e410da630e8458f0d73be0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.4-1"]
+commit = "9a5ced20ca78c40cb9a32b6260d52b56ba52c154"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.5-1"]
+commit = "a727b5d5834bddab83e4b434c30106a6972bcd8d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.6-1"]
+commit = "8f3d45ef63f9574dc0ed376a68185e9b16b3b03d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.7-1"]
+commit = "731ca94955809c9782040e8975bd90406da258d5"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.8-1"]
+commit = "c7df56f98022b2e9df1a69ef02b4ba19dce5ad57"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_configs_utils/2.5.9-1"]
+commit = "d2fc637b9b26047678cb90324accf4bc7819ab66"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.0-1"]
+commit = "5ae1e7947d1a918135dcc94dbf92317d1fa7ce07"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.1-1"]
+commit = "9654b61ac87d99cceb0293f4997651394307fcb9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.10-1"]
+commit = "35fb9b490c0ce2591511c0b18e2cd695542ebeb1"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.2-1"]
+commit = "dfa007fe310413065a442ad2010780ba8d274e56"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.3-1"]
+commit = "6f5a5e6fa77ac0367a9667e7f57cf78b475862f9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.4-1"]
+commit = "79c1f37716674bac61efab5411193a12731262e3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.5-1"]
+commit = "6dc6b3ff5599a0a3a1cc2d5d5a3fa6c029f8d489"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.6-1"]
+commit = "049634f30d0dba1d3e8b170a8a7917e967fe2cbd"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.7-1"]
+commit = "39d6bde65cde45affbe6f42434e3b7febc36bfc9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.8-1"]
+commit = "2e5d0dbb037fa4c17d7346a3a86ac1dc6354c2b5"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_core/2.5.9-1"]
+commit = "38d63b8e7e4c0ec595a9106dcabc3a81c9ab9a71"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.0-1"]
+commit = "8858052e2b84a0c758f202909a2b5558c33294c4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.1-1"]
+commit = "432577ec96c7735ba9f7c9979fbcad0fd4ca4200"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.10-1"]
+commit = "fc97c04af8dde75911886df04ba98d724cf12fc0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.2-1"]
+commit = "85d3647615a0c1b48e79c5f0b7681d4a3e836115"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.3-1"]
+commit = "b769fc91ef1bf6bbe372e4404ca42e3d27603c3f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.4-1"]
+commit = "c960f0e302eaca9247fc2a463e62e646b5d01938"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.5-1"]
+commit = "b69f728a0414a86feb16d16f7d688533b31d4b75"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.6-1"]
+commit = "2cd604bfa59fe76bf2ff1251c0960d97c270c4d9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.7-1"]
+commit = "465f1c7aa33346db9ecb1086781a2d12a8501d29"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.8-1"]
+commit = "3a53f29128d64e8f3e913ecbf1e08c6add78818b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_hybrid_planning/2.5.9-1"]
+commit = "db55cf8086794cc2f9d74a6ea673c32022add554"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.0-1"]
+commit = "7e8e4562cb20208ef787f9e893091d53d2449f4d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.1-1"]
+commit = "1339ba97360065c920ecb29ad2d8344dc153c37b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.10-1"]
+commit = "40eb5405e8a8c1f9c6e2d7ac84f03b35710500df"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.2-1"]
+commit = "e7376eaecd1bd2d84d85b29dd868bfb6acd7fef6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.3-1"]
+commit = "7013ee916a5038f6d514c57d95bbec710ed88524"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.4-1"]
+commit = "585492367a5541db0a3b4a59cbe0919378a29d2c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.5-1"]
+commit = "63e016b34c0720228212e12aed0acfce5217d802"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.6-1"]
+commit = "e53ebabbbc44d4b9f306c26f00347d48bf2d90a2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.7-1"]
+commit = "d4e5c6501e00955f677282f3f43e3588992c47a3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.8-1"]
+commit = "00b529ecbb9c12e086f1d8468d6b173ee54bf102"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_kinematics/2.5.9-1"]
+commit = "1cfd9fcffe35e13daa1b1971077df7cb22ee4d34"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.0-1"]
+commit = "74bb76d393ae2fcdc8db6331416fedd0334ac67c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.1-1"]
+commit = "0c5c14056ea530c8bf1a6dcd994053465cae3754"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.10-1"]
+commit = "bad05ef25b4f044bd51205f9e969568a4e45bc9b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.2-1"]
+commit = "0f0faf3f4f1146e88a94060cfe5ff4aa279390e9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.3-1"]
+commit = "08d784ebf2d84b7d9aa8bb8f403619d2645f3750"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.4-1"]
+commit = "894f116f93f99966dfd742ada0a53d0287ac9534"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.5-1"]
+commit = "6ec6fb830b54aaec75992189e5c5b22fc858e944"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.6-1"]
+commit = "5f5f19baaab719eb35d5f3a422fcebbf41b5b822"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.7-1"]
+commit = "1b046340c618598f2aec966561ebab2203106edd"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.8-1"]
+commit = "1181a577448811cec59cb8ed2e94b0277e231788"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners/2.5.9-1"]
+commit = "d3682c88a5338760ceaeb9100d9943e8e672d305"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.0-1"]
+commit = "d22cdca8b341b0a9971810f93004b559a7f2e9c1"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.1-1"]
+commit = "0f6344415176bdab5e60974afcba56238f85a86f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.10-1"]
+commit = "c3ae1f8db46b67928796280ab40a23d38a89c689"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.2-1"]
+commit = "f978cf0159cfb797efcd45fc760eeab77ab6ccf1"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.3-1"]
+commit = "be00ce11b710aec6e8e818aeb040fd4849913261"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.4-1"]
+commit = "f5d5c8b8b70719e8494df4a7d23ff9129f19f9d0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.5-1"]
+commit = "63b1171c519d91f33d10602b1557805934f01ae4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.6-1"]
+commit = "fbb628154333b76414c0f10d973d70cce3b32772"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.7-1"]
+commit = "8b1e30382e3948a5cccaf1fc668f0c49b7dbcde4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.8-1"]
+commit = "1be79b218a12d67405f69d7cc9404c9783f71c17"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_chomp/2.5.9-1"]
+commit = "2798130af45357067961203c6a6ba5eef086263f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.0-1"]
+commit = "dfdc74fd488f1657e12bba0f423fec49c14bf1cc"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.1-1"]
+commit = "2dd4eb87dcef1a49172e405d251e839844a8b03c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.10-1"]
+commit = "aa90615070cadebbe97ef1306ae4f231d0657cb9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.2-1"]
+commit = "accfa5ae326450766cd700c4ea328200b4002ec4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.3-1"]
+commit = "b7aadd0c50900b8f13e7f87b8a0dc7f66a21a992"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.4-1"]
+commit = "c86f03b49f059c7f8e890f19d062f70056c73b68"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.5-1"]
+commit = "b74a004ec21aea6d86d8b1a0eaea75ce4b5ca6ce"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.6-1"]
+commit = "c3f4a3d0e4af93458e75d4cf023e4004d82c3a41"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.7-1"]
+commit = "203aeb2f88667c395a2f2699ef6efdc971d93568"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.8-1"]
+commit = "5751ea6294a4c741355c418511e0609b225f84cd"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_planners_ompl/2.5.9-1"]
+commit = "30ad05b4a169d9bf160a78712f6f7e5ca7da9f17"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.0-1"]
+commit = "f6dab7204aebf0d082ffd0414b444f598e09febc"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.1-1"]
+commit = "ee1c1e584013f86c384f2477b2f2672b7b50e786"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.10-1"]
+commit = "bef45ffdab65918a6d1c108930d9c6c103d17fdf"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.2-1"]
+commit = "f5c517193fb1103bdbb120ed668bd52bf5cdfcd8"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.3-1"]
+commit = "2a4e8a2e0ea4706fec17b19f7abc3870652027e4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.4-1"]
+commit = "ecf58f9497734f7994c587d575b7e8c8390fb81f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.5-1"]
+commit = "1136b2e7d65fc223548de05401d683ad9bee623c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.6-1"]
+commit = "1d43031383aba9c7228e5ac3868a9a9973b7997e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.7-1"]
+commit = "8b35944e91063b8542c943c3c83516038d83798f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.8-1"]
+commit = "eca2d539eca84f82ebe50385a6ed200ec09d61c2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_plugins/2.5.9-1"]
+commit = "55846cab7cb71c2b7d36c3482bfe6302ff76b608"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_py/2.5.10-1"]
+commit = "bb17053d1b0b6329b302fb43db11d350262a2db4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.0-1"]
+commit = "0a9252a04d98772b8926453c6d480a043f18362f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.1-1"]
+commit = "f66534a840ea2de26236bfc73c270c0cb3e2d85d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.10-1"]
+commit = "b6d2e2dfc4aa05b0a344958f8c7ba51e606744ec"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.2-1"]
+commit = "07f52b17b09fa0c42731721a296cfdefd9fbf998"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.3-1"]
+commit = "5b351553cefbc4d782ccc8e72e7df5a335d8e04b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.4-1"]
+commit = "3d87aa35a50faca36ceb1022ceb2177c293922cb"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.5-1"]
+commit = "e16f23c7b6a2974f8ccfcb68391c683d611f980f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.6-1"]
+commit = "6561eef9cd1794d8d9e428720d6533b221c79257"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.7-1"]
+commit = "e09b7d006093fd0665fefebbb09c5fcf46fed5e4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.8-1"]
+commit = "48489da2c531840a1248d8b852639fc3d19dc9d3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_ikfast_manipulator_plugin/2.5.9-1"]
+commit = "fc02883e8561ddf1a8f376ae1f7522e7f4d07a0e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.0-1"]
+commit = "3a468c4f046b21d9a1ff09db584c047d20a1cc91"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.1-1"]
+commit = "c57e1b03c1e59483b54ff8d3242647740961bcc5"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.10-1"]
+commit = "2f28ddee4c31e2b0cc93b36af55ad1b9830a9cc7"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.2-1"]
+commit = "185950831b133f50e1d0a133dff080b0874d2963"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.3-1"]
+commit = "02a59a20a6eadc9394ba35e1060dbcb5a800491a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.4-1"]
+commit = "dc3db40eecf58e5d7794063003dd584ec1d93255"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.5-1"]
+commit = "67ce85f59a4113ae6c2bda0d72bda9be021de29b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.6-1"]
+commit = "d9458c65dedb1a37e62451384abd80815b480112"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.7-1"]
+commit = "ac1f9293fffdfa2d4ef00d2057ee910b7fe71edb"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.8-1"]
+commit = "8133aa792ba8bfcb24b928da48dfab78b642bf5e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_moveit_config/2.5.9-1"]
+commit = "4978d5f5ce2af0b58add7ecb40e84aab9414eeb9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.0-1"]
+commit = "88f902852d1743f597f718ae6dc5ab379e7e838a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.1-1"]
+commit = "d544ec47ad4e978458f447f2f8b57a8406aca2e2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.10-1"]
+commit = "7dbeb6f49a6ead6631fcc570f416c041fc7c2990"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.2-1"]
+commit = "ec57ee6f4dd4059af236569972047e9a5606aa26"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.3-1"]
+commit = "8839207c00e57487eae711a130fdd1a18130cdc8"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.4-1"]
+commit = "8458941b4d7ad1a6723fc94b8c28b69b3c33fda8"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.5-1"]
+commit = "8a93483491df6287913cc30b80d60c00792438e3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.6-1"]
+commit = "55beff65130fe1e72e74aa821bdc019f20efe8af"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.7-1"]
+commit = "6a0d020b44ff97189eedde9d06b31e616fb9d134"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.8-1"]
+commit = "1a5e82edc6ee2bdeacdbabae98e1bb5189fb5066"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_pg70_support/2.5.9-1"]
+commit = "066fa62279ab3ce47cc971e11cda372739625bf6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.0-1"]
+commit = "693cac4f22b9529894631cd05d2d2e114fc35a3c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.1-1"]
+commit = "6c12ee4e59b2d7035daa985ca5e3abbb83a420e2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.10-1"]
+commit = "6afb88e1c768444b92dfe543efea00371dfeceaf"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.2-1"]
+commit = "a7e4f465daeb2c37fe0a3f99973f6e6ec521bf53"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.3-1"]
+commit = "894414c9498cc1daa7618b54a45d12030690a6d9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.4-1"]
+commit = "b88cc4cf25f26213171b5a98c91af330e5569be5"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.5-1"]
+commit = "0a1084b22db7f984d75162a1796dd98314a58e54"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.6-1"]
+commit = "4c8a97115ce33db261c343ddcadab89a3ff19c97"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.7-1"]
+commit = "e433909e28b6b6d87b98ea95b0d2d794297a8a44"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.8-1"]
+commit = "15269fc40bf73f3bfb986c1ffac7378e422489ee"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_prbt_support/2.5.9-1"]
+commit = "5b15b1b0df9d841d0b09466bb3428ba4a22a0a3e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.0-1"]
+commit = "cd2f4c065c14a158a552fc8d1bc85f90e0d859c1"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.1-1"]
+commit = "e8da240596485cf96615b246178377522800a644"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.10-1"]
+commit = "df7c71afebc3f60f89724752d8511387c98744fd"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.2-1"]
+commit = "dd42d176657f61500f212a58d26f2fc46514cfc0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.3-1"]
+commit = "b7d8f94da33b2cb8b79e0cdbcb878db86645c0fc"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.4-1"]
+commit = "edff935949f97eb09194924f180a7143ed52db69"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.5-1"]
+commit = "7cc6ae3d5a140f180fa434e0f10d47f0d91c17d0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.6-1"]
+commit = "cc9879b7c2bfd1ed4b7beaa6084b2f7d59c68635"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.7-1"]
+commit = "f65741ea61bffe80c91828e3b1eb59b278430df6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.8-1"]
+commit = "fe5fde179296480ebdd07b30d9146c62c051c54e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros/2.5.9-1"]
+commit = "5b7120fc68b580798c1985f3177f8987489b1183"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.0-1"]
+commit = "f61f88bedcf353873c91648d18d6825fb28271d9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.1-1"]
+commit = "d76f81ad958dcc598c7deac0349516473a8cec7e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.10-1"]
+commit = "5c613f624021ce3f57fd008cbda37c0dbabf62a6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.2-1"]
+commit = "62a63d278d930ac9b92856ad840dc2d505b472b0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.3-1"]
+commit = "986508309cfff093befa4cd6678c2909bef3ec94"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.4-1"]
+commit = "6abbd3dc2191adef46e717e97380371d965f455b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.5-1"]
+commit = "313e8465eed8014d144e700d916d45cdd2f2c059"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.6-1"]
+commit = "3f5f78907bebec06358618eaa2ae5ed7748c39c7"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.7-1"]
+commit = "9a2c683000ae1dbc21210fe905b14bd20097ef5f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.8-1"]
+commit = "f49c7f97756127448530bb2472c7727a22cedc0e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_benchmarks/2.5.9-1"]
+commit = "c6e4a515460b0680bc8ac1eddda53d1cfe10cedb"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.0-1"]
+commit = "2858beede0da02ed144f73b0886fbdda3bc53eb9"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.1-1"]
+commit = "8ef358503fbecf0b98ce9bbed12cd0df3652e22e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.10-1"]
+commit = "a0743034ed2e72d899e8082ffe90f4b56310c1d3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.2-1"]
+commit = "ae8f302f9c28f442472cdc77c71d497947cf9003"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.3-1"]
+commit = "28348c1b4b052bb3fe49aa881b63422f73ea9481"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.4-1"]
+commit = "eab1301ae57f569b6d072f0d2be80ada1831a5ae"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.5-1"]
+commit = "e23bc261bf95ea3576604575efe1d181a8604b11"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.6-1"]
+commit = "8deb619b2566d297be20db85cd4392a3dca8e1ce"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.7-1"]
+commit = "2ade9fd38a321e5f35cfbe30a3f1f897529d4269"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.8-1"]
+commit = "8e8056b0373ad8af3d52c59068eddd10a1c28433"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_control_interface/2.5.9-1"]
+commit = "bf9b7415a06f51f6d9a3f7a5f1aec6b42b9af165"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.0-1"]
+commit = "8f0a2e4a7891ae7cd3be29fef704851ca2ce0b44"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.1-1"]
+commit = "fad33163212961a91351759e368a074fd5be341b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.10-1"]
+commit = "66d37b40594e2b0ce8e8bd407122d20791d8c3b5"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.2-1"]
+commit = "7b31deaea48eb0f1053177f4243f6cd67d03b9bb"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.3-1"]
+commit = "e0b81c56bacd94f6b4e6e0e5f8e2fd62ee5fff55"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.4-1"]
+commit = "b4f0134cc3cb70b340f0a3ba0b4f163177c6fce7"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.5-1"]
+commit = "0ebc02e14085347d0240d45c0929149e2dfb3b6c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.6-1"]
+commit = "5bebc06089eadbea1247e9b0f82e8dcd46ff151b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.7-1"]
+commit = "f67daa14051841f8e9cbcb098e02ab6638bd98a5"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.8-1"]
+commit = "1bd1999dacf4ad6643982e1956407c223abee0b4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_move_group/2.5.9-1"]
+commit = "8ac6cce4e0022bcf56bf987d6a0352bf9c85fba8"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.0-1"]
+commit = "8c4b283e812bd457360ecb6fac583cbbc9001dc3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.1-1"]
+commit = "4645d7588677129a4877691f3d02e53ea1583efc"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.10-1"]
+commit = "091645be8723506e9d87d8b31ce3402b22458451"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.2-1"]
+commit = "6a4d76a592e97c5e5047e0e8b42fe3ee0c4e480b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.3-1"]
+commit = "3716cac85266c59a7a6a7f491204e3e747e90278"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.4-1"]
+commit = "c608c3b863c428331ffa2477c9735ac05c4d2a9a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.5-1"]
+commit = "5bbdda11e8d1f1a1610689cedcb38829f7de86ae"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.6-1"]
+commit = "3bd9a553b8d7cf6b4fda79378820d0001f35f192"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.7-1"]
+commit = "0e56ca0a75d88ba4b0d2e5e2f6f378896c1b8a58"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.8-1"]
+commit = "5842a9339781e291cb93f288100d57e52e95d7f5"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_occupancy_map_monitor/2.5.9-1"]
+commit = "90ea4b5c70e730b070f236c65beb68e156b4ed82"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.0-1"]
+commit = "a75f557c142226cc66676478eb6584d0e8be7858"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.1-1"]
+commit = "109989144cd8bbc5751f29ea996c7815ed3c22cb"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.10-1"]
+commit = "0d86006d237b3151dbaf9e3b2ff9add1a125df81"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.2-1"]
+commit = "90dc15398b83bc088b2d65063e61bd33e6d44d93"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.3-1"]
+commit = "7d407ecbc7dd17ca5f5d936d4b7876125d680408"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.4-1"]
+commit = "23138a03fb6dd6d31aba40eac03f2cc8d0a62dcc"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.5-1"]
+commit = "d489ccd1f943014d096fdd1f6bf60cb0993b3086"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.6-1"]
+commit = "814dd4601c75df57c8a302072184590cb993cbe6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.7-1"]
+commit = "ed47622e3854a6aee1c4261197acb39384ac3147"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.8-1"]
+commit = "a85861a98d60d8de69ca88f9230f25b2c3730eab"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_perception/2.5.9-1"]
+commit = "296c84004926bd6ef4a4564af176a6c9ce439f9f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.0-1"]
+commit = "ab57fd31bfe9547d4fe7fd1a3a63eecca9af49da"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.1-1"]
+commit = "b10fc46f6384377fff98f65a44ea1bbfa029512d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.10-1"]
+commit = "c62753946ae3629a8cb745767844f7e69ca51489"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.2-1"]
+commit = "ff75e69ae0d070c10b92ff2578035a8a9fc49f87"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.3-1"]
+commit = "14fa320cb06bfa06f56f7a84a63d6775d3cf791c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.4-1"]
+commit = "33fdb6b3d3ad0c5becedafdc85e4fba22cb87c4f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.5-1"]
+commit = "5b79cf2c979996761f7c074526962f9dad8a8ccc"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.6-1"]
+commit = "03013e8c9af168020ab24d2ab6445014fffd15e3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.7-1"]
+commit = "8f7a74545fa2e5307e621b4389834432e99383e2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.8-1"]
+commit = "9c8e9c610c28af7c797830af178bbbfd294b535b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning/2.5.9-1"]
+commit = "152f22ce10d1dae2280e403666bbdb599fb5f25e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.0-1"]
+commit = "667f91763849d18af87e95fd98c869808add5817"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.1-1"]
+commit = "683d136936910014f1e72e9e1a7a82e24a704c19"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.10-1"]
+commit = "ea79f537ad2d3a0704925ceb5fbf7a21a1cdd96c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.2-1"]
+commit = "7861edf9d30bb3e423e223ecd888754ac5162ad2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.3-1"]
+commit = "8731d86f4e55f0738fc66b011ef915d665a4d591"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.4-1"]
+commit = "48cccf7047919416bb74830e2a1c454c0b2650a8"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.5-1"]
+commit = "29844f13e11cbeb4e382146c58a96827ee125cbf"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.6-1"]
+commit = "f40529b759594f9ccd9aa4315a533086baadb355"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.7-1"]
+commit = "3d4d3b79f74c5492c4b7b7912dd07e24fe2f5b67"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.8-1"]
+commit = "6944745760ce8e1cb6bb8b179ee8af0fbc1ce2f6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_planning_interface/2.5.9-1"]
+commit = "8cf65b1cf790a76ad7fb53bd24d0b02719727251"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.0-1"]
+commit = "047837c1164abcb3b4d17bb8d28310ea32900137"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.1-1"]
+commit = "476922e33704b2127f6a4b0a96baae7119399638"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.10-1"]
+commit = "538a8f4e12a111f12bb294ef1bd4630f7bb3d8fa"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.2-1"]
+commit = "24293b7d9d013acac70fabd71c44e7fdde2f7d1c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.3-1"]
+commit = "d610079f78a40a4e388c3d719ffe6bbfef67826a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.4-1"]
+commit = "0e2dcde64b8a98ca5c66c8d305905702eaab0606"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.5-1"]
+commit = "7d0850daebba38e97e03fbe5d0100634cfdf06c3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.6-1"]
+commit = "a7c19f3ad9a47346ca4a77352fdefae897c7cc18"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.7-1"]
+commit = "e1723ddf2e9bf8638a8c310d8d6d82cbe91f8854"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.8-1"]
+commit = "ae5b488b759b6cf5927fcd5b6334eee1e1558972"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_robot_interaction/2.5.9-1"]
+commit = "78bd8f68aebf0df20f1e0ada48eedbb2961ee260"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.0-1"]
+commit = "3de553ffd9c11ffb94b414fc9160c08ba536350d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.1-1"]
+commit = "4ca8f76ee703ba555ecbc8931adcd9e06b8d44a1"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.10-1"]
+commit = "0e679943106d5e8fa64a26a0ad5f0ac2594fbd49"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.2-1"]
+commit = "d2776f33687e3be2d492b01b089546a5d23df479"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.3-1"]
+commit = "c3d8596f2b7e3885e288766c15cc4eb172910601"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.4-1"]
+commit = "ada5edae29b39ba115bb8e89dc1da552efadb6ca"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.5-1"]
+commit = "395123159e345d381afbcb74121168ddaececb05"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.6-1"]
+commit = "967a35a1d5dcbc13a40c8642a698708154725535"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.7-1"]
+commit = "9a6104fd1e43845a98438d3b824686f0f904143d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.8-1"]
+commit = "9a9c26c96fbf8ed84768b4f6cb230e4bd16e2ff2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_visualization/2.5.9-1"]
+commit = "dfb69bc4674dd294871685bd1f624f871e8a0ba2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.0-1"]
+commit = "f54fda0f3c2d6d2188dd05ce2715ac7334b8f45e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.1-1"]
+commit = "5339ed1d6ad4f1c66405cfbf2f338c0a0daf2f2a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.10-1"]
+commit = "0006407abf2adc9fbc8922ad0a2b532c9eb377de"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.2-1"]
+commit = "41f06d221cd7b8102f2f001e5157537d59ad52df"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.3-1"]
+commit = "244948527591485da9f38e1f8841223c2f293488"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.4-1"]
+commit = "0d02a7e1c6a1c6437219be76cf586b371bcba440"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.5-1"]
+commit = "f04ab34d478ebd166e2f4e44585e37f941c8b5e3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.6-1"]
+commit = "f4c8e4481c8820198327dbf2f5887357bc3d8464"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.7-1"]
+commit = "7d00d2f2c6686692f3183790b06971d2acdb6ab5"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.8-1"]
+commit = "02268fa1560e880facf7dda16ee80d9e00476ce5"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_ros_warehouse/2.5.9-1"]
+commit = "b35b95adfe668e87bfad17d0e74f9c0cfc04e201"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.0-1"]
+commit = "9e040df1d59ac2bdbbf54f80529fe1118ae186f7"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.1-1"]
+commit = "f33965176a889abe8e6dc44e71a88d65bd43f6e6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.10-1"]
+commit = "522d9591e58c9937fd147852008283f0f11aaf01"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.2-1"]
+commit = "afd999dd4847df09093b572f62aee672a44856ec"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.3-1"]
+commit = "ebc99ed7a2b9e5c237dd6e8e2ecb3a618141793a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.4-1"]
+commit = "19346919a4225ecbcb6129281dc34ede94be967a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.5-1"]
+commit = "6a1c4415a0b70c003a0fd4953add50788437d265"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.6-1"]
+commit = "9d6f5e6f9f0b5251be4f465026006c204dc410d8"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.7-1"]
+commit = "d8880bb63576d442b5d68b488a9eea30540f7d16"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.8-1"]
+commit = "e499b18e5c9cd922fb888e2cb5e7c85a5a7334e7"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_runtime/2.5.9-1"]
+commit = "99a5c690412fcec1e05e85465a18151788aa60a5"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.0-1"]
+commit = "fab83717f6d9e92a68566d44c230a37418b550e0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.1-1"]
+commit = "6ec602662e6f0d2ce1c84983659598774765d8d3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.10-1"]
+commit = "8669acc5d97d2b6dcb50cf3552ed4cd51db35e04"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.2-1"]
+commit = "6a56bdb3ab9d62b16133cc2b97462fc5e22b3f45"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.3-1"]
+commit = "0f67bf0a813eb7dc3e016dab26759828d2215d2d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.4-1"]
+commit = "5c6f1ca46d91bce2420105600b7a369f274df4d1"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.5-1"]
+commit = "70b4262e93595559d0bef1da6255c8f2dd3a818c"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.6-1"]
+commit = "6a7877b5dab550d7ecfa8e8bbdf45b025b832704"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.7-1"]
+commit = "18869715dae328032e960c2201c757db2ee1f278"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.8-1"]
+commit = "585df932aa0a337b05fb8a96515da1de6fc2688e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_servo/2.5.9-1"]
+commit = "0c61ccad598821e2aa06888e36f0db24a9e8f7f7"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_app_plugins/2.5.10-1"]
+commit = "b43babe3964e3cbe65da4e91380727bc7058b373"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_app_plugins/2.5.2-1"]
+commit = "391607d1623380063e1b095c61e1ce611660a475"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_app_plugins/2.5.3-1"]
+commit = "efd0c05553499265249681d83753f5a1c1d9dfa0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_app_plugins/2.5.4-1"]
+commit = "ee4ec2b7bc34445d47769fc747065145e43928e6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_app_plugins/2.5.5-1"]
+commit = "d0af8bccd323ce421223630c75afff601adc7e93"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_app_plugins/2.5.6-1"]
+commit = "c257ad929b4adc7a79c2f0e90ad3c39c194efa7b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_app_plugins/2.5.7-1"]
+commit = "ff619cc2edc16d1be2aacaec9760f1e9515cad41"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_app_plugins/2.5.8-1"]
+commit = "62f0b925070e96d9cf898bd4733f4eb6bbf837c2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_app_plugins/2.5.9-1"]
+commit = "f7d0e7e2bdfff127057c473bc6918d17f47121d3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.0-1"]
+commit = "d18559506ef5c61a33731ae01f2408e4bcc13d8e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.1-1"]
+commit = "0dbc4f96b4bc98cdeb96fb391add37e47d78a4ff"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.10-1"]
+commit = "bd75607ea1c549c7b2a45092073b34c23d063a7a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.2-1"]
+commit = "aa635ea038cb6ff60e69d548bc2659ff1078be45"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.3-1"]
+commit = "71dab6cdf1d87a3ab99d5c37b5490b78381b52c6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.4-1"]
+commit = "b4aa3d9dac3e01d5672c576ea81cc2351c873c00"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.5-1"]
+commit = "ca793eae0a0487577d3c3c4f73f8c8a0c127c108"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.6-1"]
+commit = "ba7f0897df31ce5079e59b53483af8be6f3a772a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.7-1"]
+commit = "7a844232bc85a04cdf76cc49e9d285b05f25b670"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.8-1"]
+commit = "a85dede3558e99005bf0a9c1db6c0a08f4b88a34"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_assistant/2.5.9-1"]
+commit = "42accdf5190c78fe833c4073e867c0ee753a4343"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_controllers/2.5.10-1"]
+commit = "dee3d272d161dc24d239bc40aaafcace24b76a84"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_controllers/2.5.2-1"]
+commit = "def4157e0c3b8897be7cae7b95621e50347aea05"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_controllers/2.5.3-1"]
+commit = "8c2125cae690bb911467efc35a2fa20a4f01e7c4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_controllers/2.5.4-1"]
+commit = "a1da5070889076ea1689e7c37ef7cfc79245c375"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_controllers/2.5.5-1"]
+commit = "38f16b164d5a0bcec1219e6f6e9bec351ae01184"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_controllers/2.5.6-1"]
+commit = "d6a55ded70f70599d7af99a564742741df4e24a8"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_controllers/2.5.7-1"]
+commit = "e1ccfc8e269ccc687d7372f45c444650389502d2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_controllers/2.5.8-1"]
+commit = "8e0111ecec31af942242a38db338befdbee5d673"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_controllers/2.5.9-1"]
+commit = "ef61641a58d1d09a0304ee53a9b59bc186ca6025"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_core_plugins/2.5.10-1"]
+commit = "60127d12d5180712ec3dd83f5ec0e8f962bc558b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_core_plugins/2.5.2-1"]
+commit = "aa4f0fba1e2314a239b10c719209fd670753f796"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_core_plugins/2.5.3-1"]
+commit = "093341de049b8db1a0074be8610c42ee2422a0d1"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_core_plugins/2.5.4-1"]
+commit = "52721c0cbbc9b9a26bf1e683fefcba807cdc475b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_core_plugins/2.5.5-1"]
+commit = "b711ef4dab2196bf907fa3e25b0cf4f13176e88e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_core_plugins/2.5.6-1"]
+commit = "d736d4d6ab2efb2b0e530aebbbadd85bf1a526c3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_core_plugins/2.5.7-1"]
+commit = "86ecf37129e9725c265fc3006be2177b8f5251d0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_core_plugins/2.5.8-1"]
+commit = "88e1130ab8d471e4a58c551bc795f6480e7d65b8"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_core_plugins/2.5.9-1"]
+commit = "675c17ababec7d4d22f0c4949ac1b5ec77bd439a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_framework/2.5.10-1"]
+commit = "f5852ddae8cecf65c07f3693827aa0e5b29a99b4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_framework/2.5.2-1"]
+commit = "d51c45cbca609beb8dffea69bc56ff246b1bee88"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_framework/2.5.3-1"]
+commit = "70c289817dc6a0d7c0365cf094f511484d79cc6d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_framework/2.5.4-1"]
+commit = "9564c967f6a20673c316d85fa124014eaa10413a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_framework/2.5.5-1"]
+commit = "dcf5a4450d5b48fe1597387017837179d14a588e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_framework/2.5.6-1"]
+commit = "308a91c4fb3de9dc5c46afb268fd96d5b0dada3f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_framework/2.5.7-1"]
+commit = "51cb57bb77e386f502905662c156039ed4ceb223"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_framework/2.5.8-1"]
+commit = "754d4e2a39e8284c6c3383d1c80b23a48a06615f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_framework/2.5.9-1"]
+commit = "2c0c60610469ad075508005322b6e3c96d1acde1"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_srdf_plugins/2.5.10-1"]
+commit = "de54b144268552a8d5d74c13abbb32bf300d33ed"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_srdf_plugins/2.5.2-1"]
+commit = "6b23f5ec22fb7a42acbfef33259ebce496dcdf58"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_srdf_plugins/2.5.3-1"]
+commit = "36b2fa2bf973d01c43fdab6d7fad7fa3c22eaccf"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_srdf_plugins/2.5.4-1"]
+commit = "39b551429c2e29c38d974051d709bc67aa7e16fe"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_srdf_plugins/2.5.5-1"]
+commit = "2f6c18f64a5b30291b170021af8ab3dba95a113f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_srdf_plugins/2.5.6-1"]
+commit = "83b9da8c8993852795ae94493347e999686cb5fb"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_srdf_plugins/2.5.7-1"]
+commit = "98b986d417be496c9929bdcbed6b687c973651a4"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_srdf_plugins/2.5.8-1"]
+commit = "78b018ebb99e76c561b6a507bc519f8e6311175b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_setup_srdf_plugins/2.5.9-1"]
+commit = "213ccd13ea5ca5fa51fa9cfe766761af200d03e6"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.0-1"]
+commit = "c8b72bf76f53271c2bd019259e039bca5827f5b1"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.1-1"]
+commit = "892956957d5f439929954cb199960fe50653cdde"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.10-1"]
+commit = "888211e22e817b0ffc224cc32e7149d23027fe77"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.2-1"]
+commit = "f5a95d9a28489740108df7c168c172443c42037e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.3-1"]
+commit = "773c12198d69ac1be711b9e0be71bdc1827530d2"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.4-1"]
+commit = "83bdd0649a8643dcaeadca76c05efab358185927"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.5-1"]
+commit = "5a9d3f2fa1fd720894e56313aff003ea31cb4c7d"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.6-1"]
+commit = "c18a9fc45884dc68a6af1de2a70da80aaa3b90c0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.7-1"]
+commit = "71618b9fee9bee6f66f1a109a9f4864362ae4f74"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.8-1"]
+commit = "64551f9ccaea6ca9432cf3f9c989b8c4a5dea79a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_simple_controller_manager/2.5.9-1"]
+commit = "ee9a4927bb7ffd82b0e4276526d36f60b7fbca96"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.0-1"]
+commit = "5d10e75be460ffd1f7f3ca21cb6ef69e5a87105f"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.1-1"]
+commit = "1eae1f05fdd8397433762cf769066c97a1e90643"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.10-1"]
+commit = "6041b6d15676eaf45102fb056cb78d2fa1de7619"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.2-1"]
+commit = "b6e02d1ab9aabce2d92037b5a492e163a814cc1c"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.3-1"]
+commit = "c66e38ec3c78fd79f26099cdb3b0b7716baf5a7f"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.4-1"]
+commit = "aea8d8aa5be9c6cb32e0774fd137521c8ce24ff3"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.5-1"]
+commit = "1fd3308cfa2767429d243eceffac1db642b1db8a"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.6-1"]
+commit = "b9dd1d40ec947b371fe1be8a2173a5dca2e2e8ba"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.7-1"]
+commit = "b2471a55ba337d86803f3719f0a5ca3414dd546a"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.8-1"]
+commit = "92d30d6380498c3b94f66e1aa457b221c92cce92"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner/2.5.9-1"]
+commit = "a7065e1145a740ce9c297dc434b90bcd99ae88fb"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.0-1"]
+commit = "f916fec688fac4a18200b06529be75880aec764a"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.1-1"]
+commit = "d84d7e57d62df0e47b2f3de9d0566e1a1ace456f"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.10-1"]
+commit = "c639527459ebe06dd574688656eb44cf50d67976"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.2-1"]
+commit = "6502f56d9b5bd6532e0be7bb27d13279a9ed7b82"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.3-1"]
+commit = "40e345cb73daac02143cb20936d733984516d703"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.4-1"]
+commit = "224fd7600f2bb0973d0a8abdb298ba521c25da3d"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.5-1"]
+commit = "7a76c5076334683304303f839dc1a6ccd774c224"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.6-1"]
+commit = "7f3bdaf30892f37bce8e2c8b0f1d3ce0ce057a27"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.7-1"]
+commit = "c511af6a06f6efc32e40420bd73b7ee82419f1c3"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.8-1"]
+commit = "0cc518941779e43368830e25db7f8b13829bc216"
+seen = "2026-12-20"
+
+[tags."release/humble/pilz_industrial_motion_planner_testutils/2.5.9-1"]
+commit = "ea809a551d094cec92b9666192ce918dd0028cc0"
+seen = "2026-12-20"

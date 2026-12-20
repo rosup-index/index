@@ -1,0 +1,45 @@
+url = "https://github.com/ros2-gbp/topic_based_hardware-release.git"
+
+[tags."release/rolling/cm_topic_hardware_component/1.0.0-1"]
+commit = "2536a52f7ad48106b422f94a5fad95e8114da349"
+seen = "2026-12-20"
+
+[tags."release/rolling/cm_topic_hardware_component/1.0.0-2"]
+commit = "92f665f66e3f939db093a0932fa546e7c7521810"
+seen = "2026-12-20"
+
+[tags."release/rolling/cm_topic_hardware_component/1.1.0-1"]
+commit = "c6c40f4fcdb38515a18cc84e47dcdf68e83f55b3"
+seen = "2026-12-20"
+
+[tags."release/rolling/cm_topic_hardware_component/1.2.0-1"]
+commit = "167c050db2e54c2c5fa5488a7c11661a4fb0c9bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/joint_command_topic_hardware_interface/1.2.0-1"]
+commit = "172f770ae3fe6f27652650cff92c0e6d3435bbeb"
+seen = "2026-12-20"
+
+[tags."release/rolling/joint_state_topic_hardware_interface/0.2.0-1"]
+commit = "1eeb5bf7537e9c6ac101ff5954fb9f66008a40a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/joint_state_topic_hardware_interface/0.2.1-1"]
+commit = "e9d3e1ae3c055349b7f75d0608f17d87824447f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/joint_state_topic_hardware_interface/1.0.0-1"]
+commit = "c404adeb05771c8718745daf754add52feb71e55"
+seen = "2026-12-20"
+
+[tags."release/rolling/joint_state_topic_hardware_interface/1.0.0-2"]
+commit = "cac3cc247fb1df204a495a1450675e1ed0fef606"
+seen = "2026-12-20"
+
+[tags."release/rolling/joint_state_topic_hardware_interface/1.1.0-1"]
+commit = "c4a10ecf920bdea478b12fa58acfacdd347ab178"
+seen = "2026-12-20"
+
+[tags."release/rolling/joint_state_topic_hardware_interface/1.2.0-1"]
+commit = "d6a48c4d6156524581bdd10d51c3fc6448f438b5"
+seen = "2026-12-20"

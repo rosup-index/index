@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/realsense-ros-release.git"
+
+[tags."release/lyrical/realsense2_camera/4.57.7-3"]
+commit = "cbef2b63cdf9f6e3c14db3a52c395e690f99c6ec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_camera/4.58.4-1"]
+commit = "87fdef95a423d49e7a37eb12a48a9567993f2c3f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_camera/4.59.1-1"]
+commit = "4f39e34276a6130f527f8bd124789c7f92e22709"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_camera/4.59.2-1"]
+commit = "092e29f3bcdca41c4e36edce3eacc99ff7dbca7e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_camera_msgs/4.57.7-3"]
+commit = "d0b3fda4fcb6a869832b68f626cfced1276c75fa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_camera_msgs/4.58.4-1"]
+commit = "1664691bc88ebf4018c0181e23ddb40b573d86d5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_camera_msgs/4.59.1-1"]
+commit = "6261504ffdad245a78ff0599abe3df5dd1b6d5c6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_camera_msgs/4.59.2-1"]
+commit = "ad0c2184784f8925c25b1dbcac16bd33b9bab4e1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_description/4.57.7-3"]
+commit = "c94b150cf77674103ac4345e884ae8590d213ccd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_description/4.58.4-1"]
+commit = "40c0e0c637792385568aeb19d0f5b922ab69a6cd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_description/4.59.1-1"]
+commit = "23d1d0bd2237fd87c4d2902738b33a7453c427b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/realsense2_description/4.59.2-1"]
+commit = "5ff0831307f53ad8dbe2ee21b27e8a9b62a7cfe6"
+seen = "2026-12-20"

@@ -1,0 +1,73 @@
+url = "https://github.com/ros2-gbp/joystick_drivers-release.git"
+
+[tags."release/humble/joy/3.1.0-3"]
+commit = "dadf0aaab663d99f2d710ee30bd83182debf5430"
+seen = "2026-12-20"
+
+[tags."release/humble/joy/3.2.0-1"]
+commit = "dcfcd4d1aeb4d28454c0bf40b63774ace840833a"
+seen = "2026-12-20"
+
+[tags."release/humble/joy/3.3.0-1"]
+commit = "9a46cc53064e80e18c060abef5a7e1a253113315"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_linux/3.1.0-3"]
+commit = "57e89c893d1f73e397e939401eac30d1d0c308a5"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_linux/3.2.0-1"]
+commit = "fabb2901962eda7190376550665f513acec10180"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_linux/3.3.0-1"]
+commit = "8cb818f9c24d69f3ca064644ee1feb1a054b9130"
+seen = "2026-12-20"
+
+[tags."release/humble/sdl2_vendor/3.1.0-3"]
+commit = "51b3dd50fb4533bfd50b2009a702edd1848727f4"
+seen = "2026-12-20"
+
+[tags."release/humble/sdl2_vendor/3.2.0-1"]
+commit = "0ef016e2a6c3650f4165b3daf9a0efd079f7311c"
+seen = "2026-12-20"
+
+[tags."release/humble/sdl2_vendor/3.3.0-1"]
+commit = "0ea5e367f33a44a01244f39cedfe5d54e4cc7edf"
+seen = "2026-12-20"
+
+[tags."release/humble/spacenav/3.1.0-3"]
+commit = "f5ab41f838c80290177dd9a52bce2364b7bf7fbd"
+seen = "2026-12-20"
+
+[tags."release/humble/spacenav/3.2.0-1"]
+commit = "e48ee498e0a282d4f8dc46720fe25a2aaca92f84"
+seen = "2026-12-20"
+
+[tags."release/humble/spacenav/3.3.0-1"]
+commit = "212216f10df8126b4d5263625f87ea2c48f4d8d2"
+seen = "2026-12-20"
+
+[tags."release/humble/wiimote/3.1.0-3"]
+commit = "492cf4e088621b6d392966c6619c09e46a8ed6a7"
+seen = "2026-12-20"
+
+[tags."release/humble/wiimote/3.2.0-1"]
+commit = "49a6c09e774ab58a090cbbf5bd0cd3742a828341"
+seen = "2026-12-20"
+
+[tags."release/humble/wiimote/3.3.0-1"]
+commit = "39a50da38f1ad0ea8e54854cee26156e81c754fa"
+seen = "2026-12-20"
+
+[tags."release/humble/wiimote_msgs/3.1.0-3"]
+commit = "07b358ab40eb3888e79aa4a794a181cae406cdd0"
+seen = "2026-12-20"
+
+[tags."release/humble/wiimote_msgs/3.2.0-1"]
+commit = "2eddb493645fa05957061ea657696b4f063cd83f"
+seen = "2026-12-20"
+
+[tags."release/humble/wiimote_msgs/3.3.0-1"]
+commit = "709b89d869b513cc206f12443e09018afc51826f"
+seen = "2026-12-20"

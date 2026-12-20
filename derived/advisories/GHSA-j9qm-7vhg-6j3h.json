@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-j9qm-7vhg-6j3h",
+  "modified": "2026-12-04T13:30:22Z",
+  "published": "2026-12-04T13:30:22Z",
+  "summary": "params_glob deny-all still leaks parameter names via get_param_names",
+  "details": "## Summary\r\nThe fix for GHSA-gw49-rmg5-6f5f switched four of the five `params_glob` guards in rosapi to `any_match()`, but the enumeration guard in `get_param_names` still tests the glob list for truthiness. An empty list is falsy in Python, so setting `params_glob:=\"[]\"` (the documented deny-all) skips the filter and `get_param_names` returns every parameter name on every node. It's the same fail-open the advisory describes, in the one handler the patch missed.\r\n\r\n## Proof of concept\r\nAt `rosapi/src/rosapi/params.py:439`, `get_param_names` does `if params_glob:` and otherwise falls through to `return params`, the full cross-node list built at lines 420-437. The four fixed siblings (`set_param:221`, `get_param:306`, `has_param:372`, `delete_param:387`) use `if not any_match(name, params_glob):`, and `any_match` returns False for an empty list, so they deny. `get_param_names` doesn't. The glob mapping confirms the input: `get_globs` turns `params_glob:=\"[]\"` into `[]` (`glob_helper.py:29-30`), and `filter_globs` even documents the intended meaning - \"An empty list ('[]') still applies filtering and therefore matches nothing\". The service `/rosapi/get_param_names` is reachable by any network client: `rosbridge_websocket.py:146` auto-appends `/rosapi/*` to `services_glob`, and the bridge has no authentication in this version.\r\n\r\nThe leak vs the fixed guards, using the repo's own `any_match` and the `get_param_names` tail logic:\r\n\r\n```\r\nparams_glob = []                      # operator deny-all\r\nparams = [\"/robot_driver:api_key\", \"/db_node:db_password\"]\r\nif params_glob:                       # [] is falsy -> skipped\r\n    ...filter...\r\nelse:\r\n    names = params                    # returns everything\r\n# any_match(\"/db_node:db_password\", []) -> False, so get_param/set_param/etc. correctly deny\r\n```\r\n\r\nThe fix matches the siblings: test `params_glob is not None` instead of its truthiness.\r\n\r\n## Impact\r\nAn operator who sets `params_glob:=\"[]\"` to lock down parameter access still hands the complete parameter-name namespace, across every node, to any unauthenticated client. Parameter names routinely reveal node topology and the presence of credential-style parameters. Values stay protected - the read, write, exists and delete guards are fixed - so this is the enumeration path only.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosapi"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosapi_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_library"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_suite"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_test_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/RobotWebTools/rosbridge_suite/security/advisories/GHSA-j9qm-7vhg-6j3h"
+    }
+  ]
+}

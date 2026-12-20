@@ -1,0 +1,605 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-vfxx-jpg9-gqcp",
+  "modified": "2026-11-11T13:51:37Z",
+  "published": "2026-11-11T13:51:37Z",
+  "summary": "Out-of-bounds read in Continental ARS548 object-list decoder caused by inconsistent UDP payload/PDU length validation",
+  "details": "# Out-of-bounds read in Continental ARS548 object-list decoder caused by inconsistent UDP payload/PDU length validation\n\n## Summary\n\nTIER IV Nebula v1.3.0 accepts a truncated ARS548 common object-list packet when only the advertised PDU length matches, because the validation does not require both the actual received payload size and the PDU length to match the expected object-list size. The packet then reaches object-list parsing and causes an out-of-bounds read.\n\n## Affected Product\n\nTIER IV Nebula.\n\n## Affected Component\n\nContinental ARS548 decoder, specifically `ContinentalARS548Decoder::process_packet()` and the common object-list path into `parse_objects_list_packet()`.\n\n## Tested Version and Commit\n\nNebula v1.3.0 at commit `8ce64073f41c2ec1166334ce7f8fb2edc13c86e5`.\n\nThe public `main` branch still pointed to this commit when checked on 2026-09-29.\n\n## CWE\n\nCWE-125: Out-of-bounds Read.\n\n## Attack Preconditions\n\nThe malformed data must reach the ARS548 decoder as an object-list packet. In the hardware path, the UDP socket is restricted to the configured radar IP address and data port by `limit_to_sender(sensor_ip, data_port)`. A sender must therefore be accepted as that configured endpoint. The same decoder can also receive `NebulaPacket` data from an upstream ROS component when the node runs with `launch_hw` disabled.\n\nArbitrary Internet reachability, IP spoofing, and access through a real radar were not tested.\n\n## Technical Details\n\nThe common ARS548 object-list constants at the tested revision are:\n\n| Field | Value |\n|---|---:|\n| Common header size | 8 bytes |\n| Wire header before the object array | 51 bytes |\n| Object size | 187 bytes |\n| Maximum common objects | 50 |\n| Expected UDP payload | 9,401 bytes |\n| Expected PDU length | 9,393 bytes |\n\n`process_packet()` first rejects data shorter than the 8-byte `HeaderPacket`. For object-list method 329, the common-format branch then uses this condition:\n\n```cpp\nif (\n  data.size() == object_list_udp_payload_common ||\n  header.length.value() == object_list_pdu_length_common) {\n  parse_objects_list_packet(*packet_msg, max_objects_common);\n}\n```\n\nAn 8-byte packet with service ID 0, method ID 329, and advertised length 9,393 satisfies the second side of the condition. The actual allocation is still only 8 bytes.\n\n`parse_objects_list_packet()` then performs a 51-byte header copy without another source-length check:\n\n```cpp\nconst size_t header_part_size = offsetof(ObjectListPacket, objects);\nstd::memcpy(reinterpret_cast<void *>(&object_list), packet_msg.data.data(), header_part_size);\n```\n\nIf at least 51 bytes are present, the parser resizes the object vector and copies 50 objects from offset 51:\n\n```cpp\nobject_list.objects.resize(max_objects);\nstd::memcpy(\n  object_list.objects.data(), packet_msg.data.data() + header_part_size,\n  max_objects * sizeof(ObjectPacket));\n```\n\nThat second copy reads 9,350 bytes. The parser therefore needs 9,401 readable source bytes for the common format.\n\n## Root Cause\n\nThe common object-list dispatcher treats the actual payload-size check and the protocol-advertised PDU-length check as alternatives. Either field can select the parser. The FW40 object-list branch already requires its size and PDU length checks to pass together.\n\nThe expected invariant is that the actual UDP payload equals the selected format's UDP size and the advertised PDU length equals that format's PDU length before object parsing begins.\n\n## Reproduction Steps\n\n1. Check out commit `8ce64073f41c2ec1166334ce7f8fb2edc13c86e5` from `https://github.com/tier4/nebula.git`.\n2. Follow `README.txt` to compile the included harness against that checkout.\n3. Run `./decoder_asan min_header`.\n4. Run `./decoder_asan full_minus_one`.\n5. Run `./decoder_release min_header` to observe the tested non-ASAN behavior.\n\nThe harness uses Nebula's decoder translation unit and protocol structures. Local stubs replace ROS-generated output message types and logging only.\n\n## Observed Result\n\nFor `min_header`, the packet allocation is 8 bytes and the advertised PDU length is 9,393. AddressSanitizer reports a heap-buffer-overflow at the first parser `memcpy`, which requests 51 bytes from the 8-byte allocation.\n\nFor `full_minus_one`, the allocation is 9,400 bytes. AddressSanitizer reports a heap-buffer-overflow at the object-array `memcpy`, which requests 9,350 bytes from offset 51 and extends one byte beyond the allocation.\n\nBoth malformed cases reproduced again on 2026-09-29. A valid 9,401-byte common packet was accepted and completed one object-list callback without an AddressSanitizer error.\n\nIn the tested `-O2 -DNDEBUG` build, the 8-byte malformed case returned `true`, invoked one object-list callback, and exited normally. This behavior depends on allocator layout and does not make the invalid read safe.\n\n## Expected Result\n\nThe decoder should reject an object-list packet before parsing unless both its actual payload size and its advertised PDU length match one supported format.\n\n## Security Impact\n\nA malformed packet reaching the configured ARS548 decoder can cause out-of-bounds memory reads. AddressSanitizer confirms heap-buffer-overflow behavior. In the tested normal build, malformed input was not reliably rejected and could proceed through normal decoder execution. No code execution or vehicle-control impact was demonstrated.\n\n## Affected Versions\n\nGit history ties this condition to PR #357, merged as commit `3b0ac215d540daa3268434b99dcb3c88bf0e680a`. Tag containment confirms the condition in these mainline release tags:\n\n`v0.2.13`, `v0.2.14`, `v0.2.15`, `v0.2.15.1`, `v0.2.15.2`, `v0.2.15.3`, `v0.3.0`, `v0.3.1`, `v0.3.2`, `v0.3.2.1`, `v0.3.2.2`, `v0.4.0`, `v1.0.0`, `v1.1.0`, `v1.1.1`, `v1.2.0`, and `v1.3.0`.\n\nThe maintenance tag `v0.2.4.3` contains the same change through PR #359, commit `3f3e41acbb20c6381f612dbb13d21a9414e1a9f4`. Its predecessor `v0.2.4.2` does not contain that commit. Mainline `v0.2.12` does not contain the PR #357 commit.\n\nNo release range beyond these verified tags is asserted.\n\n## Regression / Introducing Commit Analysis\n\nPR #357 changed an earlier strict paired guard into separate common and FW40 format selectors. The common selector used `||`, while the FW40 selector used `&&`. The PR also changed the object storage from a fixed array to a vector and split the parser copy into a 51-byte header copy followed by a format-sized object-array copy.\n\nThe first mainline tag containing the introducing commit is `v0.2.13`. The maintenance-branch cherry-pick is PR #359 and first appears in `v0.2.4.3`.\n\nNo upstream fix was present in public `main` when checked on 2026-09-29; `main` still resolved to the tested v1.3.0 commit.\n\n## Suggested Remediation\n\nChange the common-format selector so the received payload size and advertised PDU length must both match:\n\n```diff\n-      data.size() == object_list_udp_payload_common ||\n+      data.size() == object_list_udp_payload_common &&\n       header.length.value() == object_list_pdu_length_common) {\n```\n\nAs defense in depth, `parse_objects_list_packet()` can independently calculate the required source coverage as `offsetof(ObjectListPacket, objects) + max_objects * sizeof(ObjectPacket)` and reject shorter data before either `memcpy`.\n\n## Patch Validation\n\nThe included patch changes only the common selector from `||` to `&&`. With AddressSanitizer enabled, it rejected the 8-byte minimized input, the 9,400-byte one-byte-short input, and a 9,401-byte packet with an incorrect PDU length before parsing. The valid 9,401-byte common packet and the valid 37,452-byte FW40 packet still parsed and invoked the object-list callback. No AddressSanitizer error occurred in the patched controls.\n\nThe available test host did not have ROS 2 or `colcon`, so the repository's ROS integration tests could not be run there. The included harness compiles and exercises the actual decoder source file with valid common and FW40 controls.\n\n## Disclosure Status\n\nPrepared for private submission through GitHub Private Vulnerability Reporting for `tier4/nebula`. No public issue, discussion, or pull request has been created.\n\n## Reporter\n\nIevgen Bondarenko  \nSecurity Researcher\n\n## Minimal packet bytes\n\nThe 8-byte reproducer is the big-endian ARS548 common header below. It encodes service ID 0, object-list method ID 329, and advertised PDU length 9,393:\n\n```text\n00 00 01 49 00 00 24 B1\n```\n\nA complete clean-copy-validated reproduction archive is available for the private advisory thread: `tier4-nebula-RADAR-01-20260929.zip`, SHA-256 `b3cdf2d9056a2b3027bb207f565d00729569ef1728c331ceecf6436b784d6ede`.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "continental_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "continental_srvs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_continental"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_continental_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_continental_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_continental_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_core_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_core_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_core_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_core_ros"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_hesai"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_hesai_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_hesai_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_hesai_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_py"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_robosense"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_robosense_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_robosense_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_robosense_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_sample"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_sample_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_sample_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_sample_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_velodyne"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_velodyne_common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_velodyne_decoders"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "nebula_velodyne_hw_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "pandar_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:jazzy",
+        "name": "robosense_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/tier4/nebula/security/advisories/GHSA-vfxx-jpg9-gqcp"
+    }
+  ]
+}

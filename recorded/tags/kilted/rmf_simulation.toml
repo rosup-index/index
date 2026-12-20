@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/rmf_simulation-release.git"
+
+[tags."release/kilted/rmf_building_sim_gz_plugins/2.4.1-2"]
+commit = "441c76f0fd4d639456ab5850911277ae5cb60e94"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_building_sim_gz_plugins/2.5.0-1"]
+commit = "4d199c41c840c1b570060d2f632bbf753eddfcfd"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_robot_sim_common/2.4.1-2"]
+commit = "46e157ec102010982bde9c7ffb61006c0d728c22"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_robot_sim_common/2.5.0-1"]
+commit = "1011794bbe9108e0b85d9833facf7942f28f42e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_robot_sim_gz_plugins/2.4.1-2"]
+commit = "09a857331fb6affd71aa14169391303c0956db6f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_robot_sim_gz_plugins/2.5.0-1"]
+commit = "a11e9e4666668d0b55ba7792755c0f5ff5d576dc"
+seen = "2026-12-20"

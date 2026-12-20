@@ -1,0 +1,157 @@
+url = "https://github.com/ros2-gbp/agnocast-release.git"
+
+[tags."release/jazzy/agnocast/2.3.2-1"]
+commit = "de221c9e6f1d3aea798da1366b3dd198b19da30f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast/2.3.3-1"]
+commit = "e0942a3e174d2566e0eb67a3e89d08e37057660d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast/2.3.4-1"]
+commit = "01ae79c1487d39bd77a4a6982ebd9536c4154706"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_cie_config_msgs/2.3.1-1"]
+commit = "2930d17f7684979c6de460b8f9344d6603004665"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_cie_config_msgs/2.3.2-1"]
+commit = "27eaa2c8920e22e0076b82c8c528f8a58cbe989d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_cie_config_msgs/2.3.3-1"]
+commit = "d5719d2108b69316096b586734f3c00d37905505"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_cie_config_msgs/2.3.4-1"]
+commit = "ab72057087f67b5c14ce5660852243cf69ec799c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_cie_thread_configurator/2.3.1-1"]
+commit = "e88979c72484d65aa64e4f240c176de62a4aa548"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_cie_thread_configurator/2.3.2-1"]
+commit = "010ca1bf0eab7b9a0e3063d06d264236abd667d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_cie_thread_configurator/2.3.3-1"]
+commit = "f84ad0f8e1e8a3e41cee82a1838067e1a379ed1e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_cie_thread_configurator/2.3.4-1"]
+commit = "1c5de562623ba7507ff4db15b3ff891261ba65a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_components/2.3.1-1"]
+commit = "9bd32138d7d95f7862295674b64d7f28bf42610b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_components/2.3.2-1"]
+commit = "295ac3f1392288db605b96ed07e11e8075803601"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_components/2.3.3-1"]
+commit = "87883e7a2a3d3c3f713e2ade55812f5735a0cff2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_components/2.3.4-1"]
+commit = "13f4ba4f7499f101f715fd412d222a1ae310ecd8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_e2e_test/2.3.1-1"]
+commit = "84e9f4ede44695ab5b51962a503b75c27bf005bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_e2e_test/2.3.2-1"]
+commit = "5d481424b52b1ee4efb839bb7c3b04551c1d2e54"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_e2e_test/2.3.3-1"]
+commit = "ff61ede77712e8f1af509cfb3ed5de465958afb9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_e2e_test/2.3.4-1"]
+commit = "d2c145c6b6ae5e306d1303a9d39068fd6e77f7b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_ioctl_wrapper/2.3.1-1"]
+commit = "7098f3369899ba02d6d205355661ddbfaae48635"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_ioctl_wrapper/2.3.2-1"]
+commit = "293b7557a36778f9d894d49418d01dab6d840ce8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_ioctl_wrapper/2.3.3-1"]
+commit = "592cd1c80417057d6bb007f05eb35bb3c29cc64d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_ioctl_wrapper/2.3.4-1"]
+commit = "5095fdc4945f4aab5f4bf1d9a7d61bc3077c28e1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_sample_application/2.3.1-1"]
+commit = "53b1ccfc84481df9440a16ce25d7cc08b4b7c05f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_sample_application/2.3.2-1"]
+commit = "1b36c524f3dda293d8a7bb6981bc8065c7fb6a87"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_sample_application/2.3.3-1"]
+commit = "d320a97125310e5692e87f04cbe0e15fddc0087b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_sample_application/2.3.4-1"]
+commit = "2cf0d6f84d241f947705ac97716303b7f51807e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_sample_interfaces/2.3.1-1"]
+commit = "6551a37f15d7f97f477335c15dafa3d0a938a35f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_sample_interfaces/2.3.2-1"]
+commit = "3ce7d344633cd5a52118b618775ccda6aa1a3f46"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_sample_interfaces/2.3.3-1"]
+commit = "afd0686ee65992e6572afd6da6048a5c4d64f237"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocast_sample_interfaces/2.3.4-1"]
+commit = "37e3085fb310639471ccd3e7ceb2a0f19844b830"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocastlib/2.3.1-1"]
+commit = "0009f23da9c31f87d67d03073aa7c2bc4cb1cb20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocastlib/2.3.2-1"]
+commit = "a9e3e31d111ba906d63bb8ebc9805a75f0a0e62b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocastlib/2.3.3-1"]
+commit = "56fd9971d545beb60b857a965f395c2ad9b0f9dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/agnocastlib/2.3.4-1"]
+commit = "8bac3f62c80bb81ccd5e7b6a7db06e21a40e8dbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2agnocast/2.3.1-1"]
+commit = "36fdee035f58c3d1030edb15ab52a9feb335a633"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2agnocast/2.3.2-1"]
+commit = "4b25d678b3f366f80fd5a8aef7f316c87db8a4e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2agnocast/2.3.3-1"]
+commit = "f2af222d15eb90742dba20241ad108775ae2c628"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2agnocast/2.3.4-1"]
+commit = "4dfc74d0c1437f1301edc0a74628b727af90ffd2"
+seen = "2026-12-20"

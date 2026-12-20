@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/talos_robot-release.git"
+
+[tags."release/humble/talos_bringup/2.0.1-1"]
+commit = "b4cb8f092176618a2d324135750e4612cc07fbef"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_bringup/2.0.2-1"]
+commit = "bad662b2d757bea9090f9343c8fe61fe8829d855"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_bringup/2.1.0-1"]
+commit = "e54e2e3957243af3986dfa7fa177a02a5828f0df"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_bringup/2.10.3-1"]
+commit = "98755a9a98000751adcca6fbf4a942029779ef06"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_bringup/2.9.1-1"]
+commit = "18586d99611d8c50a108b461b500fb102efea760"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_controller_configuration/2.0.1-1"]
+commit = "086f33dcca584f87a814368c966ea8f9262925d1"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_controller_configuration/2.0.2-1"]
+commit = "967723d5fbcd239f8f31cbd68d0d94c06b954772"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_controller_configuration/2.1.0-1"]
+commit = "e4f78aece1d9204cf95433476c63ba783a1e8df4"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_controller_configuration/2.10.3-1"]
+commit = "410dc97e5898d950d34a2459992013309407f0ab"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_controller_configuration/2.9.1-1"]
+commit = "31ef999dec946355b8cfd1690aebbbeddf9e30be"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description/2.0.1-1"]
+commit = "b85b35808a02ad1dc99dbca5b6645bf393775da8"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description/2.0.2-1"]
+commit = "2dec19b66c42eb906d7dff5537a99a57d94dc707"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description/2.1.0-1"]
+commit = "7d59ed68d0a6c2b86f516679267818b95e6cd098"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description/2.10.3-1"]
+commit = "4c0727a3a755a2456cf6c54fc344d0b1a8c49327"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description/2.9.1-1"]
+commit = "3f3f5577123be6a2c0c60a8e1ad3dbf7e8d6ecc2"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description_calibration/2.0.1-1"]
+commit = "5adf01640a3569cdcbbfe8058737e97ef094b8fd"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description_calibration/2.0.2-1"]
+commit = "9ce982c1512596722fec135a18acfdaa76c32275"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description_calibration/2.1.0-1"]
+commit = "d57d463a136d7b77bbf2eb381d73ae6238a91115"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description_calibration/2.10.3-1"]
+commit = "a7f49e3360d68dcf474d10760ee8fd43ecf66623"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description_calibration/2.9.1-1"]
+commit = "b6d7a2520cff142c0028c6375d25d439fc736101"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description_inertial/2.0.1-1"]
+commit = "e3e85d7bb96bc785ea5deafaefc1794cc154c69b"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description_inertial/2.0.2-1"]
+commit = "89bf2ea85127f12055a9ba25ccb4a6ace8f386f6"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description_inertial/2.1.0-1"]
+commit = "f94929fdcc93241fa756f480891ed4e9f2db08e9"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description_inertial/2.10.3-1"]
+commit = "da3f4fd3889ab992958b9769dfac0a12bf07bc09"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_description_inertial/2.9.1-1"]
+commit = "f2ae2d9e61fd1a029ede99f68523d1e5e6b11a8c"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_robot/2.0.1-1"]
+commit = "eb99832cf793351d78823b0298d6c74cf3db2e81"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_robot/2.0.2-1"]
+commit = "769b8b94df29caaeee3da1dbc4db3f20b92ccf9c"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_robot/2.1.0-1"]
+commit = "44e21cef28861ca2da22161b64a994746d332d0f"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_robot/2.10.3-1"]
+commit = "6d76bc2580047177d5eb4e54073c14700bb7bf41"
+seen = "2026-12-20"
+
+[tags."release/humble/talos_robot/2.9.1-1"]
+commit = "72fa7c592a20ecff4da13a09616d1600113f93f2"
+seen = "2026-12-20"

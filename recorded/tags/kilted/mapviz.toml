@@ -1,0 +1,621 @@
+url = "https://github.com/ros2-gbp/mapviz-release.git"
+
+[tags."release/kilted/mapviz/2.4.6-2"]
+commit = "fd1142d0e2c28e32578fe3b67083ff7223bf8bf6"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.4.7-1"]
+commit = "8c85e8de0e3c6376c0538394aa78267f6c11e8fb"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.4.8-1"]
+commit = "148cefd2a0038da9a1c531f11c9e071b17808e26"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.0-1"]
+commit = "94d2a7eb47b0095a27a528c8bcb258a54b9ce801"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.1-1"]
+commit = "b0e1303eb7b849657affb3a832bb50f6b372ff46"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.10-1"]
+commit = "0f7230ba80193f15f0cc8fe7cdb641ea86682b0c"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.2-1"]
+commit = "4b53cad7e3e6db10357f332b021356023f1f79fd"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.3-1"]
+commit = "196e02df9e5865ad811d9754e861857953b3e23c"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.4-1"]
+commit = "fac8f7bc2ab4cf0a24bc06a5389f0d700eca063c"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.5-1"]
+commit = "235ce614603a97654b085db364ca5de4666d3c4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.6-1"]
+commit = "7741549f2ca199807c5c91e77b3621f07c1acc3f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.7-1"]
+commit = "8eeb2fa09f4e3b88d368150b16c7668dbcecc4a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.8-1"]
+commit = "aeb1238af6204502dc8a48c5debc6111308fc797"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.5.9-1"]
+commit = "06a9ce7e249809fa46d457f3fc51223c77a1b4b4"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.6.0-1"]
+commit = "56dc0815fc7958b1bf83cd327dbddfca3f9c8ae2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.6.1-1"]
+commit = "dbdedf15d508330d6d50e66a81a95d15b53b7628"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.6.2-1"]
+commit = "5869c7e1dc5d940d8a2d232b3f74f664460533b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.6.3-1"]
+commit = "3500c6ebfb1b44ef11d07fccb7e192ad7bcbdf88"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.6.4-1"]
+commit = "536f453400da436427ccafa6080f51f276eb59b5"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/2.6.5-1"]
+commit = "a7a771a81cd93449bca3d924e5737ecf1eb6de3c"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/3.1.0-1"]
+commit = "1e2ab9173de393756d1f3dc3bce22a7ac00d44f7"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/4.0.0-1"]
+commit = "4659d25ae979ef19028d14ad1757f5d27fd9b6fa"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/4.0.1-1"]
+commit = "f85a014d5a4ae549b989eac69b85c9e55b0c3156"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/4.0.2-1"]
+commit = "b6adbaf2101feba633aabfe0c05cdb21332ca67a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/4.0.3-1"]
+commit = "562db6e667bf60b46f7eb8fa2ed8d7e521954de9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/4.0.4-1"]
+commit = "ffa118dd8b39b93a71bc2d442a2a0a1bfee8ef95"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/4.1.0-1"]
+commit = "65b4525fb66102542604343ed4ba72bc4cc488dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/4.1.2-1"]
+commit = "d1895af339da0bb4276a5f4f6405155315aec333"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/4.2.0-1"]
+commit = "13df62a065beef3efda6136e9f17b1fd573e1126"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/4.2.1-1"]
+commit = "7a6b2934d9bed425a53caf2511e6f37b7e3552c2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz/4.3.0-1"]
+commit = "abf6cc66dc0c3a9106d39d73263e5a1fa17516e8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.4.6-2"]
+commit = "1152bb05630c56dbd0a352a97ed5f8308e14de77"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.4.7-1"]
+commit = "1cbc341d477bfddf4d3b430ae079dc87212ab9d8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.4.8-1"]
+commit = "f1179781caaa916fd6b0c74428fbbecaa28713e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.0-1"]
+commit = "3a81d15c0d69c5a37c07c380494b1298e92261db"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.1-1"]
+commit = "3489ca45631f4d6765ef30d9fa22eaca2c3160e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.10-1"]
+commit = "66fb8bfd25b0533e61522701b9260f8cb60fc3aa"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.2-1"]
+commit = "9eda66374ac0cbe331a8e70619d731bdcb7eb2b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.3-1"]
+commit = "3342656230fcc0680ff84885bc22a2fcd5627fc2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.4-1"]
+commit = "4310feb8f961e86d4740938b0b58a0788658edb2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.5-1"]
+commit = "b1c89b4452e8c011a76fb1420ecfbc6f52afc797"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.6-1"]
+commit = "083e22c4163e33ba15eb4251bbef5464de6a2a31"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.7-1"]
+commit = "fa3b5861cc56e9cea3a285b51861053ad72314b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.8-1"]
+commit = "455d923f3fa1d650b6d25d4ad39afa75efb2b5bb"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.5.9-1"]
+commit = "0b1b6047a3a1534235436dcd2be1ffab649fe41a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.6.0-1"]
+commit = "414ca5e319a4ed115850534b02c5655f3a86577d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.6.1-1"]
+commit = "52de49154d0180de37a54e3e9c525f0d3379fef6"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.6.2-1"]
+commit = "053c2fdb1fcd6dcdc26a6b970f027ea5fdc2b301"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.6.3-1"]
+commit = "24e17ea23938667ddb68fc773f3b953834604212"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.6.4-1"]
+commit = "efbdadfaf0918cf04396d0305adb4413e2d2b991"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/2.6.5-1"]
+commit = "2139268ff375a208281881c0474f843100c0a22c"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/3.1.0-1"]
+commit = "25ac723fab4b271cd7ba15cb96d76c556acc85c1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/4.0.0-1"]
+commit = "1b531e92989abc1ea551e4348c6bab608238b8f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/4.0.1-1"]
+commit = "951873f9bbf5bc16be3da8f903b3748072788b10"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/4.0.2-1"]
+commit = "d9fb0b9730d073633a0c329e9de60822808ded1d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/4.0.3-1"]
+commit = "516ad8a3be08304641756bb9c748fb2522341ebc"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/4.0.4-1"]
+commit = "66812a4a7aaee72d0a3fcc0dfa8d7e88f3895da2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/4.1.0-1"]
+commit = "8aca38e3743512efee385ff4bf3338aa6583ccb0"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/4.1.2-1"]
+commit = "89c8160d1499e98712dece5c884ea999556859ab"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/4.2.0-1"]
+commit = "93052a4f2cc1bf2e239ce3e50457d48722e75a29"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/4.2.1-1"]
+commit = "904e4203a4e196c682b8ff7b5339c023f8247b8d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_interfaces/4.3.0-1"]
+commit = "4e641f9a3487f4dadc4e863b654f38bee1967728"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.4.6-2"]
+commit = "83a88d2c2146bde6ba98d6911310df1c51ab99c8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.4.7-1"]
+commit = "2def469b11416dc3339b07fd61d1385e907bb29a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.4.8-1"]
+commit = "1f90186acc1a5b5aec3a7fa2265392e56225553d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.0-1"]
+commit = "a35e01541a592fa16d1df62612d41fbacaeb201d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.1-1"]
+commit = "2b9b8856bd2c4a83a0697c24f11d639b0db30995"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.10-1"]
+commit = "5f579e49f20968739b03d116b66a098517edaf3b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.2-1"]
+commit = "3464727eef2d8e5dc7b35f42c0d06a22c767b24f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.3-1"]
+commit = "02354ff6d2f7d0677679b3420082e3d52ec5afe1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.4-1"]
+commit = "e2d5d68b7cee8dc1dc1226e78441d20fc4b3dca4"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.5-1"]
+commit = "67d115710688822cd3063a43e51618639413a22a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.6-1"]
+commit = "eb35eb65316ad1a5e1a9bed2bd4ecd9994a76e3d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.7-1"]
+commit = "6c1efc254bbbd4c3f7bf29a72cc53386d5073707"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.8-1"]
+commit = "50f53c6810dbb5f93b246fe838e85ce1d18d755b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.5.9-1"]
+commit = "d489cd335fae750e5c6222f2dd1cfcc4d1ff859a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.6.0-1"]
+commit = "50eeb9bce20a4c261d74b47e70e2854eeead5558"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.6.1-1"]
+commit = "527e7a6804b5ea1885bc833ef4854745a5e957f2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.6.2-1"]
+commit = "31c7cc13ed1d79cc2d69fe539258e5c8e2524ae6"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.6.3-1"]
+commit = "aa9917e9322df974aa692c16363052b83c13b3c0"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.6.4-1"]
+commit = "c03a65447420f1722f100ede89f568b41101ab07"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/2.6.5-1"]
+commit = "96663ac071fcb94db54db479e44b8c5be9549f6c"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/3.1.0-1"]
+commit = "87ca0006cbe94914ff155dd680e26b96202b714f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/4.0.0-1"]
+commit = "13c1cdf6b92b042dc922a494a490e6a089a1134b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/4.0.1-1"]
+commit = "35a6ab8324cbdceea526cea4596b749afc3a05bc"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/4.0.2-1"]
+commit = "cca5b10f0ad4165ab6d2e732b4433ae43de647bd"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/4.0.3-1"]
+commit = "d987215e424a4a10159f460cce22a05e18d2646b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/4.0.4-1"]
+commit = "b6cff2d17e7b620ebb8fdc2286dd4dcbca80e573"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/4.1.0-1"]
+commit = "16a1536d2cd411629988487df312bc1f4f6f4bea"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/4.1.2-1"]
+commit = "1cefe1b7ef52a2812f4727693e7da4d4fc218de9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/4.2.0-1"]
+commit = "1620952c3b57b182e609054d1e383318dce6cb1d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/4.2.1-1"]
+commit = "c9069ce620ec338013fd8b5048dcf6da08e70133"
+seen = "2026-12-20"
+
+[tags."release/kilted/mapviz_plugins/4.3.0-1"]
+commit = "2bb9539a061d103f53a0aef2cf594a6d35dea97d"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.4.6-2"]
+commit = "1abff262baba2d6c38da01c87d918981e1700f2d"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.4.7-1"]
+commit = "316d94f3713102f1fa2ecad32ec023e959e1c756"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.4.8-1"]
+commit = "0da1d472008e35afa3da88583fc03c6984847acf"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.0-1"]
+commit = "e053c75b9c3dfa89d05342317f4b7aaca5bcce97"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.1-1"]
+commit = "84419c60ea4adf3f4b3602013742c4c2fabede39"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.10-1"]
+commit = "e117a0f57a331ab46cf991caeb9cbd7b28734b1f"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.2-1"]
+commit = "4d1b4521578effc01bdc108e6f7f713086d8b9fd"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.3-1"]
+commit = "e29c3ad52a35d53ecbdddd8059edb5e3265f5af1"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.4-1"]
+commit = "e2e515bdbb90cac27c60d039824a4e7d3dc3c013"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.5-1"]
+commit = "77106f06645131ef76b9917037c47fad51ee3ab7"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.6-1"]
+commit = "1faa2147176d80484460cb100ea1e3c2bd28ddd4"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.7-1"]
+commit = "a7e576e91c7a44c4e092d595d745f8fd1d067374"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.8-1"]
+commit = "c3143e2ccb27db738a06a6c84251be1b7333b764"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.5.9-1"]
+commit = "a5d52d9575bb83ad11d62bec69419d01cc244223"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.6.0-1"]
+commit = "103f85a48ef0a79f615bf64b4dfd88e3202d8215"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.6.1-1"]
+commit = "c7d22408a70df64d9eb122fe98eeefe21514588e"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.6.2-1"]
+commit = "bfe8fc1cfcd8960181ee2372f7b106489bf0b134"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.6.3-1"]
+commit = "6f5ed5506b75fcbe52457db94f8d5312e4b534b2"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.6.4-1"]
+commit = "9c1e08088514b29216e308e38d5898238cd7e5fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/2.6.5-1"]
+commit = "8901e9b4bd2639778a190710b88229a4878aba78"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/3.1.0-1"]
+commit = "ea160ba0465f980491a56feb81bf9d846a1054ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/4.0.0-1"]
+commit = "c9df106fdd201fc0adfe70ba1ddc7a8dc04486bd"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/4.0.1-1"]
+commit = "9a1fe5904e77a9bcddea3019230f62673ab4f85f"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/4.0.2-1"]
+commit = "670dd65d1a3154d2f1c77c4cdcd8127098833c8b"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/4.0.3-1"]
+commit = "72feb2ef8a606112c4c9976ab7328b2b5030c64b"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/4.0.4-1"]
+commit = "1f14183f6e1998183b84389b8d82ef654a0ee270"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/4.1.0-1"]
+commit = "c97ab5152f26ac1608fb328f555339cfadd22820"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/4.1.2-1"]
+commit = "70b4fcebd1abf83bd548bbb5a4768e69e7e665da"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/4.2.0-1"]
+commit = "12151deb65260f955ceccd0b1d9b51f7bca44b62"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/4.2.1-1"]
+commit = "39819b870310b9b30a577a2a1c276781e36803cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/multires_image/4.3.0-1"]
+commit = "12151a76beb1c8ef45f384c452cba92548333d21"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.4.6-2"]
+commit = "be12281e240079db357bdab0042f4738073e69bb"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.4.7-1"]
+commit = "9dda5504f86320fabafae85fbbc00378f5d9ede8"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.4.8-1"]
+commit = "5bbff2e25e5733266c008fba8bd6219ccc4c2708"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.0-1"]
+commit = "153a3b481d8ae2863b3e36370f8aa303ef05e3b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.1-1"]
+commit = "2462f838d19cd785aab6889392a8c5f4245451b7"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.10-1"]
+commit = "fda679afb648a125944e1686d6d556286e291445"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.2-1"]
+commit = "d9bfd3f4e0d18846a6d440672e101acee13d29a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.3-1"]
+commit = "cc497e984c20bbd6ecb20dd7b4390bf78556c16d"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.4-1"]
+commit = "4de9e3996d9d3f93995c1c79ca21ef56155dde86"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.5-1"]
+commit = "8a010568352e8e16bc54e04851c0dc5ed27d0740"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.6-1"]
+commit = "88f5db0ad9ea6eb949fc1f251ef3861ebdf399da"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.7-1"]
+commit = "365ca248b44b4b8307f23fc31b4ac42acddaa7ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.8-1"]
+commit = "e35cc4dc9a45ea4e21a8638d3a2d6ce02dbf2299"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.5.9-1"]
+commit = "d0485ab68ba24d6d7968a8e7066b04096a71552b"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.6.0-1"]
+commit = "f0a7978dc368bc3c701e3f6a8163574186354fda"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.6.1-1"]
+commit = "9519c5fb266d2e7a22d5aa456b72e0959d08bd87"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.6.2-1"]
+commit = "1dd28be2ed1a1fb36dabdf68f4f6e77897bb5894"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.6.3-1"]
+commit = "0172de1393dfda76936faaaf5dc371ef650083fd"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.6.4-1"]
+commit = "7fb724ace10d7d5ada7eb168d5143c0644afcd6c"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/2.6.5-1"]
+commit = "163053bcbdd5f0ae7b409bb376b0e8ec3337f81e"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/3.1.0-1"]
+commit = "9cf40a648ebf50b1c48ebd50e6b0ded8c9939acd"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/4.0.0-1"]
+commit = "68c6a322e808335b9e19e4ee08c0cc08020f74e8"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/4.0.1-1"]
+commit = "d8ced43d967ae11e0f971aa5827a2ed549ef7afe"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/4.0.2-1"]
+commit = "9839d0071b7f5503303b9a32e62d83ba08a26358"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/4.0.3-1"]
+commit = "1e3212ffb78eb9c8c7cf83b5f377ba04fe16681b"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/4.0.4-1"]
+commit = "d07e21d7a2ca83f082deceed83df34cc075feaec"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/4.1.0-1"]
+commit = "f8ffa5a5944f5a2b3bf48c35bc0f8c993a8ca1af"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/4.1.2-1"]
+commit = "d9957de36d60526ca478cbf69a09fd7d4bf31dee"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/4.2.0-1"]
+commit = "0f09959a1e9d90032f31f22917985f0c7495d584"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/4.2.1-1"]
+commit = "6cafd233d02d43a411f092f057afb605c07c16cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/tile_map/4.3.0-1"]
+commit = "11b599b827809b14995ebb32e30be2e04613a8a4"
+seen = "2026-12-20"

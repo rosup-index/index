@@ -1,0 +1,157 @@
+url = "https://github.com/ros2-gbp/fuse-release.git"
+
+[tags."release/lyrical/fuse/1.3.1-3"]
+commit = "00f66c97f2114254a9919be16207f8264eae5a7d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse/1.3.3-1"]
+commit = "6d6ed4fd3beae9d07aeb1da6a98fc3f7b3a0ae30"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse/1.3.4-1"]
+commit = "6512f49d20ca6abc124ab5fda49cc46a4cb67a19"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_constraints/1.3.1-3"]
+commit = "b68fb75347fc1ef14c2d803b53ee98038e20c2b7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_constraints/1.3.3-1"]
+commit = "6199eddcd46bb111c37ef67fb0844ee998ca2ac7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_constraints/1.3.4-1"]
+commit = "d80884f2a5922491f6fc1e5d84c15fddc00473fa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_core/1.3.1-3"]
+commit = "1e253bb05e6df8643fb094ac9c0c14c83de9ec99"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_core/1.3.3-1"]
+commit = "8e7753ef98f1c56da00e6c098b442f4572b73cc2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_core/1.3.4-1"]
+commit = "743cf49c409342c58221dc5e5f8f688b74c2dbbf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_doc/1.3.1-3"]
+commit = "9189e730d8e650bb46602d548233e3001d93f428"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_doc/1.3.3-1"]
+commit = "141726ca149809f595ef090bd75f9fbf37f47607"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_doc/1.3.4-1"]
+commit = "31e66489f27e4af18739eef6492990487e2a842b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_graphs/1.3.1-3"]
+commit = "66dfe2f44d17737fe3bd0a5512fdd29d2861e502"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_graphs/1.3.3-1"]
+commit = "33ca4207937133ca54fbce12a2b3a4aae38fea49"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_graphs/1.3.4-1"]
+commit = "c78e4a8be49fe983d5c8fc548f8b0e29deed0d45"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_loss/1.3.1-3"]
+commit = "dcb63517c13eb43c670e4d407ff97174440095e2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_loss/1.3.3-1"]
+commit = "a94b07fcb50d4e24999a83ce0c36b2f56de1d768"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_loss/1.3.4-1"]
+commit = "6a5e695d621b6593eb36a802c676db44a93ddb91"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_models/1.3.1-3"]
+commit = "593680471aafb65c2cb5ed78ac6dde50873037b8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_models/1.3.3-1"]
+commit = "0356691ac74cd32cfb46ce370cdbb08ffc7f4f29"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_models/1.3.4-1"]
+commit = "90941ff54159e12390b8e8891af7eccff11507b6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_msgs/1.3.1-3"]
+commit = "a047c604ac62f2517cacb48a0aff2f89765a9bb1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_msgs/1.3.3-1"]
+commit = "1cfb28fca16ce37de6ddf6c71284f8da5af1e37b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_msgs/1.3.4-1"]
+commit = "2a9e73db34eff41131e08552ddc1476a945ac99e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_optimizers/1.3.1-3"]
+commit = "66b2727ae83f4a0cb2f5db9fae7c536173eb167c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_optimizers/1.3.3-1"]
+commit = "2bf676d8e961413a8dea6c67884bbd8747f6d149"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_optimizers/1.3.4-1"]
+commit = "c1ef6e79b28f3ad6d79324ff69b58eac54e643ba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_publishers/1.3.1-3"]
+commit = "48e58f12dd4219466675dae2dfd1fa495820196d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_publishers/1.3.3-1"]
+commit = "c721c6c14578c3f0f027e55b0d5706f1855d2a88"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_publishers/1.3.4-1"]
+commit = "be0174584fa832c47564f86b7680b8025a2c2470"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_tutorials/1.3.1-3"]
+commit = "c28adf9cf3ebb47d55a3df0a2bd59a40ce81af49"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_tutorials/1.3.3-1"]
+commit = "9c530fce08b8714023a03e18d5df7166b55d2d97"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_tutorials/1.3.4-1"]
+commit = "7e1376eec54a5ba6c894cb5ed189ed063c0d65ec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_variables/1.3.1-3"]
+commit = "fef42dfade6d11ebb6229e6d8790e9df1f2f003a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_variables/1.3.3-1"]
+commit = "aa6b011d81d86bd0aa286f90b0900ff8103b5d87"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_variables/1.3.4-1"]
+commit = "3fc6ce6f1a6a2b9b5abac40078af63e5ee23f880"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_viz/1.3.1-3"]
+commit = "3a9d947a6c58de852e8b325f32d5a205c5bf3099"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_viz/1.3.3-1"]
+commit = "d53c5f6ce691537490207cb24c96cb56a9617980"
+seen = "2026-12-20"
+
+[tags."release/lyrical/fuse_viz/1.3.4-1"]
+commit = "8218812172ee8b28a257f15655253845727769e4"
+seen = "2026-12-20"

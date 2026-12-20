@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/rosidl_defaults-release.git"
+
+[tags."release/kilted/rosidl_default_generators/1.7.1-2"]
+commit = "cc7c6b9ecf7fab6c9e6a177b6394b58621d3c772"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_default_generators/1.7.2-1"]
+commit = "f029e6cea2036f4421405c9839dde070db5652b7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_default_runtime/1.7.1-2"]
+commit = "393cbe78315c98988eac05c568470f5428201726"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_default_runtime/1.7.2-1"]
+commit = "ff0bd73cd271ed73ba428da83dfe563f86320b71"
+seen = "2026-12-20"

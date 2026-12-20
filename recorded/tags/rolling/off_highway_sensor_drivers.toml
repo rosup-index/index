@@ -1,0 +1,397 @@
+url = "https://github.com/ros2-gbp/off_highway_sensor_drivers-release.git"
+
+[tags."release/rolling/off_highway_can/1.0.0-1"]
+commit = "1087d8b7953de0f993c1854c970bd13694732992"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_can/1.1.0-1"]
+commit = "5cc2fab9a49ff3aa549edffc64254cf17753ebe6"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_can/1.1.0-2"]
+commit = "2b6cd5d549ad0c9f25707daf5ebf769dc70b4fa5"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_can/1.2.0-1"]
+commit = "bff2b5d82bc931237ed36059c43718879f0a3535"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_can/1.3.0-1"]
+commit = "6d546edddd5be71b2d74ee685d4900195f8c254e"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_can/1.3.0-2"]
+commit = "999b56435c09a8c7724af6758e52a42ec8a91dc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_can/1.4.0-1"]
+commit = "0f28da41a9825865a62d13cd1a0b9f5c9bd0eaaa"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar/1.0.0-1"]
+commit = "624ffbbd41f96c9a8f7c4e2bbe2c4fb79fdd206f"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar/1.1.0-1"]
+commit = "2aeecbb4c45a330e148d912f8b569fd4fa26de83"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar/1.1.0-2"]
+commit = "db5139bc088b0be3350371d2e2ea38be61003e25"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar/1.2.0-1"]
+commit = "a730374a28a045723b4702d4212de5ef51824369"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar/1.3.0-1"]
+commit = "13d1741d7412b2d927481f8f6a61eb2a8e4ffe57"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar/1.3.0-2"]
+commit = "ec6526fefbcc5595da34df7b0c3db0a280df4155"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar/1.4.0-1"]
+commit = "5ecbffd608afbcd71c6e117032b199fb8a4c0c6f"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar_msgs/1.0.0-1"]
+commit = "a047fbed265b9f0c65c228f9dd7dc37fe36d8d0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar_msgs/1.1.0-1"]
+commit = "4d83fe61242703d159fbab9ca6eca473b93518aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar_msgs/1.1.0-2"]
+commit = "c726584836c4a87dbe3e426fea7dc541ff5b879d"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar_msgs/1.2.0-1"]
+commit = "33c72ecc382e6dd99ec2724eafd1150a650767c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar_msgs/1.3.0-1"]
+commit = "7e61824ad537d445c8173a9a4e3c989284db914f"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar_msgs/1.3.0-2"]
+commit = "6a2b459b7a4efda9d849fffcf19c76a26ee42dd9"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_general_purpose_radar_msgs/1.4.0-1"]
+commit = "c843e3d7f78b1355fb1c632c87927247205a4732"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_mm7p10/1.2.0-1"]
+commit = "1c661be4c077a410bfd4f7b0e50c2d91d6172841"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_mm7p10/1.3.0-1"]
+commit = "c655b8f1b9309a0d4a48088807a16060770676eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_mm7p10/1.3.0-2"]
+commit = "74a4c571d6e3b0780b522830e9ff9215bf81486e"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_mm7p10/1.4.0-1"]
+commit = "681b9794a85c86323f603bfbd887ffb376897c5a"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_mm7p10_msgs/1.2.0-1"]
+commit = "ba4e3f261295712e31bfaefd0d427b5771920873"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_mm7p10_msgs/1.3.0-1"]
+commit = "af57b1bc0e547fc95d412c89f91879abfca2f339"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_mm7p10_msgs/1.3.0-2"]
+commit = "735f02ae025b094bb64f169dd2e32e1cadbcbe09"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_mm7p10_msgs/1.4.0-1"]
+commit = "09d22226958c6ba847cb9101730a1c17c33baf52"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar/1.0.0-1"]
+commit = "78668a797d4bbd05775fe7e999de27076c681cb7"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar/1.1.0-1"]
+commit = "73011fcf0062cfa283515a83b8e0c2c9e10ec93f"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar/1.1.0-2"]
+commit = "4a06188339fe0378040f4d674cf87a3775e7ed98"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar/1.2.0-1"]
+commit = "ae78677f660e31ff706c3c5b23a1a7420bb9b555"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar/1.3.0-1"]
+commit = "8d64e686c550250d43769846883d17eb39fb0e7a"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar/1.3.0-2"]
+commit = "f722e986537fe009a793685d45e3234ce1b060c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar/1.4.0-1"]
+commit = "9729e9e63348a1db54633853f86a969d596055ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_msgs/1.0.0-1"]
+commit = "a6a973a6bdfe5ef5d8265207790ee994f016fc26"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_msgs/1.1.0-1"]
+commit = "169b341f5f315936ac9474baf265ff2b54486d15"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_msgs/1.1.0-2"]
+commit = "9656da7201d369662db42acd43766d4310864a21"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_msgs/1.2.0-1"]
+commit = "f3f2b4d70b66524be87cf9a00c2804b301f64e50"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_msgs/1.3.0-1"]
+commit = "393fbde55158319345ad95dec05a369581367422"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_msgs/1.3.0-2"]
+commit = "ad240152f2821b0b01d0164f213f287c7ddb436c"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_msgs/1.4.0-1"]
+commit = "356456c7671c34b04760c92cdc2eb1e80a35ad24"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample/1.0.0-1"]
+commit = "769f862705b324876ed1a57936acb1640f0735b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample/1.1.0-1"]
+commit = "aa2beb8d95d6329a6c124f25ac4a35f3e2fb8875"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample/1.1.0-2"]
+commit = "d14eb7de07be2f49beaad7997190b6edd9a32f63"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample/1.2.0-1"]
+commit = "2b92037966711fdbbb18fa6bfd75134c1c4bc3c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample/1.3.0-1"]
+commit = "4a50d54c0af7010ecd28466565f56e7768465496"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample/1.3.0-2"]
+commit = "427b3ee565868de5ae302ec15ca3c9743a649d59"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample/1.4.0-1"]
+commit = "8c46c277063f2802c13f747b16635b3849178282"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample_msgs/1.0.0-1"]
+commit = "14540a2229020a5f9f10e4b98e29a81194f84679"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample_msgs/1.1.0-1"]
+commit = "f18d94cc7eb7f1e18b1146cfd4c18a35026670d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample_msgs/1.1.0-2"]
+commit = "1937374eabb307c112bb96ff3cbfe32f855e55cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample_msgs/1.2.0-1"]
+commit = "d7ee6bf8427830be5b876b93859ae0b2c1e217f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample_msgs/1.3.0-1"]
+commit = "85477536b5c62c17eb61edfa01551c35ad6b94e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample_msgs/1.3.0-2"]
+commit = "ed6bbbf9ddb08a15f6ec08dadafa39b59f7b1a36"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_premium_radar_sample_msgs/1.4.0-1"]
+commit = "4d3d5ffc1c612e4f7d4cfc46386cb59eec6b0e59"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar/1.0.0-1"]
+commit = "6adbfbb41cd671ddc8696a8d426cd76154f45f5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar/1.1.0-1"]
+commit = "e2d2666dd4342ed64f70c1a0a1ba4e2f1bbc729a"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar/1.1.0-2"]
+commit = "e47419395a77554fc973806f7b5f5488a17d73d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar/1.2.0-1"]
+commit = "580d767e4ba0cd1a54fa0573498d727af3e8dd8a"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar/1.3.0-1"]
+commit = "23440726d47049f087eb056dc3652ac84d203eec"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar/1.3.0-2"]
+commit = "5b3eccacc21e05389c17ba8f1c0ca51dded93f91"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar/1.4.0-1"]
+commit = "0b46965e6b07a171850ec850ec00805e7ba43cc6"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar_msgs/1.0.0-1"]
+commit = "7eaa429f8341d181c167712c09fa5171d48d6296"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar_msgs/1.1.0-1"]
+commit = "0472e113e03611375361be1642f5375f9b6bfff2"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar_msgs/1.1.0-2"]
+commit = "f9d189b62dea6052a529ed478f3e363d09f83619"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar_msgs/1.2.0-1"]
+commit = "3d35a794ae54dc6c6921722493e6821f32b2c488"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar_msgs/1.3.0-1"]
+commit = "862082f2013b108b949441b186d9ccfbd6430377"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar_msgs/1.3.0-2"]
+commit = "4788177ff5f206c503b265e0bf470ead80a164a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_radar_msgs/1.4.0-1"]
+commit = "801f101507f1f5c1e5b178f72ebb49ca0d4b5138"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers/1.0.0-1"]
+commit = "9a726cd9959eb70a855ba9390587254437291d78"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers/1.1.0-1"]
+commit = "b54aac0d56f8db823be3b8ebab8ace7521f09c4c"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers/1.1.0-2"]
+commit = "895dfb344a4d71c5b5855bf5a9834973e586031f"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers/1.2.0-1"]
+commit = "2f0332191f15920d5bb847a1b665c4a4aa6c3a38"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers/1.3.0-1"]
+commit = "5476baff99f0b9503cb68b98bc2af20a2aa2db96"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers/1.3.0-2"]
+commit = "f6e5d32ed7197b1ea99ac53d687348b9c3b7bbec"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers/1.4.0-1"]
+commit = "c9ac15e668e944b40884c04e0a0faee14b4724ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers_examples/1.0.0-1"]
+commit = "c71b09714b679b181c5d1b7bf2b3ff94954f14a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers_examples/1.1.0-1"]
+commit = "42b8c4497d38b4f9f112d2ed4283e947d84206ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers_examples/1.1.0-2"]
+commit = "ebd0e7db2d9d8641a7d91219eb1914562f23c527"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers_examples/1.2.0-1"]
+commit = "4f20a8ff73140b23eeeeeff18aff03c93a79a780"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers_examples/1.3.0-1"]
+commit = "8fa12a71413c4885e6830665f1f20d55cb4add24"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers_examples/1.3.0-2"]
+commit = "b42b8a88ce6ff38540000866140fb2b47b82bd1c"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_sensor_drivers_examples/1.4.0-1"]
+commit = "53fc1d40994a6f48dfa082c6aaddede35dc29a8c"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss/1.0.0-1"]
+commit = "eadd87cc7a91b50a3b5e6de07ea968a13bb74f67"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss/1.1.0-1"]
+commit = "c8486995d7801ae571b969c864e06f0ccdb40766"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss/1.1.0-2"]
+commit = "89b7015f125ddd4707147797609f20eaa7a48e68"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss/1.2.0-1"]
+commit = "c057cbcbb5ade65159464002b4b156a712ccaede"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss/1.3.0-1"]
+commit = "b8e56d46d05244ec5339677be57ccceb68f8a87e"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss/1.3.0-2"]
+commit = "15ba60e6889e18447d2042f8993c473449657285"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss/1.4.0-1"]
+commit = "a2f38210118e0b79dffa5e0644785208c621d4c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss_msgs/1.0.0-1"]
+commit = "93bc26878489236b05a881a89d4edcd942660f11"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss_msgs/1.1.0-1"]
+commit = "c4d84f5271a6a28254b9c744c3fd8914b3340e8e"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss_msgs/1.1.0-2"]
+commit = "5628b952474224e2cd6a83abbf36d573b4d3190d"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss_msgs/1.2.0-1"]
+commit = "30612aad0121dd88d9a7c046be2b8e69e83db2fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss_msgs/1.3.0-1"]
+commit = "747513ffbabeb35db9c7449d3cabc3bc9a0ad80b"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss_msgs/1.3.0-2"]
+commit = "b1e648ca8fc3b33b1f62a5246ee8b521c48ac61a"
+seen = "2026-12-20"
+
+[tags."release/rolling/off_highway_uss_msgs/1.4.0-1"]
+commit = "9725d8d0005f673f3132934a025461e70f85d944"
+seen = "2026-12-20"

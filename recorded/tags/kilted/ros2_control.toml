@@ -1,0 +1,1321 @@
+url = "https://github.com/ros2-gbp/ros2_control-release.git"
+
+[tags."release/kilted/controller_interface/4.28.1-2"]
+commit = "244852bd5d9d212ab9226139e12f4c2f94273c0d"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.1.0-1"]
+commit = "e48c65ac0e42e37e039eade71b62197dda387dac"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.10.0-1"]
+commit = "70f380e086fad75dac6b449fb3a36278a6e2253f"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.11.0-1"]
+commit = "d6ccf2a98a95b5325b89fb3ebb610b95b2e886b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.11.1-1"]
+commit = "4357ce038c6c5fcd18128ee2c0c5ba49ce036b9d"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.11.2-1"]
+commit = "24a7da1860e58dd67d310a937a37af7f140d54ff"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.11.3-1"]
+commit = "0d368d5fdd04af0b282ce46d0bff4470d99b512f"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.12.0-1"]
+commit = "f1b783c6d1b7ce14af756edf3aa2d07879a473ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.13.0-1"]
+commit = "e6247d61906d760d02d0e6cd364acae4c1074eac"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.14.0-1"]
+commit = "c7927e038ae38e9ae99b6078342c2c0ee40de29a"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.14.1-1"]
+commit = "bca473d9129922b6f89dc005b952d7968bd8fe2b"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.14.2-1"]
+commit = "bd25990f46823f6ba62ab97e2e87162236d93486"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.15.0-1"]
+commit = "897914ced025f19003914abe85fcc03c403664af"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.16.0-1"]
+commit = "e1f04a3bedeea6e8f7a2695dd81d5a25ac6428ac"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.17.0-1"]
+commit = "06f1b658cbd3e40e4a94db3f50dc11d8c204b1b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.18.0-1"]
+commit = "7e56fd6d7a3bff5252a05425e6b97d1aa2f97f46"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.18.1-1"]
+commit = "c2bf0e6a144e17b93e2bd308ef1953a2c9d74f9c"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.19.0-1"]
+commit = "4afdcd74fa79238cf41368124f7d251dd86e9ad1"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.2.0-1"]
+commit = "8ee0f1f4d8ba710f7ff206216a77b95187033d14"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.20.0-1"]
+commit = "1192040845f7be869a863e73c89c0bb74d41de6b"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.21.0-1"]
+commit = "f68d43fcf8ed571930d117bb36cf6cf537ec5f21"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.3.0-1"]
+commit = "7f00a12ba04bb32c6171c529a52acbe43ec05ecb"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.4.0-1"]
+commit = "af8dca9246304e72ac5f2fc18c00e18e30fcdca9"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.5.0-1"]
+commit = "bbf70ea4d22cf7a048027cd56fec51dcb3723afb"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.6.0-1"]
+commit = "15b8145b026e603b65c62c22a63c859b81bd027d"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.7.0-1"]
+commit = "a6cc4d7f4f2fe2784b3a45bebcb1d7ff6b24c928"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.8.0-1"]
+commit = "fc1e265f762a5ebe184e1ae9e35380587d280657"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.8.1-1"]
+commit = "eb414e27ac3ffd31609c67e3d2ce20ca6d90f128"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.8.2-1"]
+commit = "32e60936b958accb5e49c0842ead15e4eb1118c7"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_interface/5.9.0-1"]
+commit = "94a7588dc64fa5a9638b6128a01fd32cc715a7f2"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/4.28.1-2"]
+commit = "c3af4587d8023af4ad77e1f0a22a43ba8fe771fe"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.1.0-1"]
+commit = "75adf11033b08f8d3c2b64e96ec54af56b36eb72"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.10.0-1"]
+commit = "8f370cd2a351353e4e006bec468dbe7c7b94cece"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.11.0-1"]
+commit = "1d361025d55cede37db3fb64d84850e974ebf3d0"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.11.1-1"]
+commit = "c121bc14925994759944530bb032b2007fb7e837"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.11.2-1"]
+commit = "01efa55314cbe9bdd62507d3b58eb27c12e2d311"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.11.3-1"]
+commit = "3daf30656c4343c79bc0152c55d98dcd44885255"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.12.0-1"]
+commit = "5931e89e0802db5e1b18798d501f865486cf2e62"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.13.0-1"]
+commit = "0e699bc82b20ccb08577a48112b7dde16b3abca1"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.14.0-1"]
+commit = "17f61c63f4113df25abc6a1f59db65c2e85f7094"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.14.1-1"]
+commit = "551e32492b11b1c4e37bda482c1359fb3660e81d"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.14.2-1"]
+commit = "4ad449304bb10ffed651665785755edd66fd3b9c"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.15.0-1"]
+commit = "3b73a359d2a91612e9780bc89a1ff48022e14d82"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.16.0-1"]
+commit = "5d51d930e94ec2ff82efcd41cd8d17589d515fd8"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.17.0-1"]
+commit = "1502803483944f8cf091a736f57053d6630dc4c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.18.0-1"]
+commit = "de458926793ceb7681d391a2a3d286ba67ea8643"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.18.1-1"]
+commit = "7691cff562cedb13c4267665dbbdfbc0e3d08a1d"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.19.0-1"]
+commit = "db0b6eb6920932100da0d04ef05aa73466ac796f"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.2.0-1"]
+commit = "728a7418fc3477e2e2dcb6ec402751ed2c5e60a1"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.20.0-1"]
+commit = "53550f5fcfe644275e1be1fb3cf0186b57a8db0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.21.0-1"]
+commit = "036062f7af70733c047d14ff4b965c80dbfc8eab"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.3.0-1"]
+commit = "30154601d6a484db0cb3f1f1d5cfd8792841ae28"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.4.0-1"]
+commit = "e96e51a116a13a64eca325c01d08053ab4a85ac4"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.5.0-1"]
+commit = "02585931f0cfe41b0a6d7bbc2f1c062ca3dcdafc"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.6.0-1"]
+commit = "bae6100ef04ce1fbdff0de20643ac99b74370b60"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.7.0-1"]
+commit = "ba8de2e623ac4de6ab95bacc19cd01f387c2e816"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.8.0-1"]
+commit = "15062ccb8aee105cd35e90d008810cd462c9e32a"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.8.1-1"]
+commit = "ac6f46763f7a227711add022e86267aacec73317"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.8.2-1"]
+commit = "93e287937effafcd537915d39eb4d648fb804fc8"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager/5.9.0-1"]
+commit = "bf9c649dd728d85d202cc392d660998f6e02b8ec"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/4.28.1-2"]
+commit = "97b7b37720b803e605a663d73c83c0533d35d15b"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.1.0-1"]
+commit = "505ba2ddb49cc2edc14c322f3282b805200d3b14"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.10.0-1"]
+commit = "51f9055e7d6d9b29b3210738fa1cb62e85fbde6e"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.11.0-1"]
+commit = "4a84bd0f7f0b0f328f40bde3d47ba4c73ac17e88"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.11.1-1"]
+commit = "71129ceac821e0493c57681701ef96ef816266de"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.11.2-1"]
+commit = "6e5bf9c339cf9462dc3568f5295b1f3d3d4b53ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.11.3-1"]
+commit = "13601df34fd2319f52fac8b7b7035d29f5d949ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.12.0-1"]
+commit = "1ab4268f53a01bc2795beb0eab4423ec27d38079"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.13.0-1"]
+commit = "77dd40c2271684f9630022a5a8cfbe7a92d15ff0"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.14.0-1"]
+commit = "32022dc18fbcbaf2e074a9c60f74fab896f94d33"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.14.1-1"]
+commit = "7ef8fc8073ad06bc1d1b1888334bd61c0e9245a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.14.2-1"]
+commit = "ce6ce4600a80feb9c07fab68c79857606836db1a"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.15.0-1"]
+commit = "7140fc851e84c6c575df97926a00e790fa432fcc"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.16.0-1"]
+commit = "703496ab446df2637f1d862d45a04408ccd085e4"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.17.0-1"]
+commit = "bd34d9e6401c5ec64a7afd545c7d1fb2a67867e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.18.0-1"]
+commit = "a627a900712fda800fe4bdbb8c13994d00ffdfeb"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.18.1-1"]
+commit = "d2b9d25a897063b4c9ca69e5c88327cde09a7b11"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.19.0-1"]
+commit = "2ba6e2333f72dcc9cbbf6b84d888490f8bd363f5"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.2.0-1"]
+commit = "c63e6b012d83ca68db2209023af300de670f94e3"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.20.0-1"]
+commit = "8624a9fd825bf0d4ead5d616b38a991e2a0cdd7d"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.21.0-1"]
+commit = "f0705c05c536fa6e9831ce6852346cc938cca4ed"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.3.0-1"]
+commit = "8d3f05e6a6ea77fba766f30ef2598275766dd03c"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.4.0-1"]
+commit = "ce55c825dca7c7947e8077d69220685e8cabfb1a"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.5.0-1"]
+commit = "a90ec2b1406429b1c2ca2bdfed59c786784a41a6"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.6.0-1"]
+commit = "e96f675df467632c30d6ec5c29e975ac5ad4e849"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.7.0-1"]
+commit = "1e792fa66db8f13746b8f9139ab39e540d7851e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.8.0-1"]
+commit = "fb4f262ff1a8d1697d233acfae17d8d70ae68ddb"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.8.1-1"]
+commit = "72657d3dda4a0e6cf1fc4eb5fd3ef711527c3f22"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.8.2-1"]
+commit = "910bed40b58e87b85b75a924dee73a650f322b16"
+seen = "2026-12-20"
+
+[tags."release/kilted/controller_manager_msgs/5.9.0-1"]
+commit = "ee65713298929698b82cd56c73fada441c0d0c55"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/4.28.1-2"]
+commit = "55d08964dc5e3e0975df3abaf41055f515ccd2a5"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.1.0-1"]
+commit = "2e5f8603080197d6796cbc0ed474870633b111a1"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.10.0-1"]
+commit = "e9cc966c7810a4f393371665d43617a2e912bfa5"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.11.0-1"]
+commit = "d9969bca374b324ba123b8ff919972d972a5549c"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.11.1-1"]
+commit = "dad16784a6714233aad9d9e1086f3dcccd3a9c43"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.11.2-1"]
+commit = "6105d6c6f06c69111ea87fe26109d629a32d10c7"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.11.3-1"]
+commit = "ec10312f7542ceb40eb7d1d286fef3933789e1db"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.12.0-1"]
+commit = "88b44019899c5f21d8f8a824fbadc07b3f40e71f"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.13.0-1"]
+commit = "c974e73cd94d399b83f802fd0c30dc055ed343ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.14.0-1"]
+commit = "30c6ee638d3b53388f1987ff97ffc2738862054d"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.14.1-1"]
+commit = "17eb06521aa4ca7f4c949f85934dec137668cd93"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.14.2-1"]
+commit = "ca090ba6fb50213798fb87f650cdf365339927e0"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.15.0-1"]
+commit = "88b61697e4eed15b209702793aec9adc7051ec11"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.16.0-1"]
+commit = "2e722cb1be8077eb22bd7adfa3b48f45ec76d132"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.17.0-1"]
+commit = "1e554e35574767f42022d5d99affe7120e4b7e0b"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.18.0-1"]
+commit = "73475d6070b63cc0d74739b37c1284119a2b24fa"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.18.1-1"]
+commit = "b4b71e68b192b7f494ef2755b8e2b1d6a1bb3ef8"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.19.0-1"]
+commit = "3493a219f7b00a225fadfa25a0a4c6f4ed7c84dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.2.0-1"]
+commit = "13ba897ec7fb4b2f3a222f6db79efcbb10b4cb56"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.20.0-1"]
+commit = "bc761e88ab021f71a0ce53ec2571fce5a27e9060"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.21.0-1"]
+commit = "654b4e45ad8adab79e6605eef6e86cfbdd40040e"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.3.0-1"]
+commit = "d91840a1e9d0378e3e7c9aad2f939d0a6a78f06c"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.4.0-1"]
+commit = "e79a458c12182ac4f7c2218a1c73a765beb851c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.5.0-1"]
+commit = "99603761d63ee23b6c485f7dab54b25fd6b79acd"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.6.0-1"]
+commit = "951bcdd115ec476aec536f5cc55b8a72d844acd4"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.7.0-1"]
+commit = "48c5a16d5026d69b1d16a90cde5718eeb82e79a1"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.8.0-1"]
+commit = "4886fdbad15a3289f2ec0578754b2c8eebfe2370"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.8.1-1"]
+commit = "7194a265a0f4f662ddf90aa8acac87d7246b71bd"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.8.2-1"]
+commit = "171559df8deb599127c749ff5e214af34f7d026e"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface/5.9.0-1"]
+commit = "131f4c6f46afd223d67fa19d9f28184a85e45737"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/4.28.1-2"]
+commit = "1d0c33f732a5d2e255d2e8c30eb9e20f43b8c3f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.1.0-1"]
+commit = "2034f2f3dfbf1cc6489361ae5952c1ec16175b2e"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.10.0-1"]
+commit = "3769fef4a7cc9f255d6db6ebc019763d039ac2b5"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.11.0-1"]
+commit = "bd76f58c029dc69260b11fbdc05a0362b1729556"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.11.1-1"]
+commit = "ef4c8234758e2ea3425e17a5f7cc2dbe3a2ebbe0"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.11.2-1"]
+commit = "b82c690a4166cf2e8bdd12196b2661e9dca2fc3f"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.11.3-1"]
+commit = "349bdcdc656b5dd941c1cc79822f6b2f12cce7a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.12.0-1"]
+commit = "ef66001275628d3fea11b08cd1b2902a04103a01"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.13.0-1"]
+commit = "7d19036e52d1346b19e5b4e3a733ce7684759de3"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.14.0-1"]
+commit = "ebcf8cb7d25fbc4de62cef635a67745222c91a50"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.14.1-1"]
+commit = "21c945c78198ea38c40fedfef11c69d9a1bd788a"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.14.2-1"]
+commit = "109b7d451f6a46e9a3b305791ac4d7423dbac07b"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.15.0-1"]
+commit = "4600aa276b3a34fb8688291cf7d4d1f455c6a873"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.16.0-1"]
+commit = "f4083f83f28ad486ef56f2b1f15031ba959140b6"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.17.0-1"]
+commit = "1eaa6ba8b4a1b82179827eb4b4d2911f1f48dc92"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.18.0-1"]
+commit = "0b9d6dc346e9e91299e4911a4e8f479005c738da"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.18.1-1"]
+commit = "e460c55639db37ec073166c47e3b65d4b6f4b6c8"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.19.0-1"]
+commit = "067a3ee347931f6d3345251d571a6012d66c7561"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.2.0-1"]
+commit = "4d95a74c445b96b7b428593ab8a188c52a796faa"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.20.0-1"]
+commit = "0e23d96af34b2e1b56e457c73b27277861f679f0"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.21.0-1"]
+commit = "8275790599646fa03115a3c268ccd2b5cac78961"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.3.0-1"]
+commit = "9276649be36026ec7a84bba4081182b4ac9a17bd"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.4.0-1"]
+commit = "db6e697533fb1eaef2a19c9dc4ae88d321c12d54"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.5.0-1"]
+commit = "5d5ddb886903253e5e1eca60c3e1c9be11fcb28d"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.6.0-1"]
+commit = "7e1b7f178b073a613b7f9b6343464f4231809d70"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.7.0-1"]
+commit = "9434f8b6e4f4bee331a638455a32df83bc33787c"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.8.0-1"]
+commit = "3b0c6a3647104b42df76dc15e5b380417022c4d9"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.8.1-1"]
+commit = "e2a595abd5789b8faad3828319ddc59e116d513e"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.8.2-1"]
+commit = "4b598314dab4700293f04dc8a6b02967de718e7a"
+seen = "2026-12-20"
+
+[tags."release/kilted/hardware_interface_testing/5.9.0-1"]
+commit = "e1aced93c1fc24a30c84e9d4cd5c8d6f0e726afa"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/4.28.1-2"]
+commit = "20f7d8b332a3d2b7f474986893323a4626213313"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.1.0-1"]
+commit = "44535c6128c6941a911422d4dc7d76eddb4395ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.10.0-1"]
+commit = "75b556fdede7ff16a0f548dacba54f05214b3ddc"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.11.0-1"]
+commit = "fa89be1d5def014b07e5f5db5d3c8948e245edc4"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.11.1-1"]
+commit = "35fc31cdf569c704f1a1a05602a799dd7abf7f4d"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.11.2-1"]
+commit = "72748eff4b7890dba9879c8c4a934b699426f461"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.11.3-1"]
+commit = "dd3b9f96ae426d4d473238efdbd295164f9a582d"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.12.0-1"]
+commit = "d9991f9c7a666128c0984d17ffbb545a8ae6df9b"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.13.0-1"]
+commit = "62b6f06786ef205e03a0aed357ef88d1cc93a734"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.14.0-1"]
+commit = "135c3e9e99c26cd041a386dd6d9a2b00d7671800"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.14.1-1"]
+commit = "34365375f73a0dadf804ac1ca32e7763125ec802"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.14.2-1"]
+commit = "1e61977721853583cc63209319f948bb3112cbca"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.15.0-1"]
+commit = "83879bc6722f2dff7b0ce9b3ea42df1c02f2d1de"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.16.0-1"]
+commit = "ae7c32dbc6a0adb18d174b4973ec9f3134cfc038"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.17.0-1"]
+commit = "3ef6f0e797f5f2f89e6b7f4fbae0f06794e804f0"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.18.0-1"]
+commit = "83610ae4f066c797f59cee11c50781ee48480f3e"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.18.1-1"]
+commit = "05d24ad569c80ab21d7277b290745e31bfad8b71"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.19.0-1"]
+commit = "6d7a5ca7b194a9f2cc26bca8be35a6e1243edd62"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.2.0-1"]
+commit = "f069002e774e3a7f78e61653b447a675b587bddf"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.20.0-1"]
+commit = "b594ce4852bccb009ba49e446c055075d8bfdd71"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.21.0-1"]
+commit = "642891bd9d16eb64fa2a18520651f04212e1468e"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.3.0-1"]
+commit = "7deb08cd266094d99a77814a5ffacfce37e4a551"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.4.0-1"]
+commit = "b4a10fecd078232d122cf929cda9e88e5868acaf"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.5.0-1"]
+commit = "7342d936cb26008c9c1cbd9749229caf1a5baaab"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.6.0-1"]
+commit = "016ce22d1fc06af920598993a127f45ac9688f3f"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.7.0-1"]
+commit = "6ed17cb02fbd37082902197d24233ca0988531fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.8.0-1"]
+commit = "df8eaf6f124d23f56941cf79e254debed89aaadd"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.8.1-1"]
+commit = "9c96a6bfe88b21e4aa24beee3ff36af70cc19df1"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.8.2-1"]
+commit = "d07a553f518a8d859690088816f856fee2549b42"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_limits/5.9.0-1"]
+commit = "7607afa6fd10c74694ecf8ecca8cc77f300a7fb6"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/4.28.1-2"]
+commit = "b9a20c24e9fb3f901348a3ac9c5ba1de0450f8d0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.1.0-1"]
+commit = "ad29920bf9ea97598adf3ac3fbe02a2b27e8f215"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.10.0-1"]
+commit = "999f4e0f1b107a4435e7c0f8a23e3459ad0968a5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.11.0-1"]
+commit = "cf14fabb435cd5b85c7ce95bc87be03e38099ff0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.11.1-1"]
+commit = "b89bed9179b8f0f0295ca27950724d62108422cc"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.11.2-1"]
+commit = "b977a14700de108517692b9e24692faaa9bb3c47"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.11.3-1"]
+commit = "e9ea645390c0a3adc391642b48c3b6a3ef26d1b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.12.0-1"]
+commit = "54f9ca7f8bf93a4a553d9bd699883fcd53f8259c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.13.0-1"]
+commit = "d2d92185704b9e889a65b4383a52687957f24b78"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.14.0-1"]
+commit = "a438eac7869c32444445a6b416976c831ac6ddf4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.14.1-1"]
+commit = "a9027a133cd507a162af786f108f45dfc63a013d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.14.2-1"]
+commit = "f7e170df09643bdc1524e684ab183b547f0878ef"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.15.0-1"]
+commit = "bfd7543898c87ed86172c5914273aa26e18ceaa4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.16.0-1"]
+commit = "f448224510f465a8d6f1ba62a207a04d3fc5eb17"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.17.0-1"]
+commit = "f919e98c4ecdfa6af4794cbd202b6cd16d8123f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.18.0-1"]
+commit = "1d6f06580310816216f39fbbdfae8cd586692206"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.18.1-1"]
+commit = "d6c4a1a16be8ca4e32cf76ad6a4f6e80b39b58ef"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.19.0-1"]
+commit = "80548323f7a35b7b0f57280d803d32b13b09164c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.2.0-1"]
+commit = "3ebe288f086dd97f8af2cfccc84238041e1e3e2f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.20.0-1"]
+commit = "a056c70aba2693122e95169732371f13b013a1b7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.21.0-1"]
+commit = "0a062a4cd8b21cfe6085f5f464fb27852e6b0385"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.3.0-1"]
+commit = "01d70abc79b05664ae3aa2a08133e3c25054793d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.4.0-1"]
+commit = "414f92700830c5c1953fb3e9809f99a3881afaab"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.5.0-1"]
+commit = "271808dc501e57ea4dae5bc71e8de9887723fbcf"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.6.0-1"]
+commit = "f03aee02dd4494d9018fc6845c6475d452cf3394"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.7.0-1"]
+commit = "471351588cd3e243cce1e201fa6fcd2cb19e37e5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.8.0-1"]
+commit = "9ee7f793e571070d2964403523b7bdc9699f8cb2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.8.1-1"]
+commit = "2abde69257b964193b87e2c62c6cc3e7a85f11cf"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.8.2-1"]
+commit = "ca7adce21d295a7877f2f2a5c04a531f15e60c82"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control/5.9.0-1"]
+commit = "13bc7c360a081b5794d2784ae8eaa68f7154ffcf"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/4.28.1-2"]
+commit = "2ef8b41bc1da611b1dc998de26142f3d97a080eb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.1.0-1"]
+commit = "d05e256318af1e6ecec3311b6a6acd55fcf787af"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.10.0-1"]
+commit = "90f445496bfc5d60e555ace5e52a30fded9f0b5e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.11.0-1"]
+commit = "af51bf0a8760fa3049b9d0863bf1b5190e6bcb3e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.11.1-1"]
+commit = "3318687d73faaad631ed102fd9f43738d2908cb8"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.11.2-1"]
+commit = "55828cbe69a388651052b160f3cf3f34429dff17"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.11.3-1"]
+commit = "ecba372e06ce5cac83ef92e638c3a8e1d51ac1b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.12.0-1"]
+commit = "d9fcc69c5f6c272a618a59c067ea078b43361ede"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.13.0-1"]
+commit = "72c1ce6d8b844abe06019060de2f371d60c9c044"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.14.0-1"]
+commit = "2fce41254506f6b46c7ddfb4c2fa44c921eb074f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.14.1-1"]
+commit = "62a77234eac5ad4bc87c0e6a317689610f1868fb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.14.2-1"]
+commit = "9f87432df16eac2f2c7561a0acfece8762deb6cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.15.0-1"]
+commit = "3ed3b12c9d00bc458ce2912965599350a5ea09ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.16.0-1"]
+commit = "c9cdcfeeacd73b205979eee76007d0ba6a18939a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.17.0-1"]
+commit = "c3d78dfdf5402ebc42ab0bf670ccb1f709ff23e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.18.0-1"]
+commit = "a6dc7e95cba80c2a1ae2d13d468ae3e8acaa6f01"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.18.1-1"]
+commit = "882ebf3c7144e7d53133a36b21803f8473464061"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.19.0-1"]
+commit = "cdeaf4bb9c7c70d4b717d1624fa009ae272b37a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.2.0-1"]
+commit = "a19238b9e8646e4b0e3c7b1535b4c7495997166b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.20.0-1"]
+commit = "170338cac50f64ace2004aa57483e4b79d5fd5c2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.21.0-1"]
+commit = "dcc6d1b61dcb881701737044a27687eff4e3b487"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.3.0-1"]
+commit = "8bd12c91ffef70ccaf143250afd7bdd96565ea3c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.4.0-1"]
+commit = "42bbd20512fc3415758a29e9848a458e1bde839e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.5.0-1"]
+commit = "201857a8297327e3c0abef988f309cf7900825c1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.6.0-1"]
+commit = "5a8a5a5e768b6e969d4551d69646e0bab68dc820"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.7.0-1"]
+commit = "a7ee3b71f2342ae13cc14b33d4e0196737bd4efd"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.8.0-1"]
+commit = "be6592be66d8721a5c95965bdb31ba504ec8037c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.8.1-1"]
+commit = "d4fe90ccc4b5aa5c094f92511f9528031bcc1d02"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.8.2-1"]
+commit = "1f7abf88a5b01afa1b68a4c3b19a0584b95cdf60"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2_control_test_assets/5.9.0-1"]
+commit = "5262d121247e340f428a53ca8c334cb309567397"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/4.28.1-2"]
+commit = "748ba20dbac9a9bc1bfe2b659a8c14b41f0d87d7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.1.0-1"]
+commit = "c48ae71352fbb027615bae01d2d016fb9267763d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.10.0-1"]
+commit = "048aa71eac7526d735ffa284ce6454532ba7bbc4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.11.0-1"]
+commit = "005c2150b4b796d6ba01a7cd15e02f02bedfb7ce"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.11.1-1"]
+commit = "fea3dafc87d45b9aabba47200a648d7796cacaec"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.11.2-1"]
+commit = "b8891925d08651cea10817db1a9b17de4ccbc914"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.11.3-1"]
+commit = "3c482a32def2f9cf6081bfc14c3d2c6ebe25cf91"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.12.0-1"]
+commit = "e3924bfcfc76b521c42f3b58b20ae058866092c2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.13.0-1"]
+commit = "64ce52490ad0189276aabd95b30b169f13f17e66"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.14.0-1"]
+commit = "877a4406dfd9e5345a032489ff252eb0a99202de"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.14.1-1"]
+commit = "fcfff30dfd623d260ae54a3ab8c7fc8b7d8bccbd"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.14.2-1"]
+commit = "d1f2810d5c20bdbfadaf6164a3330b1191b28564"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.15.0-1"]
+commit = "d617d2e4f29cc69ec881a919a2f7e5361857837d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.16.0-1"]
+commit = "5982682b8dd33756aeba4b5b4f5435948d033235"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.17.0-1"]
+commit = "fbe3680f6c5c62f5658ff0c06c984376d849c4d7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.18.0-1"]
+commit = "ed982a7fafaf224cba867a18aa419ac120a9eb80"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.18.1-1"]
+commit = "1321edf7ec9673bd6adb66bbd4f4cc0908423b03"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.19.0-1"]
+commit = "2e113d16c3c3aa58fee72ec0a74aab23b0458087"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.2.0-1"]
+commit = "a3468d8666f634a4a3ee5dc8e0e1fa5fb86e37eb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.20.0-1"]
+commit = "2d2f46ee4956f715cf266113d426a42c2898291b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.21.0-1"]
+commit = "3b83bb7c6aa0d5057940d36c61ae896512a40284"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.3.0-1"]
+commit = "a88e7dd1b999431ca01b0216a76e4b722ddbdcd8"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.4.0-1"]
+commit = "502a40878ac2badd050b829620e5c0dd5ac5b049"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.5.0-1"]
+commit = "f8fbae71da63ccaeae3bec3aab43e3d58e429c38"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.6.0-1"]
+commit = "6bd2615de5f14f02d560ad8003966333adea2464"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.7.0-1"]
+commit = "11bb1b6e0b59ace9608225e9b2ced3ffb3ac5568"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.8.0-1"]
+commit = "ef4aaeb858a4e4ed371e30d6bf65097adb243efe"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.8.1-1"]
+commit = "90a619baa4e1de639152235d18daaaf4e8899aec"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.8.2-1"]
+commit = "4884a7afee8871191922294f9e79b0f85b359ac6"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2controlcli/5.9.0-1"]
+commit = "c4e1eddec89c0b5130b4474112720926f06ef47b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/4.28.1-2"]
+commit = "227e7441e4b14bc600855f677521be94f6d3aacb"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.1.0-1"]
+commit = "e6672c64ca16518c4d58297f57963d6548ea5dde"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.10.0-1"]
+commit = "6414dbec961223d5f0dcf2f9d9031b710068e7a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.11.0-1"]
+commit = "5b108d4f35f67d653fbf070503f3b773db62ccce"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.11.1-1"]
+commit = "f475d910cbbe3646ec1d224946ffd016cc678677"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.11.2-1"]
+commit = "b4a59d9f3a358c2ba9ae48bc314357d295abdc86"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.11.3-1"]
+commit = "c64531fb849b3834b8db62fc4258ed9a6fc5518b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.12.0-1"]
+commit = "13ab27d1c5c3b7716d11457c2774e6cf7dc03a4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.13.0-1"]
+commit = "1ae41ff484901e8d738bbf5b313fe644c7a8d624"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.14.0-1"]
+commit = "5b5ab947f6cc9a474566ccf9fe9ad0c8bf043b8e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.14.1-1"]
+commit = "20e45afb4a23f12e338e5531d1c7103a2fd59291"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.14.2-1"]
+commit = "aa140e1c2744718934becd9cf41ddc696da34469"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.15.0-1"]
+commit = "a03232a89df0a8ba147baee8c77f146eed0efe87"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.16.0-1"]
+commit = "479daeea7ecd4098f236a129a0359c1f7a272f4c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.17.0-1"]
+commit = "896af3cf9ded9f1acd2b628d98df9e6029a6e11d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.18.0-1"]
+commit = "ef3f262f0f3be598f50e65706fb3f390f3627537"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.18.1-1"]
+commit = "f0333516c22e8f0fa44094911068e9434e68a12d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.19.0-1"]
+commit = "fa782dd8840269c77c8abea864b90a682fffa84a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.2.0-1"]
+commit = "3a2b5e7ed668c1e023472ddd56341c2e6f00ca9c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.20.0-1"]
+commit = "1493e9e8b7e1301abbb9f0e7e809cfd3f81547d5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.21.0-1"]
+commit = "425ab1f32cfaf18bcc251ae0c37257dc231b50fe"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.3.0-1"]
+commit = "00b21dcdaf2dfd77d597bbdb00283ff7e529f468"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.4.0-1"]
+commit = "952fa62b27bd676290b369cb560faa004fb1a181"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.5.0-1"]
+commit = "42c5a97b43028a74d6c3b1d67441633ebfaea7db"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.6.0-1"]
+commit = "d020774371e80c1a7c73ccb68fd003eafd15c1f0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.7.0-1"]
+commit = "50091d75026e566c331ee9a3adf5e74a1cfd2cf6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.8.0-1"]
+commit = "324536611cb6060599ec6aba1940c6b4b911e1a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.8.1-1"]
+commit = "672f90effc526b9e61186d81735c44bf80d02283"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.8.2-1"]
+commit = "cd55c1d071f1af95b5795d7b6321512829c38f7b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_controller_manager/5.9.0-1"]
+commit = "0adab4790300d945232e1e7d038d0b059e45ae34"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/4.28.1-2"]
+commit = "e5a26782d7593325d1cc8bbfa836cc8f6bdd926f"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.1.0-1"]
+commit = "4d07929d04cd8a7eb41e830af7ff5f0077363792"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.10.0-1"]
+commit = "909aa009557f11383154509f172d7ed9c5d1251e"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.11.0-1"]
+commit = "cd5b0ae2c3cd1f57683cc6881fe611e53cd8feec"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.11.1-1"]
+commit = "a56a3a99498f8affc4546f77d248818883e87090"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.11.2-1"]
+commit = "330a1b0295ac226bea287d65f9bb813e022a1255"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.11.3-1"]
+commit = "317d223f1a611f41e3c9e4059ffc955e674aa005"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.12.0-1"]
+commit = "d7e1392079683dbf0091a032ad2deb3bf99c183c"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.13.0-1"]
+commit = "94bf3361190f196e9584115ecca3fd7a560d1bfc"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.14.0-1"]
+commit = "75c1cea4db981102d6d8a655ee3410b1983a900f"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.14.1-1"]
+commit = "6d406951bdd899e0c0f1be1f53c11e430a0915ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.14.2-1"]
+commit = "d91c81fe42e0fdb4d4e7c78498272cc94c56de8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.15.0-1"]
+commit = "c8a6406f8f09cfc80f1c12bec62957e1d21fcf42"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.16.0-1"]
+commit = "6055535f82ec1daba8c0939da336de1ea2056d70"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.17.0-1"]
+commit = "c69b1226c6e70c4acafc720d1c0a664d6397dee6"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.18.0-1"]
+commit = "4adb57e4beacd39284e88fe3f70183ca2393565b"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.18.1-1"]
+commit = "7b73172b4c1fcffeadf24feab190dff8deaeedc6"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.19.0-1"]
+commit = "182c95dc23ed6b1033ca29674b9f3ca725fa6993"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.2.0-1"]
+commit = "4cca027bf84e739bd7a1eaf89ab5a6c16d7aefd2"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.20.0-1"]
+commit = "27bb23bfca45628e5993d7e40baf52f09a77947e"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.21.0-1"]
+commit = "5c2a5749df322fd9af822f161496955c54836140"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.3.0-1"]
+commit = "7f21c4545f395bb10e5b2ae56a7a958815d939d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.4.0-1"]
+commit = "60929a041134d68ca4453f4e0a026d7b9d37da98"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.5.0-1"]
+commit = "d50ba3d7143bb281f9160b9999e6d3c8681fc19e"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.6.0-1"]
+commit = "ce02498b3d96eee6e1771cec6858fd02675d9476"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.7.0-1"]
+commit = "9e5cb4f218dab19664ee144e8bde5374a7b858a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.8.0-1"]
+commit = "584e74b1c7419f8d9a361c90313d7515cb0c63ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.8.1-1"]
+commit = "342c2bde2119a6f29efa82804ba49d566211535f"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.8.2-1"]
+commit = "6915fb4acc2f21df89c10723a2028ce7248a2a88"
+seen = "2026-12-20"
+
+[tags."release/kilted/transmission_interface/5.9.0-1"]
+commit = "bea00d378df9d061d666dfff4fb27cf32b0edf97"
+seen = "2026-12-20"

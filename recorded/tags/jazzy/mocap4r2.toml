@@ -1,0 +1,29 @@
+url = "https://github.com/MOCAP4ROS2-Project/mocap4r2-release.git"
+
+[tags."release/jazzy/mocap4r2_control/2.0.0-1"]
+commit = "7d1d962c7df5355f24d7b6f6c92286906a4ad5df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mocap4r2_gt_tools/2.0.0-1"]
+commit = "fe916a8483deb328fab3e6b7b3c0417283a1f778"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mocap4r2_marker_viz/2.0.0-1"]
+commit = "2f58fd6af6b61857cbc399d3edc9f4f9bcc77bd8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mocap4r2_motion_tools/2.0.0-1"]
+commit = "724eb97d1a965f15e701161e589c7cf11cc1be00"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mocap4r2_robot_gt/2.0.0-1"]
+commit = "9f2d68c6b13ccb1e0415c76d3d4f9aa18b4dd1a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mocap4r2_sim_driver/2.0.0-1"]
+commit = "c30d8afadbce465ae6673197183272bebc2b388e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mocap4r2_tools/2.0.0-1"]
+commit = "da96c9451a9a1b82f6b394d1fbe6c84b9fe64579"
+seen = "2026-12-20"

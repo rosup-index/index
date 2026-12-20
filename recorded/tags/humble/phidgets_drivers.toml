@@ -1,0 +1,321 @@
+url = "https://github.com/ros2-gbp/phidgets_drivers-release.git"
+
+[tags."release/humble/libphidget22/2.3.0-2"]
+commit = "93461663e3e4e0db79adf826405fb1f15ea70622"
+seen = "2026-12-20"
+
+[tags."release/humble/libphidget22/2.3.1-1"]
+commit = "0b7def18a73ff8f605d434a2ed76e14461f257d4"
+seen = "2026-12-20"
+
+[tags."release/humble/libphidget22/2.3.2-1"]
+commit = "f0ab977f0a98e7eb609122b69609f9230f0cf09d"
+seen = "2026-12-20"
+
+[tags."release/humble/libphidget22/2.3.3-1"]
+commit = "e2fa40aa4dc7c2067f0561e64757ad2e7524e466"
+seen = "2026-12-20"
+
+[tags."release/humble/libphidget22/2.3.4-1"]
+commit = "491a9058c59f20c82326340634fb59bf79318791"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_accelerometer/2.3.0-2"]
+commit = "f465ec468b80f71c982660bb030d3af150ce3f16"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_accelerometer/2.3.1-1"]
+commit = "690206c418515afd8719f797e7ea904b20850608"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_accelerometer/2.3.2-1"]
+commit = "4137b1df50ac3c460ac15e2b463d334c7fe6ed1f"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_accelerometer/2.3.3-1"]
+commit = "e621803b98eb014f402814b9a763e977a6097ab6"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_accelerometer/2.3.4-1"]
+commit = "9034d27339affd3b15b86125b867afb8346783e8"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_analog_inputs/2.3.0-2"]
+commit = "31912884579eb14b1ddefa884cfe76084a7ea6e9"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_analog_inputs/2.3.1-1"]
+commit = "ee802be563e7d0ec2aaaf59c04b5fd1e8e4a1cc7"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_analog_inputs/2.3.2-1"]
+commit = "40817596a5645cf037f1c346842304a79e860a7f"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_analog_inputs/2.3.3-1"]
+commit = "a3b92ab960466415c2b6eb4f87c73480bf229f59"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_analog_inputs/2.3.4-1"]
+commit = "515c13ae644b98326f8015af6f26f1bb5b0cecb8"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_analog_outputs/2.3.1-1"]
+commit = "07965e9dcaab9b8c2f7433155e28ca1acbb4b417"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_analog_outputs/2.3.2-1"]
+commit = "09f3e86657b310e475f4da6398098f3f7e96af54"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_analog_outputs/2.3.3-1"]
+commit = "44afdf05b0d039b1f6202ca70be5c6e69dd5057e"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_analog_outputs/2.3.4-1"]
+commit = "425d23ab3ad9204268a969f3abe646361b3135cb"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_api/2.3.0-2"]
+commit = "3d670a9d0a7d9c2498e47580f4985f4bd99241f4"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_api/2.3.1-1"]
+commit = "99bd9d94198446ac62a3ec9d4a458aabab23d857"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_api/2.3.2-1"]
+commit = "15976865f6125e6e4fc6ea81c5a1fd782c5c5791"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_api/2.3.3-1"]
+commit = "3828104e6f322cce704087ba97a43eeb8918ce81"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_api/2.3.4-1"]
+commit = "1f75fabdd914cdf7d84ef4ac5033f5fc6237a53d"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_digital_inputs/2.3.0-2"]
+commit = "d0fed13c3a4407d55646bc432bc9eaebc4ff6af0"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_digital_inputs/2.3.1-1"]
+commit = "3ec79d6d5d5930f83a14b363dcee29d49a1eb55c"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_digital_inputs/2.3.2-1"]
+commit = "3848025520f3461a4e45e516d45528461ed1510c"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_digital_inputs/2.3.3-1"]
+commit = "39ce96dea390147608c737eb57ad2b5be51a6de5"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_digital_inputs/2.3.4-1"]
+commit = "f3bd872ac71b625b1c9c73f56050ab132a470e0a"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_digital_outputs/2.3.0-2"]
+commit = "b28a9d518d27127c32da1417a95dd8a652984241"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_digital_outputs/2.3.1-1"]
+commit = "7e0b73cb47a597008f53ca6beb4fbf8c174da476"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_digital_outputs/2.3.2-1"]
+commit = "75dbb69dd50aab3fdac563a8e14a3f301976f253"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_digital_outputs/2.3.3-1"]
+commit = "4c86dd7cf62e33070e8a1b0f5c482151766aecc9"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_digital_outputs/2.3.4-1"]
+commit = "99a1b4e35edf51bfcfc513eaa741e6aae07bc72c"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_drivers/2.3.0-2"]
+commit = "848c8ceeab84452c3c1339f4a1c3ab33a5003da6"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_drivers/2.3.1-1"]
+commit = "2cb67172bc242efe37a8b0816ece3698d7289156"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_drivers/2.3.2-1"]
+commit = "f14e9cdfe7ef6717c243edcfaa91348ce1053676"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_drivers/2.3.3-1"]
+commit = "42d8812fff9a640f63b87b57d28562ef61446f47"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_drivers/2.3.4-1"]
+commit = "6600a96df412860ccffe31f448f641112bd5e39f"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_gyroscope/2.3.0-2"]
+commit = "12c0ed254e8a148e09e8b1d3a2801d861e506e80"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_gyroscope/2.3.1-1"]
+commit = "af09f027177baec96e72b4fb6fa62bc2f9221c8d"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_gyroscope/2.3.2-1"]
+commit = "43353aed1986497e011820369d1f8960ab4de16a"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_gyroscope/2.3.3-1"]
+commit = "de179aa16910f57f128d5749bc7e754578214257"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_gyroscope/2.3.4-1"]
+commit = "ac804e9b2ee01fdfd4b32735ec593893af62cb95"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_high_speed_encoder/2.3.0-2"]
+commit = "415ba531a3bfb8c077442514af0bcf13ed6ebedf"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_high_speed_encoder/2.3.1-1"]
+commit = "393cc15210a71e0ceb1630a57d8a245f0e4695a6"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_high_speed_encoder/2.3.2-1"]
+commit = "70ee7cc49443f796cc822745ffccc5aeb472bf83"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_high_speed_encoder/2.3.3-1"]
+commit = "7ed7f94d98be6b2ad33b8b9f0e07cf44ff76ec81"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_high_speed_encoder/2.3.4-1"]
+commit = "b855a1729645df2298dd312510f23b38a60a1116"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_ik/2.3.0-2"]
+commit = "943844745a80772cd8a3fffccb36085cfc0ee8c5"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_ik/2.3.1-1"]
+commit = "80d4ab94d6f2d55d946172b17b08c70833553a52"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_ik/2.3.2-1"]
+commit = "a9bc62ecb3800f18de81134e5474a4d7990ca233"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_ik/2.3.3-1"]
+commit = "ccd9343465b525eb4a4f6b0bd3d7a6e101dd931a"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_ik/2.3.4-1"]
+commit = "151d9b9f26394f542471e65fe955c1f8b4a04441"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_magnetometer/2.3.0-2"]
+commit = "fd4fb99546eeb2e0e035f6dd5ffe3770ad9bfebd"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_magnetometer/2.3.1-1"]
+commit = "573edbb04721489d6ecb0b01ae8089f5ed149a5b"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_magnetometer/2.3.2-1"]
+commit = "080d2cccf5c211ce33a3ce0c528f5ab9d3896f71"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_magnetometer/2.3.3-1"]
+commit = "df2038c6cce6ef8e8f58e83b9aeb52d5484ad0c9"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_magnetometer/2.3.4-1"]
+commit = "e7116f757dcb75478c3cec19e534363d729768e4"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_motors/2.3.0-2"]
+commit = "dd6b83c57d8647380ba6fcffcacec50bfe3ed1f7"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_motors/2.3.1-1"]
+commit = "6d818e5a6c29436edcb251860d3268d95748e6f5"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_motors/2.3.2-1"]
+commit = "9212db95bed2ded3f31410de97b6a6cec1391982"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_motors/2.3.3-1"]
+commit = "a414f5b470a3a9b67a45d6dcfb89da081fe65ec3"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_motors/2.3.4-1"]
+commit = "114fb5e56c243d7ba4b2c583e021d0e177fa1af9"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_msgs/2.3.0-2"]
+commit = "6ca04f2f85636a8d81569c6d599ca6c3593e310b"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_msgs/2.3.1-1"]
+commit = "d46afabeb74cd460a2739b8d7376d8b6e53cadca"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_msgs/2.3.2-1"]
+commit = "aab468cd09a25328414aac958d68ae062f50fb0d"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_msgs/2.3.3-1"]
+commit = "dc6a3495c89e136329093e8c22a0fdc3181b9ef0"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_msgs/2.3.4-1"]
+commit = "d8c004bbffaedb53c0b3ee4ca1eead667acebc8f"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_spatial/2.3.0-2"]
+commit = "7aeabeb128cae8f28c5fe7efb5bfc90cadae6061"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_spatial/2.3.1-1"]
+commit = "1699719ccb9e5d37b498567354ef7cd86e04a35a"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_spatial/2.3.2-1"]
+commit = "41e97b30eea5115702d776029ab463cce00bbd6c"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_spatial/2.3.3-1"]
+commit = "21c701fdb8c12472d1bc4124700ba83c7e7e9ac7"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_spatial/2.3.4-1"]
+commit = "bb99b34b38c4304beccb723fa08909f987ed7fb3"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_stepper/2.3.4-1"]
+commit = "270bfa814c20d6137a0017928c565b8d09638d6d"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_temperature/2.3.0-2"]
+commit = "1921140a39581e10b340461be8401e5489c8aec8"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_temperature/2.3.1-1"]
+commit = "624ff670eeea59776be46ffdf0bfd9bdd4b70b3a"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_temperature/2.3.2-1"]
+commit = "dc4b56f642ec71ec5997d319e6a4d0172b070f4e"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_temperature/2.3.3-1"]
+commit = "fc3ee76fc1105749b3b85a873a94f65b3cabba36"
+seen = "2026-12-20"
+
+[tags."release/humble/phidgets_temperature/2.3.4-1"]
+commit = "3dc641d528996db5e69a356402712a7e357940b3"
+seen = "2026-12-20"

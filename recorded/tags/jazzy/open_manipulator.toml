@@ -1,0 +1,561 @@
+url = "https://github.com/ros2-gbp/open_manipulator-release.git"
+
+[tags."release/jazzy/om_gravity_compensation_controller/3.2.1-1"]
+commit = "8bc4bb46fcceafa3a9ff441d96d327a1c833af8a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/3.2.2-1"]
+commit = "5b72f08d79a743dd815275bae0578ba63d2009d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/3.2.4-1"]
+commit = "f10c576b074b5df89e981a5f393c90e43b054eb1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/3.3.0-1"]
+commit = "ae8cc52e8496d77ec801e9178dde63d3a36b658f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/4.0.0-1"]
+commit = "cd86a5381b2181d68e762ceb9f38532eec545f24"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/4.0.1-1"]
+commit = "86e6fbb699b092786ca9a73b1c75187c532c6293"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/4.0.5-1"]
+commit = "9596ab4652d8b05b87cf6637ed0c0fd98294ec6c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/4.0.6-1"]
+commit = "836027e9b1b905e64f165ffde068198bed2c4611"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/4.0.7-1"]
+commit = "01cd5042692bd0a77492fc807b3119b63992a84f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/4.0.8-1"]
+commit = "15a5f2fbaa2eb24d364d341659cf401115e42d26"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/4.1.0-1"]
+commit = "7244ed30153bae12faf9b22b8416119cfe524fce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/4.1.2-1"]
+commit = "e9a5300d35a922a70a0a69baed8a60338a4bfc6e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_gravity_compensation_controller/4.1.3-1"]
+commit = "be589c1d05bccb69e067c53b7072b9034677fa70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/3.2.1-1"]
+commit = "0bf5f7c672798f7899ede5975a3e68270a420e68"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/3.2.2-1"]
+commit = "0adc7916899ce5b513b51a5187591404164c25c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/3.2.4-1"]
+commit = "a5dbb7364e7f98c67b0d678735ab39a800e496cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/3.3.0-1"]
+commit = "7acb270c573ff2d28a1d87b157af12168011e7af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/4.0.0-1"]
+commit = "c9637698a3e8d1154e2f41f8231cb2ecd312ee41"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/4.0.1-1"]
+commit = "34bcb53e08fd4fc516d2852004f58cbf51dbdf4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/4.0.5-1"]
+commit = "0ea5211c944c2f43d9af76663524b231523aa6a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/4.0.6-1"]
+commit = "96d529679d9f54495a88868e74d16dc40a8d8748"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/4.0.7-1"]
+commit = "a70a03da145428af9717cf54082b9a7f24707909"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/4.0.8-1"]
+commit = "0e7f522121a4053da58b27293f07fd0bb7a3798d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/4.1.0-1"]
+commit = "b6264bb921cb3ae13fa2ca54b78ad26d6d4dc756"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/4.1.2-1"]
+commit = "a669568e322ad85772f4a0bd13b4317656fde113"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_joint_trajectory_command_broadcaster/4.1.3-1"]
+commit = "4cde4539f74c4fdae2c46613b2758710ba72573e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/3.2.1-1"]
+commit = "617a987b586e3c6f15f433006b724a3a10e0f015"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/3.2.2-1"]
+commit = "030740593fa7ef149241d021deb711f90ca075ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/3.2.4-1"]
+commit = "a5425315267b9c4cf0aa4e94dccdd5b9127a7a9d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/3.3.0-1"]
+commit = "1fbdcae95c03db295b7ea66b022a8221d6b33da6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/4.0.0-1"]
+commit = "8d1836b3f5e5427673adb6b3df19b211bf37b152"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/4.0.1-1"]
+commit = "45ef8614802b08297ebe8aec99e12383895578c0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/4.0.5-1"]
+commit = "f37bb5e036e8e87e476845d007c17a0518fe8185"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/4.0.6-1"]
+commit = "e20a12a6dac3a728d87e27e5063792df9fe8f775"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/4.0.7-1"]
+commit = "f2d41840fe0a36fdec7983e37f7194e4d0fa6ac7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/4.0.8-1"]
+commit = "0b61b2f231083458bdc05361788cc102f98f55b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/4.1.0-1"]
+commit = "87dfcb0952a5b1f349e1cef25b5e76ec665274bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/4.1.2-1"]
+commit = "229fdc417d560f90f5f1d3b158ebfe506652b64b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/om_spring_actuator_controller/4.1.3-1"]
+commit = "662440b8ca0ffbc1095cb663f099773f5dff0c30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/3.2.1-1"]
+commit = "d8d4fd372c9c9651cf134e2881f627c3e3f229fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/3.2.2-1"]
+commit = "b1d0ca662a63b27e985a763fd5f3e61d22607024"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/3.2.4-1"]
+commit = "d8d17a1f522333af4ac73b53212035cd516007fe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/3.3.0-1"]
+commit = "c2feb1f423d71a22faa6207241368eae1976db88"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/4.0.0-1"]
+commit = "fbdc319f7a24eda84663d15d1ffcf2a586ed5c39"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/4.0.1-1"]
+commit = "b3666c5617c39f2e1f6a761b7bc0601608cfc8c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/4.0.5-1"]
+commit = "0586d13757b8f663b0d50ce5cdfe753ca162222d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/4.0.6-1"]
+commit = "b8e9923fe758722ea3ea35b3a6824e474b0c1f2e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/4.0.7-1"]
+commit = "576d9a28588bea19fd37717fe8cffb32a756f610"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/4.0.8-1"]
+commit = "724721e231f02ef733070e30ec4e074985d49871"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/4.1.0-1"]
+commit = "604d32519d2fbc386a2f9a3057f007e06c421710"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/4.1.2-1"]
+commit = "1ce287502b567b5c8188307e7f36046c8fa476fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator/4.1.3-1"]
+commit = "19db2358549fdce3cc9f6417d84c9eaefcc3575a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/3.2.1-1"]
+commit = "cbe182cfdcc1a4350314113bf2ac506983ccab23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/3.2.2-1"]
+commit = "4108471e0483e26bd9d4a1e4b3df2d16a9371013"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/3.2.4-1"]
+commit = "12ad6ed91a31307e165354bf42fb4b9be14bc32f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/3.3.0-1"]
+commit = "7bcaa6dda67be8a1c1f43919b9b903084f3d5c44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/4.0.0-1"]
+commit = "942f812aa50c56170433f74e29bfbbf6ba0a102d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/4.0.1-1"]
+commit = "6fab7b00f207364fc896311d82c88c20b352cbb0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/4.0.5-1"]
+commit = "aea52f10b284950fa3026f6eef32ac81583349d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/4.0.6-1"]
+commit = "52124f455063b2dcaa800962fb2f2e73957af062"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/4.0.7-1"]
+commit = "df92223a27e3a64c7bbfc7c2994c5238c933e890"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/4.0.8-1"]
+commit = "ef4081c28fac7030b0fe01474c928a7f7f1f86c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/4.1.0-1"]
+commit = "f1ef7687ba05030dffad68bff6c6d84dbb834d5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/4.1.2-1"]
+commit = "bf976dd2a65796081fe1027fc9ed9700ecb37352"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_bringup/4.1.3-1"]
+commit = "6c0aadc8725086959cdcc15c117056cd4e0a9ead"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_collision/3.3.0-1"]
+commit = "4ca3e959335f7e1bcff506b8a57a194e978ebe04"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_collision/4.0.0-1"]
+commit = "90b226d5fe404a071f1090dce022d77f998429e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_collision/4.0.1-1"]
+commit = "b1a9d03527c9b13e56768b6a3c910c4323b9d803"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_collision/4.0.5-1"]
+commit = "2701f71d114fad9d799999c2c33a93ae8c6e48c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_collision/4.0.6-1"]
+commit = "1492804e9061fd164b12d7042636c7ad9e41ea59"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_collision/4.0.7-1"]
+commit = "105051b43a6eeec81cd113fc214869d72c297875"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_collision/4.0.8-1"]
+commit = "df654a4a17a9647a680b62bd3532cf935e8225d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_collision/4.1.0-1"]
+commit = "81dac4e9b222cfc0c7750161b094f3882a3250e1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_collision/4.1.2-1"]
+commit = "e43d8b1a4d58422ea010fd57d4361bdded490dbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_collision/4.1.3-1"]
+commit = "ffb1987c62c97aba5a3e7fb91fd421e4b47b75fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/3.2.1-1"]
+commit = "a5bb9d1b7ca2f5f8a019bd11fc67fef9051db5e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/3.2.2-1"]
+commit = "e16d144a00d18aca35f290be42ad676bb48c3009"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/3.2.4-1"]
+commit = "9113f8c8b6f82b9265c90ee4373c3e3bbca4129c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/3.3.0-1"]
+commit = "68422f814fa9ba7807f6375b47a8c2613839badc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/4.0.0-1"]
+commit = "5ca8866453fa76f878fc57143a6b5e99eb9fe309"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/4.0.1-1"]
+commit = "dc060a28a0889086b178f4a8c3fcb217a3b47391"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/4.0.5-1"]
+commit = "90833052a44a8e6cdb22bb4dddb50387c9c79be7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/4.0.6-1"]
+commit = "983fa3aecf722162747e373633e99541fbf22cf8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/4.0.7-1"]
+commit = "1b84d49c79b998ad8fc101dc97a28dc05a514f38"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/4.0.8-1"]
+commit = "f524871f42fa30316ead2a6b17fe0f639a29917c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/4.1.0-1"]
+commit = "eaee03a765ffc4e855b07fb1467932788651e85a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/4.1.2-1"]
+commit = "72e3fd29e0bab36a48beacaedc02169b125232c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_description/4.1.3-1"]
+commit = "900db2d9b7ae8dba792d2c3cd46c12f2b7626f3b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/3.2.1-1"]
+commit = "dfe097e97af6358fdc039e2aec23cc1dcc3b8cdd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/3.2.2-1"]
+commit = "ac12f11fd459407ffdf2eabf713dc4f07ac7a921"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/3.2.4-1"]
+commit = "14077d72d43dd6ac0200b057154b83e61c4ca843"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/3.3.0-1"]
+commit = "a61a95ea758541e3c273ae755fa0d84d47bab4e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/4.0.0-1"]
+commit = "e14cb9a447197493b41a55a2c656ff09474a73aa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/4.0.1-1"]
+commit = "61bca7e7de4b733715f77d2021c4d6a3fd46534f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/4.0.5-1"]
+commit = "06d989fe067dee2138766748a5b8dbdef1ca3f5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/4.0.6-1"]
+commit = "1cea81706e2593828177648bc0c8fa909d2d7b2c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/4.0.7-1"]
+commit = "766e9855412623089d5c373448ba56f406983e41"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/4.0.8-1"]
+commit = "53f5e63dd768c35a9de6d5bdb3fa18d7d99108a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/4.1.0-1"]
+commit = "7cdbb9fdce015b6987e734a471e30b7219a2e4f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/4.1.2-1"]
+commit = "99a4c06d583ec0f8acd2d8b5337fd970f69dbf9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_gui/4.1.3-1"]
+commit = "51dd3c374d0ce7530bb61997622a24093e7e63d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/3.2.1-1"]
+commit = "12c5fa089ba2b397f628217bc17327ed215ea4a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/3.2.2-1"]
+commit = "5b6ff9649cb43f1b438c1781479df3b1c51a1c6c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/3.2.4-1"]
+commit = "824f9947405ec39e7be60e307a8b542d11d4599d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/3.3.0-1"]
+commit = "449780fe11db4bed4daac019638c417d077c6d34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/4.0.0-1"]
+commit = "4d91118a91b61f41e52cce548acfc3d41fd69639"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/4.0.1-1"]
+commit = "0b2bcca7e9f41ba2fec1d87e8cedc04d0065453b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/4.0.5-1"]
+commit = "49b055dc209980e3de8c85d315854d0c39377e00"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/4.0.6-1"]
+commit = "f5193e3238bfedb7cb9540460bec06b659524918"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/4.0.7-1"]
+commit = "bb1f57f7e3bb1897ad6113fbe8e1285e40285888"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/4.0.8-1"]
+commit = "d4e19dbcfb29a2a48a3ada9a4946ef6faa6843cb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/4.1.0-1"]
+commit = "000daf5245be9f2c84a6fba78bb797809f6a4c3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/4.1.2-1"]
+commit = "859d0a2563df6834e5ae8dbb26930a8508d68b8c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_moveit_config/4.1.3-1"]
+commit = "3b26177975c7f359d0081c77fed0d49057a1d98d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/3.2.1-1"]
+commit = "4ae43d689fadc2f63822a3333594876419786ce8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/3.2.2-1"]
+commit = "d7d8fc9f437665e563fad6b51307599a364daaee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/3.2.4-1"]
+commit = "e7ea427c148238b52c49af7fcce257e466806fe6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/3.3.0-1"]
+commit = "ca8e6360ca7b2af15ce74dca7d0ce8de6479ab08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/4.0.0-1"]
+commit = "ee8a959a9a806dda2b70fc6bd60341af6ed97f03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/4.0.1-1"]
+commit = "9259c8256b051db678bbdbc40cb972a8c3a0bdea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/4.0.5-1"]
+commit = "b04ef9e67128442f3f2476423a8b8f14d126b3f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/4.0.6-1"]
+commit = "bf4684107c8f94b57bd99b3e52e50f670f553c22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/4.0.7-1"]
+commit = "a1dad594855c61951ecf135dc951a282e7f54975"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/4.0.8-1"]
+commit = "0ea74f913901b1c8d019d27ad728c93b9be7de03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/4.1.0-1"]
+commit = "5fccb967bea7ac11683be26b61fee43077f1c291"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/4.1.2-1"]
+commit = "d4431370f5faaed516d12a71d096f08210d631a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_playground/4.1.3-1"]
+commit = "49ca0e3a640b0356f296137b9eb2c9b236ac5394"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/3.2.1-1"]
+commit = "c7a8981cc387d24d98d9cf609156baf4a512cd83"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/3.2.2-1"]
+commit = "816485b8bfbfa3892d9e7c869a71a8f3e209a34b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/3.2.4-1"]
+commit = "dc6bfe596d6ccdbc47f69a6fb0f603aa175bbc03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/3.3.0-1"]
+commit = "b25671e4af1bc0f944e056fd6421495a62784a14"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/4.0.0-1"]
+commit = "c5af37323502a65493c40b4ea8621372663b0b57"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/4.0.1-1"]
+commit = "d36a34791a9320fc714b3b368c59097215b320a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/4.0.5-1"]
+commit = "ed2661bc492fd3dd1fbac5b82bfdd3537bae3730"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/4.0.6-1"]
+commit = "bb75cb24cf8a313161685555a3e08250e27752f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/4.0.7-1"]
+commit = "18c5a127c2dbad5afe94bc29b3be620d7c26e0a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/4.0.8-1"]
+commit = "416dd655d4ccef1c88cf64b5ba85f6392adbb103"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/4.1.0-1"]
+commit = "46208cafb12fcfd29c40c23d375bca80331359bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/4.1.2-1"]
+commit = "51a54bd1316d1f3b6cb62d2a8d10a0077b423107"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_manipulator_teleop/4.1.3-1"]
+commit = "11ef6cbaafa189443c3185b7178bb4fa45f9fb19"
+seen = "2026-12-20"

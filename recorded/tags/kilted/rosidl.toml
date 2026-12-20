@@ -1,0 +1,365 @@
+url = "https://github.com/ros2-gbp/rosidl-release.git"
+
+[tags."release/kilted/rosidl_adapter/4.9.4-2"]
+commit = "ffa903026d23e658e2b2e385dd957b0c617b8bdf"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_adapter/4.9.5-1"]
+commit = "e99dfe97c579097733b407a09cd81625a165cdc8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_adapter/4.9.6-1"]
+commit = "eb2db9b97c18dd50700b40b16be026937cffb136"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_adapter/4.9.7-1"]
+commit = "a1bd098eb11fcd6db3d225b07b728192338bee20"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_adapter/4.9.8-1"]
+commit = "8182ff4bf6199e52488bb55945515446df91c28a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_adapter/4.9.9-1"]
+commit = "75ea5288f9b30fb1a8729fc555660d342b4b16aa"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_adapter/5.0.0-1"]
+commit = "a12a25d36024a80ccd6f346e8ffc5e7d9ec865f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cli/4.9.4-2"]
+commit = "3e13ddb867e2cae9b81f040b823df8e3f8bfaa4e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cli/4.9.5-1"]
+commit = "41d949ca4c667aacdc5176cde7b06097f94edfd7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cli/4.9.6-1"]
+commit = "3119ced58eff2bec14ba12b3a5133e0634107a71"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cli/4.9.7-1"]
+commit = "e38312f38b0b4761f2753b35cedfc5b25307bcfa"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cli/4.9.8-1"]
+commit = "2ef44e123ab177f3b2520b7bf0972f5ca896f764"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cli/4.9.9-1"]
+commit = "be0f1083ba710e5f0c1aa88f9e96f77e765ac951"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cli/5.0.0-1"]
+commit = "4b3d9182d18fdaca4a6b89fe492e23f6f56d16e8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cmake/4.9.4-2"]
+commit = "5235992e43e5c34b668556bf3a2d525ca8c9a291"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cmake/4.9.5-1"]
+commit = "23007d1a29e6f944fb5587ba3e161434ea2d6d9c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cmake/4.9.6-1"]
+commit = "20f63403b748ad52a9d31fccd923723cdb0dafeb"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cmake/4.9.7-1"]
+commit = "212dc13531232ee73e4275ffe39fe02e81225d49"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cmake/4.9.8-1"]
+commit = "f44b1e317849ed851336f389a60ea29b3a27acb9"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cmake/4.9.9-1"]
+commit = "c93437ffa24b004360fb450d898369cb159a417e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_cmake/5.0.0-1"]
+commit = "f0d6603f64f5687ad3f685dd184868841404b41c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_c/4.9.4-2"]
+commit = "fa30ec806961a07d937807e441b9d5034ceb41d9"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_c/4.9.5-1"]
+commit = "a0951d127de4b3b641d7d2e92c11e680e54ac2d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_c/4.9.6-1"]
+commit = "3a987390cf15a28deee9a822ff26f6283f5a0a0d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_c/4.9.7-1"]
+commit = "baab7773e6e51eb025deac45276d97d5746e4283"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_c/4.9.8-1"]
+commit = "7044aaca7c65dc923ccb17b98703ce01ac150ed7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_c/4.9.9-1"]
+commit = "d7c6db05491c085c7c46df454bcc697ea32b2d9f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_c/5.0.0-1"]
+commit = "fb1bd0a241b730d0ca5c24af09a99426dd028902"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_cpp/4.9.4-2"]
+commit = "7b69ea93e123e5528b3cc5424528803983c0eaad"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_cpp/4.9.5-1"]
+commit = "df48d85de30f79a056253b03e6082a30ae6c126c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_cpp/4.9.6-1"]
+commit = "9f688a97af96402dc98103c1069c87996ff20684"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_cpp/4.9.7-1"]
+commit = "065600bb4d708c04af939e6b68b178dd93becfaf"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_cpp/4.9.8-1"]
+commit = "76150cf6c77a8ee85ce5b2dab0e6f9a4b6ace3d6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_cpp/4.9.9-1"]
+commit = "aa1e5cc275e9da25490e7d4f78d814aa02552f73"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_cpp/5.0.0-1"]
+commit = "fe05420709c672c3a3dcee3389c82a3128488e73"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_type_description/4.9.4-2"]
+commit = "a5a2bde8e802d91cf9484887b5abc87b330d72a5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_type_description/4.9.5-1"]
+commit = "8f974561c2522ebf08b01926f46389bfb4cb0cf0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_type_description/4.9.6-1"]
+commit = "c31c23b082542949391990e1b2989530f0c20259"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_type_description/4.9.7-1"]
+commit = "2b6e69d202cd569877bd0aec591cdce834ce0797"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_type_description/4.9.8-1"]
+commit = "68104d2d9e025cb3df1f69520f2282ac288bd362"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_type_description/4.9.9-1"]
+commit = "6338fd9509fb1c49aa164d451be07d7ff0efb417"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_generator_type_description/5.0.0-1"]
+commit = "40da2164b99e63795b133541eb48f3a047adb8cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_parser/4.9.4-2"]
+commit = "3a20ce845de86d26c2429a0c6f3536c5b5845c19"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_parser/4.9.5-1"]
+commit = "60f1470b2d26b8158c22e5a849d0db125db41f46"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_parser/4.9.6-1"]
+commit = "f0e3de2aefccbd9dec997d347f2028ec63e5a888"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_parser/4.9.7-1"]
+commit = "8e962100a60c057baa9ecf03f5a5843d9aac6d05"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_parser/4.9.8-1"]
+commit = "79dea54a4e4450f9598cc75d0db12356548e702c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_parser/4.9.9-1"]
+commit = "72df8fb62ef9ce9f365f2aa80012f876744fcc38"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_parser/5.0.0-1"]
+commit = "a017bb713f0b4f2aabb8e8bb37a8916fb17887c3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_pycommon/4.9.4-2"]
+commit = "9c6958d3b152f12e1ed6539137278e9c0c191f27"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_pycommon/4.9.5-1"]
+commit = "a9274bf9befe97a28e5bf42b91db62be47539e14"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_pycommon/4.9.6-1"]
+commit = "4c76e446b1052d3764c3950c30c935d60ab99da1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_pycommon/4.9.7-1"]
+commit = "9e8e67a3d8e5084be0e72c4866e78c8685d6af99"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_pycommon/4.9.8-1"]
+commit = "5261c67e5d243b9b1c3a791cac852832bd0ffb0a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_pycommon/4.9.9-1"]
+commit = "0683c489be7f1fc6a384c75d7b90636ba05a11be"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_pycommon/5.0.0-1"]
+commit = "955bb311d6523d97a14f3e389cca155b4e10f0e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_c/4.9.4-2"]
+commit = "ea61aacb72f8a6e4bb7c6edaa4d5a1e2ddb13bce"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_c/4.9.5-1"]
+commit = "7b462139901dfdd2b9874cd68600ea7bd533574d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_c/4.9.6-1"]
+commit = "243af69697ed5c504301a812a73dcd1ebfa8258f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_c/4.9.7-1"]
+commit = "c507d82301d87c8d243ab82e4703ff6c04ff2780"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_c/4.9.8-1"]
+commit = "b6e455b7c489de52c80421dfae583c23119786d2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_c/4.9.9-1"]
+commit = "e2b71aaee81df2a1476062befa70eba540743a7c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_c/5.0.0-1"]
+commit = "0e3b4d1e56f3408d95e6b6569921e53deb215307"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_cpp/4.9.4-2"]
+commit = "2061ff220b08d34be9c6f57a1fc271b522e8ea58"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_cpp/4.9.5-1"]
+commit = "5f6e9a076dfbc72d0747b7bd9dbfecb58fda0bb7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_cpp/4.9.6-1"]
+commit = "17f94ae9d56a7ae95cd3cec42a34048c2ff5bcab"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_cpp/4.9.7-1"]
+commit = "ca0741d2e1fe30263e809cd90727e0a45ebec2d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_cpp/4.9.8-1"]
+commit = "59f469923e464fc134a79d2688075623c546ba18"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_cpp/4.9.9-1"]
+commit = "d7df2c6426d4e025c5794be486a9d3ae299710a5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_runtime_cpp/5.0.0-1"]
+commit = "214901cf7dca17c253c7335acd4dfc82130a32ac"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_interface/4.9.4-2"]
+commit = "0132a5b4d8cc1c9d90e2fb2d7c9ede5ac9a953e0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_interface/4.9.5-1"]
+commit = "36fd4342d43ed067a04a48683e09ddf40d1aced6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_interface/4.9.6-1"]
+commit = "52179f11854eb98cd3dadf4f6b24068e7a8f2b01"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_interface/4.9.7-1"]
+commit = "ecdc4d6be1a7f22960989e735e22244257d864fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_interface/4.9.8-1"]
+commit = "d544b5f0d40c342b92964b7fe0cf7e5f3deff178"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_interface/4.9.9-1"]
+commit = "16858af55747a76168e5cc762dd4a6fca884d0c3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_interface/5.0.0-1"]
+commit = "20b0d6c3734cc9c483636bea852fa06bc8c25d0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_c/4.9.4-2"]
+commit = "aadfe43905389bce65a8fbabfefd1f21b3674bf0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_c/4.9.5-1"]
+commit = "124f18ce1fb938708094ee459c7312aceaa7f384"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_c/4.9.6-1"]
+commit = "0d8428f343e9c53b976c4bb1abcd6b2c5d010239"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_c/4.9.7-1"]
+commit = "a12ea623b4d014da17220b63ff7c5ab0fa550c19"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_c/4.9.8-1"]
+commit = "3d2d3c397845938860015dbe97bde849837fee05"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_c/4.9.9-1"]
+commit = "c05c1f538d61f5e6783539a03f4306e8cc9382de"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_c/5.0.0-1"]
+commit = "3f336c6d3ebed55afefd1a747e0d3f04ec89d8b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_cpp/4.9.4-2"]
+commit = "0e0b5027341a4c0a7d3496199528f14fc411fbaa"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_cpp/4.9.5-1"]
+commit = "69f57df1446bfd61001c74606e31e5bcd13ce0e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_cpp/4.9.6-1"]
+commit = "99a3635628ec1489c46a726c1732e7fe4029d04a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_cpp/4.9.7-1"]
+commit = "cd1d0a499cba210527236141a8bdfe5e35d6657d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_cpp/4.9.8-1"]
+commit = "a032aef3debeaf1ddbc43474792500c0caaa540b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_cpp/4.9.9-1"]
+commit = "bc624c42c034f7ed3ac2372433a8abf2c76da4aa"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidl_typesupport_introspection_cpp/5.0.0-1"]
+commit = "9b74106bc1225c2c481e408886c16092b306a4a7"
+seen = "2026-12-20"

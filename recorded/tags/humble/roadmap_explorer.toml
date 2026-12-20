@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/roadmap_explorer-release.git"
+
+[tags."release/humble/roadmap_explorer/1.0.0-1"]
+commit = "a93cb00c0e5da043ab18529cdbf054ccd6a312a9"
+seen = "2026-12-20"
+
+[tags."release/humble/roadmap_explorer_msgs/1.0.0-1"]
+commit = "554818149970e2c338bac43ddf4c457ba9388661"
+seen = "2026-12-20"
+
+[tags."release/humble/roadmap_explorer_rviz_plugins/1.0.0-1"]
+commit = "794c822432f5d5929a03f77e0f4ae43b1a617e30"
+seen = "2026-12-20"

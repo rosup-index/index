@@ -1,0 +1,73 @@
+url = "https://github.com/ros2-gbp/beluga-release.git"
+
+[tags."release/humble/beluga/2.0.0-1"]
+commit = "16553dc01776aeeaba054ea4f74655ea97f6853e"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga/2.0.1-1"]
+commit = "39918410ce19a51611c44b8aa77969a19586a637"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga/2.0.2-1"]
+commit = "f0cf34cec25aec864c29adb0fc40abc9fdfc028f"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga/2.1.0-1"]
+commit = "1b6e56257627255901789ad9706d6b0203b55f9a"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga/2.1.1-1"]
+commit = "4f574092abe1aa9d8c9c8a81c82da249d372e370"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga/2.2.0-1"]
+commit = "2616ae18deb810a67807755058049abbfda12aec"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_amcl/2.0.0-1"]
+commit = "ec15c799cff36fa8e349131a61de3964a7911281"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_amcl/2.0.1-1"]
+commit = "914940eefea383168b12495b0aaffdee72c62906"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_amcl/2.0.2-1"]
+commit = "6fc6eae2f642c6440457488681e1c69e05c94535"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_amcl/2.1.0-1"]
+commit = "8f6753fc5af2b114174f54bed487641b14ab63e1"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_amcl/2.1.1-1"]
+commit = "cd1c1fcd0e91b853e56c4da59416f05a9b0a02d1"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_amcl/2.2.0-1"]
+commit = "65b545b39b9b10550c6073fbbf1a7dd04f4c26c2"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_ros/2.0.0-1"]
+commit = "4f6ad9fb499d3d60ca4213b900ea970fed021bb5"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_ros/2.0.1-1"]
+commit = "dd3868464a1c4a78d54e3e85e3ed5e88e36c5000"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_ros/2.0.2-1"]
+commit = "7b2de381708c036563037cba5483df8a396f2c70"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_ros/2.1.0-1"]
+commit = "2dfa2cf671a323e12539c146237791928ac40050"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_ros/2.1.1-1"]
+commit = "eb5959e836ace6091d79f6e5b1148c2fcc2865a9"
+seen = "2026-12-20"
+
+[tags."release/humble/beluga_ros/2.2.0-1"]
+commit = "be8ef3f1d96f2d8f5f2f582f42792ae896f87860"
+seen = "2026-12-20"

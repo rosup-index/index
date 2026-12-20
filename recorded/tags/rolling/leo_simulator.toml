@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/leo_simulator-release.git"
+
+[tags."release/rolling/leo_gz_bringup/2.0.0-1"]
+commit = "bffe89cbf7c9717c2bf9ab3f3b06bad5e86417f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_gz_bringup/2.0.2-1"]
+commit = "5202f0d22873ed24336e8d6bae90f39fa1559a6c"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_gz_bringup/2.0.2-2"]
+commit = "8dd5f3cd8ec815654c3ce384cab1fcf79227cdf0"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_gz_plugins/2.0.0-1"]
+commit = "b95db463abfebe51b54c717dfc6e80e8945a2dc1"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_gz_plugins/2.0.2-1"]
+commit = "0d756853ee8b0cc5b4cd3b12c7f809e89c63eed1"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_gz_plugins/2.0.2-2"]
+commit = "fca2c39ed205b79cada66e899d734af824959120"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_gz_worlds/2.0.0-1"]
+commit = "36a94e058e948a4ea73d95c6e57a79ee16da6772"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_gz_worlds/2.0.2-1"]
+commit = "1f1f3d102cf09f6c3936cce92be4d629f753276c"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_gz_worlds/2.0.2-2"]
+commit = "bd0e96febd00fff32bcb5586952805c1f83f0887"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_simulator/2.0.0-1"]
+commit = "88b624b58a3943081bf2e39130db34d1353ccd4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_simulator/2.0.2-1"]
+commit = "84b4b9a89ce746e54fdb479d013eb98429444950"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_simulator/2.0.2-2"]
+commit = "de67533aeeb893b2e0dcbeaa801495779b51e509"
+seen = "2026-12-20"

@@ -1,0 +1,429 @@
+url = "https://github.com/ros2-gbp/etsi_its_messages-release.git"
+
+[tags."release/kilted/etsi_its_cam_coding/3.3.0-1"]
+commit = "19a225d890acf89a568d54106ea03516c4a9581c"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_coding/3.4.0-1"]
+commit = "ebc38e060b9772431c15e10b2a0558c6adbd7837"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_coding/3.5.0-1"]
+commit = "a37aad041d9ee2408251714f86cfaf2170059760"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_conversion/3.3.0-1"]
+commit = "b9b78d483662b78b07c88db34e7b43f4020ca517"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_conversion/3.4.0-1"]
+commit = "9e41facf23bdcc2b273897e89f30705b27b85b82"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_conversion/3.5.0-1"]
+commit = "b75effe64fc5ca55feffb9259d2f3beb4e127c93"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_msgs/3.3.0-1"]
+commit = "a2fd2796801edf4d022c19d6272a869bcec0c8ab"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_msgs/3.4.0-1"]
+commit = "51be710dddae27fc92aa961feb115e8cc4104ae5"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_msgs/3.5.0-1"]
+commit = "97e1da8a3de2ea2d5966c4029a43d130010a977f"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_ts_coding/3.3.0-1"]
+commit = "f13a74cbcff6b16f6125d92def32c731c539c53c"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_ts_coding/3.4.0-1"]
+commit = "ef3ddfcb64a79a050ea8ad8c2b3541f970fcd893"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_ts_coding/3.5.0-1"]
+commit = "e927ce1e2080fd410fdfdbe0f77106b2a131517d"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_ts_conversion/3.3.0-1"]
+commit = "05786ecb9de5dd374096243c56a5597b2ba825c2"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_ts_conversion/3.4.0-1"]
+commit = "4db628a03266bd1bea0c247249a09cd0b3046108"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_ts_conversion/3.5.0-1"]
+commit = "c1c48ed143fba01b511adfb19575c730a7c92d21"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_ts_msgs/3.3.0-1"]
+commit = "20113aafbd06f431c1a1f019100b22defac57a21"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_ts_msgs/3.4.0-1"]
+commit = "c582eb04465156a7864eb48af43b23fc4062c0d5"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cam_ts_msgs/3.5.0-1"]
+commit = "b60cf74620050d9c3d78112e01f3b501b5b54764"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_coding/3.3.0-1"]
+commit = "b007810b7e2226f9400301c756153963baf05e9d"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_coding/3.4.0-1"]
+commit = "ff97908b69d4e6f51b11379881b92076eaee9fd8"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_coding/3.5.0-1"]
+commit = "9a3041a57198cb1ef6bcb3c9f0974f8dc9b6e94f"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_conversion/3.3.0-1"]
+commit = "6fd091726baad9cb4f4a0103ff5ee0cd0a963817"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_conversion/3.4.0-1"]
+commit = "8e98d102bc6e5f57b29e6d02f2fb25940379cea0"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_conversion/3.5.0-1"]
+commit = "280f82468b7a5cf1ec755a7f1c74c8a400fb6d8b"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_conversion_srvs/3.4.0-1"]
+commit = "34dff644a901f5fb2e75dbb9001f800307b8719a"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_conversion_srvs/3.5.0-1"]
+commit = "09bf9435ec8277a6e873bfbc4e886567e2c80bab"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cpm_ts_coding/3.3.0-1"]
+commit = "740abfa6562aba576e9b38fcf0ef203e399ac6e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cpm_ts_coding/3.4.0-1"]
+commit = "fd7e1d9f9e59626f9041fc9418d853e92effebf2"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cpm_ts_coding/3.5.0-1"]
+commit = "295e8f560bdf02c66c22bb62d54d4c75541ad7ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cpm_ts_conversion/3.3.0-1"]
+commit = "bc4b5d0c31190c1e5ef5b9f5ec1b6cc86a78879e"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cpm_ts_conversion/3.4.0-1"]
+commit = "6400c85d0c3356b9475661afb124f5e2a00acbef"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cpm_ts_conversion/3.5.0-1"]
+commit = "7b6a62aae84468cb1097ea8c66ee04fe14d8eb66"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cpm_ts_msgs/3.3.0-1"]
+commit = "4beac7bca8fecb1a1f5b6fcc02d76dcb202336c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cpm_ts_msgs/3.4.0-1"]
+commit = "334b70ca06c8db2d521d5ef4d94849de834d451a"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_cpm_ts_msgs/3.5.0-1"]
+commit = "d94a7b47a113d00990f5bd72e657acda80604eab"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_coding/3.3.0-1"]
+commit = "2ee1ee38c05b677c6f71e1bed0d222eff22d6fc2"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_coding/3.4.0-1"]
+commit = "ed1e0d0e8631a0fc9bfe40ac7f6c3e0913b13d3d"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_coding/3.5.0-1"]
+commit = "1867c996558d91a2aafcd855fefc05aac846b4a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_conversion/3.3.0-1"]
+commit = "7694aed03eead88ee5094bae237a333c65efabf3"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_conversion/3.4.0-1"]
+commit = "b2c8f9f8dbfa77bbc854c6bb1fd5eb5ae461afa7"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_conversion/3.5.0-1"]
+commit = "7d50346554e7f09dbfccd03e153a6debc62eef3f"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_msgs/3.3.0-1"]
+commit = "df95c10794aef66b00979941a4390c7bc49ee854"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_msgs/3.4.0-1"]
+commit = "9e85ef3cea5a3e7418f8f93a47215e5f250ca2b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_msgs/3.5.0-1"]
+commit = "822d061c77b6eccaaf789c9e77f4cfd682b7fb01"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_ts_coding/3.3.0-1"]
+commit = "8021e4bba2e44dfdb8557ac4f685c08ea6a149c3"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_ts_coding/3.4.0-1"]
+commit = "a52371c1db98e1be0510874cf635b237986fa447"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_ts_coding/3.5.0-1"]
+commit = "85a68c6849a20b0e52517e939c299d55dea6c44f"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_ts_conversion/3.3.0-1"]
+commit = "ec3017aa4db77dd9889ae57159d344a0f7fc5690"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_ts_conversion/3.4.0-1"]
+commit = "40675acdc59044a3857d6a8ba06d78687e866d89"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_ts_conversion/3.5.0-1"]
+commit = "5fd764b88ff6929aa97f4646eb29b5bb734d841d"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_ts_msgs/3.3.0-1"]
+commit = "ca890a0dee56ade58bbad627c6912b91143cd669"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_ts_msgs/3.4.0-1"]
+commit = "f793e17e9b393c6dca6e1e545270ee7bb7179fb9"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_denm_ts_msgs/3.5.0-1"]
+commit = "06a81754e64c677b478a5a748d6267997490942a"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_ivim_ts_coding/3.5.0-1"]
+commit = "a87c1b9b028b66a7ca3c9202940379377e3f9ae5"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_ivim_ts_conversion/3.5.0-1"]
+commit = "6f2fc1d87539487cfe8ba3d1e17e27afbacb9cd5"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_ivim_ts_msgs/3.5.0-1"]
+commit = "0a7800d50f2c0436d7268a42135c75b0e2f16349"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mapem_ts_coding/3.3.0-1"]
+commit = "716e3106ce40ae3cc6d082689fc7400ac4bffc96"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mapem_ts_coding/3.4.0-1"]
+commit = "4ffec0769df8b7a7c98276d5838b51a57fa7c60c"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mapem_ts_coding/3.5.0-1"]
+commit = "cf05f3a6238496ed8b59d94a15c69ef32e3bee76"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mapem_ts_conversion/3.3.0-1"]
+commit = "caf895b6bae00a0b607da4edbaadd220b0160dc9"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mapem_ts_conversion/3.4.0-1"]
+commit = "29c850fa473a4f055d8b1890f13691dd8703765e"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mapem_ts_conversion/3.5.0-1"]
+commit = "51ff4654738ee928f0783fa7c0bb26e77d3c76cc"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mapem_ts_msgs/3.3.0-1"]
+commit = "e4227efe8251fbdce7e38cde7543ad469d63df25"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mapem_ts_msgs/3.4.0-1"]
+commit = "e7e11873e7d20f627ff19bdce61771690b44af6a"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mapem_ts_msgs/3.5.0-1"]
+commit = "cb95fca8ad05949d45dacd02cac8b04163932dc1"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mcm_uulm_coding/3.3.0-1"]
+commit = "7f3d97544e6e758df1f16daa12439ea8f750c93d"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mcm_uulm_coding/3.4.0-1"]
+commit = "2586778f9d0550848007047c85ea10cccd92b165"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mcm_uulm_coding/3.5.0-1"]
+commit = "dbd339922f57706fd25a87d5f869bf04313a793c"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mcm_uulm_conversion/3.3.0-1"]
+commit = "f755aa47c0152d99f3ece67504fe03b87cad4053"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mcm_uulm_conversion/3.4.0-1"]
+commit = "00c13ee11d804f2a5abe5a1fb8bb31a901ce97f2"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mcm_uulm_conversion/3.5.0-1"]
+commit = "75306ed83e129484786ae0016253932d5c5999d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mcm_uulm_msgs/3.3.0-1"]
+commit = "2d4eea17702f3b3634ddef307fcbacbc6c48350b"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mcm_uulm_msgs/3.4.0-1"]
+commit = "053589d5a0ae56759ae4b0e8d770d5b122c068ea"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_mcm_uulm_msgs/3.5.0-1"]
+commit = "a1240741842cf238223aad450c52059922de884e"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_messages/3.3.0-1"]
+commit = "ff2dea3655972e6ce8a610e377c39e072ce316a3"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_messages/3.4.0-1"]
+commit = "65da901ad32c3e1392d2c02a7c53a39b71d77d71"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_messages/3.5.0-1"]
+commit = "987eb0d35e1cb70d6395ad14cd3f368414dbe2a3"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_msgs/3.3.0-1"]
+commit = "a0ccbc88fdb075dc86de38bbde13b84ab042cf69"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_msgs/3.4.0-1"]
+commit = "43086078d2e848b6bd93e4876293f7f0ff4ff769"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_msgs/3.5.0-1"]
+commit = "d76f095b4eabd7505ca2258bd79ae98deaa7eb3f"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_msgs_utils/3.3.0-1"]
+commit = "1170305bd2b60300966209a41774a8d44b12b79d"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_msgs_utils/3.4.0-1"]
+commit = "387bae8a76e9ac45462fb293b767c4f4b329e09c"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_msgs_utils/3.5.0-1"]
+commit = "8ed79b0ffcddea00e0fda62b5477a1a9845f4198"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_primitives_conversion/3.3.0-1"]
+commit = "116d8bf0e0375e544a5dba70d48d809b35db2394"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_primitives_conversion/3.4.0-1"]
+commit = "6f09a6b1f130363bf1f08609456290fc63add813"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_primitives_conversion/3.5.0-1"]
+commit = "84b3fe11b6c8d28c8865d455c9350abd5e6d9267"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_rviz_plugins/3.3.0-1"]
+commit = "b1f5b165a42cb707ec32d0319ba9b8a5e338f58a"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_rviz_plugins/3.4.0-1"]
+commit = "7fe61ca462a428654fd240361257b29c549e6ee2"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_rviz_plugins/3.5.0-1"]
+commit = "c69c2e6267a4c4fd77782bed8f4b15ad265162f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_spatem_ts_coding/3.3.0-1"]
+commit = "e5829860122f9f1e92645dfaf6d8a2e25a9e224b"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_spatem_ts_coding/3.4.0-1"]
+commit = "ff0f27971a76c18cd248972ad70f106186927b11"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_spatem_ts_coding/3.5.0-1"]
+commit = "06cf3011bfd4efdbaea408b9135b135c5d354e96"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_spatem_ts_conversion/3.3.0-1"]
+commit = "1d0be3930fdc75fab5d1a8850a448c0929f283a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_spatem_ts_conversion/3.4.0-1"]
+commit = "746dba1bec6128d68e9f7b12b28b2b9341d760b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_spatem_ts_conversion/3.5.0-1"]
+commit = "1f5319dfa333a8b00677fe7e68d8ca54ecd39d44"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_spatem_ts_msgs/3.3.0-1"]
+commit = "96d40bf57890a2ef0a926910a0723b08c24822b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_spatem_ts_msgs/3.4.0-1"]
+commit = "c7a4113848d9d3d5a348cfd2d0c770ba8ff30da5"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_spatem_ts_msgs/3.5.0-1"]
+commit = "bd0d8992d08c32e88949441632ba2ee761acc1f0"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_vam_ts_coding/3.3.0-1"]
+commit = "29a5b410b7d517136b5a8ccf4e4e684722f7c6cf"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_vam_ts_coding/3.4.0-1"]
+commit = "24f684ebaae65597afa40df064c2c361ecf08a8e"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_vam_ts_coding/3.5.0-1"]
+commit = "b58525d491660c7a8bae137cf99f6cfea136f6fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_vam_ts_conversion/3.3.0-1"]
+commit = "684db3e9701f95a4f9ee96333c58caf0031cf20a"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_vam_ts_conversion/3.4.0-1"]
+commit = "336ce2a57659cb555efe2075ad9a44f759f6a530"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_vam_ts_conversion/3.5.0-1"]
+commit = "614ca57b71c5acebee2901f5d4904684d662ff6a"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_vam_ts_msgs/3.3.0-1"]
+commit = "8a09845dc8db18591e3d9ccc11b0e2a9dd0b800f"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_vam_ts_msgs/3.4.0-1"]
+commit = "c0f64a1fdb8bd0e53c52cab9487faf938fda3c24"
+seen = "2026-12-20"
+
+[tags."release/kilted/etsi_its_vam_ts_msgs/3.5.0-1"]
+commit = "0771e150711ec488d1225d5be60807968528ff01"
+seen = "2026-12-20"

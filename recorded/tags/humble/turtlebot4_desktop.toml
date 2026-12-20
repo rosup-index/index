@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/turtlebot4_desktop-release.git"
+
+[tags."release/humble/turtlebot4_desktop/1.0.0-1"]
+commit = "a35838ecb2a91d884106f74da7a85370280c866e"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot4_viz/1.0.0-1"]
+commit = "d73ef3a62d0786a92c5d97eaa8d490a83eb74a81"
+seen = "2026-12-20"

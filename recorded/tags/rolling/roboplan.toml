@@ -1,0 +1,277 @@
+url = "https://github.com/ros2-gbp/roboplan-release.git"
+
+[tags."release/rolling/roboplan/0.4.0-1"]
+commit = "fee73b3f221c1e90cc7c99f3976d79768f9490b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan/0.5.0-1"]
+commit = "1016a43824e65d15738c8f87383891cb6e031816"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan/0.5.1-1"]
+commit = "d86a5acce46f4c59dea3742b2e46eb8fa6f48f33"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan/0.6.0-1"]
+commit = "076e9758e6c12399d3d449f9ebcc26f33a5bfa2c"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan/0.6.1-1"]
+commit = "2128a9628da3e10bb9adc5668efe81f888235590"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan/0.7.0-1"]
+commit = "879981d30a5d0cbb6f6091baa95aeb7b4b8a15cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan/0.8.0-1"]
+commit = "9dd03818d5d24f53addc4372c117dfb95631e975"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan/0.9.0-1"]
+commit = "adf3e5f2c2596107ee7943882269aed3fde776dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_cartesian_planning/0.5.0-1"]
+commit = "0be9a7540d48f0cdbf8b5f06cafe54543cda93a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_cartesian_planning/0.5.1-1"]
+commit = "ceaab736479d03790589619b153acb4f262d642b"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_cartesian_planning/0.6.0-1"]
+commit = "1e1a993ad0560ab82acc4a779ce62ee2ef1d1260"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_cartesian_planning/0.6.1-1"]
+commit = "40b4deac81080f9f196fd088fcd0f52a185f8b3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_cartesian_planning/0.7.0-1"]
+commit = "694490b06e9a447856f553145dfdda659ea154a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_cartesian_planning/0.8.0-1"]
+commit = "7e532ee14e3ad85931d9080ce61c7eb14b52cc8e"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_cartesian_planning/0.9.0-1"]
+commit = "2578de7047133bdbbd8b3b76efbac827386d87af"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_common/0.7.0-1"]
+commit = "29d57fb4bb3bfcdbe5aa2d52bbe2d78488410cf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_common/0.8.0-1"]
+commit = "31f529b82945739f1ebc29b80b17fff80f10278c"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_common/0.9.0-1"]
+commit = "4f5400dc294ba5f74526b0e6bd004d816d319075"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_core/0.7.0-1"]
+commit = "d36f053d2bb51ac893d563945c2042cd32063234"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_core/0.8.0-1"]
+commit = "e331c76a8a1afa7bea31a3117e144bbd6fee2e80"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_core/0.9.0-1"]
+commit = "fccb8288174e3461c710bb90bb27007abb888e86"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_example_models/0.4.0-1"]
+commit = "5341f121da521cb4f0093308bf73726d8dc4b4e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_example_models/0.5.0-1"]
+commit = "40684efcd29060934e50856bd87c0bf2a3b09230"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_example_models/0.5.1-1"]
+commit = "ef63ba64a43914e4c8f189948e2780f61cc59e73"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_example_models/0.6.0-1"]
+commit = "4a5eba7a726d2f6a9cb9539815b574edd0d413da"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_example_models/0.6.1-1"]
+commit = "2c8535b14dbb2c26cbaaa37509110a90bb8024aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_example_models/0.7.0-1"]
+commit = "2b404fb334ea325b50a26da805d5ed22f977c42f"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_example_models/0.8.0-1"]
+commit = "2a87cf1c7899656ac19416b95b20564524fdb9df"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_example_models/0.9.0-1"]
+commit = "272fdae1ff6e0f764eee86f1d5f03d2ceb7f4009"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_examples/0.4.0-1"]
+commit = "d53857d401e4995fb3da7ac10e2db59723c33e3f"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_examples/0.5.0-1"]
+commit = "7a6e57816b8eeb8df28b2b2cf17c3bedc4271665"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_examples/0.5.1-1"]
+commit = "cac9288bf15cbfef81d0f6f14813fbe5a5b83a97"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_examples/0.6.0-1"]
+commit = "940842d256f8c9404de9ead966d8c813fc904c6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_examples/0.6.1-1"]
+commit = "631b71e7b5e1fcb5fb85b7f25a480e3ccdc86a22"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_examples/0.7.0-1"]
+commit = "8af55894991f146d84863e3afc9750749ab5164e"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_examples/0.8.0-1"]
+commit = "9a3ff606fc06c7e51ea85b44c40352e229a41e45"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_examples/0.9.0-1"]
+commit = "2f7383e172505b5ef567c1e35afda4d6a10b87e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_oink/0.4.0-1"]
+commit = "67a7a4aabbd530cfe5d214df3e58f68175fca0ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_oink/0.5.0-1"]
+commit = "c060eb9f177eebb1ceb59b54be76751bf8fdbc41"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_oink/0.5.1-1"]
+commit = "886fece6db6abe0afbb27ed910c4486615ad271d"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_oink/0.6.0-1"]
+commit = "a4cd7cab1390604c9eb5d3013baa593ebd022c22"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_oink/0.6.1-1"]
+commit = "f9d00176531d55c10dd2f5e0d0770581bb786b57"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_oink/0.7.0-1"]
+commit = "15c60322c09e12c0208bde1412df3b8f8e896789"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_oink/0.8.0-1"]
+commit = "e1f51cedfd708eb5fb61bd78a295a7fc9ea91e7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_oink/0.9.0-1"]
+commit = "0d89567697abba6da1bae1bad40ca01ecc700fe4"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_rrt/0.4.0-1"]
+commit = "2707229154a9570524525d2a85fd6441fa633301"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_rrt/0.5.0-1"]
+commit = "3c15783eb690d4c0c3f3c7c146ad67d57254789e"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_rrt/0.5.1-1"]
+commit = "118b80dffff41296f3f6754196f125b9b8941aa6"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_rrt/0.6.0-1"]
+commit = "6071fc17be18d47c276920a297ea9e248ddd6489"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_rrt/0.6.1-1"]
+commit = "695eea32122ca000b73de7206632240b72a2b624"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_rrt/0.7.0-1"]
+commit = "db73982819037383aad9c49271f8d4341602e503"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_rrt/0.8.0-1"]
+commit = "61a6045776091a86ae3fb4a0b1ca479fe7e1b739"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_rrt/0.9.0-1"]
+commit = "56cda31d5c731de181d296fec9902bfb59662c9c"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_simple_ik/0.4.0-1"]
+commit = "379f7a15cbb22605c5969a21d2f7758e5f8f8d04"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_simple_ik/0.5.0-1"]
+commit = "4e42485e83dcb63e86a4c97a88e914af0e773542"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_simple_ik/0.5.1-1"]
+commit = "8b2efecf08985b6449064786f59d92f9f2757022"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_simple_ik/0.6.0-1"]
+commit = "7a61065cf66e6bdbeda548a36c5193bcdaef794a"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_simple_ik/0.6.1-1"]
+commit = "13b02f690e8467b990440ac76efffc28b173695d"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_simple_ik/0.7.0-1"]
+commit = "8f4a50f5baf02a86ee389f76063cf8b81e88e59e"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_simple_ik/0.8.0-1"]
+commit = "d98dd3b4288082046b3f89e1f2ef561dafe2b317"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_simple_ik/0.9.0-1"]
+commit = "eea6ab9cf8c4d4878863c0620cdd828c89efc4eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_toppra/0.4.0-1"]
+commit = "1aa63334db4a9c27121275865c4a4930e3d2319e"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_toppra/0.5.0-1"]
+commit = "bc8ee315cee930bc167a52d2b749d16a47450b75"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_toppra/0.5.1-1"]
+commit = "98e2f781da6086cc101ba75c195121e2ea56c54b"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_toppra/0.6.0-1"]
+commit = "8fe6b5d151357b9dc1557262ef6d3e0299941e23"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_toppra/0.6.1-1"]
+commit = "16d799d793cf348b99273dcc6f837a4496d962a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_toppra/0.7.0-1"]
+commit = "61544f96b77d7fde38b56224a4b77093da19e74f"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_toppra/0.8.0-1"]
+commit = "03c76d396a737f6356eb70b91aadef823f231d26"
+seen = "2026-12-20"
+
+[tags."release/rolling/roboplan_toppra/0.9.0-1"]
+commit = "ae70ac40dbf878208e2556556ee0875043d33861"
+seen = "2026-12-20"

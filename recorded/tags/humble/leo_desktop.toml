@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/leo_desktop-release.git"
+
+[tags."release/humble/leo_desktop/1.0.0-1"]
+commit = "dc21d6fe5cc1c1b652888a18b54719fcb132cade"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_desktop/1.1.0-1"]
+commit = "7f8da2e52c90201797759a4d19edfc7357ccd597"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_viz/1.0.0-1"]
+commit = "274bbaa2827995d154a192bd94ca44523909346d"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_viz/1.1.0-1"]
+commit = "178c856c09c7e7c1e24c64c87823ce66c6fe2e76"
+seen = "2026-12-20"

@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/compass-release.git"
+
+[tags."release/lyrical/compass_conversions/3.0.2-3"]
+commit = "f050a213e646ad6be3d572b193100014bb9f0793"
+seen = "2026-12-20"
+
+[tags."release/lyrical/compass_conversions/3.0.3-1"]
+commit = "748d1118c680e2e5012ca0cfac248f1aa7e5df35"
+seen = "2026-12-20"
+
+[tags."release/lyrical/compass_conversions/4.0.1-1"]
+commit = "d41f90c401478f570f87f587e635160a3f2c4b40"
+seen = "2026-12-20"
+
+[tags."release/lyrical/compass_interfaces/3.0.2-3"]
+commit = "2eb8badabd3d7e200be583cafab3ab825080adba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/compass_interfaces/3.0.3-1"]
+commit = "1e18195a68d17b920cb8862ef3d4292f4666c2e2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/compass_interfaces/4.0.1-1"]
+commit = "08649e8b562b5187a71f6a206ee85f45c543a1bc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetic_model/3.0.2-3"]
+commit = "8f6fc0f2891357aecf8e58d4ff12d9ee7d7038c6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetic_model/3.0.3-1"]
+commit = "686f2551fbd40aa11c97e345cc7560f4e7ff25c4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetic_model/4.0.1-1"]
+commit = "d7dd50d48cc44699d44ea9f6410f97baff3acdbc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_compass/3.0.2-3"]
+commit = "5000f037afda6eede961055900dc54a667faa8b1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_compass/3.0.3-1"]
+commit = "7d122df3b09750b8c1d7c391b270177f631d40ba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_compass/4.0.1-1"]
+commit = "ae533154f755b42474ebb06e4864f9efd3bdda48"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_pipeline/3.0.2-3"]
+commit = "2972032016b4dd4ca7b516a0ea926a1c612fa5d7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_pipeline/3.0.3-1"]
+commit = "90c60ea546a1a89178140b26702fdd10db9e3aa8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_pipeline/4.0.1-1"]
+commit = "10818329a4b16c75d433fb206dc4a9909534f695"
+seen = "2026-12-20"

@@ -1,0 +1,241 @@
+url = "https://github.com/ros2-gbp/ublox_dgnss-release.git"
+
+[tags."release/kilted/ntrip_client_node/0.5.5-5"]
+commit = "7575b3584f9c801551396ed001ba688a84eaa79a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ntrip_client_node/0.5.7-1"]
+commit = "e33c5419c439ac2df41089a5304db169e761f547"
+seen = "2026-12-20"
+
+[tags."release/kilted/ntrip_client_node/0.6.1-1"]
+commit = "587f3ad9ade7849fd28d8e0aceeb44c4ebaf0050"
+seen = "2026-12-20"
+
+[tags."release/kilted/ntrip_client_node/0.7.0-1"]
+commit = "c4d59e1c55121f90a383d1c26ab559aba58c85aa"
+seen = "2026-12-20"
+
+[tags."release/kilted/ntrip_client_node/0.7.1-1"]
+commit = "4efbfa7bc15474754a84773e58c7d7e78d057996"
+seen = "2026-12-20"
+
+[tags."release/kilted/ntrip_client_node/0.7.2-1"]
+commit = "c24045e44c0e7f2900abd19c39861dad2cbdb372"
+seen = "2026-12-20"
+
+[tags."release/kilted/ntrip_client_node/0.7.3-1"]
+commit = "9d25b39f63f084a11772912ba387b90bacddb368"
+seen = "2026-12-20"
+
+[tags."release/kilted/ntrip_client_node/0.7.4-1"]
+commit = "4bdb2ee8c205aff10c43c5886513b5579238dadf"
+seen = "2026-12-20"
+
+[tags."release/kilted/ntrip_client_node/0.7.5-1"]
+commit = "85e5ec711c2e54cf9e46551f89805ce19d6c493e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ntrip_client_node/0.7.5-2"]
+commit = "60ed3c43ac8f62f223f7e2ec0e15f90ed6862287"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss/0.5.5-5"]
+commit = "5244242b20b3a5bf1f249314f7b580e0788862d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss/0.5.7-1"]
+commit = "071bcdc9e9b037b057c00954dcfc0ddfacc9263d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss/0.6.1-1"]
+commit = "5e05ee016ec17cc493ccd6d5a297657c1e2c6f8e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss/0.7.0-1"]
+commit = "e9cdfdc647baad8139bda4bc13c76821e7dd9268"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss/0.7.1-1"]
+commit = "5c6205c5738636058a80a1fa10960259d72cdd72"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss/0.7.2-1"]
+commit = "ff3bed021a44b0f5bb4e86df4a2b4feb8fab3155"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss/0.7.3-1"]
+commit = "ac57980478c38f9d4a919439e8f428473269af90"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss/0.7.4-1"]
+commit = "25cc3a73040d51046f749002303a75acd60881f3"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss/0.7.5-1"]
+commit = "d354a429694d86a21d0c5f06657b6b1c3dd5629c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss/0.7.5-2"]
+commit = "24ae75c5cf9e702f36bb8fe18d59a95a73165744"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss_node/0.5.5-5"]
+commit = "6491703140b9f295c58e140f07c4e8d7d7dba673"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss_node/0.5.7-1"]
+commit = "1cd42f768215c54fa3007e7cd6104c7dfef20a95"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss_node/0.6.1-1"]
+commit = "ee9fba2a70c9dda53513369fa4978f819bb6673b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss_node/0.7.0-1"]
+commit = "11039b229e3d30d47090a19e8af73a2b2e20715c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss_node/0.7.1-1"]
+commit = "47e47929c07a58c97f34a140129f09d6ec06f6e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss_node/0.7.2-1"]
+commit = "d19a663f3d72962f1cc7aff75598ebd398451b61"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss_node/0.7.3-1"]
+commit = "6a78ba6afbd01cd687be9c5868d9ecbbbb88a421"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss_node/0.7.4-1"]
+commit = "d1b2a7e8d710c050724aadcf29d3af71356b3eeb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss_node/0.7.5-1"]
+commit = "b29d5b84fb0c42e3c8d3317bdb70cc0a182e77fb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_dgnss_node/0.7.5-2"]
+commit = "5fd47a0aa19c17c80c950c20be595cf62cfc504f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_nav_sat_fix_hp_node/0.5.5-5"]
+commit = "18fcc816fff57e63f526f2e047ebb8515eab7e4f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_nav_sat_fix_hp_node/0.5.7-1"]
+commit = "8981cdd143b5d2e4c503b3ae5463f0cc03edfabb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_nav_sat_fix_hp_node/0.6.1-1"]
+commit = "b00df0ddb1afc51e376bfb4a0e657625175ae8d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_nav_sat_fix_hp_node/0.7.0-1"]
+commit = "56d12a13c2422bb6e81f7a0acb05609f68890242"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_nav_sat_fix_hp_node/0.7.1-1"]
+commit = "081cd41b5cc9046266fcd620a75e7c88571a7090"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_nav_sat_fix_hp_node/0.7.2-1"]
+commit = "693d0807956c0e9efcab9f41dd3fb87c8aa721f6"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_nav_sat_fix_hp_node/0.7.3-1"]
+commit = "979985a3af173dd8f29e2b97c3cf9312be0aabfb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_nav_sat_fix_hp_node/0.7.4-1"]
+commit = "fbd74f298dac58c25f1429553eaf3e8f67943773"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_nav_sat_fix_hp_node/0.7.5-1"]
+commit = "40fb6c8d29c8ccc3292520b2741e1c2278ac5d37"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_nav_sat_fix_hp_node/0.7.5-2"]
+commit = "1730f6914257d0bb73a45637142fc7b1febc1a0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_interfaces/0.5.5-5"]
+commit = "91aae43f13602d2e10b352e371b96474876fa656"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_interfaces/0.5.7-1"]
+commit = "30ec721fd78bf019bb1950ee5fabbe66be35e0cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_interfaces/0.6.1-1"]
+commit = "d72d7c57fc31493a0f93bcbc9cb6cdcdce621230"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_interfaces/0.7.0-1"]
+commit = "c789f4a386ec306fe915894ef3ce68aa408d42cf"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_interfaces/0.7.1-1"]
+commit = "f18126e6d6144c371c5934c7b67d7fe901d96941"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_interfaces/0.7.2-1"]
+commit = "82707674a89f96923506970f4ba068f87a983a4d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_interfaces/0.7.3-1"]
+commit = "939cc072dd913045436288d2320155cbe0ea646d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_interfaces/0.7.4-1"]
+commit = "5844d127da3c1556f16d43e2b816c243d9203538"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_interfaces/0.7.5-1"]
+commit = "2d2544d30f4d7405ee157abb7be93eba13fd66cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_interfaces/0.7.5-2"]
+commit = "7673f662c442ef5e95471faabe58757bc6f9005c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_msgs/0.5.5-5"]
+commit = "d0c29d127428f6c61412d2d1f88fc1a05e217f0d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_msgs/0.5.7-1"]
+commit = "b6729cc19e97f56c197a62c1782ff4aac1395572"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_msgs/0.6.1-1"]
+commit = "53ba6ef0c5ef4131e6d5d7bfaeb8c8984f10c659"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_msgs/0.7.0-1"]
+commit = "76723aaea1df5a4738b83dd6821f6806f41b3b67"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_msgs/0.7.1-1"]
+commit = "92965e3de267a2178f6e29c469cfe7b9014bad82"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_msgs/0.7.2-1"]
+commit = "a22766185466f59b3a81aef91986405a52e05e98"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_msgs/0.7.3-1"]
+commit = "91894aed4942bbb943d24d48a382e7241a69bab1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_msgs/0.7.4-1"]
+commit = "0d91a00875d0ccce8d790240947a7de0b9e570a3"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_msgs/0.7.5-1"]
+commit = "1eb67243bc1682f98e6b038f07c6e4abdfb335b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_ubx_msgs/0.7.5-2"]
+commit = "bc2ad8cb1424915526324591f778201bf25a5e0f"
+seen = "2026-12-20"

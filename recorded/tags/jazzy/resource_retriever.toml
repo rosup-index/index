@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/resource_retriever-release.git"
+
+[tags."release/jazzy/libcurl_vendor/3.4.1-2"]
+commit = "cec7657f38499c746d8334b49a216eb648566630"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libcurl_vendor/3.4.2-1"]
+commit = "28d87a11a06509914926073fe303398c0133980c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libcurl_vendor/3.4.2-2"]
+commit = "bfa7fa6c69f034b50bb87e5c51b6e9ae05f7069b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libcurl_vendor/3.4.3-1"]
+commit = "e223cb19353802a673a50fa06be2b1cf48452255"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libcurl_vendor/3.4.4-1"]
+commit = "d80224e4c60400350b1ab8eb61c5f21f89bc1004"
+seen = "2026-12-20"
+
+[tags."release/jazzy/resource_retriever/3.4.1-2"]
+commit = "934f10448f318e5187b53ad06553ac3bb80de823"
+seen = "2026-12-20"
+
+[tags."release/jazzy/resource_retriever/3.4.2-1"]
+commit = "4d79d260956c5742ee6cd6a0382220df0e8b73b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/resource_retriever/3.4.2-2"]
+commit = "3512f2f073aa3fa5c8f8b7b777d40517c66113fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/resource_retriever/3.4.3-1"]
+commit = "b8d030d40febf9e5b6a338ab78471e57682d3c4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/resource_retriever/3.4.4-1"]
+commit = "e90e5b9ef3454a263ca0507fbccf36cbd348240e"
+seen = "2026-12-20"

@@ -1,0 +1,145 @@
+url = "https://github.com/ros2-gbp/gps_umd-release.git"
+
+[tags."release/kilted/gps_msgs/2.0.4-2"]
+commit = "c708dddadcca8117486643bd1cdc54353cdbd58a"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_msgs/2.0.5-1"]
+commit = "0ce410abfe43e5372e3a1bc2356bd46b160c6a2f"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_msgs/2.0.5-2"]
+commit = "881fed321eff11f72e3f1bd5dda3d95a6832fb6c"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_msgs/2.1.0-1"]
+commit = "ca13c389d31f3461c945b5ee3371d87fccb1005d"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_msgs/2.1.1-1"]
+commit = "70ae830964884558de1fb21905aaf06777716fac"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_msgs/2.1.2-1"]
+commit = "28fa4cf4d554298857e2fb2f66e6944d8bbd9e93"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_msgs/3.0.0-1"]
+commit = "fb1e018786a94df4a9922bafe5fbdc0264a0585b"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_msgs/3.1.0-1"]
+commit = "19bf2ed3caa6b0facba64530b9b7aabc7201fad4"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_msgs/3.1.1-1"]
+commit = "7deedad49ba70ad0d0d7591ae6f030b47bf91d13"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_tools/2.0.4-2"]
+commit = "715634f3c2800d4723536cff5c874571fd3d6369"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_tools/2.0.5-1"]
+commit = "6e611eac0600ad84c500e14a04b6fe1b6af8ae82"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_tools/2.0.5-2"]
+commit = "9e3ed4c717b4bba33e89d952fdce1ccb123a5efa"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_tools/2.1.0-1"]
+commit = "a1241307adc790661d7423955eca08be725b95aa"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_tools/2.1.1-1"]
+commit = "9a1f1edb222375b4acb268c2028ba3877cad0207"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_tools/2.1.2-1"]
+commit = "a4748d36a0cee903b674c4affaa7af678785eb20"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_tools/3.0.0-1"]
+commit = "786925d40b9fed13897054fbc9ca92dd98465338"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_tools/3.1.0-1"]
+commit = "889f2e0d130d75bdf7333de4e08e950197e0c437"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_tools/3.1.1-1"]
+commit = "bfadf2b04be18b6d7931fb0267cbede44999099f"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_umd/2.0.4-2"]
+commit = "a166382f8816fa3fb714fe536eb7790a68f201a7"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_umd/2.0.5-1"]
+commit = "1075e64d70bfad09a28b80e5d4ddf9089c597274"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_umd/2.0.5-2"]
+commit = "a31ca0c149ffd3a08ccf9ae0cc84c4d9c574f944"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_umd/2.1.0-1"]
+commit = "75120eecf032d488ca338a0ce4674fc243071b34"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_umd/2.1.1-1"]
+commit = "ccf1b542fff473f702e077137d6d2b2439fb6c8e"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_umd/2.1.2-1"]
+commit = "ffb7d9fba0fc74be0646d7d245ff703c88012fc4"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_umd/3.0.0-1"]
+commit = "788c270b4fdab56e5d643775a49ef0de4aad12ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_umd/3.1.0-1"]
+commit = "e05988f281c2dcb0c3e3c8412363180082520e76"
+seen = "2026-12-20"
+
+[tags."release/kilted/gps_umd/3.1.1-1"]
+commit = "69b917d9233ccd4ab439b5b5fc19d4c97cd87e9f"
+seen = "2026-12-20"
+
+[tags."release/kilted/gpsd_client/2.0.4-2"]
+commit = "dd1da91394e9acd91474c1ed7ee69e243efc2b47"
+seen = "2026-12-20"
+
+[tags."release/kilted/gpsd_client/2.0.5-1"]
+commit = "477a716fd52a057fce2c07b656a20e9fe7dd6cb7"
+seen = "2026-12-20"
+
+[tags."release/kilted/gpsd_client/2.0.5-2"]
+commit = "87edf7f1c664455225c0f3d4445f03a3a89a9bd9"
+seen = "2026-12-20"
+
+[tags."release/kilted/gpsd_client/2.1.0-1"]
+commit = "17ab891631353c026b545aaee9830e62942f694e"
+seen = "2026-12-20"
+
+[tags."release/kilted/gpsd_client/2.1.1-1"]
+commit = "ec02e90674d44cd18ef585735f021f8d4d1c5b7f"
+seen = "2026-12-20"
+
+[tags."release/kilted/gpsd_client/2.1.2-1"]
+commit = "8403ffa69adc05f14f545efd49ae579e9724463f"
+seen = "2026-12-20"
+
+[tags."release/kilted/gpsd_client/3.0.0-1"]
+commit = "d54d8645bb92409ff2dfa6017b2d030ec0290e06"
+seen = "2026-12-20"
+
+[tags."release/kilted/gpsd_client/3.1.0-1"]
+commit = "50f9f3ba5a83e1f49cd7a1e6298726d75cb022e0"
+seen = "2026-12-20"
+
+[tags."release/kilted/gpsd_client/3.1.1-1"]
+commit = "f708a85e8915e02ddb89111cbe040ea7a806ff47"
+seen = "2026-12-20"

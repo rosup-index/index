@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/ecl_lite-release.git"
+
+[tags."release/kilted/ecl_config/1.2.0-5"]
+commit = "a7ded095eef496ec1886bb094ecd5124a6f7ced5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_console/1.2.0-5"]
+commit = "8ea5adf263417a392baba046000565212d56dd13"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_converters_lite/1.2.0-5"]
+commit = "61965c502d55d9678375a787a23fea535ab670dc"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_errors/1.2.0-5"]
+commit = "6fa6ff51fad04a1f1aad38f6b0085c52c3711681"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_io/1.2.0-5"]
+commit = "6fd3d3a19fded7329f94a9de19905dacb088ace5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_lite/1.2.0-5"]
+commit = "8457fcb19fa39b3024bae59dc4d5dad117c5598e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_sigslots_lite/1.2.0-5"]
+commit = "272f64ece5f255138cabef99aa35ebd464549dcc"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_time_lite/1.2.0-5"]
+commit = "a9c887630f961c3f9ee0713b3087b4634105f9b3"
+seen = "2026-12-20"

@@ -1,0 +1,25 @@
+url = "https://github.com/4am-robotics/cob_common-release.git"
+
+[tags."release/humble/cob_actions/2.7.10-1"]
+commit = "ed5544e3241c920e54a2b6211d08cf04c7495310"
+seen = "2026-12-20"
+
+[tags."release/humble/cob_actions/2.7.9-1"]
+commit = "de55cfef96921eecc1f7f22c4bf7056d504d6c29"
+seen = "2026-12-20"
+
+[tags."release/humble/cob_msgs/2.7.10-1"]
+commit = "c2f9c2cc91346e8c9b615b1851458b96f9d9bb2a"
+seen = "2026-12-20"
+
+[tags."release/humble/cob_msgs/2.7.9-1"]
+commit = "445f94dd66bac1e20627036edf9e61af28750782"
+seen = "2026-12-20"
+
+[tags."release/humble/cob_srvs/2.7.10-1"]
+commit = "02b406c887e817af0d57df6dc634d52ad1e29c16"
+seen = "2026-12-20"
+
+[tags."release/humble/cob_srvs/2.7.9-1"]
+commit = "22af595edfdf3a8db3107fa4241555887facf96a"
+seen = "2026-12-20"

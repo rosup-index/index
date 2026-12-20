@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/rcl_logging-release.git"
+
+[tags."release/jazzy/rcl_logging_interface/3.1.0-2"]
+commit = "0f02a66b68786b02e070f4e4a90d73f26f115413"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_logging_interface/3.1.1-1"]
+commit = "e069b5f3e9c487f57fc978c0ba5cdf2b2a2c15d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_logging_noop/3.1.0-2"]
+commit = "423b070d9aea34e99dacd881947dfdbeb124c159"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_logging_noop/3.1.1-1"]
+commit = "87759d111e6f686f3eb12a80159336a42c58c9eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_logging_spdlog/3.1.0-2"]
+commit = "5648031902b5d7055b6bf46596cf424912d86a3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_logging_spdlog/3.1.1-1"]
+commit = "b32a3621203c6a60293c48e7893eeb85a6ddae36"
+seen = "2026-12-20"

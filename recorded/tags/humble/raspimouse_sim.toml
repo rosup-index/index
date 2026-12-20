@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/raspimouse_sim-release.git"
+
+[tags."release/humble/raspimouse_fake/2.0.0-1"]
+commit = "af07598dcef428cf29e94edaaa9ed257d1298a8d"
+seen = "2026-12-20"
+
+[tags."release/humble/raspimouse_fake/2.1.0-1"]
+commit = "3990e28d9167991e7f06cd5421dce2f41df27914"
+seen = "2026-12-20"
+
+[tags."release/humble/raspimouse_gazebo/2.0.0-1"]
+commit = "84836d0c7497a7e6bc3e9cef162f57b7dcc93870"
+seen = "2026-12-20"
+
+[tags."release/humble/raspimouse_gazebo/2.1.0-1"]
+commit = "f196d60e9b3f669bc3545ad9a7d3c7d8a93a0ebb"
+seen = "2026-12-20"
+
+[tags."release/humble/raspimouse_sim/2.0.0-1"]
+commit = "af319320e1174018d5c58ed3b78b34ee85a570ac"
+seen = "2026-12-20"
+
+[tags."release/humble/raspimouse_sim/2.1.0-1"]
+commit = "2b980147322d5e53b802b910086269c7da11ff6b"
+seen = "2026-12-20"

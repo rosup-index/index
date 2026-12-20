@@ -1,0 +1,21 @@
+url = "https://github.com/ros2-gbp/velodyne-release.git"
+
+[tags."release/kilted/velodyne/2.5.1-2"]
+commit = "b46481e9427f4cb3d10f6c54d5f48d26147513c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/velodyne_driver/2.5.1-2"]
+commit = "16d0112d0b8cec8e76126eaa644ee6e5a330116d"
+seen = "2026-12-20"
+
+[tags."release/kilted/velodyne_laserscan/2.5.1-2"]
+commit = "2cadc0eff61d2f9b25ff4829c32f8a9b778e7e12"
+seen = "2026-12-20"
+
+[tags."release/kilted/velodyne_msgs/2.5.1-2"]
+commit = "f320d23854459216325a75164c3a9ecb3e3dbad9"
+seen = "2026-12-20"
+
+[tags."release/kilted/velodyne_pointcloud/2.5.1-2"]
+commit = "d316fab6e0abcbea7b998e350b029ed598d718d8"
+seen = "2026-12-20"

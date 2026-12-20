@@ -1,0 +1,313 @@
+url = "https://github.com/ros2-gbp/ros2_medkit-release.git"
+
+[tags."release/lyrical/ros2_medkit_action_status_bridge/0.6.0-1"]
+commit = "e71b275f45bd8c381dc1ecd344973ed6bb82bd0d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_action_status_bridge/0.7.1-1"]
+commit = "339e444fd951e178c4183c3af3a53ca534aae0f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_action_status_bridge/0.7.2-1"]
+commit = "de895659ccc881613da2b30fa83faa0ba0e8f644"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_beacon_common/0.5.0-2"]
+commit = "b35e4dea9f33b992c1575282813624f5c113f62f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_beacon_common/0.5.0-3"]
+commit = "4b998061e0806240ec23da49e0aa64e66a565632"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_beacon_common/0.6.0-1"]
+commit = "1b9c24cbfd08a3c1c13386cc040a3ed9d015b367"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_beacon_common/0.7.1-1"]
+commit = "2dccceeac30b31702ee98f3653ad142fdc3a91ee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_beacon_common/0.7.2-1"]
+commit = "a6bc250bb5146f605d97aa310bd2c59be2d5a05f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_cmake/0.5.0-2"]
+commit = "311cab03d2e67d39324f21bad306462dd7935521"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_cmake/0.5.0-3"]
+commit = "58afa4d67b07d90ad7cfe4faa219cead1e34f493"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_cmake/0.6.0-1"]
+commit = "34a79853e65848c42addd90554ce2f059155dbf9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_cmake/0.7.1-1"]
+commit = "e47567eaceb27e7c104244fe384394ad2b9070cd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_cmake/0.7.2-1"]
+commit = "849a73a23fa04b75a2156b0e510d06d7f04543b2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_diagnostic_bridge/0.5.0-2"]
+commit = "7c44cf5c02f7d43f12fe3c4c034c460387310091"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_diagnostic_bridge/0.5.0-3"]
+commit = "47dca4f6cef64f0404e2fe915ae160da3a1982ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_diagnostic_bridge/0.6.0-1"]
+commit = "a3a737bbd4a77db3462424e7936b3534de00eeb4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_diagnostic_bridge/0.7.1-1"]
+commit = "686c7520e90c615d6374079ae23dc3655ac56581"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_diagnostic_bridge/0.7.2-1"]
+commit = "855430830c8d6761e80fb40434e320bd7b2ddfcd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_detection/0.7.1-1"]
+commit = "aa0198d73c75003e43e888155b14d1e1e1c5c352"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_detection/0.7.2-1"]
+commit = "7d29a008ed565c15a56ce5568e412c3a1f64fd59"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_manager/0.5.0-2"]
+commit = "245cca84967a3f08497231ae0809538bdb7044bd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_manager/0.5.0-3"]
+commit = "ba09cdb75b3e4adb00fc9624d8c2859f4ea3d896"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_manager/0.6.0-1"]
+commit = "c99dd1dfae911bb9378e6d7b21eeb391ae88296e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_manager/0.7.1-1"]
+commit = "dd096a20df63ab1172425eb10331a45d667b0c2c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_manager/0.7.2-1"]
+commit = "7821d2fabf3b14ca7b6e48b3672f9a78de06d2b6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_reporter/0.5.0-2"]
+commit = "a33d5903b60c16cf951f7804771489cd2a0e6150"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_reporter/0.5.0-3"]
+commit = "c48aa386d0dd9273bc33370644cbb7230c17af97"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_reporter/0.6.0-1"]
+commit = "2f0ea13c410ca52a935c4c6a73cd3962074cd9fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_reporter/0.7.1-1"]
+commit = "1f8e80a2ee01d0686436f63a3890cc2f27edaa9c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_fault_reporter/0.7.2-1"]
+commit = "ba3a210b92a052db18a44367e57a051f4226aab2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_gateway/0.5.0-2"]
+commit = "d1f18c1367a4ea6b78fc865816aff2a160bea7d8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_gateway/0.5.0-3"]
+commit = "14787ddb8bbd01992a01306cc417c2cbe3122c5a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_gateway/0.6.0-1"]
+commit = "34e45e2a00e33dd82609d0fe912883104271cf35"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_gateway/0.7.1-1"]
+commit = "ea4a4b51eeb9aa93f2bcbbeabe1dbe35bc3bb635"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_gateway/0.7.2-1"]
+commit = "c07bfd5d1b565f9dfd2f9fd06220ab0c68d7e93e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_graph_provider/0.5.0-2"]
+commit = "498c842030626b60253dc93580c04dca0c1e3d9e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_graph_provider/0.5.0-3"]
+commit = "809bcf1ba20801a5dc3bd53ca3aebd32e5844525"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_graph_provider/0.6.0-1"]
+commit = "fe3499d8d3d7b9429dc84de1f09eee43decd597a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_graph_provider/0.7.1-1"]
+commit = "d00f25645200973d0b210bc54d3903a558608d18"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_graph_provider/0.7.2-1"]
+commit = "4a83670776f543a8d0f73fc8d270d84ba698db72"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_integration_tests/0.5.0-2"]
+commit = "7eb993a5fa2fba8e2d6269585ada655ab6299527"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_integration_tests/0.5.0-3"]
+commit = "4f38a7ac76257c401a8c22db503bdecfa579ef53"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_integration_tests/0.6.0-1"]
+commit = "e7f1a7bf9a4ee71b4e37b8c2cd48666827b11f5e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_integration_tests/0.7.1-1"]
+commit = "a89145a2639ce1254a4808448d0ead6b4d94beb0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_integration_tests/0.7.2-1"]
+commit = "3564b54621c5a93e53921b06cb9774fb3553b86a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_linux_introspection/0.5.0-2"]
+commit = "15e6bb12c4c7929af8bc1073c2006390cffb0b20"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_linux_introspection/0.5.0-3"]
+commit = "4d320830906fce93816ba6216eaec7758eb1387c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_linux_introspection/0.6.0-1"]
+commit = "7729595914e6ffcbedd8d6c66962e1ba708e273f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_linux_introspection/0.7.1-1"]
+commit = "b20485d6aa04c5a718ef7c34ab5c742b8c4ea3b3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_linux_introspection/0.7.2-1"]
+commit = "68d9867aec3080f14093efafd163091586509712"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_log_bridge/0.6.0-1"]
+commit = "0fe55e7f806afa8e7e4b341c97ca70bb4b6b4a0c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_log_bridge/0.7.1-1"]
+commit = "370f1a3ff0c7a1913ef969c4197d9350d7e73373"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_log_bridge/0.7.2-1"]
+commit = "521a230e1006a3fbf01ee7c6f3f05c68d85735cd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_msgs/0.5.0-2"]
+commit = "4c79e4c879ea87e1ae74f5bc210433165d2bec44"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_msgs/0.5.0-3"]
+commit = "2f77dbe5d72968b8f193610579b7b30545ac31bb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_msgs/0.6.0-1"]
+commit = "5281cd3dc6613c7a9f3f8e1d60087958e31a14ae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_msgs/0.7.1-1"]
+commit = "3617f4ca6c2c53b2071d656e00db2ee7ddb15fd3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_msgs/0.7.2-1"]
+commit = "45c3a6d0553e00db507207b69d1cb4528f48eab4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_param_beacon/0.5.0-2"]
+commit = "79573d06dca8edf16ce2e5dc1c65bcdf383a5593"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_param_beacon/0.5.0-3"]
+commit = "18c7c60ca830a555e947d92effdc4623248a18ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_param_beacon/0.6.0-1"]
+commit = "da6d5e104a31a873463b16aeeea12fa1771c1f71"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_param_beacon/0.7.1-1"]
+commit = "fec42a828d892b791a37cd8243f5a4bc362df0c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_param_beacon/0.7.2-1"]
+commit = "63f52d00fb7d775f44721cf22b4eaecf3fa872d1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_serialization/0.5.0-2"]
+commit = "89b37c28288ca81b0440fb075ad6e60857b767e8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_serialization/0.5.0-3"]
+commit = "86680296624ac93dda83f7313c602ae3b5887d4a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_serialization/0.6.0-1"]
+commit = "e62f1a008404a475b2b1ebb040e56f391816fe81"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_serialization/0.7.1-1"]
+commit = "b2a204a6e76f6d97de61d63e66dca0002dfde6a4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_serialization/0.7.2-1"]
+commit = "e7b1119febc6ee7d2d2ef8988f0821d3ddc7977a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_sovd_service_interface/0.5.0-2"]
+commit = "c36e845f309a8efb07e2a9b0589e86297f27c082"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_sovd_service_interface/0.5.0-3"]
+commit = "2a8f5995e1a80d3349f112129ca2a09d7b3c039f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_sovd_service_interface/0.6.0-1"]
+commit = "bc46b2d9cfd7a518f4b2a4e6a310ab7e1b0cda9b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_sovd_service_interface/0.7.1-1"]
+commit = "8552dc6053e9e162b653237ca45005acaff3b299"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_sovd_service_interface/0.7.2-1"]
+commit = "41f02ea9591e0d2f8f7798d0731ba9b686b3690a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_topic_beacon/0.5.0-2"]
+commit = "446482ae63184a93422743ca190f7809c2b4f313"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_topic_beacon/0.5.0-3"]
+commit = "34598ab24a387f2cd874563faba883a77556c425"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_topic_beacon/0.6.0-1"]
+commit = "4a4a02e3661486c974612ac4d1a334d1ae14af41"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_topic_beacon/0.7.1-1"]
+commit = "bb4e0e3889bb9d404be74b1ca5d4eeeab6f3a5bf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_medkit_topic_beacon/0.7.2-1"]
+commit = "7895e335a2dbe71a142b3eb1bee307e07ccdf169"
+seen = "2026-12-20"

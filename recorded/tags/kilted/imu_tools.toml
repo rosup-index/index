@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/imu_tools-release.git"
+
+[tags."release/kilted/imu_complementary_filter/2.2.0-2"]
+commit = "2f3f1595a3705b2c0348323c32c80c4a9d54db60"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_complementary_filter/2.2.1-1"]
+commit = "7a803ee26718db9c548861455f44ec244f85293f"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_complementary_filter/2.2.3-1"]
+commit = "96139b53d527d6cae0e08b190987889c2ec54efb"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_filter_madgwick/2.2.0-2"]
+commit = "072f7f58d8e765d78467c7f81521497a0be28dc9"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_filter_madgwick/2.2.1-1"]
+commit = "c68bee63068b707f329ac966dc8a4b32c9c65764"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_filter_madgwick/2.2.3-1"]
+commit = "37ce2ce532eaea0168a81051e7a7c56718fd1633"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_tools/2.2.0-2"]
+commit = "c123114eff139ca46c7770ec10d1a28bb41626c6"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_tools/2.2.1-1"]
+commit = "65a92bedf1f443b821dba40e35945d4aaf684507"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_tools/2.2.3-1"]
+commit = "17744867373474d5b839c945bd2aa982f9ace5cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_imu_plugin/2.2.0-2"]
+commit = "96c6176a4a55fd6f5c155ba32aa3a9158343face"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_imu_plugin/2.2.1-1"]
+commit = "770ba51edc1e2c55be0559b51e72902a8dc09294"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_imu_plugin/2.2.3-1"]
+commit = "5159b062f5449e684ac60b65dc210a57212aa60c"
+seen = "2026-12-20"

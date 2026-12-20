@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/mqtt_client-release.git"
+
+[tags."release/lyrical/mqtt_client/2.4.1-4"]
+commit = "7495f3470bb1c8da257b5ea08cce3983fccdd452"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client/2.4.2-1"]
+commit = "ba6a584227880e0a717ab287dee82a3c56398527"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client/2.4.2-2"]
+commit = "7862f64c2ce848a5b241a0f39c678548c64d77f5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client/2.5.0-1"]
+commit = "a60d54b04dd08785b9f41f1c08a0dfaa4b40b264"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client/2.5.1-1"]
+commit = "8fd8ecb792daecabed722a9f09a6a907894dd2eb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client/2.5.2-1"]
+commit = "5cd2b06cf08eff095b87ead7c1193ceaece16163"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client_interfaces/2.4.1-4"]
+commit = "39c37f2e94fb7d33fd2839c4beda889c62e8089f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client_interfaces/2.4.2-1"]
+commit = "4a11a40ba9fb2c8e6c81b0918173ba13d6532506"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client_interfaces/2.4.2-2"]
+commit = "45876703ac4da1ce4b2a3748c074841837d9b1c4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client_interfaces/2.5.0-1"]
+commit = "14d253c6e499bc2f0879e8b48a4c2163a85469e7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client_interfaces/2.5.1-1"]
+commit = "2255d96a901781d4566ffa21aac8ad63c9404af1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mqtt_client_interfaces/2.5.2-1"]
+commit = "410206e087f0213813d82d404ea8126a8ef64917"
+seen = "2026-12-20"

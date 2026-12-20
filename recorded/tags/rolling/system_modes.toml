@@ -1,0 +1,285 @@
+url = "https://github.com/ros2-gbp/system_modes-release.git"
+
+[tags."release/rolling/launch_system_modes/0.10.0-1"]
+commit = "e06834cf47adb33ec8ea59509520a72baadd6fd3"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_system_modes/0.8.0-1"]
+commit = "31dfee18087078733ca6e44412ceca355dafe83c"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_system_modes/0.9.0-1"]
+commit = "7878fb577c3f3d3be992b6d34750ea5149ca9945"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_system_modes/0.9.0-2"]
+commit = "6abd5e33b985c85c0f2e189f2ff6039f4f1b9064"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_system_modes/0.9.0-3"]
+commit = "71a4642cb40ed3183cc5f975f78364bbfea51834"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_system_modes/0.9.0-4"]
+commit = "2dd1c998f4e4775f7875e25ffe3ce3f39725c404"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_system_modes/0.9.0-5"]
+commit = "23b76ea51b2cf529435b57f4eee3ff9b1ced4042"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_system_modes/0.9.0-6"]
+commit = "2abab9a0d1555349db5cf63566a6553ef7d675fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.10.0-1"]
+commit = "17a3b157ab9a34e96e3a3f25034fa7a151971a79"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.2.0-5"]
+commit = "b34ca11e6bf677b0a4cb6156173df5900fb8c744"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.3.0-1"]
+commit = "675830bd4df479c45f525458bb0aac4131391aaf"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.4.0-1"]
+commit = "a376021f015a21e36dce413d9dd57c21c4ce0ccd"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.4.1-1"]
+commit = "d2e287dd783b34483fd063ca9e2696dbcce72b9a"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.4.2-1"]
+commit = "94174a00a9fdd97a82b0a79ea42432c111ac7441"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.4.2-2"]
+commit = "7893ff209f0c6a89e00258090e6c78e25bbbb5d5"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.5.0-1"]
+commit = "fec6edcdee1ee2cc2839ecd4596ab22c30dbc29c"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.5.0-2"]
+commit = "65e4f195355635e5ce3985bc47449f9c198f0ec3"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.6.0-1"]
+commit = "82b3b604b7517bdcc1e1ba9c5e8acfb43cc5c387"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.7.0-1"]
+commit = "1de3d9166e01d0b7cf87ffc626d50e5fe92500a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.7.1-1"]
+commit = "93b495c42fc1eaeca163eed64009a36a1c8c31c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.7.1-2"]
+commit = "03a1ef98620280752fa14046969fe2773f47d4eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.7.1-3"]
+commit = "2f813c0a351c9324e4dab2ac480b3520cc3ead2e"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.7.1-4"]
+commit = "53f5a89bbdf5eb79dd21190a673e4c6928c9454e"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.7.1-5"]
+commit = "14d9cbb7f67558620aabad209c42c858a999d9df"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.8.0-1"]
+commit = "c311c396e2e5ddf786617fe73cbbffd5eaa47e3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.9.0-1"]
+commit = "a2ebcd80145358e129f6ab555415edb56d74241c"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.9.0-2"]
+commit = "a58dc35c1efbd47e05b52a8d424ab3dd3dfe3bf0"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.9.0-3"]
+commit = "3a5939ac6e3f3dc9e2d68b06d75d3ab4e2cc474b"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.9.0-4"]
+commit = "d0e4c70deb2c92c91ecff2b1e153b4c7bf4f05c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.9.0-5"]
+commit = "a0f0d51ec9e8a39de107a8403f4969a62e2d9413"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes/0.9.0-6"]
+commit = "e084949933959f7f8221e53d63814f545315feaa"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.10.0-1"]
+commit = "9612ebea6ee0504132cbca230cfae42622e99328"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.2.0-5"]
+commit = "0d37559965fe7f67ffd993532f7bc2d53585f8ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.3.0-1"]
+commit = "29eb22c9acc11a96ea91acf99ced29e321f6ce02"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.4.0-1"]
+commit = "0145282d96012ac13732cba4fb3c4f343d413a97"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.4.1-1"]
+commit = "d97919a7f95341be9992e985c3724d5016200f8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.4.2-1"]
+commit = "0cb835c447d291b8bef4f434470c9e81c4f7cd27"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.4.2-2"]
+commit = "5ccd12af0628a20d50b5b92fd4f40e45cdfc039c"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.5.0-1"]
+commit = "def24e7a115f38ef9a5641690cc030f6c971ef8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.5.0-2"]
+commit = "ccdb42f1fc929b16f1b0e4c32a7237fe4a745dbd"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.6.0-1"]
+commit = "1efeba20fd58bc068699f80e043bbf7499988673"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.7.0-1"]
+commit = "5bd4926b5d0587be187566e9f9f1af5cfc5d0ac6"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.7.1-1"]
+commit = "cff20d5694cb4b2607b67aaf8e50f0f46ce0508f"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.7.1-2"]
+commit = "f3edc65c41968dcd8edb3aff3d0b6b4ef792c786"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.7.1-3"]
+commit = "b2c6a556ff31c7bd5a9dc121bd5dd2dac55f2506"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.7.1-4"]
+commit = "ccf6defb3f08ac2b1c356036496b3fea47e47fad"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.7.1-5"]
+commit = "e2d6819fd54ba10b7790fcda35c9529a263e89a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.8.0-1"]
+commit = "35a868760a37ca703b117bcf332370984739644f"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.9.0-1"]
+commit = "6b2c10e870e8f715c6a21ded3be60773483a17fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.9.0-2"]
+commit = "bb7ace191deafa2f2db6d8345a41bf04861b783d"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.9.0-3"]
+commit = "f7a1e2573427e0baefd521b21b377cb356bbb69a"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.9.0-4"]
+commit = "2b4605de1ad651f9c737c3d9f0792008598a3c5f"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.9.0-5"]
+commit = "efafc561c71f87b7885dc945ae9d0ef4ce2efb0a"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_examples/0.9.0-6"]
+commit = "d7b65c9d457271c8e805e63255e8a3a95eb5c476"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.10.0-1"]
+commit = "7c4580cab109683e1037404bb0f5c73d1949785b"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.7.0-1"]
+commit = "efd23a513139f1bc19f2e8714d4d2f291b142bf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.7.1-1"]
+commit = "fa37229ce116636a1233f2c7a4832558d11c4f40"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.7.1-2"]
+commit = "86bc46591412a816bc03ac1820f0a6c9b4691dd6"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.7.1-3"]
+commit = "919b27a913bbdffc9cfeb37147890af2a1c77ddc"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.7.1-4"]
+commit = "8d657e1c838f7440a99f1b6a1994896dbfbb0eea"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.7.1-5"]
+commit = "4bef1ed38e84fdbbf46a63aa258284ad911a6946"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.8.0-1"]
+commit = "67719133a72fbb3c13c2bd4de65be4fc0b5c38bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.9.0-1"]
+commit = "53a1395fb1999a99450346ba1f47db0f355f7acb"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.9.0-2"]
+commit = "43eb0e59c055472feebb9b0e6a71a1f049472305"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.9.0-3"]
+commit = "548d51552c8cf81c251fd91bbfb299bae4634542"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.9.0-4"]
+commit = "1b188b1c12c3b505c2a17358a915172162a86e18"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.9.0-5"]
+commit = "54ca985a62ba5234ccc4578a795f722e79168f9d"
+seen = "2026-12-20"
+
+[tags."release/rolling/system_modes_msgs/0.9.0-6"]
+commit = "17141fc64c770bdf54842cc054060a14a7d311fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_launch_system_modes/0.8.0-1"]
+commit = "8e385ee21953caee74a33dbc1f5aab214ec8976d"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_launch_system_modes/0.9.0-1"]
+commit = "c731cbe2fab370ee34140a19b32ba6cf3863fd37"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_launch_system_modes/0.9.0-2"]
+commit = "8da888c7b44039e535e88d3c9e365643c101463a"
+seen = "2026-12-20"

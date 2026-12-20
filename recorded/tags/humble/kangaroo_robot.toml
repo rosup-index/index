@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/kangaroo_robot-release.git"
+
+[tags."release/humble/kangaroo_bringup/2.14.1-1"]
+commit = "f1d92556b4e5f2931baab48c441e04f70fee617d"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_bringup/2.15.0-1"]
+commit = "eb5147dfb87900e38b8636183887c1f7bc0f0d52"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_bringup/2.15.1-1"]
+commit = "2ddfb87a812b75ca37665cdd3ce2871a7508f708"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_controller_configuration/2.14.1-1"]
+commit = "e69218986fdf0296425a437257edafdd5beac82a"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_controller_configuration/2.15.0-1"]
+commit = "c79f78dd242dfbab03d2f1e53e411dc8c0f3d2e9"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_controller_configuration/2.15.1-1"]
+commit = "8c1493af21066ffe8c001800672fdf1dc49907fa"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_description/2.14.1-1"]
+commit = "e06dea4c44376741b7e3a4de97aa1ddca7fadae6"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_description/2.15.0-1"]
+commit = "3ce1698c7e0cec4a794345d230e97b82a8a4ae45"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_description/2.15.1-1"]
+commit = "226580ffff337aeb13a06111818610199688566f"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_robot/2.14.1-1"]
+commit = "346cc7c5b9a9ab3512a1a600df0bec71104f738b"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_robot/2.15.0-1"]
+commit = "ffc1b5de8c5b24107d7f588cf64ec74311b7f869"
+seen = "2026-12-20"
+
+[tags."release/humble/kangaroo_robot/2.15.1-1"]
+commit = "5f8e4068e56ad882ed94d9162a313a118a4e3879"
+seen = "2026-12-20"

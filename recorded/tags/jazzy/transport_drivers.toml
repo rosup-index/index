@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/transport_drivers-release.git"
+
+[tags."release/jazzy/asio_cmake_module/1.2.0-4"]
+commit = "2b840fd6e7471e2732d02884a3711aacb9e3be80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/io_context/1.2.0-4"]
+commit = "3a6f852f38351b39895ea0189258a87938b80de6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/serial_driver/1.2.0-4"]
+commit = "cf792907df67d7d479e8c5bd069e0a148657da03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/udp_driver/1.2.0-4"]
+commit = "de1037c5bdee946ffc06ca634e2fd26f1333528a"
+seen = "2026-12-20"

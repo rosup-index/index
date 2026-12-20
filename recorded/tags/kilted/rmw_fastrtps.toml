@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/rmw_fastrtps-release.git"
+
+[tags."release/kilted/rmw_fastrtps_cpp/9.3.2-2"]
+commit = "a9a07892c62fb108f5f44061abb39b289f8e2366"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_cpp/9.3.3-1"]
+commit = "17191f94c6f1922ad55e2c8b53ecb49b79a00226"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_cpp/9.3.4-1"]
+commit = "c7aebe5ecac17e223fc1ed29cd2df5c8391ad283"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_cpp/9.3.5-1"]
+commit = "3c2a40a9ad3ead8c1dfe156d54c6609802d33b8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_cpp/9.3.6-1"]
+commit = "15be2c07acb442e83b17f1795326ca0612c7674e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_dynamic_cpp/9.3.2-2"]
+commit = "a795301b920a6a464365a538c87fa61fb8e6a09d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_dynamic_cpp/9.3.3-1"]
+commit = "ed592d9d329e4f4c8f6ef287092455d923a1f2c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_dynamic_cpp/9.3.4-1"]
+commit = "8b0c1c79531cc13a54c05ed26b2ed0c81444e4b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_dynamic_cpp/9.3.5-1"]
+commit = "8169b2436a5eccd0bfdcdbfe61c080d973acb0f4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_dynamic_cpp/9.3.6-1"]
+commit = "f6c319788c2acd6111dd2e8e3cb3daa074ecea8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_shared_cpp/9.3.2-2"]
+commit = "b170a841a4ab4aac62389edfeba7336a08c434cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_shared_cpp/9.3.3-1"]
+commit = "763a9ea968651d7ed9a8e32ac2729f313e2d4da3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_shared_cpp/9.3.4-1"]
+commit = "35a45b3bbfbede6a05981fe691e0ba66c577c177"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_shared_cpp/9.3.5-1"]
+commit = "8a8f350d0a1ee52ef1b8cbb7847196963f3f6946"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_fastrtps_shared_cpp/9.3.6-1"]
+commit = "a4a29ce5f1bac4527c47390d089c9ec9ea432cbe"
+seen = "2026-12-20"

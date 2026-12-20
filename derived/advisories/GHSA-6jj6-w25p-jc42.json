@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-6jj6-w25p-jc42",
+  "modified": "2025-03-12T14:08:41Z",
+  "published": "2025-03-12T14:08:41Z",
+  "aliases": [
+    "CVE-2024-10838"
+  ],
+  "summary": "Integer Underflow in DDS_Security_Deserialize_ methods may lead to OOB read",
+  "details": "### Summary\r\nAn integer underflow during deserialization may allow any unauthenticated user to read out of bounds heap memory.\r\n\r\n### Details\r\nThe issue exists in `DDS_Security_Deserialize_OctetSeq` and `DDS_Security_Deserialize_String`:\r\n\r\n```c\r\n591     if (dser->remain < seq->_length) {\r\n592         return 0;\r\n593     }\r\n594\r\n595     if (seq->_length > 0) {\r\n596         /* Consider padding */\r\n597         size_t a_size = alignup_size(seq->_length, sizeof(uint32_t));\r\n598         seq->_buffer = ddsrt_malloc(seq->_length);\r\n599         memcpy(seq->_buffer, dser->cursor, seq->_length);\r\n600         dser->cursor += a_size;\r\n601         dser->remain -= a_size;\r\n```\r\nAfter a successful length check in lines 591-593, the code considers padding bytes and calculates `a_size` to be aligned upwards to a 4-byte (sizeof(uint32_t)) boundary. Hence, `a_size` may be greater than `seq->_length` and in the case where this\r\nis the last sequence in the serialized input buffer, greater than `dser->remain`. Then, the subtraction in line 601 will underflow and deserialization will continue although there are no more bytes to deserialize in the input buffer. The deserialization routine\r\nwill attempt to consume data out of bounds.\r\n\r\n### PoC\r\nI wrote a (negative) test that should succeed, but currently fails. It can also be made to crash, when the length of the last\r\nsequence in the stack buffer called `heapdata` is chosen high enough:\r\n\r\n``` cyclonedds/src/security/core/tests/dds_security_serialize.c\r\n#include \"CUnit/CUnit.h\"\r\n#include \"CUnit/Test.h\"\r\n\r\n#include \"dds/security/core/dds_security_serialize.h\"\r\n#include \"dds/ddsrt/heap.h\"\r\n\r\nCU_Test(dds_security_serialize, deserialize_octet_seq)\r\n{\r\n    unsigned char heapdata[] =\r\n    {\r\n        // transformation_kind (OctetArray) 4 bytes\r\n        0x0, 0x0, 0x0, 0x0,\r\n        // master_salt (OctetSeq)\r\n        // length of octet seq\r\n        0x0, 0x0, 0x0, 0x1,\r\n        // the octet sequence\r\n        0x0,\r\n        // This is all the data we attempt to deserialize\r\n        // Three padding bytes that the deserializer will skip\r\n        0x0, 0x0, 0x0,\r\n        // Suppose unknown heap memory starts here. This would be parsed into sender_key_id\r\n        0x0, 0x0, 0x0, 0x0,\r\n        // This would be the length of the next master_send_key.\r\n        0x0, 0x0, 0x0, 0x0,\r\n        // Next would be receiver_specific_key_id.\r\n        0x0, 0x0, 0x0, 0x0,\r\n        // master_receiver_specific_key OctetSeq. This could be any size up to 4GB, which will be allocated.\r\n        // Here, we allocate 16 bytes, which is longer than the 9 bytes we feed to the deserializer.\r\n        0x0, 0x0, 0x0, 0x10,\r\n        // the key\r\n        0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15\r\n    };\r\n\r\n    // Pass the pointer to the prepared buffer and claim that length is only 9 bytes.\r\n    DDS_Security_Deserializer dser = DDS_Security_Deserializer_new(heapdata, 9);\r\n    DDS_Security_KeyMaterial_AES_GCM_GMAC data;\r\n    int r = DDS_Security_Deserialize_KeyMaterial_AES_GCM_GMAC(dser, &data);\r\n    // This should fail, because 9 bytes is not enough to deserialize the key material\r\n    CU_ASSERT_EQUAL(r, 0);\r\n    // Specifically, master_receiver_specific_key._buffer should be NULL, because\r\n    // the octet sequence itself is longer than the serialized data according to dser->remain\r\n    CU_ASSERT_EQUAL(data.master_receiver_specific_key._buffer, NULL);\r\n\r\n    ddsrt_free(data.master_salt._buffer);\r\n    ddsrt_free(data.master_sender_key._buffer);\r\n    ddsrt_free(data.master_receiver_specific_key._buffer);\r\n    DDS_Security_Deserializer_free(dser);\r\n}\r\n```\r\n\r\nThe test can be added in `cyclonedds/src/security/core/tests/CMakeLists.txt`. `DDS_Security_Deserialize_KeyMaterial_AES_GCM_GMAC` was chosen to demonstrate the issue, since the\r\nvulnerable methods are not exposed by the deserialization interface.\r\n\r\n### Impact\r\n\r\nThis vulnerability may result into secret data (e.g. key material) or pointers revealing the layout of the address space to be\r\nincluded into a deserialized data structure. There may be a way for a potential attacker to read back and learn these values,\r\nalthough I haven't currently found a way to do this. In the best case, the heap data beyond the input buffer is of such a\r\nlayout that nothing happens, however, it may very well be a way to crash the thread and cause denial of service conditions.\r\n",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "cyclonedds"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.10.5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/eclipse-cyclonedds/cyclonedds/security/advisories/GHSA-6jj6-w25p-jc42"
+    }
+  ]
+}

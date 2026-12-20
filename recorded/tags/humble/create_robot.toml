@@ -1,0 +1,21 @@
+url = "https://github.com/AutonomyLab/create_autonomy-release.git"
+
+[tags."release/humble/create_bringup/3.1.0-1"]
+commit = "94f016770a93904f1bb6a84830d2a83f3a576390"
+seen = "2026-12-20"
+
+[tags."release/humble/create_description/3.1.0-1"]
+commit = "c374c4ab4eaa51a327a206c8022572eb80afe77b"
+seen = "2026-12-20"
+
+[tags."release/humble/create_driver/3.1.0-1"]
+commit = "a81cd010f673172c88e7cc76d5d4643d9e9919e9"
+seen = "2026-12-20"
+
+[tags."release/humble/create_msgs/3.1.0-1"]
+commit = "f7e87a6a6d181842d222db53f7dc24c912d156ba"
+seen = "2026-12-20"
+
+[tags."release/humble/create_robot/3.1.0-1"]
+commit = "80b307df7ec7b775fea09917a06e1a2b313b3154"
+seen = "2026-12-20"

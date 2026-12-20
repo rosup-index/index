@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/stubborn_buddies-release.git"
+
+[tags."release/humble/stubborn_buddies/1.0.0-5"]
+commit = "3a57d99c24c5c430c9c76a32585eb7817f1fab25"
+seen = "2026-12-20"
+
+[tags."release/humble/stubborn_buddies_msgs/1.0.0-5"]
+commit = "74872db5cd5c59c9c27ab80bf224d9fab38f375e"
+seen = "2026-12-20"

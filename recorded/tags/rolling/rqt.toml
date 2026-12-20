@@ -1,0 +1,701 @@
+url = "https://github.com/ros2-gbp/rqt-release.git"
+
+[tags."release/rolling/rqt/1.0.6-2"]
+commit = "f8a12fac449c8aff0fa517da50ab4ec2dc6a67b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.0.7-1"]
+commit = "ae90210f1d9b0f9c2edab42fadd2f7f1f81ed004"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.1.0-1"]
+commit = "9e9c066935ac57e9a4349644a8b6b315f3231ea9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.1.1-1"]
+commit = "bf05c70e34d3eaeb40497c04be19184cb561c9e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.1.2-1"]
+commit = "77d41744dc2510b0dd783d828d9c2fbb40a04fd0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.1.2-2"]
+commit = "b42a3e3fe90ce0c1b0f8daa613c737bf9c196bb8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.1.3-1"]
+commit = "fbf2d82c974d4f64814b0e4b5525417e49b408fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.10.0-1"]
+commit = "2fbf595ad1eb790f25539a5fdd73d608c2afe963"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.10.1-1"]
+commit = "5566a6902d85c7340d16d1cf5a8800bf951470cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.10.2-1"]
+commit = "eff93d080149abe6d9b71c48cf0eb68d023f8df6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.10.3-1"]
+commit = "0ef7ef6c3cb863a2b2f16bb94a80e3f0236ba761"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.10.4-1"]
+commit = "3426e0d10094eff047902412a8a7278a49d54479"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.10.4-2"]
+commit = "ddc6099b2a2da449318050412c37da5500c1b876"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.2.0-1"]
+commit = "f7d4334321ff5425743577ea836657d8b24af691"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.3.0-1"]
+commit = "07515c15815419f5a64c15575f84444b8761f5d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.3.1-1"]
+commit = "1dc181542c4f61109d60ceeb476aac62fe40b1d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.3.1-2"]
+commit = "62a62d19132b6e2393d7ef3615c1c3cc9563e46b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.3.2-1"]
+commit = "38b25b09cead8db79520d641b31bf32f2515d877"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.4.0-1"]
+commit = "681d97e2a251a63b75917816a9c70ce71bdfd618"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.4.1-1"]
+commit = "709a73366041034eeacfe2afc37af8f45d69b623"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.5.0-1"]
+commit = "bfe907b26977f41bd71577b18eecdfc5f031bb3c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.5.0-2"]
+commit = "8b21f7d465ab9d7e8a99e073d36e274af5b7a158"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.6.0-1"]
+commit = "817548033a339ea5fcde285a6f7273c3212a44b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.7.0-1"]
+commit = "09cd7ff4f953ef26f43bbff7f356d7112bf92f63"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.7.1-1"]
+commit = "60f3286329e99b9f2209a4f78c46e8b153f08f3a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.7.2-1"]
+commit = "f575ef11e4b5354b169b17509a12db2b0699f6fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.7.3-1"]
+commit = "355e479483f2b6c6847b42e45e42e63e2f16dff5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.8.0-1"]
+commit = "ea318f808c06728880b2cb8ee6bfe84e6cc6ab2c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/1.9.0-1"]
+commit = "81d8a43b74f94a1b51743d5b6777a06582add129"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/2.0.0-1"]
+commit = "2b541078a7517ba9020cb17e5f78515b3d75538c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/2.0.1-1"]
+commit = "89386f2b390dd2daae192d4b457cd7e4afc99f70"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/2.0.2-1"]
+commit = "2197b24974e25cb81fdf7a73aa6ee46c168074ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/2.0.3-1"]
+commit = "82ea3d761a5a71491ea96f2ca80f71ac5d7d45b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/2.0.4-1"]
+commit = "623a3fc149b822949939bed2aef114c119ca9d63"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt/2.0.5-1"]
+commit = "6156ea15be674989d331fb5a299d2c55dc704be3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.0.6-2"]
+commit = "39bb87a09e455264a976df565467cec91aa593a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.0.7-1"]
+commit = "0ab5601743c3dd15008b4b921e74ddac556c0f57"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.1.0-1"]
+commit = "fde620cdbe048c16ca37b5541cd76429c2d92df1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.1.1-1"]
+commit = "5649c7fdfc7681d93be092d297c0fec2435ae5c7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.1.2-1"]
+commit = "8e8116fc5374cf9179164d73f96ef14e406a3c18"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.1.2-2"]
+commit = "a59a96911116b6e2ac3450d60048d4945ff46f27"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.1.3-1"]
+commit = "f3429fb34dc64c09598353197bb9d9cad1f1098e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.10.0-1"]
+commit = "b3d943a2fb733e47c69f5e2617b204cfe2cc04a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.10.1-1"]
+commit = "58203344705185892c776ce631d538b86765f592"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.10.2-1"]
+commit = "6fa1231d73d613fafa5971422e43dc981e60aae1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.10.3-1"]
+commit = "d3240b8166a06d99d6dcc1fc76d48308a79d3cef"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.10.4-1"]
+commit = "31342eb18758f7675daa122660c778c0e24b05d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.10.4-2"]
+commit = "9e04b65e69ba9eb8f57a4d6ce95942a3d3376e4c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.2.0-1"]
+commit = "f4d1647ce06068ac104760a708ecb2a2363a2343"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.3.0-1"]
+commit = "107fcc19835a3c66abec71ad1f3c598531677a9e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.3.1-1"]
+commit = "f31a787a0109ae998f3c90bd1d691edab0c2f3a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.3.1-2"]
+commit = "b1e9ba360f5b33864f215a4c7a56c9376992935a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.3.2-1"]
+commit = "9023ff84412911d2e189bd78fb15f846529d2691"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.4.0-1"]
+commit = "12a5ff206996c51b2c81ae25aba8ba3f3826eba4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.4.1-1"]
+commit = "8b9190abcef1b1aebbd93a12115c767d522d42ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.5.0-1"]
+commit = "3f414c4413d36f2f83ce834807c3e465e9dc4da2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.5.0-2"]
+commit = "5853d0195094b7c134a41517dbfff6394d312adb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.6.0-1"]
+commit = "7a1f3572ebb63715ba362106f7c3a513b0e73382"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.7.0-1"]
+commit = "e41cdc5dab4c4a817a5ef579f63ca94abeb5d326"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.7.1-1"]
+commit = "159cfb9c9b5ed383b501c1482ac980df695f9285"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.7.2-1"]
+commit = "9a7318783906e39b749fafeb57cd547d92a2e88f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.7.3-1"]
+commit = "0183a0045ef9aa970d4b37645c3a55600829215c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.8.0-1"]
+commit = "1de48c2c3878bf790611897afb321c5a0d1f9051"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/1.9.0-1"]
+commit = "6e6b6bc63974b982a0d68ebebfb834a4a02450e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/2.0.0-1"]
+commit = "4d7365a4bc9d72d1a58db7d873cb0f571d25fe06"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/2.0.1-1"]
+commit = "410f5ede5219c856aee58c7c6ae2d6de058cbd92"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/2.0.2-1"]
+commit = "b1c20b685b4ac79e762a386bc12f232e605805f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/2.0.3-1"]
+commit = "3ce00197a4c71933350d95c5336b4f36d2a6373d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/2.0.4-1"]
+commit = "0e103b23c7e67d30eb70ca8a47204c7497c1cd87"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/2.0.5-1"]
+commit = "8c040553e8325b0b19266dfc45223a513dc63f43"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.0.6-2"]
+commit = "2b2eda628fb0198ec2b955f4b1d19a6ebe4cf51e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.0.7-1"]
+commit = "0b222fb16ba6673bc173167e34889338c50919ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.1.0-1"]
+commit = "de0d411962d2f604349162d5d1edeec056a4a7ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.1.1-1"]
+commit = "d276521c7b759e677b933301c7da7cd85a1b2fcd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.1.2-1"]
+commit = "17ec070217bdf32f096a5274ca9055a40e3672e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.1.2-2"]
+commit = "4d7813508ac1ad1717e4387d3278cf188b432744"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.1.3-1"]
+commit = "244ca8126f5bb86c8f10fbab043e88a37538f0a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.10.0-1"]
+commit = "6dfca75f42f6190b6813a8e68a50d66fed2ba7f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.10.1-1"]
+commit = "85a7db1f12120b1f78294340424a6cc96273033e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.10.2-1"]
+commit = "cf5d59ca07c6b1cb485735f48188841b60bcb03f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.10.3-1"]
+commit = "7721e30b0726f0db7354bc1bba1429d0202d57cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.10.4-1"]
+commit = "9b8addc2de23fa9357d3b7e271e8049d3c5edb3f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.10.4-2"]
+commit = "4409b2d452fa845626b346377d8c886f8b3b2c9c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.2.0-1"]
+commit = "132a3036c49981fc700b1d67b9d8da843f03a95a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.3.0-1"]
+commit = "03c8f7209096385d855d14921ab4f8687e4fb4c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.3.1-1"]
+commit = "2a1e18348501f5f06a899f74f0db2f736af9bb76"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.3.1-2"]
+commit = "11f5d54b1726532df02f94ac3c46daa9a434f204"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.3.2-1"]
+commit = "6232699b5ddf7a0facd0176d923d047682295855"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.4.0-1"]
+commit = "34cec6f3d2b42451337abd3efeffe0eab840e434"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.4.1-1"]
+commit = "34fd4d7c051576583cef3dd5b279d79ad3673647"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.5.0-1"]
+commit = "b6e3650ed74fdc7bfc831e75e8f58dcf4c404afb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.5.0-2"]
+commit = "c9974d2bff1d881559367a7283c25bd3b309494b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.6.0-1"]
+commit = "34d5e4ea0f6ea105987cc271747fb27b7e0eb1bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.7.0-1"]
+commit = "1d7f913de254220883f0576b45be23afb8e0d256"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.7.1-1"]
+commit = "05f358d4fdc07fed56ede11ae637a36eeab0f513"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.7.2-1"]
+commit = "203afbe889f0dfc658d26e0dd5d6a920c99650c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.7.3-1"]
+commit = "13e736563ec666551fd0893ade6ad93cd41d3612"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.8.0-1"]
+commit = "464fedb822297bee558102385a12fbb1c32c959a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/1.9.0-1"]
+commit = "b9af5dfc8583d7c1602b204f9f67e08cf78ed524"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/2.0.0-1"]
+commit = "11de134e2ac76e8bf3dc835d1e78fec76cff9c7d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/2.0.1-1"]
+commit = "fd1f18c2fafa132ab833a782914567512400e065"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/2.0.2-1"]
+commit = "39612258d374136649dcf9908d27bfa3b586a54e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/2.0.3-1"]
+commit = "f8be1fb4707a68f28f32f53296145a2bb2fb85b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/2.0.4-1"]
+commit = "ae4a5ae650bb7b23aacba5645e4d3ff6eed8173e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_cpp/2.0.5-1"]
+commit = "ccd937488035d9ed4854dc3d241883cfef5c18a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.0.6-2"]
+commit = "536d0e05e47cab9389bfc46c556d841d1fe03dc0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.0.7-1"]
+commit = "7f77a252ad0c126b47b440006a9908c0ce06d294"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.1.0-1"]
+commit = "45fc90c0b509142c658e0ad56d8bed9c5b3826a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.1.1-1"]
+commit = "95c54e34811bd3ac72825c9a2d8c5ed50adc9287"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.1.2-1"]
+commit = "6be991981e373e63ab44ddf68a8149a903b27c44"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.1.2-2"]
+commit = "acd5bf5233bd2f6a621dc3989c90764ef3d378b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.1.3-1"]
+commit = "82a7004fea1c2eebdb1aa9ee85883218f4c7967b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.10.0-1"]
+commit = "1f20546ecc6d0772386d0b72660abae9c8904fe1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.10.1-1"]
+commit = "e6637b73bca45ea898187c4fedf73bb21f97ae48"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.10.2-1"]
+commit = "6fd0cfa1c39d6a4166ee41cd910852309bf83331"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.10.3-1"]
+commit = "efdecf442a3397f001f9733197fc8ca6881b9641"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.10.4-1"]
+commit = "a6c1bc9c8347f0ce61844e22baf2511aaea3347e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.10.4-2"]
+commit = "0eb302bbe07ec5ada9bed968850430702bdba87c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.2.0-1"]
+commit = "975e735f09f50060a37a73c4f8e964fd1fb3b3ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.3.0-1"]
+commit = "ce99ed50154602eea92be066e2548dd52d51e5f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.3.1-1"]
+commit = "44f960b3c6575b82bd81901a3fb09be6e96c729e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.3.1-2"]
+commit = "ec49597c3447168c570b3410bf33a15c34adbb45"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.3.2-1"]
+commit = "d87908b46f64a096d2b74e383fcdaf0fd9e8c320"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.4.0-1"]
+commit = "db8b90f0b0ca3c0890a6015d4586a83889369834"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.4.1-1"]
+commit = "1ec93515053e11985a952012195776f7d76edba6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.5.0-1"]
+commit = "c244c0c330a76c9ed51e43b8bab0f42b9efef40d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.5.0-2"]
+commit = "d67cab19539f5c13ac0f2792808084058b5b67a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.6.0-1"]
+commit = "ec35b27efb04d84a3b41c6451b99f48c6f30f364"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.7.0-1"]
+commit = "61bb63c8fea769107c73ab9280237476739c74f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.7.1-1"]
+commit = "ca6367e3d3adf8d5af97f1719d10b5a730b475c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.7.2-1"]
+commit = "b669fc86dfcd851f8aee655fe7669e0fc9fd8641"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.7.3-1"]
+commit = "90287a0c56546dc759d33753e432ad38576bb603"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.8.0-1"]
+commit = "2375847282bca44dff7c2ee52daa5cd107e816b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/1.9.0-1"]
+commit = "a38641e4ce4537393091000109d05b98edcf0811"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/2.0.0-1"]
+commit = "c91fa366f30338a344c0f93b420b0bafc92f5f23"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/2.0.1-1"]
+commit = "d26123979cc21cec066fda24c6afacb8d92b82be"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/2.0.2-1"]
+commit = "213b616d77ddaf9524f6988c69c11bbbb1363fec"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/2.0.3-1"]
+commit = "be1fe00812f62e6c979d8c1b30b45903e6540a24"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/2.0.4-1"]
+commit = "61e0b51789cf7ffbe7bc75d69e93fae419943488"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui_py/2.0.5-1"]
+commit = "f90a3dc79451062598e9218941af77de61b2d8d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.0.6-2"]
+commit = "5e9a0bc968fabc3fadd13bf922c53f16efdb476d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.0.7-1"]
+commit = "9129e982f26f8c16b2957d69028725bfca88d3ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.1.0-1"]
+commit = "11dff85dadc69b4dccde6edbdc6dbcb1f3cb50a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.1.1-1"]
+commit = "e9deb275913d49ec80271026fc466e569798101c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.1.2-1"]
+commit = "898c26f21e5358acad226db7585031952bf49e65"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.1.2-2"]
+commit = "d47a03ef5c4769b0491705b81412c50f7f54599f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.1.3-1"]
+commit = "7ff76d4e4fd6f76c8a333331ec6773fe8c0be3a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.10.0-1"]
+commit = "b94177005765ce9101b724a21d852f252368f589"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.10.1-1"]
+commit = "341b5722aedf8f92b114054e52cabb881a7fe1a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.10.2-1"]
+commit = "51e47e10ab9c5aef7dc1c00168a27196d9dd8da6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.10.3-1"]
+commit = "adc5b9349abc88d11808762912f2c2882071a9fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.10.4-1"]
+commit = "86188f7b44558dad29be9ce9896681883e2a9146"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.10.4-2"]
+commit = "e4f78c10e4d00686b3c4d4da98d420dc68f4102e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.2.0-1"]
+commit = "429c855b4af9907ae9c13653d9cde68f0871bede"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.3.0-1"]
+commit = "c07d971860d7f75c853bed46a0c28f5e89d0d031"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.3.1-1"]
+commit = "2478ddd84f8b34dc01f0f32e08d64c2f34ce3eab"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.3.1-2"]
+commit = "9d3fd1b689315b7b3f841a32a7a373c9fa7c0a68"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.3.2-1"]
+commit = "db513989acd84101ad6b1655ee73d150fb7a5c30"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.4.0-1"]
+commit = "fc77ebd199f8cde1eb0af80d2290aa8d9e648311"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.4.1-1"]
+commit = "fa4b6a9c23a9a559c4d4c122263f771a5429421b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.5.0-1"]
+commit = "a2a6718ec9a261cbae859441c91d61908f3310e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.5.0-2"]
+commit = "de34ec7e2cc223ad7bdfe3bca71b76d162cc4ccc"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.6.0-1"]
+commit = "7151c7af2658b3e52d288e461206c1e773f6c044"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.7.0-1"]
+commit = "7f207c3a2a1691effc093e483b66410c344ac7e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.7.1-1"]
+commit = "02b2fdb16b0bc20009a650391af2c9e04b18d461"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.7.2-1"]
+commit = "e0a36bfb9e414974c9b8d96873b03355c306a6a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.7.3-1"]
+commit = "69ed7988d5acdeb62152a6f9eb211d942c627d1c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.8.0-1"]
+commit = "b7a39318b177c05201676800b41085d3d120a177"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/1.9.0-1"]
+commit = "ac45d11eb9917258333486a1c619d407a8705027"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/2.0.0-1"]
+commit = "008cd4b2aa4f653ed567e200515835896dc6c417"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/2.0.1-1"]
+commit = "d368674ef29b1a35cdb64ec6c1d105f8cb16aa8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/2.0.2-1"]
+commit = "57e29d8be2c6d9825effaf24ed8b564e56b61876"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/2.0.3-1"]
+commit = "5cfc4f98b5511203a4956b57d3e6b39c4e9122c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/2.0.4-1"]
+commit = "90a02cd08a2a2c530af3f515a26459180f0e2f81"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/2.0.5-1"]
+commit = "aa94f64521db58ca77e81ce6532079061ca89dac"
+seen = "2026-12-20"

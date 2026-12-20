@@ -1,0 +1,253 @@
+url = "https://github.com/ros2-gbp/move_base_flex-release.git"
+
+[tags."release/jazzy/mbf_abstract_core/1.0.1-1"]
+commit = "01a38c956fc37e8ec6be5dfcfcb2fc9336432a9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_core/1.0.2-1"]
+commit = "c0dfaba0474e9bf170763c5334789a12419627f9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_core/1.0.3-1"]
+commit = "97f8fc760042c921f88a27d78d83cb7bc4ddfb05"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_core/1.0.4-1"]
+commit = "8e066d2a250a6dc4cf3f2cd12528614cf914ac47"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_core/1.0.5-1"]
+commit = "8a799a14c648aacf754496387bdf86d149a4ec08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_core/1.2.0-1"]
+commit = "6dcf6526928cdd41058569ef5cf9c5e8423479d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_core/1.2.1-1"]
+commit = "0a52967e7cd3ff7a9797750dc2f7d3e2f4f7ab9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_nav/1.0.1-1"]
+commit = "2d63d6ca92df4b6b4a653d6c90960b1fdd656b95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_nav/1.0.2-1"]
+commit = "829c1fb2dd83df277a4c958cd5206d292132ab3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_nav/1.0.3-1"]
+commit = "c03ba45b2cd14d5a635142392d56547e49e8a38a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_nav/1.0.4-1"]
+commit = "23a823a784e478776dd8b8b399ed6207ff604b48"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_nav/1.0.5-1"]
+commit = "5f1dc8881971e6bfad8d6b7d4d5b3b80d38f3c96"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_nav/1.2.0-1"]
+commit = "ca65585c60b1a0939973036832ecfdc5e9867af8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_abstract_nav/1.2.1-1"]
+commit = "d97efedf2f8778bb70ca90a787ebffc416443061"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_msgs/1.0.1-1"]
+commit = "e5a0ca22d3c3456dfcd2de32f32e5b442975e429"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_msgs/1.0.2-1"]
+commit = "336dce8dc46dbb983ec133415368afdfde4f6351"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_msgs/1.0.3-1"]
+commit = "84d902d57c5094e416c914a0ca6fb172ba2be215"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_msgs/1.0.4-1"]
+commit = "1507bf8f0707c498ecdd9616619f39770902c918"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_msgs/1.0.5-1"]
+commit = "fef48d4320584e32b319037c4e835b053c0d7e01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_msgs/1.2.0-1"]
+commit = "e4cb3e444d542f02243a2e72aff16224c8ce7331"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_msgs/1.2.1-1"]
+commit = "9358a509cd8fa1ec9543bdcfe335faa7c531ec97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_core/1.0.1-1"]
+commit = "e5b2d0f4832539556adcb2ba7d1bc70e2b0a7e43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_core/1.0.2-1"]
+commit = "0a016d5d8b7b43fa50f7ccd711cf634f3ec50e3c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_core/1.0.3-1"]
+commit = "a56343528c58fc66678c4e0716e2c31da9179d8b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_core/1.0.4-1"]
+commit = "1f3eb3e8b39733a06d9da3d974e8c9962b37170b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_core/1.0.5-1"]
+commit = "d2ad09cdd32bfa5035aef7c1eab00863589bf831"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_core/1.2.0-1"]
+commit = "1c923a061de5d35591edf895b30c290c9ac42074"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_core/1.2.1-1"]
+commit = "0e18ad8b632992cbe72fcfa2cfa6f91f95068985"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_nav/1.0.1-1"]
+commit = "b55bfcf1506efa04e7f4f4c6c72a6b6bdd05bac7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_nav/1.0.2-1"]
+commit = "8d70b08bb8f1f37bcdc436d0a61fa47228627bfd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_nav/1.0.3-1"]
+commit = "ddfbfa77497946416bd76ba72a093ea0c8816d10"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_nav/1.0.4-1"]
+commit = "9b3a091888a58909c2dcbc0f3af23df990409fee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_nav/1.0.5-1"]
+commit = "ee3b5465f221f621729a588bbcea3127fa26c4a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_nav/1.2.0-1"]
+commit = "63fdd3a640c4a94c18380901a192e649dd9b1ea7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_simple_nav/1.2.1-1"]
+commit = "6c8258eae9918b9017572dc6d47fa14b42b402c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_test_utility/1.0.1-1"]
+commit = "5660a34a923e2b33d4f1a0d51aeb64ed03f84378"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_test_utility/1.0.2-1"]
+commit = "5cb5ac4083922f4a3e2986d449160f94391c2477"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_test_utility/1.0.3-1"]
+commit = "4e8de8a10b2297cf50644fc7286568f9eb75ebef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_test_utility/1.0.4-1"]
+commit = "71d765ffcf46de7c4c6ea8e54b1c47ae1c2eb03c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_test_utility/1.0.5-1"]
+commit = "d889849b8434308ab3f3f9a7949f142467318f6d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_test_utility/1.2.0-1"]
+commit = "a5e9d1ca48197cd3ed5f819bab41d0f82af3fde0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_test_utility/1.2.1-1"]
+commit = "461861bd9c350c4e4cd404ed548cdd4b9d053fd1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_utility/1.0.1-1"]
+commit = "5931cc5f0892172efb3330cc4f38e8ad665e7add"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_utility/1.0.2-1"]
+commit = "875befd87ee1c2bc97f02e89ad3e656b62d21098"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_utility/1.0.3-1"]
+commit = "9e71a9bd4f59da7ebc54affc9c823baa2d7547a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_utility/1.0.4-1"]
+commit = "b87e7828c253b70f618d9ae8bbf9c4db2a42318b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_utility/1.0.5-1"]
+commit = "878fe3cda981846778464c468ead3546214c6003"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_utility/1.2.0-1"]
+commit = "1f0b080ac1d6283db6c4b7f0e824c9e2a45d5eed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mbf_utility/1.2.1-1"]
+commit = "02f2bf7c5de5f81bd0205b0dc62fe2a32d8ce794"
+seen = "2026-12-20"
+
+[tags."release/jazzy/move_base_flex/1.0.1-1"]
+commit = "aa010cbaf104be0b877a4dedba8898fcccdd8a8b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/move_base_flex/1.0.2-1"]
+commit = "221c8efb6d5ab2dbcd3b967964e3d0ed02e8a459"
+seen = "2026-12-20"
+
+[tags."release/jazzy/move_base_flex/1.0.3-1"]
+commit = "a66d96a4cf0ce285e11d786d23d7c7c06ca04c34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/move_base_flex/1.0.4-1"]
+commit = "6bb2e628b81434cfc7242b3204314a1c57089776"
+seen = "2026-12-20"
+
+[tags."release/jazzy/move_base_flex/1.0.5-1"]
+commit = "3403dcd10b9a2d2d75517eb7dfe8f84b9b9d73d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/move_base_flex/1.2.0-1"]
+commit = "f2b5526bae0a47d7739d4814969c000fb3b2a6bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/move_base_flex/1.2.1-1"]
+commit = "dccc655eb225fca66ffbfe13bc056c1f328e7576"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rviz_mbf_plugins/1.0.1-1"]
+commit = "168e4e86a43c9711bf9c9f28f296d9a09feda2e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rviz_mbf_plugins/1.0.2-1"]
+commit = "d48aa1ab58d05f464719e62e0c149cc4b634b2b0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rviz_mbf_plugins/1.0.3-1"]
+commit = "9d2c74a99a024aa215a96d4d22e6e62ac3731c07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rviz_mbf_plugins/1.0.4-1"]
+commit = "a5a94fc6636b34fa0802f681324fed7b67473cb5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rviz_mbf_plugins/1.0.5-1"]
+commit = "4ca0c6d7fd50c9d58c1798bb698b7772094c933b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rviz_mbf_plugins/1.2.0-1"]
+commit = "b3c5321f7d8ac7ca471d4f05cb2ae424091dca88"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rviz_mbf_plugins/1.2.1-1"]
+commit = "05143657464f02c2c0a27c11cbe2af14ca581027"
+seen = "2026-12-20"

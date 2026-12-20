@@ -1,0 +1,353 @@
+url = "https://github.com/ros2-gbp/ament_cmake-release.git"
+
+[tags."release/kilted/ament_cmake/2.7.3-2"]
+commit = "5828d2e73d00950f1e1b46e845fcd97ba54353d0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake/2.7.4-1"]
+commit = "762a5afa189905eaa05cb1f4388e1ed4556bab4e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake/2.7.5-1"]
+commit = "034b7cfabe2387d850ec58708bdfba0142c97e90"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake/2.7.6-1"]
+commit = "26ed4f7e051b0adee84345fbc87d16bbbccf1544"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_auto/2.7.3-2"]
+commit = "261cc759193e4c7b70614c5974c24b977ee7ded0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_auto/2.7.4-1"]
+commit = "85865d639ed5b12f69a6f6eb092bc759e295edc5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_auto/2.7.5-1"]
+commit = "75cf54912cd4eaefef9e508e928e610d91ea1132"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_auto/2.7.6-1"]
+commit = "117ae37f3cb79c68de5b4bdc82015c9fea68d312"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_core/2.7.3-2"]
+commit = "7d03114b909794419b51bb79eb0df7abdeea199a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_core/2.7.4-1"]
+commit = "dfb9a2ffc0f1bf40b3a60c35526d7b283be50dcd"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_core/2.7.5-1"]
+commit = "149fbe9eb630dfea75ba77ee2790f3f7406976e0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_core/2.7.6-1"]
+commit = "842bed88bef129fddfb4104a7b5bebfbe29b400f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_definitions/2.7.3-2"]
+commit = "699b5fcc6cc28cc5108c0ecf152666efc459909a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_definitions/2.7.4-1"]
+commit = "e1a6ed4766d2ab77fbc6667267fae3cebd0dbc9b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_definitions/2.7.5-1"]
+commit = "18d9f5f75247c1f0594cf27a01aa7d4080bee6a4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_definitions/2.7.6-1"]
+commit = "b47e7ab268904ff9e96dc4fa8c39a32c0b74ab57"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_dependencies/2.7.3-2"]
+commit = "919de81db5412aa076274227c0c9e3cae54f3545"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_dependencies/2.7.4-1"]
+commit = "6e44a7a85970e57c1bee2ee2080826f5ad8a6afa"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_dependencies/2.7.5-1"]
+commit = "0f0e7b7d21d91de5b497ca8a27e720285adafd0a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_dependencies/2.7.6-1"]
+commit = "fb8401b04f24a40a59b276c2380b894b07aaadad"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_include_directories/2.7.3-2"]
+commit = "ab97a233752991d306368f7c8a98343f75100367"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_include_directories/2.7.4-1"]
+commit = "1025d9e910037ab31e69f3113f26959ffb9d8ca4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_include_directories/2.7.5-1"]
+commit = "3701b061511c4c878756e6d631c1142573e20118"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_include_directories/2.7.6-1"]
+commit = "96328bebaf29695ee70c66e083cf7d4896eeaa03"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_interfaces/2.7.3-2"]
+commit = "3984f0935a8fdc7376722fe3215775cfcd37013c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_interfaces/2.7.4-1"]
+commit = "c26b8c3ad537bbf358e78c5df414175e4cc95ef0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_interfaces/2.7.5-1"]
+commit = "4891881d27a87d88918cc03c75c91ec195a0a7b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_interfaces/2.7.6-1"]
+commit = "3832be9014bef25414275c4ed2cb1728f1a60a33"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_libraries/2.7.3-2"]
+commit = "a7d2982c4a2b05c2fcac629dc787b4b4c0057a17"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_libraries/2.7.4-1"]
+commit = "ea993fc5e425d9f5ea92ad5aa5bf9dba8de4af20"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_libraries/2.7.5-1"]
+commit = "330f4cfdb9573109248363f0a92e687f579bef35"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_libraries/2.7.6-1"]
+commit = "a6050d3a669b3dc064a551db3314274fded5376a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_link_flags/2.7.3-2"]
+commit = "c0e95fa68633478814267aac5da587e5fd14ad25"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_link_flags/2.7.4-1"]
+commit = "acc901147413b9360451a1d1134fe658b807094b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_link_flags/2.7.5-1"]
+commit = "199793cbd37c05990516b50d611929257ce06f84"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_link_flags/2.7.6-1"]
+commit = "5a5eb95a381fbb41252603adfcfe37005ab4dd3c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_targets/2.7.3-2"]
+commit = "9ed56d6b973bc9eb1b7fe5d39e9d734841789e83"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_targets/2.7.4-1"]
+commit = "a445a7727ac61f95679044c7a9daa94b86dd155e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_targets/2.7.5-1"]
+commit = "86f6bc9e3d04ca445878687ecd178af3b2cff594"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_export_targets/2.7.6-1"]
+commit = "874144b315795afc1bb5d7b884091e6f21f2815a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gen_version_h/2.7.3-2"]
+commit = "b74e3dfb7fd609c32f98963b3aec81592fa789b2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gen_version_h/2.7.4-1"]
+commit = "cdb585ef74fce1becbffd48b3a71e40237a52261"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gen_version_h/2.7.5-1"]
+commit = "cd34db1f07e5919ebf997404bc3f758f06b92889"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gen_version_h/2.7.6-1"]
+commit = "adae65109b866ddf509607a8d12603c4ded5a134"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gmock/2.7.3-2"]
+commit = "5c75b3173bd50dde94e0062e5e475513f8480949"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gmock/2.7.4-1"]
+commit = "afa87434f4e6565228341a7d3498429fe820396f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gmock/2.7.5-1"]
+commit = "8cf8c2f094cdba122b99a7b4f31cfa8263f9c85a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gmock/2.7.6-1"]
+commit = "c94378be398cdb2f9ca530e9794e5d40409ff188"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_google_benchmark/2.7.3-2"]
+commit = "843f07ee458590d9996eaa40945cd9a02b9de719"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_google_benchmark/2.7.4-1"]
+commit = "ebe83eecc0f75ed7ee65bbc1fc1298d5d2965bda"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_google_benchmark/2.7.5-1"]
+commit = "253db618f47c8dcf786f49672707f5b3f5f998a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_google_benchmark/2.7.6-1"]
+commit = "8d5b1835718d9d1642ac2688283296187c548dad"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gtest/2.7.3-2"]
+commit = "841c32877b3bba369cf28d1375cd663e6d1862c6"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gtest/2.7.4-1"]
+commit = "11d012006d383c8e9c5b07a61a0c8fcc0c2614ac"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gtest/2.7.5-1"]
+commit = "0cc4151379e710caf694cce508e4796d67f99946"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_gtest/2.7.6-1"]
+commit = "f1a05af76641af952a62cbd0490300881fa1cf84"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_include_directories/2.7.3-2"]
+commit = "19dc1935ffc06dc58e9e5c8432b02f6f6639f20a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_include_directories/2.7.4-1"]
+commit = "0e945b5c2972d4c1fdcf451ef4ee21cbf4120e2f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_include_directories/2.7.5-1"]
+commit = "0f0f58e12991f16e550adcbbb8496ec9031c5cd1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_include_directories/2.7.6-1"]
+commit = "74f0fce764feed673c8ce44c145f1f6a09f4b9f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_libraries/2.7.3-2"]
+commit = "7eef834c2fc942c4e2ba75148c0c481df851bf10"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_libraries/2.7.4-1"]
+commit = "ff262d98bbb8285f98e25e978908efbc1e9f1f37"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_libraries/2.7.5-1"]
+commit = "e0385b908bc6a5f802b4e321222d0fdd25009c4f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_libraries/2.7.6-1"]
+commit = "d94640064f400ecc0864768af9996f12c13b8d26"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_pytest/2.7.3-2"]
+commit = "e6f9a64a61083a635a254baa43afc8f9a7faf6db"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_pytest/2.7.4-1"]
+commit = "94efbc55a7128b138ed30dc7c1c61aa03233cd9c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_pytest/2.7.5-1"]
+commit = "dd47c5ef3e1150e9e37079fea3dfe2d6b2feab1b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_pytest/2.7.6-1"]
+commit = "34c78fcd6c1eba450694caee909ccd075b890eec"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_python/2.7.3-2"]
+commit = "b5442e15458183b1ecd1508d0aa3670cd40cf62b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_python/2.7.4-1"]
+commit = "51c362d1d4c36b66860b7cd08a8b3a3cec85b9b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_python/2.7.5-1"]
+commit = "c557e99d8b84cd87a230b8e6fe4131c0b47b6a6a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_python/2.7.6-1"]
+commit = "b2691bc59ed3b1b6066069728a1ea005f6f8f9f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_target_dependencies/2.7.3-2"]
+commit = "8b81b0fbca434ce95d5e838d56057a46e6b0637f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_target_dependencies/2.7.4-1"]
+commit = "cfda603f1d408ec70aa92ecdc6c7e5c6c230ceba"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_target_dependencies/2.7.5-1"]
+commit = "42573f749fc3d998cb58f6bb016ee35a04efd708"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_target_dependencies/2.7.6-1"]
+commit = "06c089189cce860035f58ab1e0c57024db2c261a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_test/2.7.3-2"]
+commit = "7cf69ab2ab15a3a1eae3aadce334e4de48dd8d0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_test/2.7.4-1"]
+commit = "90f02809985b657a8ec1ea51c80e82e76d2494e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_test/2.7.5-1"]
+commit = "e9b50e52665591c2f9aa8a55fa5f3d2cad894ab9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_test/2.7.6-1"]
+commit = "9c9ea39206aae434c19bd44211f180ec002e1c8b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_vendor_package/2.7.3-2"]
+commit = "ee73839b4dda0b47f35b8dc5cf0bc249daa231d7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_vendor_package/2.7.4-1"]
+commit = "b8d3c7ae16b7d31a29f884d37dabf41d77bb5e8d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_vendor_package/2.7.5-1"]
+commit = "02f0353c93ac139f84222bdf0cd3d9e0c4420d57"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_vendor_package/2.7.6-1"]
+commit = "7acbf587145051b165e50a6846407718c8ff075b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_version/2.7.3-2"]
+commit = "905f820f513ecb58c818bd1bd5bfbb3a037f77a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_version/2.7.4-1"]
+commit = "a1b008984f6deec1528922546808235bb16c2f1e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_version/2.7.5-1"]
+commit = "b835920ecd4950267cf04da03331cff372b9fc84"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_version/2.7.6-1"]
+commit = "53ea9aa7b2e2f210586c83de1c7b8602a20f562f"
+seen = "2026-12-20"

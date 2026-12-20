@@ -1,0 +1,85 @@
+url = "https://github.com/ros2-gbp/moveit_resources-release.git"
+
+[tags."release/lyrical/dual_arm_panda_moveit_config/3.1.1-3"]
+commit = "773dc7d7b2201036a3240749de739b60b1d45d57"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dual_arm_panda_moveit_config/3.2.0-1"]
+commit = "c46a7485d2c04f62131f26bb7d309ef2278207ec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dual_arm_panda_moveit_config/3.2.1-1"]
+commit = "98d7a047378e4b44539f80c91bf7d03eb0c52e68"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources/3.1.1-3"]
+commit = "7d4ed2e82350e43e0eb85db504bb3379d5b92fc4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources/3.2.0-1"]
+commit = "99f925fb88018d2cc1b8158f6546b7197ecb2b03"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources/3.2.1-1"]
+commit = "cf38cc998e99ab2da7ad7cd371fdd197f08ac479"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_fanuc_description/3.1.1-3"]
+commit = "fb04700a9e1fd16f723ed87af21ce0c3eb6618ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_fanuc_description/3.2.0-1"]
+commit = "6239d4afbef01909888e0951b9b149817a2dea0e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_fanuc_description/3.2.1-1"]
+commit = "ae265a32afb51bb9edfcff32de481eb1745ea0b2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_fanuc_moveit_config/3.1.1-3"]
+commit = "fbcb1cded912982d684bf2fd71097287e66caffe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_fanuc_moveit_config/3.2.0-1"]
+commit = "9dbd63985f3b453942de343d00171808907522f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_fanuc_moveit_config/3.2.1-1"]
+commit = "3b8a30a01d8d0b956ba9a686c90e76eb5fece3b7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_panda_description/3.1.1-3"]
+commit = "26737444ae66af8223bfd2a47b9c7953a480f95b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_panda_description/3.2.0-1"]
+commit = "d5b49af294195db7b5d3352dab5095e3411d299d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_panda_description/3.2.1-1"]
+commit = "0b7b685c6982663ee54b8f5aa70e9156c848e6cc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_panda_moveit_config/3.1.1-3"]
+commit = "83c89d8256b8f0a918914ef66a1a06905899ccef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_panda_moveit_config/3.2.0-1"]
+commit = "eceb971a2a5989128109b4374fbc46e781b53514"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_panda_moveit_config/3.2.1-1"]
+commit = "799b3bbd030b05e0c473286795d21074401ea442"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_pr2_description/3.1.1-3"]
+commit = "bb228786d8db195b77f286dbe35a1ab83c0036b3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_pr2_description/3.2.0-1"]
+commit = "11181c89c8d84b82b98e14ae34be9ae378471139"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_pr2_description/3.2.1-1"]
+commit = "7e98bb7746a029be8cffed1a61670a75e9fa7faa"
+seen = "2026-12-20"

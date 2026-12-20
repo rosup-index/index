@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/dolly-release.git"
+
+[tags."release/jazzy/dolly/0.4.0-6"]
+commit = "5d847c8aa319f738c369490da961e87b5e408508"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dolly_follow/0.4.0-6"]
+commit = "47cbab8d3916e099b2487642be419d68f98efa7f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dolly_gazebo/0.4.0-6"]
+commit = "0bde960b5ce53fba85a03fa3f289a6f4a2ca1286"
+seen = "2026-12-20"
+
+[tags."release/jazzy/dolly_ignition/0.4.0-6"]
+commit = "30e66cc18f165d39df07f385651aa269dd5cb9f3"
+seen = "2026-12-20"

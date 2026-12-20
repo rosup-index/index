@@ -1,0 +1,181 @@
+url = "https://github.com/ros2-gbp/pluginlib-release.git"
+
+[tags."release/rolling/pluginlib/2.5.2-2"]
+commit = "daec6a18a2de38f03339da49bc6e36205eb898f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/4.0.0-1"]
+commit = "544f3a70784079818d75d54acc196ba96dee2ca6"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/4.1.0-1"]
+commit = "587a4be4ab7b3714733767d2affcd4f1ac9a4e0d"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/4.1.1-1"]
+commit = "3315f8813070787f38de03cab1567d4f870560b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/4.1.2-1"]
+commit = "67cdb67b41d061a1639d7c986b30ad996376d523"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.0.0-1"]
+commit = "abec56cd13a1aaf60d8d54d7f8e2cf2a6677002c"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.1.0-1"]
+commit = "e8109d08ca3e0cdf458df03a5baed1dc6511e422"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.1.0-2"]
+commit = "5b05753d875f633f3e32eb4d0418a06ec161f8d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.2.0-1"]
+commit = "29100e1a53dd440dc209087ad12ca75e6b85c9c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.2.1-1"]
+commit = "5d4bb4bcd92ab902020202312d7e8af913e9bc48"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.2.2-1"]
+commit = "de589ce0ad53ed28c3164df9e71daee66680cfa4"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.2.2-2"]
+commit = "b996771e6e7c0e30c0133950eade1407cbbca85a"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.3.0-1"]
+commit = "62a3f5fd04ab5bf06a2e847cf943a6a511357b50"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.3.1-1"]
+commit = "2610fccc1ed8e2400d1a35cf26598b07d6a04c9d"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.4.0-1"]
+commit = "c83a851c09ceba30ffa644f5827c729ff72c669e"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.4.1-1"]
+commit = "3d9879e4ba3d5c9cacd5ce562d2c5bf182db257a"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.4.1-2"]
+commit = "1adaec252e7817489c617843d63910f16b5c5a7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.4.2-1"]
+commit = "d83743e40b3da916e6769e965e16c2aa74142673"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.5.0-1"]
+commit = "e0e100b408972964cc3e4d9bc3ce9e51e6bad59b"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.5.1-1"]
+commit = "55497a0f479607be3195b6883a6107a38f2f8dfd"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.5.2-1"]
+commit = "7453ba4f9e7584e3a7fdde82466812c129978a27"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.6.0-1"]
+commit = "05e60ed809104e9e5d8d4c3fb2bfb5dccdd7ab20"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.7.0-1"]
+commit = "4b9d8f53c905e1b55a58fb9b7a8186683343e2b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.8.0-1"]
+commit = "5879cec7bb5b428b49656592988df92ed0481b44"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.8.1-1"]
+commit = "4a9ca9aa6a03caaccbebcd6f01007d14c66eb347"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.8.2-1"]
+commit = "6a8e3667a9f7ce073c443c7fec2dda706c9aceb5"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.8.3-1"]
+commit = "7d6012b3ca61f69aae73f672c6b372da66b26e51"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.8.4-1"]
+commit = "22546f1442fc73173bf709ad08f83c93da3b5154"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/5.8.4-2"]
+commit = "2ed746be313999d5b5c3ea882a393b748ff449d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/6.0.0-1"]
+commit = "4a3d39aacaeed86cb36755d802c0e76267ab8580"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/6.0.1-1"]
+commit = "88ef4bfd6bab8d1e467a15293239712b73a50b98"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/6.0.2-1"]
+commit = "b995df8feecb963255458bb517668e4d454b6222"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/6.0.3-1"]
+commit = "29bdffcad0d03e13ca34d292462df67d31d01ec1"
+seen = "2026-12-20"
+
+[tags."release/rolling/pluginlib/6.0.4-1"]
+commit = "41e563a7440baf2771c9788633c4477b69a36830"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/5.8.0-1"]
+commit = "22dbef05dd379fd99474fed3f5ac277e7557a93a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/5.8.1-1"]
+commit = "366cb4aa46a8ee979604daafc60a9aa6e4e4dcca"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/5.8.2-1"]
+commit = "3d3bbf829857acc881d582d423ca9d4ce238a526"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/5.8.3-1"]
+commit = "da22dae5ec6f54678f6128c8456400d9cc9b7f65"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/5.8.4-1"]
+commit = "bf6b2bee8f271fb6a9ca8324727cafd6fdb3f15c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/5.8.4-2"]
+commit = "01abbecafea810ff2690b6217e50377dc18618c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/6.0.0-1"]
+commit = "b1bf3f24adabe82861c9f858dc6d2f0bb62b22c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/6.0.1-1"]
+commit = "386711e0110e8de909694add281c7c181cc93986"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/6.0.2-1"]
+commit = "4cbc53cacc873517fa91c7673ba4ba0f7d5f0226"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/6.0.3-1"]
+commit = "bf8d644c464dce423fc52ca58602ff058941d7b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2plugin/6.0.4-1"]
+commit = "2a71ed14ee8bd71ca298726e058dec28b56dd08a"
+seen = "2026-12-20"

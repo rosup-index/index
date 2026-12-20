@@ -1,0 +1,465 @@
+url = "https://github.com/ros2-gbp/marti_messages-release.git"
+
+[tags."release/rolling/marti_can_msgs/1.1.0-2"]
+commit = "efae5beff97fda0c26003914d6ea2702cd463c28"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.3.0-1"]
+commit = "cd8f2e87b9f05573b4538b82ee736cb869a4940a"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.3.0-2"]
+commit = "c1f5a855374302338f1fe26e88ad912c5e40ad18"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.3.0-3"]
+commit = "b3ab6214cbeb1456326b6d3437ef5b17a6ed93ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.4.1-1"]
+commit = "8be731c59f6ac5458007d09ecc6aabef25ff180a"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.5.0-1"]
+commit = "a751a7db63b51160c6bb86505bb4b0025626f950"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.5.0-2"]
+commit = "0c94e7dc5567b6325758b0d4e2bd0c7871c11b44"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.5.1-1"]
+commit = "e6f05bcf8d728a2a0891d4dc127619f2ea009329"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.5.2-1"]
+commit = "b006409157db36f77a0b5aa5e62a22c87f7d2aa6"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.5.2-2"]
+commit = "96d21b2646bc5ff494644e8f362281e27fcb75d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.6.0-1"]
+commit = "3d2a3d1c653ca7d365db29cd35326c759e5b3cf7"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.6.1-1"]
+commit = "17885ffb343ff0f31797279aa61e9f0123773509"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_can_msgs/1.6.1-2"]
+commit = "6f9b5fdfcd4908567e9905c7e87ce3e11c171231"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.1.0-2"]
+commit = "e7201e1665f536a601b2f50eb0be0caa99feec8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.3.0-1"]
+commit = "e3e2049377e801039ed1d559f2a72c48fe62b513"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.3.0-2"]
+commit = "eec18b54a88f802c38282a9870296e554e04ec84"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.3.0-3"]
+commit = "580b38b5d523e2cbf5b39c714df09607afb95f99"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.4.1-1"]
+commit = "7fc6537eb3777fece1789ed6780bbb26a39deffc"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.5.0-1"]
+commit = "9abccb02528c557af5b621923dee953c39d8c00e"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.5.0-2"]
+commit = "37fdf6873c0cd8cbdb889ad8cfedd328ac6fd382"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.5.1-1"]
+commit = "0cf9f21034bd70bb9da578e2c13fd25afd49dbd7"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.5.2-1"]
+commit = "f882a67cac68bcea216208146699ae66862818f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.5.2-2"]
+commit = "3677b5451496d30345c283b9a6ae23c86d5f0c78"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.6.0-1"]
+commit = "dbb13e468d9894f799fa4c5050f8aeaaa4cd7192"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.6.1-1"]
+commit = "f1cdbcbd211ef0a98106d5f0cd0e347bfe7721af"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_common_msgs/1.6.1-2"]
+commit = "155d5ef12371b76320433e1f9c991f80258f3e90"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.1.0-2"]
+commit = "93914bfed4117bb9ff24acdeec9b8076a1c06b70"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.3.0-1"]
+commit = "307b418ef15f34756273fc82c996838b5aecbe2e"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.3.0-2"]
+commit = "d6c2248d99755e2a7db655f7056f02f655a5fa0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.3.0-3"]
+commit = "abbb36ed19e3789791385a268848b94bc312faf8"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.4.1-1"]
+commit = "d769ae12929349312f5c652a7e512b0239c9ff2c"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.5.0-1"]
+commit = "68ee9197ea7ba993794863bcb46e4039b81fe6e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.5.0-2"]
+commit = "5420c43977662f52ddfa2216a2c51e2e01dc49ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.5.1-1"]
+commit = "75bdcc3088b75574c082beefe87d1c47a56df9a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.5.2-1"]
+commit = "cec2380d2f7747d2a74110cdbfac4ad7cc55895a"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.5.2-2"]
+commit = "78c636332218cb1f107d0b5b3e4ffa7246aef229"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.6.0-1"]
+commit = "00cd7713d109e30a69aae406738a0997aebf708c"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.6.1-1"]
+commit = "9fca883b54f60007150a800910a0be1211ea18fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_dbw_msgs/1.6.1-2"]
+commit = "be3e946948450a33ce4919bbaf0e2f2eb604f5a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.3.0-1"]
+commit = "d016cb3918b0feb845d074ddb09ba6d397fcf411"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.3.0-2"]
+commit = "4d4f8eeeb95fe393e573e95fb3da887fe3fb7cc5"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.3.0-3"]
+commit = "7dc658884087321ae9e24a010ddd14a4980c4c88"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.4.1-1"]
+commit = "1d81b7e08317e3bd19ef875026711935e9e3d8c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.5.0-1"]
+commit = "5ecf1850deef78dac624540360b97d2d505733d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.5.0-2"]
+commit = "0543847ba986dbb1ad789fec57f1813967161991"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.5.1-1"]
+commit = "f9b6587e53e06b106e544dc464a89f4ef8bf9fab"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.5.2-1"]
+commit = "0255a23839d1d2a5f2ddb8949ba3fa2f8be44779"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.5.2-2"]
+commit = "11ddbbaf9f5bfdea8f2d7c0cb371533785b835ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.6.0-1"]
+commit = "6c7d7475eec0ad66a4742e7df941e7ae51f351bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.6.1-1"]
+commit = "f90e8526d34aab64ae1e832bddea4cf2fe2e6cd3"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_introspection_msgs/1.6.1-2"]
+commit = "d0104f36cbaf740bb353347283cd7365a0d02e7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.1.0-2"]
+commit = "de2dd6a46b6e5a78e82a89c013e2e8aca8d71763"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.3.0-1"]
+commit = "fbec70912141dd7192ee5097a3f54a0f749321bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.3.0-2"]
+commit = "5153deb35135d1e40fbf08dce1380467699b4190"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.3.0-3"]
+commit = "53929f78cea2a65a3c2c1ffa74b8e57932d9100e"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.4.1-1"]
+commit = "6ed10ede5514dde5c7ddb8994c875c984a727f11"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.5.0-1"]
+commit = "0d297d3f34d969c256094ea2d59e5d35006fe708"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.5.0-2"]
+commit = "7c208c4a291d0e27402cf6f62ac0ca44fe8dd675"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.5.1-1"]
+commit = "75c8ce4f8b0f05df3e952944889cd327129e8b7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.5.2-1"]
+commit = "3834bbb2e794ac09f004dd3c8b8f4446613ed30c"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.5.2-2"]
+commit = "95fb7f5683491cf9979d4aa9720d6764f4cc4b58"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.6.0-1"]
+commit = "e3604e75b5de33d5ac08be23f7f24659b5594887"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.6.1-1"]
+commit = "110d1184aeab85ae7572797b86bed47423ca1341"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_nav_msgs/1.6.1-2"]
+commit = "3e7a1e294c7f12cdaca9f3ac37d82746fb3ac17b"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.1.0-2"]
+commit = "601aa62d895d3f9424df4ce4f1b36a908ab2ca63"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.3.0-1"]
+commit = "988eea1929254eec4d5d068d2d3cb4e5d5725a07"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.3.0-2"]
+commit = "93254357d47638d9d89dd54f636f6a96a1845c59"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.3.0-3"]
+commit = "04d3514adf62d496ab64b256081cc08552a3ad7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.4.1-1"]
+commit = "519c2b1f64b72b4c664d1d7e058bb715d85ef974"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.5.0-1"]
+commit = "0f51fd7d82c9929ea15b965fb9e9042484612b62"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.5.0-2"]
+commit = "67feb484f61db38b04f287594111cfc6eee436fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.5.1-1"]
+commit = "bfa12c26eaf196099ebf77075fac087a5cf92ccd"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.5.2-1"]
+commit = "5c0d25173c8c7042b2acfc878ca02d93a36204fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.5.2-2"]
+commit = "8ab7ccb194071da828d40671dd67f07931bc3ca8"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.6.0-1"]
+commit = "0d3dd10a9ff7ebcaa083942581c4c94482f7e604"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.6.1-1"]
+commit = "a5afbb749b9a0440b1611564c64c9f0c7c3b9ae2"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_perception_msgs/1.6.1-2"]
+commit = "e4db705a4d22ed87ba7a699a980aa7abbcccccac"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.1.0-2"]
+commit = "4f129420f499925ac3a95acb7c7eb35e56c06b32"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.3.0-1"]
+commit = "9d03d7fc9bcd1e932b72aab41936a1dd4fba9b48"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.3.0-2"]
+commit = "c3443ebb500a4a8168f220c7f4af56f417a96511"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.3.0-3"]
+commit = "750f7da188f001a1de37921c0e94335a32c90124"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.4.1-1"]
+commit = "1e79c19dff9c7ecc1c13c7e6a9f4c5a111a7024a"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.5.0-1"]
+commit = "d7b05998b5ed8af4beb1428edd2f7c7bebb40ead"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.5.0-2"]
+commit = "c0c55ac3c3c0bf47e72133f44609d3c906d37807"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.5.1-1"]
+commit = "fb62f47f6dfa71c4a00eea1f0100377783e0423b"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.5.2-1"]
+commit = "4a008d0f652c20fd731bf917627e7f8f620a2a49"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.5.2-2"]
+commit = "7859c77ac2b51ac998cfbe7316a561f29ea28c5e"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.6.0-1"]
+commit = "c09289d59f749861b970a8b1d93b3ca41dab64c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.6.1-1"]
+commit = "f1ef8219a28db83f909557e0db9cebf3e996a93f"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_sensor_msgs/1.6.1-2"]
+commit = "63ce73058d6849f95d7cfc378f0c5bdb6c6a5ff5"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.1.0-2"]
+commit = "c8054a2ddf551f06e0c0bbdc67accf2223780c09"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.3.0-1"]
+commit = "c3ffd4ee56019c688bfad175abfa35c75127aa63"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.3.0-2"]
+commit = "a974e2b71de601502736be5b37a6027a1aa858f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.3.0-3"]
+commit = "22bef2ec9d8f6912c318efb0e9602386211f05db"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.4.1-1"]
+commit = "ff78dcf44cda0385d645aa34e19836f09fb77f3f"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.5.0-1"]
+commit = "3eb6d9b4dda9b3aad12f8c14123ce01a63c2def0"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.5.0-2"]
+commit = "1bd27839b2bb32ce87b786bdc4525aceffe83eb9"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.5.1-1"]
+commit = "a2557193e4bc46aadc50b8bb15b041ef53e1020e"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.5.2-1"]
+commit = "5486b12a8a1a57a56cecc7b9d08ed1668277bf64"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.5.2-2"]
+commit = "1357af0a79dc7764c23b9248dc4f2f26e1c6f2df"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.6.0-1"]
+commit = "4755c0cc38b97b00929a8ffd690466a704c3ae52"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.6.1-1"]
+commit = "a4d312872b19b564a1541c8ebf3d811d60846c5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_status_msgs/1.6.1-2"]
+commit = "a8e641bce5ac23e3c337fec3b1a9316c590f5157"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.1.0-2"]
+commit = "54a984ed382eddaa62976ec208a98f6ec14b9b1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.3.0-1"]
+commit = "8eb3769669d2307d9e90260f4ea4f1cd356cf2fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.3.0-2"]
+commit = "c63c99920ae2cc3303c82f326e7cdad663a5afde"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.3.0-3"]
+commit = "fb7d1c29162e8fc300501cf95059e519ac009c55"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.4.1-1"]
+commit = "4e75b034f89228eede3cb6fe9b4209f5d15d7f7a"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.5.0-1"]
+commit = "cd929b8fa32406d3e629916edf1b586b01b020dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.5.0-2"]
+commit = "d87c2e7c9dcb008484f6d5b43498a6e5d9d720fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.5.1-1"]
+commit = "85d59f3d66aa5a56834b96c5c5927ef229f561d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.5.2-1"]
+commit = "7bb92fdf0d21e6ca6d0b660c3930f64733ee0000"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.5.2-2"]
+commit = "7f33ad0ad84512007346ac32dba5fdc0af1f9b74"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.6.0-1"]
+commit = "6965ccfc72a5f900cd413be578201c8f0c201de1"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.6.1-1"]
+commit = "306f1d7c798f4bbb2d3c8bbdf5a2e9bce4d638a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/marti_visualization_msgs/1.6.1-2"]
+commit = "e5574b8ab037b1f0970f31ae38eb669e6270ffa7"
+seen = "2026-12-20"

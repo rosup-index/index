@@ -1,0 +1,421 @@
+url = "https://github.com/ros2-gbp/ros2cli-release.git"
+
+[tags."release/lyrical/ros2action/0.40.10-1"]
+commit = "79da29c4860165a8723a38f73b1fbacb1789bdbe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2action/0.40.11-1"]
+commit = "ec9fa1549669a836e1e136d63d5ab62b8f5133d1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2action/0.40.11-2"]
+commit = "bc70c08bd215af85e21ff2c8dce08e3290411bf4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2action/0.40.6-3"]
+commit = "467b51a6a3962d193aa2781659f21ee68fc362a1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2action/0.40.7-1"]
+commit = "7f20d4aedce740ae305a52c6a46c2aed1f1e3b06"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2action/0.40.8-1"]
+commit = "a70a3bc73ab929cb47eac18c05d57c458fb87d89"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2action/0.40.9-1"]
+commit = "0a200989942ab7ddb32fbfb795e5f709a894987c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli/0.40.10-1"]
+commit = "dca66810c57c4d10b0d1f827da7f49f91d1277d1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli/0.40.11-1"]
+commit = "3f7789c72092a796ea4b751b4f6707262ff790ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli/0.40.11-2"]
+commit = "ea0f912b71e17b2440ac267ff290a6600a3f1175"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli/0.40.6-3"]
+commit = "6c2ff1c33b13dceb2f466e75efc04d4fdcb4c925"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli/0.40.7-1"]
+commit = "3d44eebed011654e391a6daa3a14c5bb909140e4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli/0.40.8-1"]
+commit = "359a131b7312533b925ded69738ad95676146f40"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli/0.40.9-1"]
+commit = "c601542a0b4f9151d9fd0c492778051cad3c4f55"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli_test_interfaces/0.40.10-1"]
+commit = "9d29abe7c2b2d969372cd06f09d43926a0a5999b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli_test_interfaces/0.40.11-1"]
+commit = "74be0278d0d3f4549b5aa69fc26e4ecbdd6324f1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli_test_interfaces/0.40.11-2"]
+commit = "bb1c00d3bc101fd205f5baceea6fbf75196c09ba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli_test_interfaces/0.40.6-3"]
+commit = "943453186cea36ab3b9488a3297b3f8a4c9781ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli_test_interfaces/0.40.7-1"]
+commit = "76878579edd12b04b4818f69b1d1096ad2432508"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli_test_interfaces/0.40.8-1"]
+commit = "f175b95ff1fea73c13f548f5bd1fe7931f703c1e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2cli_test_interfaces/0.40.9-1"]
+commit = "7aa39c976b2bbffd4c3163deb1366f182f7159f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2component/0.40.10-1"]
+commit = "7702ac1347da7f79c398c7a968ceb4fe619cc550"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2component/0.40.11-1"]
+commit = "013dc2b0f27c4ab41d9f91c5fd29feedd107cd45"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2component/0.40.11-2"]
+commit = "24b32733a75678b9f9ff209ddd48193b7d68002e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2component/0.40.6-3"]
+commit = "8a7376d981ff924e4b83f1aa7317a771eaf5b2ea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2component/0.40.7-1"]
+commit = "c92f0ccc696649bf54d2722ae440e995938146bc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2component/0.40.8-1"]
+commit = "3945c23c087c5565a34a8a829bf02ad05e0d5867"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2component/0.40.9-1"]
+commit = "5acdd9ddd735a172a5577c7e6bbf74edd98049fe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2doctor/0.40.10-1"]
+commit = "31fb5537cc811132201e1e6e55082ca2947215e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2doctor/0.40.11-1"]
+commit = "b832ca9bd24118720f6e9a2ed4849c1fea001b05"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2doctor/0.40.11-2"]
+commit = "b1904fca375ab4c62220f5ec6ed67bb78d889d29"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2doctor/0.40.6-3"]
+commit = "488eded6cca28237e3380856182c00410569c276"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2doctor/0.40.7-1"]
+commit = "07b102f76798f3d073c1085f7933489296dd76de"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2doctor/0.40.8-1"]
+commit = "b2a84b7ebbef0dba178294dca72423e011bab6df"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2doctor/0.40.9-1"]
+commit = "9abc9d566d165e5bc532529f01d500315e0c61c9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2interface/0.40.10-1"]
+commit = "27d3675e52147776ee2ebff31c3bd8c65f12625a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2interface/0.40.11-1"]
+commit = "1009a2bbe543a66411367fb02ca6f6dc02c7b376"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2interface/0.40.11-2"]
+commit = "c9d254c15e52bd51e5d8d3b01ff385ab37dceb91"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2interface/0.40.6-3"]
+commit = "a6c6a6402d2e3974a54fe8082f00343796070aa7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2interface/0.40.7-1"]
+commit = "86cb61ca746e091c446403a6829c638d78b26afe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2interface/0.40.8-1"]
+commit = "785cf5d52687514da776fbf88cc2131db3c0a2bb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2interface/0.40.9-1"]
+commit = "ff2120981455b38bb471f616c80aaf5994e4ab1e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle/0.40.10-1"]
+commit = "95f7cd94e98109d42e043affdefa8ff24fb147f9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle/0.40.11-1"]
+commit = "7a09a3f925bf8c9ca0aabc8d45686defaf5df0d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle/0.40.11-2"]
+commit = "f6f2bbc56f5d57dbec7521a682d9d43e734789b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle/0.40.6-3"]
+commit = "f3d8200e967ae6563fde95f8c01a8f731dd73f13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle/0.40.7-1"]
+commit = "f78a1290e365e62e80a794d8ffdf173019d83764"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle/0.40.8-1"]
+commit = "c3827f541010c8366990f317b844ddd2bd67d55d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle/0.40.9-1"]
+commit = "53662b8d7221df79794fc2ac5a6a6b33efb4e2fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle_test_fixtures/0.40.10-1"]
+commit = "1e622e5e8e742d22167d0ae162735314ed3c9111"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle_test_fixtures/0.40.11-1"]
+commit = "5219ab48804972ea37acd627709bbe4bd66a56a5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle_test_fixtures/0.40.11-2"]
+commit = "25362af15a6565019ccedfdc32e54b973ab45bcf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle_test_fixtures/0.40.6-3"]
+commit = "5c9900c6a3812a1196b2fe03ee3c0dfa2260f921"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle_test_fixtures/0.40.7-1"]
+commit = "6477e0150b7d1422631618cc122950ea454a48dc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle_test_fixtures/0.40.8-1"]
+commit = "718001e31f478715cb2aaaf9b2a4862d30eaf417"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2lifecycle_test_fixtures/0.40.9-1"]
+commit = "892cbb2a395eecbdce0ee09831fdf4edc260a0aa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2multicast/0.40.10-1"]
+commit = "4127fe1c59414a34b500a3b5abf2a818078b8d46"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2multicast/0.40.11-1"]
+commit = "f59ea4c16ee80f077bee7f9441916fef7c180964"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2multicast/0.40.11-2"]
+commit = "1f8a96cfd8417b253aff72c042a50d493db833cd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2multicast/0.40.6-3"]
+commit = "ddfb14dcb318d3e50473c5a2e32af1b69dfbfdd9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2multicast/0.40.7-1"]
+commit = "21102740008239e2b7d3853e25d91ad60a606e7b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2multicast/0.40.8-1"]
+commit = "6e70921290766eafd4fb14b59759bb1033808506"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2multicast/0.40.9-1"]
+commit = "9bc57da690f3bc765eebee8f3b765702025524b9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2node/0.40.10-1"]
+commit = "3caeb483966c9043fe685245d855e7637f24da84"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2node/0.40.11-1"]
+commit = "5600004fb783d366cb0aed6da3e2a0f97047e9b9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2node/0.40.11-2"]
+commit = "e42d496d95d789c1544b2dffa58d59ae3ee4653a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2node/0.40.6-3"]
+commit = "f07dfd21eb51349ca0c8c0cc64ec9db0d8b66c40"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2node/0.40.7-1"]
+commit = "a1d4b59495d8d1079ba0cf02deb3a98f6e3f92c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2node/0.40.8-1"]
+commit = "a0e6524032c42bb0765ac9a5e487739f07d05035"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2node/0.40.9-1"]
+commit = "20e8951a2572a30f5adcb0843b7815d3425d25ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2param/0.40.10-1"]
+commit = "daa2c1870daffac43dcfde444799c0df56cbf363"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2param/0.40.11-1"]
+commit = "2210aeb2d0e35616c6b0739997e61a32105b961b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2param/0.40.11-2"]
+commit = "d05bec735bb1e6bcb4cccc201990bd5ccd57a1a8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2param/0.40.6-3"]
+commit = "7dcf754ab30ffb8cc2936aea4694cdfa9faf3e2e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2param/0.40.7-1"]
+commit = "b1bbfed8e064ffa7765473988bc3b335669c64fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2param/0.40.8-1"]
+commit = "6aca082b152b902d1eb89377b90ccdd45c5d4131"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2param/0.40.9-1"]
+commit = "6c2350d5dd813a555974be873177bda5275aa62a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2pkg/0.40.10-1"]
+commit = "1cf7b1c7b38cc61cb46522fa5ffa4701a16d1059"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2pkg/0.40.11-1"]
+commit = "72ac886955046551d8a7bd31483b87de961ed10e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2pkg/0.40.11-2"]
+commit = "abc23890e05f98ad7e14a8ca22e54f4904417a1d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2pkg/0.40.6-3"]
+commit = "f8c552c69d774f4b15fa6d6b375b7a2cdcef1ec2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2pkg/0.40.7-1"]
+commit = "748efebb51fc5f3913c9e06e02ca0789df202b8a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2pkg/0.40.8-1"]
+commit = "fad91c4977e7200514c55111dd2127338fa8a94e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2pkg/0.40.9-1"]
+commit = "0b4bd2528908b5cf646ddbdda40e252a95802964"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2run/0.40.10-1"]
+commit = "1a052325f6e4b429e64b4968f67d1d89e8a6a06c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2run/0.40.11-1"]
+commit = "afd9368928c1beb8e5ff7549c9209403153d936b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2run/0.40.11-2"]
+commit = "2ab8a3896bdbd6cf5f0bdaf5c6fba50744a9408e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2run/0.40.6-3"]
+commit = "7ed35f0a5e77eee35746a7d3f68c0d9206923216"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2run/0.40.7-1"]
+commit = "3fdf8eb9117b4e4bdf7e85c536ba1a96920d4abc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2run/0.40.8-1"]
+commit = "c9aebffdeb34422d2f6bf2122c90551433d09de5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2run/0.40.9-1"]
+commit = "99cd17b303966b23ebffb74d39a47d31b9385e62"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2service/0.40.10-1"]
+commit = "5654ca37f5ad49054f40c44882e8f87d4d957b68"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2service/0.40.11-1"]
+commit = "81fa7260a6076d5c876feb1b369910aba5c78e4b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2service/0.40.11-2"]
+commit = "49d2c04f40b7847569f54390ab69207a70f78afb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2service/0.40.6-3"]
+commit = "fc7b60524d429d0b780767547d22d2e44913d033"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2service/0.40.7-1"]
+commit = "543eb0ab947de5422495308ce1efb5e95efb0027"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2service/0.40.8-1"]
+commit = "a9b866a3e0f841b039a9106f2a893f73ddf4cd84"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2service/0.40.9-1"]
+commit = "1a4d1b1dc7ea63c9e1b9f0a989d24edf00603fa5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2topic/0.40.10-1"]
+commit = "fe59ad3f3b53168bd91daa3ff42cfedeee303f47"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2topic/0.40.11-1"]
+commit = "379cacc4e330af9362c62ccd87c4fa9c0d00c9d7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2topic/0.40.11-2"]
+commit = "edd75f3508719b8427705b3ad1cbe17993d7ec7c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2topic/0.40.6-3"]
+commit = "8128c883201bba75ddcbb02dfe85c25f0d6e7cdf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2topic/0.40.7-1"]
+commit = "c1e74263f9b076df795c34aa590b872afef84811"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2topic/0.40.8-1"]
+commit = "82c24c19cfff6406f8445369a53f82a61d299bca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2topic/0.40.9-1"]
+commit = "fc00f38e66c965ec7f503a4246a9823509d6f46b"
+seen = "2026-12-20"

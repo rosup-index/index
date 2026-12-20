@@ -1,0 +1,93 @@
+url = "https://github.com/ros2-gbp/autoware_rviz_plugins-release.git"
+
+[tags."release/humble/autoware_localization_rviz_plugin/0.4.0-1"]
+commit = "d7ca5036e77267f425ed8d9ff6c16f6bf3f08ecd"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_localization_rviz_plugin/0.5.0-1"]
+commit = "ae0a918c5bdb83771a960e79bdc7e466bd14390a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_localization_rviz_plugin/0.7.0-1"]
+commit = "44114de903332f59db7768d7a2efd72acc286d9c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_minimap_overlay_rviz_plugin/0.7.0-1"]
+commit = "82d0282e0b8224ab9673b9ae6f5fb6bf7544f9be"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_mission_details_overlay_rviz_plugin/0.4.0-1"]
+commit = "a06d531849e1f30c229905b4eb87d815a5818f0d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_mission_details_overlay_rviz_plugin/0.5.0-1"]
+commit = "ec7e53c3d41c19c3742ca1d7fa57d6971212c3b7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_mission_details_overlay_rviz_plugin/0.7.0-1"]
+commit = "312b66d2457144564365fe76253cffe93fbf5f4b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_overlay_rviz_plugin/0.4.0-1"]
+commit = "00133807e16c92468cc501bd9ef80d7427c01a0c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_overlay_rviz_plugin/0.5.0-1"]
+commit = "b3a707f259fd2ac19a26bb177b115c6963d0c52c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_overlay_rviz_plugin/0.7.0-1"]
+commit = "24f9c98468e647098063185a0d4e505afe320b37"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_perception_rviz_plugin/0.4.0-1"]
+commit = "ae8e9fde9d43c7e027f92c82682c711e8dbf3a45"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_perception_rviz_plugin/0.5.0-1"]
+commit = "d49a4747ef4851fdc7d9770fe7861c94ca63ef2b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_perception_rviz_plugin/0.7.0-1"]
+commit = "19ab90eeaa552e55bed868dfed3e5fc20b946cef"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_rviz_plugin/0.4.0-1"]
+commit = "f30215200db4cb3df79194880f72cbd012752193"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_rviz_plugin/0.5.0-1"]
+commit = "4e3fb8f0eed20e57217f0b98dc77527cc1b605ce"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_rviz_plugin/0.7.0-1"]
+commit = "7063693b0a968ec655bd58b7d775ab14f3c012db"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_polar_grid/0.7.0-1"]
+commit = "070e936fb0b2d2bf66f0efcbc51c822cb6192a35"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_string_stamped_rviz_plugin/0.4.0-1"]
+commit = "ecb1702c5d9c9a7bff941b62c408ce8818aa413b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_string_stamped_rviz_plugin/0.5.0-1"]
+commit = "c46e23b0841799c8e1bdc4c5484adec05c853e26"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_string_stamped_rviz_plugin/0.7.0-1"]
+commit = "fe060e7497e8ef27c2e6c0a283ef28213d994af4"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_topic_text_overlay_rviz_plugin/0.5.0-1"]
+commit = "ae7e3637a3176233c50442d7232631a69625f14b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_topic_text_overlay_rviz_plugin/0.7.0-1"]
+commit = "f1ae8cbccfad8ff8dee1095d90f6075bd1e87926"
+seen = "2026-12-20"
+
+[tags."release/humble/tier4_datetime_rviz_plugin/0.7.0-1"]
+commit = "c7c4b95a2eb6b21c2c3e14b4ecb83a041ecc6add"
+seen = "2026-12-20"

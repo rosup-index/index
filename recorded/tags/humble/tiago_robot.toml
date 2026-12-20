@@ -1,0 +1,465 @@
+url = "https://github.com/ros2-gbp/tiago_robot-release.git"
+
+[tags."release/humble/tiago_bringup/4.0.0-1"]
+commit = "09030485a6fe768af723fd829fcc7ecc57419653"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.1-1"]
+commit = "31485fc53ed13cf40003bc9a06dfa8fefa144f0c"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.11-1"]
+commit = "d6737a85d2968e23e102e67cf81a210aa303ef88"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.12-1"]
+commit = "7ee1859b726de08accf33bc9c16ae9171b9d0970"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.13-1"]
+commit = "d171215d3b4b47535e2ed555112114ef4bcbf3d1"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.2-1"]
+commit = "2c673c5e0cc84a6e5f6cf36a69a9dc5206f1e034"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.27-1"]
+commit = "51676945d9bef5c4c9a256b01ceb36673ca276b4"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.28-1"]
+commit = "79e30feb3a2a74ddc11e1fbd611277d6ca1b756f"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.3-1"]
+commit = "128a1101896a9ecbe9ec49fbbf5c91a810f6d323"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.5-1"]
+commit = "bebb38f0a232e91f478d3d1d008270ae644b8f90"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.6-1"]
+commit = "21da6724b72cdf62e3cc8dad5e1627c2c0cae807"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.0.7-1"]
+commit = "69b60517e1b88ebb5d57bf5d5671cae3aa35c588"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.1.1-1"]
+commit = "cbd129e8ef804ddf504edbdf34ce94a8dd37eca7"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.1.2-1"]
+commit = "92f016dee6f2faf110637cf23d7e6050cb590511"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.14.0-1"]
+commit = "705585de60e82cf15d9a4d91adac14e104fe4e58"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.17.1-1"]
+commit = "18aba56894ea73e1131b541f2c2d6d18f4f87fb5"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.18.0-1"]
+commit = "bfd445ce7fa9a593f5c889eb4b14d17493da6fec"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.2.13-1"]
+commit = "90ea50de687176eb86ed4e9659f0b1f69e4c1e82"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.2.16-1"]
+commit = "f3face03b23212110efcd31dee3ded4f80ee6775"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.2.17-1"]
+commit = "cc74512e4141429c4169949a91cfecbd1b39d32e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.2.21-1"]
+commit = "0f127ed6d176c32c5144e82f3f69f1b77a6c124e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.2.3-1"]
+commit = "9dff1571b456572a1b5c5cdd70284a3ab020c0f5"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.22.0-1"]
+commit = "207273daceaba34611b09743464077f7978b0b3e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.24.1-1"]
+commit = "1a97ad12c2492eeddc4efb09f275196cafbd4a0f"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.3.0-1"]
+commit = "170e638554f43592ddc60cd426c801f222068224"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.5.0-1"]
+commit = "ed5cf25e8fb148d93b9b6be084851541a01e79f8"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.6.0-1"]
+commit = "0abfcce1f56489a9899929e21aca4de170d889e1"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/4.7.1-1"]
+commit = "7995a693081cf4f3de09a22f4a0d4ab2a31c4c90"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_bringup/5.1.3-1"]
+commit = "61fab274b44901768ebd9967e6b01e9992692225"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.0-1"]
+commit = "19091cc44f8c7250a91015efa65ea3d2a539f916"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.1-1"]
+commit = "65799828aa84a9d075b826c7ab663033673a7cd7"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.11-1"]
+commit = "91f779e971136602aed6fe7238cb7a118b780445"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.12-1"]
+commit = "83c22f09ff3bdaba3861c72bf3a0845c71aaa2e6"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.13-1"]
+commit = "012e4ff53067a5658c4350a74aabfe07752ca2f3"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.2-1"]
+commit = "82bb65376e5882ec4e1e125ed10240c8c6805d72"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.27-1"]
+commit = "12fd217e087c79bc4665c787cee8b92a750cfd8e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.28-1"]
+commit = "2a0d8a5b0bad047a255f41b9c6178ac538087b14"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.3-1"]
+commit = "0383f4c193ee4fed829bc378362aad5edfbe0823"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.5-1"]
+commit = "80a0363bba716807baa15f2cd7532b901ff41c9e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.6-1"]
+commit = "6f6adff0075040748a2ccbfac0de634c4463302e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.0.7-1"]
+commit = "2f17581ac7f46cca1204520e7d0f658c7cc63437"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.1.1-1"]
+commit = "2968eab7e7c409b63a4baf8820c619cb8713e5dd"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.1.2-1"]
+commit = "3773c0bfac3953a43ff90dcbb17fd12b70fbef62"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.14.0-1"]
+commit = "078b7dfbd1c18335cf88b33aa1a3b29ec62e6312"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.17.1-1"]
+commit = "3bcee842ef3eac59472caedb5141de71f672cabe"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.18.0-1"]
+commit = "c9ca26ce4ff594e9601d7934acdc17bc5c67c709"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.2.13-1"]
+commit = "cc7055103960bb76c1d01158a16229b4d304eaaf"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.2.16-1"]
+commit = "65563101f24c6da2e2f76ac670519a446c21872e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.2.17-1"]
+commit = "923c8a93bfd0afb689623a9c424e565c77e08559"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.2.21-1"]
+commit = "8a0ea6aa1193e739e4086cf13d08f01b6e23c235"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.2.3-1"]
+commit = "89ae8ac5bfce7428c8a34a460a7e2b802062a1f9"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.22.0-1"]
+commit = "607418de1a2eb4315bc05bfa0a62932d6b1ff8fb"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.24.1-1"]
+commit = "7bc63fc5e6b80a8d6a8ec7f1ca33c287abd9eac8"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.3.0-1"]
+commit = "83948b3562ca19d1a2b4909c35bb875d8134b0bd"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.5.0-1"]
+commit = "5e782dd402bd45c6279ec95bb746a8f1162b85e1"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.6.0-1"]
+commit = "1e1acfdfbc1a6ae2658be932286bcd813b70df11"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/4.7.1-1"]
+commit = "c8e83b4a78d584168acf8ba6027fb46a650a3be8"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_controller_configuration/5.1.3-1"]
+commit = "df2ea97e01b67d3d0859640bed3ef5c01bc8e7b1"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.0-1"]
+commit = "59a33aa02a5050ae539c3ab51a60f23cb2d60698"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.1-1"]
+commit = "02a7e33973600778ed49a1c62375212476bbfa85"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.11-1"]
+commit = "6b96b796f3f1c050b5bec39a35b64c76ed01d30f"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.12-1"]
+commit = "b1d755e431417a5e762a521586c3d473e98a68f2"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.13-1"]
+commit = "5b3ae90969ffc43f6082d6998e0b32e812f8e1c7"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.2-1"]
+commit = "8c807afe2509368f4cf44391723554116de5695d"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.27-1"]
+commit = "0c57ad1dde6da4a2f5137c42b28be3df70765d46"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.28-1"]
+commit = "4ab14b19fb51934daf5139e95f22340bd8639253"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.3-1"]
+commit = "740ec90233ba8d63d05c27d2aff795e3e5becae1"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.5-1"]
+commit = "4c9524bcdf6c75e3ebb06503f4cfe45778abb84f"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.6-1"]
+commit = "389d49e425eb002f6a20ebfb4af85470f26a6781"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.0.7-1"]
+commit = "753ddc0abf976ac79387b6f531c66e1e1c21a4e8"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.1.1-1"]
+commit = "091a11cb5905e203165e1c937979eec01723061e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.1.2-1"]
+commit = "31c3a1d84c38940c46e55ea822a7355989d0a183"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.14.0-1"]
+commit = "2359c10c7761e656a8d4970893c2c2a0cc463637"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.17.1-1"]
+commit = "22a57a10333abb818070449167926e528cb9235d"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.18.0-1"]
+commit = "4e02f7fc141c721bb7a509175cf2841745eefed2"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.2.13-1"]
+commit = "b415a79b7291278a4c39228e3f4ef34fe6a7cac9"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.2.16-1"]
+commit = "706416ba3b52a4e36917c53d36c0778f79fadd76"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.2.17-1"]
+commit = "ef9b0f485ffdfe86ceaad74e9486edb60d7cb187"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.2.21-1"]
+commit = "534d26fe07756947d998fafa1282e730cbeb3204"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.2.3-1"]
+commit = "0b1b89863c65798e8a204e605028233b66659e89"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.22.0-1"]
+commit = "d268b0b5724e53757de817e2d6aba3045376a515"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.24.1-1"]
+commit = "77795a3f4d67678db4e01de0e0fa092ab68d67d7"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.3.0-1"]
+commit = "1a5a2eaec6455b56f409e7b6980488657c85d83a"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.5.0-1"]
+commit = "0433e9378f4d8c34ece5b16a856ab57aedfc5448"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.6.0-1"]
+commit = "92ec65eafafcd9cb26557465c21661932f002344"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/4.7.1-1"]
+commit = "0b56c6092185a4e9b205cb8ab9b145f6d1a0ed99"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_description/5.1.3-1"]
+commit = "b7f4b286d99e55ecfb6f208006875604f60a405b"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.0-1"]
+commit = "ae193146656f7f8d9275c6bc83d4cd368c904f68"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.1-1"]
+commit = "ab5d19a223b5625a40e9c61f72619ad3aca00d44"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.11-1"]
+commit = "2f78fb46adc51d82c8497afa08979d143258ac5d"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.12-1"]
+commit = "11b2354e8f99bba084f35d8fd4a78ee496c7cd1d"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.13-1"]
+commit = "be58a013e904c5111a7c6ccb300fcc0010a31209"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.2-1"]
+commit = "584826746aab6593a68ef91c60da37094bab1fe5"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.27-1"]
+commit = "69df96334f0fc143d7e1c8ae488b2f912a5a8f5d"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.28-1"]
+commit = "2495f75469bcc055589b9640a7013c55dfac7cf8"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.3-1"]
+commit = "17ceda6ecdd0d62e292a5cc4039529e9a7bae919"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.5-1"]
+commit = "5377555d5353a6ef638d68cd71888d6041c93836"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.6-1"]
+commit = "2ae58f2a016d41feb86d34c05f9bc4b545f20aa3"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.0.7-1"]
+commit = "7bddc6bc5e7bd287a12d1ab8660ce504fb7e6a3a"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.1.1-1"]
+commit = "a8b67e1169277f3f758553bb5ad1670b2984ab2b"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.1.2-1"]
+commit = "2863bd53a5832a15f43232d3087e8e8e155304ab"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.14.0-1"]
+commit = "cd01b12245b309fb280f3cc70b9bb2e87510d9f1"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.17.1-1"]
+commit = "70aba0d0794bf7a114f323291d829170a6f01804"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.18.0-1"]
+commit = "b095a044e7ac2de24d70df033712508fe70006c8"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.2.13-1"]
+commit = "8a76537aab96399f61652ff72d45d2d393eb4ba7"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.2.16-1"]
+commit = "89a4928896e626bad8cb03df9be5142ed9a01294"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.2.17-1"]
+commit = "b4ef77ed3f047f63ab5fc642f6c641f4bf6a5c89"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.2.21-1"]
+commit = "1c517c11f3c9e4cd0223a0faf2e7b2046cfb5e5c"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.2.3-1"]
+commit = "6707b20b96b5261f4fcab7f3d2afde7681f429ee"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.22.0-1"]
+commit = "044737a5cfdc0b7777f5841c5d23974ea7e09c32"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.24.1-1"]
+commit = "c891192d290df1aabbd87dc6508432adc68f4885"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.3.0-1"]
+commit = "05cbb805284556c71e0c78c4f067ff633cfa6fbc"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.5.0-1"]
+commit = "dda0f44aaab83928b2abf45116ea1c94fc6f61b0"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.6.0-1"]
+commit = "0773ed60b1281e729ad9fb1f6bf290ffcdfaed9a"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/4.7.1-1"]
+commit = "7881a96fd598de8e4671b5a740288e64d9338802"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_robot/5.1.3-1"]
+commit = "9f4750421dd95a20756bc647a9a4539f3c9f79a8"
+seen = "2026-12-20"

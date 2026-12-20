@@ -1,0 +1,665 @@
+url = "https://github.com/ros2-gbp/scenario_execution-release.git"
+
+[tags."release/jazzy/scenario_coverage/1.2.0-1"]
+commit = "64b8a9db4719ff1e4c055b32514a45841b4635cb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_coverage/1.2.0-2"]
+commit = "071f66cb541e2b3b59f218c138cffe1645d3712a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_coverage/1.2.0-3"]
+commit = "fd39971a8feb29dee29176a444872ccc2aa31d71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.10.0-1"]
+commit = "25846973248a0a46d495e6f369e797301fce26ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.2.0-1"]
+commit = "2ba45e3bdbbb3f011d2890fd159fe9dfdc077f62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.2.0-2"]
+commit = "b7b18db6f24b3fbff3dbf2a584ede7cb4ce6a1f8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.2.0-3"]
+commit = "538bf5fee3d242589f3001a7d033c120839527ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.2.0-4"]
+commit = "78b21ff264dffc9f6120b97d2c4074a63450cdc5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.2.0-5"]
+commit = "6a275064f845e547affdd21b06bf6c97dade5200"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.2.1-1"]
+commit = "47a538670e11b63ff8d274f69261de174ab55493"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.3.0-1"]
+commit = "8c498047c02240742ef1eb956c78507b058f3b9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.4.0-1"]
+commit = "171459359a107ace00da6d989019bcb32505db97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.5.0-1"]
+commit = "8c96e32a0416f60c8a2289dacdf998aefc532312"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.6.0-1"]
+commit = "16230867d28d3161a4e3725567f29d9f9f002e6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.6.0-2"]
+commit = "7f6773efefcb609d6eadac28aed9e15ff98b9fb0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.7.0-1"]
+commit = "5e1223201767b3710ec11bd3231e8fd84664c599"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution/1.9.0-1"]
+commit = "c246e08b28d0a9b677ee2eceead2ed1f38e47ca9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.10.0-1"]
+commit = "fd87dc8e152039c96901bf7a20eff29442aaab2f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.2.0-1"]
+commit = "1842c8c489b8589f64f87faf0660d643099e024c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.2.0-2"]
+commit = "40a5da7fe09a0f9b7bf78c9e414de9b011320a2f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.2.0-3"]
+commit = "c1c92f046037f4583dd06f938fc7ebc7e7eee537"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.2.0-4"]
+commit = "1ae5f6db08a07d7adc84de8e8e004e9760ee0489"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.2.0-5"]
+commit = "c926468bf1ffd9b59d3108aeb943ff2769d09f51"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.2.1-1"]
+commit = "685180fb02cf7d91c4b84133278f17d1e953d56a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.3.0-1"]
+commit = "6b09ad6dce8e5f92f58f90208920caeb61722a54"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.4.0-1"]
+commit = "571675def651a331a41262a94a7ca26e81d3273b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.5.0-1"]
+commit = "9ed288ef75d39893bcc07ab4d25e66a79aa2016f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.6.0-1"]
+commit = "bf7d695016348f1c022a71be00b1d57a67a2e41e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.6.0-2"]
+commit = "09a91eb8240629b270d40b444d3a779b9694df73"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.7.0-1"]
+commit = "e28e7d6c4b261839dd291ab37705a29f4756de65"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_control/1.9.0-1"]
+commit = "f6334d15e2ba950b308209c6f4bfea96aa5a1424"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.10.0-1"]
+commit = "f3bd4fd520dc38e5f0b328f7c55943d8938bbce7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.2.0-4"]
+commit = "0ed39b14124936ff3a1abf9359139d1dc233448f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.2.0-5"]
+commit = "3a84ec826447f4748a84012c8121b64478552e97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.2.1-1"]
+commit = "980c9a832c59af6f2d1489162d08e114c50322af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.3.0-1"]
+commit = "ec0be6d572899229f8f31a5d73c23fc3fd9870fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.4.0-1"]
+commit = "7c92bc11af07be696e35e152a2531fe2956104a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.5.0-1"]
+commit = "22bf7c2f307e16cd8877a1677a71a173702b81b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.6.0-1"]
+commit = "f4f85860d54e695e27cbbeae8430f764699e9b95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.6.0-2"]
+commit = "607d99f535dc5dbe570bf12605de0190602fe42d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.7.0-1"]
+commit = "037bce8cf5d360a973a79a96db56d9711770a593"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_coverage/1.9.0-1"]
+commit = "4470c8d7175e907ecfda00d42fa09c39db9b7c92"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_dataops/1.10.0-1"]
+commit = "faf8a036da35231036c42a895fba3286e807cee4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_dataops/1.4.0-1"]
+commit = "9b666e93d06f6f81fa0ca413b1a254024d411aa2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_dataops/1.5.0-1"]
+commit = "b7620ea9c6cef42a9e975a5b46659144777ef085"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_dataops/1.6.0-1"]
+commit = "88c953a54051f638058b299b1e5dc8323b1ccb32"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_dataops/1.6.0-2"]
+commit = "50fe48e90680b7ab71759442646db3c3d45f309a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_dataops/1.7.0-1"]
+commit = "318f610d2ad800af5c7acf3a3430a66de11d5234"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_dataops/1.9.0-1"]
+commit = "98a174bded22e2e30f33a01d436c221473a33a1d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.10.0-1"]
+commit = "115dde4947c296310d2125a84d2a9624167257db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.2.0-1"]
+commit = "80118dfa160c02eceef27c787e4c98e93c792294"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.2.0-2"]
+commit = "e63d2ba1641190ca79df5b162031dfff5e4012c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.2.0-3"]
+commit = "64ea753f207cefcce1016976867765f8744c585c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.2.0-4"]
+commit = "c782b91821dc7f5e8888a1368f0ae3a8ee9cea19"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.2.0-5"]
+commit = "d722e4dd777f40f821eca09758fe56d5e047aac3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.2.1-1"]
+commit = "42d89101ac20275ab534a19ef06bffab148a4721"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.3.0-1"]
+commit = "6ba80ed73ec0322a28874467f2c25ea57decacfb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.4.0-1"]
+commit = "a62bea33f79e9bd44988134ef70c93458c83f9fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.5.0-1"]
+commit = "c2b7182363bd52080fcecc180a4dd118cc857647"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.6.0-1"]
+commit = "0f8840dca11505853e107549803eb5e6035bc3cb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.6.0-2"]
+commit = "73dcaa509a6b7ea1c8165291d227bc6a10eacd38"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.7.0-1"]
+commit = "8872dae10e42604eab8c90282085a23233d002e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_gazebo/1.9.0-1"]
+commit = "61bb55c75543eaf8cc2f2f494e108167bdbbb6bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.10.0-1"]
+commit = "d03f3d9b94c1309b861a780afaf889714ba584a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.2.0-1"]
+commit = "363c9def11691f9d1db9d3868da6c82540f2cf7e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.2.0-2"]
+commit = "609987cd63652eadffbf04eb152eecf5300bc55e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.2.0-3"]
+commit = "6464607acf53a593792d93a1e958087e355e0efc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.2.0-4"]
+commit = "1d0d22f55920d965b442eca873026d1e33d979ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.2.0-5"]
+commit = "feb8041394080e5ab002dc37164886863e50444e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.2.1-1"]
+commit = "e13fc2b3ce6e30183eae89ab0fd87eb48a8f8c68"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.3.0-1"]
+commit = "c98f287f62d1b299f19302f38696df0a48280553"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.4.0-1"]
+commit = "c8119344aa276c613fe732bea418077b75fe17da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.5.0-1"]
+commit = "e80071721efa1b7212bb5f149b3af117a30da62d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.6.0-1"]
+commit = "eb161db387602ca2e436f5cafb65c89ca3cd923a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.6.0-2"]
+commit = "ff4eddbe4db6116ad57d465e24bb28c65d10fe1c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.7.0-1"]
+commit = "f768afdc8be5cfdf2cbc19d4b8340e6f710cee17"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_interfaces/1.9.0-1"]
+commit = "cce8b51785ceda6e1bd68a567fc68498a5f6e272"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.10.0-1"]
+commit = "88b900feb2bcc4191b5f42d94362d180c1034e99"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.2.0-1"]
+commit = "0d7f451eefc084af6c7cf2076fe09c114ae68d12"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.2.0-2"]
+commit = "9cadfe9976bbfdd89790d979e4bbc900615b4d9f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.2.0-3"]
+commit = "24644cb4ae28a325f877e89bd0912f40a741ef96"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.2.0-4"]
+commit = "8998470da7aae4635a944afe049d05e29f9646b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.2.0-5"]
+commit = "a843db52c1d47b642b7c4d461e3af1dbc4319c25"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.2.1-1"]
+commit = "931503ede2b2bb923abf1bbe8adbac7d4f67ffc1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.3.0-1"]
+commit = "4b95779f75fce0f7706866e8054767b64e2d601d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.4.0-1"]
+commit = "9cd0dee7f73a3aeb4d0bdc1d89533cce61cef973"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.5.0-1"]
+commit = "7472638e071c0d2fc9b7deba614610c28595ba7f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.6.0-1"]
+commit = "f243a5155f59b441947d6828d777d4ff38e6e5c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.6.0-2"]
+commit = "6cdbc38b0b9a70697988f49aaa0def557ff8d6e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.7.0-1"]
+commit = "9b4953e9abf599765805a83bf5d36b1bea8df1ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_nav2/1.9.0-1"]
+commit = "4b6879f7ed961ac70d93234b00575d8fc6bbb466"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_network/1.10.0-1"]
+commit = "7dbd03fdf16ac3221973b8446245375c539880e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_network/1.4.0-1"]
+commit = "15493d5ec5707b0f6319f39cb86cf0697bc61962"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_network/1.5.0-1"]
+commit = "7738860fa67abf3e7cc8757e49357f16e26cbd14"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_network/1.6.0-1"]
+commit = "e77a6d5063760f8d9ad425137d766db087ab264b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_network/1.6.0-2"]
+commit = "cc0c94b3426fc9796302e701bd9622da709a6621"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_network/1.7.0-1"]
+commit = "d44d55cbdf4f1215378f966b32df3b019afad12b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_network/1.9.0-1"]
+commit = "41d1c8064b7d3a9c5645f488b9089c793921e74b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.10.0-1"]
+commit = "0ab6954704f600cfd66ff521611fa5ab9649f339"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.2.0-1"]
+commit = "abac1a25e8da004cca4c687e63df11d91ff18eda"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.2.0-2"]
+commit = "2f54dea489ff621a01295ef80cd5323e9f27cfb5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.2.0-3"]
+commit = "c02277b6a4df558f49694a1e0d69a5c986db504e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.2.0-4"]
+commit = "4306510056c94534fa2a0134d7d33c2724d9b051"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.2.0-5"]
+commit = "1ec61eb0d2bad321094e024283ada9ddbe0a3bac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.2.1-1"]
+commit = "07218fe2f6b7cb18e2bdaf1a3579c3e8482c9145"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.3.0-1"]
+commit = "2f916e0c58e350cb280296405cd3f78b8c1daa06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.4.0-1"]
+commit = "1161c8e3ecc6a3252fa4e8890642d53f8eea7532"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.5.0-1"]
+commit = "3a9c32e9e6e25c05d62da91b1249252e9c9ff519"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.6.0-1"]
+commit = "71354daf1a015575e81140c99a4a6014ec474417"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.6.0-2"]
+commit = "f20b6afc16d968c21e9a765cdc529391061bee70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.7.0-1"]
+commit = "a55064c6e4d0f687b25c013bbfa0daf87d582fc2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_os/1.9.0-1"]
+commit = "6b5b19cd36a29c5bf6de6fd1f672987d6a5aa21f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_py_trees_ros/1.2.0-1"]
+commit = "e6680c8e00d3eb8e5de8b13d3e2258225bb2f764"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_py_trees_ros/1.2.0-2"]
+commit = "e5be0fb475670274a260d2cb71a0c54b4dbf1d46"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_py_trees_ros/1.2.0-3"]
+commit = "b2dd979a53dd3230fc129759303ba5f39a1c7d89"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_py_trees_ros/1.2.0-4"]
+commit = "8daacc00cfecd5ea70ebb8f47dc8ebfc1a4d3d41"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_py_trees_ros/1.2.0-5"]
+commit = "4933518602d491a622899bcd48d5cc2e0c0ab77f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.10.0-1"]
+commit = "c7329fdfb72cf9e02ddbb939aac0da00f9e19b40"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.2.0-1"]
+commit = "64fb7ca0f6b42193c84de1653bf33200d52c0c55"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.2.0-2"]
+commit = "a4989e052fde35ff1091f41ab9a7fd105492b85a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.2.0-3"]
+commit = "25a622082e6e96557e5c5ce6b82052e984e0f8dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.2.0-4"]
+commit = "3c8aacb8e284fc04963d2e48ce5ea34bc71fe0d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.2.0-5"]
+commit = "00f6df17b3535ef837d3d2ecc4aaec44b940b60e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.2.1-1"]
+commit = "c06f2d4eb61d55f0ae5bd04152897ccdcc37bc66"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.3.0-1"]
+commit = "66a51a949d9ccef022bffc1c07fb5664ebe73852"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.4.0-1"]
+commit = "e595835f9f3acbcfe019b69cabb1a62485486c95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.5.0-1"]
+commit = "a3608397455bb768ffeca6600c548aa45b195971"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.6.0-1"]
+commit = "ad33b95909af063247cfe854c25f0f1bd3059c5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.6.0-2"]
+commit = "ee749573219cd8a04e6072484962e9e705867af0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.7.0-1"]
+commit = "81109602f085016401668413a118568278c15f2d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_ros/1.9.0-1"]
+commit = "638492b412f21263e19f377fb1a6f1adebb85807"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.10.0-1"]
+commit = "3aa2e02e84d44a492264fbc39fa794da9cee36ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.2.0-1"]
+commit = "215a7ddaa1ee99d5956bdff8ece385b368adac11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.2.0-2"]
+commit = "60356c24b45d2b97ef4c7a58889043952677e87c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.2.0-3"]
+commit = "0e4b0d318216ff156ba7623ea333bc1a1d691996"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.2.0-4"]
+commit = "7aa8ca774d0607811ee07d47e16b223d833ba5ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.2.0-5"]
+commit = "5212d394d7948664fb5217cbb2e34c6a19e44d08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.2.1-1"]
+commit = "42f0bd35506e454f0fe8ac3f146ece0af269e967"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.3.0-1"]
+commit = "babaab8af1dd27c2cdc25cce9be192fba7daf9a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.4.0-1"]
+commit = "1ac607726f6387a3496cdf5b6a8dc5543853bd07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.5.0-1"]
+commit = "a09c72dba924d88382911dc6c4ee38a93a3b8657"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.6.0-1"]
+commit = "d1d2a0238f6d80684ce11803b8a9615a7d2c919b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.6.0-2"]
+commit = "537d286072615bc1620c425a148984b9d7ccc469"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.7.0-1"]
+commit = "ac8d629e54fea71748d22c4cb9dad3fab1ac5732"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_rviz/1.9.0-1"]
+commit = "a37f64f1dd0b9dc67f9c67fcd5e06925f29cfaa8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_sim/1.10.0-1"]
+commit = "b55b41eb054445672737669a3295121d24575b7c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_sim/1.4.0-1"]
+commit = "520c993c977893234bf7da640a4c4a5a5e2325a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_sim/1.5.0-1"]
+commit = "2df6f59e3f5766954bb5f35fc1e6a172849635d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_sim/1.6.0-1"]
+commit = "781f35c50b65a6db6c8949d3afdb8d9f4e7d5b91"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_sim/1.6.0-2"]
+commit = "0116876c453ea89378315f9902244f8d7bc65cb7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_sim/1.7.0-1"]
+commit = "2a04b72dcbb8ab3f5843ff7a3eac12c15db719f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_sim/1.9.0-1"]
+commit = "7221b22e7d326c102cf410e0722be5b19b15410b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.10.0-1"]
+commit = "d3f3c4cafb9ddfe3c2da113ee68e03e6297ba0a5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.2.0-1"]
+commit = "82249e0ec2d920d8337a92761be829330fc74c5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.2.0-2"]
+commit = "5c9f6ee1ff61e0c2f51a7389fcf596c910ff5a62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.2.0-3"]
+commit = "de2aa208d4dfba4933ac81ed31f2d6333bd8ef12"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.2.0-4"]
+commit = "b72d3fad5a884ca34fd4af2efdc16663619161c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.2.0-5"]
+commit = "ec458a7cd5080966954b83a647c708d4c5d27434"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.2.1-1"]
+commit = "a5e3eb085768656c1ee6bb9505f364df6bc9ad80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.3.0-1"]
+commit = "70bb206edb54929195762c37f27a98a4fdb8cb25"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.4.0-1"]
+commit = "507463a00cb4d9e4179c0132dd10afc29390e9a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.5.0-1"]
+commit = "7f5618be2daa44aec26f29b6f59b5aa9ce341e08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.6.0-1"]
+commit = "afa74f7a90609d5c3e110d2dd6289aa3f384ed37"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.6.0-2"]
+commit = "57605f9c732c6f8e84919684612af9f20235b390"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.7.0-1"]
+commit = "f615f931fce2b1d648cc907c45a33cad0ee7103c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/scenario_execution_x11/1.9.0-1"]
+commit = "57003635d070466d47c7ed8c96af7dc271229782"
+seen = "2026-12-20"

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-58x7-8g6g-mpp8",
+  "modified": "2026-12-10T10:07:37Z",
+  "published": "2026-11-30T09:11:52Z",
+  "summary": "RTCP BIND locator spoofing in the TCP transport causes persistent DoS of legitimate peers",
+  "details": "### Summary\r\n\r\nA remote attacker with a plain TCP connection to a Fast-DDS TCP listener can\r\nregister its channel under any transport locator it chooses, because\r\n`RTCPMessageManager::processBindConnectionRequest` trusts the\r\nattacker-supplied CDR `transportLocator()` as the channel identity without\r\never comparing it to the channel's actual TCP remote endpoint. Whoever sends\r\n`BIND(transportLocator=L)` first owns the channel for locator `L`; a\r\nlegitimate peer whose locator is `L` is then permanently rejected with\r\n`RETCODE_SERVER_ERROR` and can never communicate while the squatted channel\r\nis open.\r\n\r\n### Details\r\n\r\n`processBindConnectionRequest`\r\n(`src/cpp/rtps/transport/tcp/RTCPMessageManager.cpp`, around line 478)\r\npasses the fully attacker-controlled `request.transportLocator()` to\r\n`process_bind_request`, whose only gate is `isCompatibleProtocol` (trivially\r\nsatisfied with a correct version number). `process_bind_request` sets\r\n`locator_ = IPLocator::toPhysicalLocator(locator)` with no comparison to\r\n`channel->remote_endpoint()` (the actual TCP peer). `bind_socket`\r\n(`src/cpp/rtps/transport/TCPTransportInterface.cpp`, around line 293) then\r\nkeys `channel_resources_` by that locator; on a key collision with an\r\nalready-established channel it returns `RETCODE_SERVER_ERROR` to the second\r\npeer, orphaning its connection:\r\n\r\n```cpp\r\n// TCPChannelResource.cpp:79 — locator_ taken verbatim from the request\r\nResponseCode TCPChannelResource::process_bind_request(const Locator& locator)\r\n{\r\n    ...\r\n    locator_ = IPLocator::toPhysicalLocator(locator);  // no check vs remote endpoint\r\n    ...\r\n}\r\n// TCPTransportInterface.cpp:293 — first BIND wins; second gets SERVER_ERROR\r\nconst auto insert_ret = channel_resources_.insert({channel->locator(), channel});\r\nif (!insert_ret.second)\r\n    ret = RETCODE_SERVER_ERROR;                        // legitimate peer rejected\r\n```\r\n\r\nVerified on Fast-DDS v3.6.2 (the latest release at the time of this report);\r\n`RTCPMessageManager.cpp` and `TCPChannelResource.cpp` are byte-identical\r\nbetween the `v3.6.2` release tag and the tested revision.\r\n\r\n### PoC\r\n\r\nAttached: `fastdds-rtcp-bind-spoofing-poc.tar.gz`. The attacker is a raw TCP\r\nsocket that crafts the RTCP `BIND_CONNECTION_REQUEST` itself (no Fast-DDS\r\nlinkage); the victim and the legitimate peer `P` are unmodified Fast-DDS\r\nparticipants.\r\n\r\n```bash\r\ntar xzf fastdds-rtcp-bind-spoofing-poc.tar.gz\r\ncd fastdds-rtcp-bind-spoofing-poc\r\ncmake -B build -DCMAKE_PREFIX_PATH=$FASTDDS_INSTALL_PREFIX\r\ncmake --build build\r\nexport LD_LIBRARY_PATH=$FASTDDS_INSTALL_PREFIX/lib\r\npython3 poc.py            # ~1 min\r\n```\r\n\r\nExpected output (observed on v3.6.2):\r\n\r\n```\r\n[*] baseline OK: peer matched, victim received 8 samples\r\n[*] attack: raw-socket BIND_CONNECTION_REQUEST with spoofed transportLocator=127.0.0.1:42200\r\n[*] BIND_CONNECTION_RESPONSE kind=0xe1 code=0 (RETCODE_OK)\r\n[*] restarting legitimate peer P ...\r\n[*] after attack: peer matched=NO, victim samples 8 -> 8 (delta 0)\r\n[*] control: attacker disconnects the squatted channel ...\r\n[*] after attacker leaves: peer matched=YES, samples delta=7\r\n[!] Vulnerability reproduced ...\r\n```\r\n\r\n### Impact\r\n\r\nRemote, unauthenticated persistent DoS of a third-party legitimate peer\r\n(CWE-345/290): with a single attacker TCP connection, any peer locator can\r\nbe squatted on a victim's TCP listener, permanently blocking the locator's\r\nlegitimate owner from communicating while the squatted channel is open\r\n(demonstrated above, with a causality control — the peer recovered only\r\nafter the attacker disconnected). Code-level corollary (not separately\r\nexercised by the PoC): because `channel_resources_` is keyed by the squatted\r\nlocator, the victim's outbound RTPS addressed to that locator is routed\r\nthrough the attacker's channel (cleartext without DDS-Security).\r\nDDS-Security authenticates at the RTPS layer, *after* the RTCP bind, so it\r\ndoes not prevent the transport-map squatting. Suggested fix: in\r\n`process_bind_request` / `bind_socket`, require the BIND's physical endpoint\r\n(IP + TCP port) to equal the channel's actual remote endpoint, or register a\r\nchannel into `channel_resources_` only after RTPS-layer authentication.\r\n\r\n[fastdds-rtcp-bind-spoofing-poc.tar.gz](https://github.com/user-attachments/files/30538312/fastdds-rtcp-bind-spoofing-poc.tar.gz)\r\n\r\n### Fix and mitigation\r\n\r\nThe RTCP bind handling described above is unchanged in the patched versions. Plain TCP has no authentication and must not be exposed to untrusted networks. The fix ([9b59a2957](https://github.com/eProsima/Fast-DDS/commit/9b59a295712268b9e971271e5f0d796e65d98bd6) and its backports) makes TLS over TCP an effective mitigation. Up to 3.6.2, the listening side applied the TLS verify mode only after the handshake had finished, so client certificates were never checked and enabling TLS did not prevent this issue. RTCP messages, including `BIND_CONNECTION_REQUEST`, are only processed after the TLS handshake, so with client certificate verification enforced, a peer without a trusted certificate cannot squat a locator. DDS-Security does not prevent this issue because it authenticates above RTCP. To mitigate, upgrade to a patched version, enable TLS (`apply_security = true`) and set `verify_mode` to `VERIFY_PEER | VERIFY_FAIL_IF_NO_PEER_CERT` on the listening side. Peers holding a trusted certificate are out of scope, as with DDS-Security.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "fastdds"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.6.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-58x7-8g6g-mpp8"
+    }
+  ]
+}

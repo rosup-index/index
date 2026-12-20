@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/trac_ik-release.git"
+
+[tags."release/jazzy/trac_ik/2.0.1-1"]
+commit = "92b5f9f982498bed253e7fe0aaccabb177014abb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/trac_ik/2.0.2-1"]
+commit = "d0b657c20a1bb4d8004ccaed10a6616bb1e08dad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/trac_ik_kinematics_plugin/2.0.1-1"]
+commit = "e608e52b92b8e9306bc8ef4ae7488bc8c90350df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/trac_ik_kinematics_plugin/2.0.2-1"]
+commit = "40e3b0fb949bfaa7dfe3f911fc7695ad5f8cfc1a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/trac_ik_lib/2.0.1-1"]
+commit = "7caceeb979beee59aa99202a48575b16fc72918c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/trac_ik_lib/2.0.2-1"]
+commit = "2163455ad8f661f39e6f72233ced85c8be546be7"
+seen = "2026-12-20"

@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/rosidl_typesupport-release.git"
+
+[tags."release/lyrical/rosidl_typesupport_c/3.4.2-3"]
+commit = "f9634352916b29898d94af773b3ace9ce27626ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidl_typesupport_cpp/3.4.2-3"]
+commit = "13acff90f3ec9a20f8525986bc2111b00e4aa7f2"
+seen = "2026-12-20"

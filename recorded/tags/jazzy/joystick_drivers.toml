@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/joystick_drivers-release.git"
+
+[tags."release/jazzy/joy/3.3.0-3"]
+commit = "67a9a49bc8f5af4f3bb4631169fb4364ec3bbb42"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joy_linux/3.3.0-3"]
+commit = "fd06a72f341af1e90fad0c24ff51ffa212ca38c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sdl2_vendor/3.3.0-3"]
+commit = "bf998888b1b75e03fe402bfefb8ccb9f0649de5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/spacenav/3.3.0-3"]
+commit = "7d9a402af6c74eeef6f7290a9becb946963bc807"
+seen = "2026-12-20"
+
+[tags."release/jazzy/wiimote/3.3.0-3"]
+commit = "511ae4275bf3980a65c8af0f85f1e07748487b7e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/wiimote_msgs/3.3.0-3"]
+commit = "bb120b9f12f8ab0bcf9f0f9ff6edf63c0658fac6"
+seen = "2026-12-20"

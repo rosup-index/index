@@ -1,0 +1,225 @@
+url = "https://github.com/ros2-gbp/resource_retriever-release.git"
+
+[tags."release/rolling/libcurl_vendor/2.3.2-2"]
+commit = "8b579230ef4110247ea9b87bff757edcd5ebec1f"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/2.4.0-1"]
+commit = "9c03ac7a61ce6e732fb4ac7a3a1212df20f7df5b"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/2.4.1-1"]
+commit = "38920bb2ccc6c8a2c23b4c403b54da0fb413e324"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/2.4.2-1"]
+commit = "1fca77ba963923ed612997a703a7d10998829e1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/2.5.0-1"]
+commit = "5b099df8b5e5409a25f380c506f11705c2ebbcc4"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.0.0-1"]
+commit = "bcb33e39932a163088330cfcf06c0c99b476ec42"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.0.0-2"]
+commit = "df7d219ff15e8c0675ecdd917058a848f6c73819"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.1.0-1"]
+commit = "83300068fe858060805b40970a46db4f1b890781"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.2.0-1"]
+commit = "c757ab52e34947433df5950a54cc40c9cc1290eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.2.1-1"]
+commit = "463952b1d64326886c9ec1d11a311f864567d1a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.2.2-1"]
+commit = "385d909d508eb4876ea58c770ed1a5342f749ae4"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.2.2-2"]
+commit = "f86c0055da566bd5b95a7c61609e276ad49fc26e"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.3.0-1"]
+commit = "13ccb76a54fb440e2ca6456590ddd3d683ea94d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.3.1-1"]
+commit = "204b8bbffd7876fbbe9af00978e6e6d853742f80"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.4.0-1"]
+commit = "eae44375096b5280398c1a11c911e4cbd95fb220"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.4.0-2"]
+commit = "ad6167272e4dfbaa127f6d5d37fd0aa12dd37718"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.4.1-1"]
+commit = "5bd2eb2dd5adc521a33821228e3a71d2ba48eae9"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.5.0-1"]
+commit = "45da32e9721d8aa2969f5c347af15e5a01cb31f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.5.1-1"]
+commit = "21f597630799e54afc2ba279715729c2562f35e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.6.0-1"]
+commit = "166d51c2d9ca0945f10cefd11cd297070df35441"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.7.0-1"]
+commit = "2f872fd05521bba40b08fb3a23f648c8dc1e43c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.8.0-1"]
+commit = "602ac0297205632b5f209d67d32d06e660628fbb"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.8.1-1"]
+commit = "ac0065081fdb8dedb606fd5741d9d5d611f36dc4"
+seen = "2026-12-20"
+
+[tags."release/rolling/libcurl_vendor/3.8.2-1"]
+commit = "470b397c2aff04bcd53519044977292f2b41c3c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/2.3.2-2"]
+commit = "13350d038f0d80ccaa38701d434f63cb4ab35e23"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/2.4.0-1"]
+commit = "ab83113150e4a777624fdf9cf02ba14f24807a48"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/2.4.1-1"]
+commit = "50d9ae0b0bf959dd63a34aa1b1d81d712c1e3577"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/2.4.2-1"]
+commit = "72e8801755a8ca35db2bd46b285addac2beb54e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/2.5.0-1"]
+commit = "50603a46ccaf60cb4d881d53e4d8a53fda09e7b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.0.0-1"]
+commit = "6118c1b05e757b2582a59f6bde0e5d876dac89b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.0.0-2"]
+commit = "44a570bb0b9e7b6aa00b9bb57b41129ff357c9bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.1.0-1"]
+commit = "d9a29b70c2eac9a92c561d824e4d96d6cdef2ac2"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.10.0-1"]
+commit = "f385bfdc4d000d89dd72c6fe3d6ce078c892c9a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.10.1-1"]
+commit = "335322593180522948d78d47a6b161b22958ebdd"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.10.2-1"]
+commit = "c3b9568bf5da0ff9fce965596cbac763a2f93c4b"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.2.0-1"]
+commit = "8aef0044261dbc25aa04deb84300603632699b9a"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.2.1-1"]
+commit = "3265f23539f317abd6e48e0a48ec599d2ba2b535"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.2.2-1"]
+commit = "a973c893b0ed9f9b5e6d2bab68b9b074dd49d794"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.2.2-2"]
+commit = "ba6cbff000af2a48ff845d79389c6e1a9a6f5a0a"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.3.0-1"]
+commit = "468a5d4166e5cb50c99b967663321e27926cae81"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.3.1-1"]
+commit = "1c9734f7a75c64e5d2c5c5ce190f6de7f6a90d02"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.4.0-1"]
+commit = "bd4d0ecf4188f8eac65cd8dab7c4d643137ed904"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.4.0-2"]
+commit = "7b0845d3fbf8e05847beca685590c291b0ecccda"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.4.1-1"]
+commit = "411679add586a6258e831a354c0ceb7fe2fb86b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.5.0-1"]
+commit = "9b3dcbb386f57d322c0775f6cb94fd24b3fedbb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.5.1-1"]
+commit = "97e308d39d07457b1d2ef7a751b5954e683e736c"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.6.0-1"]
+commit = "caf218019607e7dfe534514fda793a4a1e6d4a0f"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.7.0-1"]
+commit = "cca01235c9aa66fab90f23bf1de0d6d8a16c098a"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.8.0-1"]
+commit = "1e2625bc1a7a9a78419c4914d3a783df36132820"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.8.1-1"]
+commit = "b9a7aa1728e65ecc16120ebfeddbc93696d27fff"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.8.2-1"]
+commit = "e140f8c2fdf299db1c5e63c9ce0dfb43adc4c6e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.9.0-1"]
+commit = "57c28fd002ec8bfe32cd2e0e3ec6d8c3b4ad6823"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.9.1-1"]
+commit = "0597b3c68ba474cb9bafcf49622dafab4364a59b"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.9.2-1"]
+commit = "2e24678d4cb8510d04207088e0c2a24b35cb5b82"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.9.3-1"]
+commit = "caecca7fabc715979f13a6196adcc6805119bf23"
+seen = "2026-12-20"
+
+[tags."release/rolling/resource_retriever/3.9.3-2"]
+commit = "d5f0d657a8a62e725cb101e67686d8368967a3a4"
+seen = "2026-12-20"

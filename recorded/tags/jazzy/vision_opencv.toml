@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/vision_opencv-release.git"
+
+[tags."release/jazzy/cv_bridge/4.0.0-2"]
+commit = "6a2de436b09d786168fcbe43c9b1e41d575f4e10"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cv_bridge/4.1.0-1"]
+commit = "d30ec40f8ebf943aaa16b860166e53a49a6f6174"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_geometry/4.0.0-2"]
+commit = "403431453bca4e2040e6c729a57a789da1395d32"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_geometry/4.1.0-1"]
+commit = "f5ea0ce5972556558784659e5a6c45b27176d2a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/vision_opencv/4.0.0-2"]
+commit = "fbcd2ed577247524d061fcda7bc17050bbf2835f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/vision_opencv/4.1.0-1"]
+commit = "f0ccbe01e1591e4920c51cda62e6c7e805d85f94"
+seen = "2026-12-20"

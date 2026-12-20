@@ -1,0 +1,253 @@
+url = "https://github.com/ros2-gbp/autoapms-release.git"
+
+[tags."release/rolling/auto_apms_behavior_tree/1.4.0-1"]
+commit = "22e81cb40f2d5e7c65292862539741ab73ba8bdb"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree/1.4.1-1"]
+commit = "02fde67f2458e2916691997f57afd60f886d66d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree/1.4.2-1"]
+commit = "1cf14ac94a83a63bd76f1cc1775495982ebcb874"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree/1.5.0-1"]
+commit = "75e09f510ea37b6687c360d712e8a6d2deb41fa7"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree/1.5.1-1"]
+commit = "c91f5681672dab1dc6cb475d96748ddcf671262b"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree/1.5.1-2"]
+commit = "43c3cac6c426c67535b490315ff325f7b75a4b58"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree/1.6.0-1"]
+commit = "6d9a599f6c4cdbd619a00d99ba23b9e08e1a8fba"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree/1.7.0-1"]
+commit = "e9db4760756bd2ce22783030cc5eb6453ecce929"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree/1.8.0-1"]
+commit = "1c34b0484a192090fd64d45b3630340089ee8fc6"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree_core/1.4.0-1"]
+commit = "7993676f161fa9c2f32539f6d83fcf93ebada7a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree_core/1.4.1-1"]
+commit = "38a65c5c6c63d04f17752a76f617cee50dbcd9fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree_core/1.4.2-1"]
+commit = "21e4eaabe70210a107b1385a47609875cea5a9b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree_core/1.5.0-1"]
+commit = "c7655418a68e07fcf282116d946135225f24464a"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree_core/1.5.1-1"]
+commit = "a3991c0d83d78dcaf1ee4cf2819d270ab1294eed"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree_core/1.5.1-2"]
+commit = "3a6f3ad45c8e15a0c7cac5efccb491ec90e0d767"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree_core/1.6.0-1"]
+commit = "d63a4f62dfdaf36bc650d42bfb8e2d94a7ad891a"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree_core/1.7.0-1"]
+commit = "6683dd4042ecde640f47f9b67ab526021b57ef9a"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_behavior_tree_core/1.8.0-1"]
+commit = "3f782f7f70464697257bd32799613f5d7a45d60f"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_examples/1.4.0-1"]
+commit = "9edc8ba1a2dbb90fe14fc3180a77fa5f8276b90e"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_examples/1.4.1-1"]
+commit = "9b943ae674979fb000c8e598ccfaaa9085805d69"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_examples/1.4.2-1"]
+commit = "af6649e092d73ceca5745382de803a29cb0f5351"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_examples/1.5.0-1"]
+commit = "2cec7e727191764187d86cfc89eee7d190faf9d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_examples/1.5.1-1"]
+commit = "69e5a2d245c1ce73ec0f15bbbc02d4f04cf6138a"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_examples/1.5.1-2"]
+commit = "52711e9d33f81be9ca66e75a8e38eacb9e8645ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_examples/1.6.0-1"]
+commit = "1c8d8eab582a4d6bf8936ec49201c3bfe8f625d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_examples/1.7.0-1"]
+commit = "f54420d0dcd25250c3cce21c39de84e1f322b614"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_examples/1.8.0-1"]
+commit = "47d8ddd97ee148a1275aae9f3f2e149a4315ffea"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_interfaces/1.4.0-1"]
+commit = "d4502bd2a7113fc1a76e307c075e8ce4ee0f727e"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_interfaces/1.4.1-1"]
+commit = "71f22d54cb4ef630e6d986779737a3ab09bbd37b"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_interfaces/1.4.2-1"]
+commit = "ff8cb93d30f167e737ae274cfc11026a3a1e4020"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_interfaces/1.5.0-1"]
+commit = "e56ee3dbecb96b1ad05aaca6028a12d2af3913ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_interfaces/1.5.1-1"]
+commit = "a405a242d2caf18b81d317406fcb133994dcfbf8"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_interfaces/1.5.1-2"]
+commit = "cf2310ac6fada2011efddc7e5c8d26d48b30cd1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_interfaces/1.6.0-1"]
+commit = "4936038e097a6d992b329d885ae547ab04eae14b"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_interfaces/1.7.0-1"]
+commit = "9c814cc023974fa8b68d367e8a739e0c83d42f3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_interfaces/1.8.0-1"]
+commit = "7582a96da07bc9623273a42cf1398d326bc0caba"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_mission/1.4.0-1"]
+commit = "38731044809b7098be05c21745ada1fa23c56434"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_mission/1.4.1-1"]
+commit = "988be8e1b3cae6f3832f6d899ff878efa5b7fb0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_mission/1.4.2-1"]
+commit = "b0e9c8269d63146c0e6414d3292c85092ba814ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_mission/1.5.0-1"]
+commit = "507b1f64395c482dcb837e6b06acf825fb4bb8b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_mission/1.5.1-1"]
+commit = "8b41404f87d5cfb6e3939558a6a5c2a3e083d11b"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_mission/1.5.1-2"]
+commit = "496a702f61aa0f81b41e93889ded29ae48599854"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_mission/1.6.0-1"]
+commit = "3222f6c1fa4dbbee5f29871e4dff0d2879553a60"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_mission/1.7.0-1"]
+commit = "96305b6dd7167edc730201944468608e857495ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_mission/1.8.0-1"]
+commit = "714d62deb0bb5e51ecf0c0cd1e6196b61b0ab1dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_ros2behavior/1.4.0-1"]
+commit = "d9082b26e043b73b32b66aec2b7e2c0b43a44caa"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_ros2behavior/1.4.1-1"]
+commit = "eef68c7fff8fabc6d2adb1dce0ab5367e22b3846"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_ros2behavior/1.4.2-1"]
+commit = "e413995e2fbf559978ef11ff2194a9a9e791a50a"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_ros2behavior/1.5.0-1"]
+commit = "7c72f3928e1016d1fd03c5619a5ea47192669253"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_ros2behavior/1.5.1-1"]
+commit = "196b7c5d8be224ddb92db1e8b49b9675caae4337"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_ros2behavior/1.5.1-2"]
+commit = "bbf074cb8c4a3dc61b2b4ef1c9b1fd83b211fca5"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_ros2behavior/1.6.0-1"]
+commit = "eae3673eb4e86115b9a6ca9d23757b5f950b0107"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_ros2behavior/1.7.0-1"]
+commit = "5812ccb86d30bb31064b99d28863ddaadc77717b"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_ros2behavior/1.8.0-1"]
+commit = "d8acf484875939c76bbb5083c5fade2beaefa857"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_util/1.4.0-1"]
+commit = "5b3fc402032bf2ccd205675fb793e074b37655ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_util/1.4.1-1"]
+commit = "10c24d60ec0558059e046708fbf3aae369bb3bf5"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_util/1.4.2-1"]
+commit = "03c6f4cddf91334e91e7c1a1b99550a65f536ec5"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_util/1.5.0-1"]
+commit = "9d9a9b5e9c3bc14f53974069a74b72cf881ed580"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_util/1.5.1-1"]
+commit = "d67e7d6ec0c1cdbbb07c0f2649519e826fe628f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_util/1.5.1-2"]
+commit = "4e84f23f21b1820508c593eb43006457b3ff0b9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_util/1.6.0-1"]
+commit = "4409eceeb073db3464b7ef74fdff6e4cf2bb772d"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_util/1.7.0-1"]
+commit = "bf8a7279a8b6e4e03ce1a486f7050d52087028e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/auto_apms_util/1.8.0-1"]
+commit = "ca2fade26c349afb3c8c263272cedcd40aca2cbf"
+seen = "2026-12-20"

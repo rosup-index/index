@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/create3_examples-release.git"
+
+[tags."release/jazzy/create3_coverage/1.0.0-1"]
+commit = "dadf03e2365f6d573bb83d0e85c2469915c8c12b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/create3_examples_msgs/1.0.0-1"]
+commit = "343985ffea7221e8595e54dc0606c050ab40f856"
+seen = "2026-12-20"
+
+[tags."release/jazzy/create3_examples_py/1.0.0-1"]
+commit = "73e32f23d1c658c5227bef87c0d39dfca91c1a5b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/create3_lidar_slam/1.0.0-1"]
+commit = "d4e05e13f1ea844bb4ab14dc41584f521370cc6b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/create3_republisher/1.0.0-1"]
+commit = "7eafd3076f8219e69fad2657f99138711a72c25d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/create3_teleop/1.0.0-1"]
+commit = "a59baea876c21be4af591e0d1ff5f6856948fc2b"
+seen = "2026-12-20"

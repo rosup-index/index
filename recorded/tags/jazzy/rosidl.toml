@@ -1,0 +1,625 @@
+url = "https://github.com/ros2-gbp/rosidl-release.git"
+
+[tags."release/jazzy/rosidl_adapter/4.6.0-2"]
+commit = "37acd4b5c1b173a26bba00c64011df770e2a4b45"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.1-1"]
+commit = "b3ea8c2d555c9d537683b59ff70b0c829cd18f26"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.10-1"]
+commit = "cd7849ad2ccc6e0ae0e2ec98d5968317015f076f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.11-1"]
+commit = "9047886c81503535fd4e8ce5baa5b4c01d7b9fd8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.2-1"]
+commit = "129dd5a758be4fe1e380f2ac8df79573c4764795"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.3-1"]
+commit = "bfccb990ec35e72c560715ef495a7048a602a35a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.4-1"]
+commit = "5f5c3d207e17c5befad6f0ae71c1ea3d5c2cd8ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.5-1"]
+commit = "beff130c9b74450e53f2e034b9a7629d8069b77a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.6-1"]
+commit = "58918e60f4dce1d6dba5bc178346d87d3a0fcf43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.7-1"]
+commit = "98a23d343c2dc4ede42c80b17238cbdf4e52def4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.8-1"]
+commit = "e50125a38464b14ee14be391145490ae2637f692"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_adapter/4.6.9-1"]
+commit = "e9a5f621aa44ebce363c548529b060bf46fde7ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.0-2"]
+commit = "dd27f9023c31b75fa780c4979fb6d834b7e677b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.1-1"]
+commit = "a4b1188b738d148f31e372591e5d9949ff400dab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.10-1"]
+commit = "1455d264d8541d229a89209b08a13efd38136b03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.11-1"]
+commit = "61e85ed2c827255928b5f491b65540f738e74b66"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.2-1"]
+commit = "bd1eec75c964a4d667aa235a699483f00d764fe1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.3-1"]
+commit = "9221c1ad87215e3f88c227b5903f21be9b79718b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.4-1"]
+commit = "f3fbc3dcadb5ca306407c31fbaa0ecba83986182"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.5-1"]
+commit = "8766c26283d332e496ef3f7ee15aef12f205030a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.6-1"]
+commit = "3afca17a57cd8e885b9160d4c26d47a0e074779e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.7-1"]
+commit = "1d468dc6c9401e151469a5490fa8281f5d93957c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.8-1"]
+commit = "3cdee9b6624581f19d7605cfaaeea9993f0ca9e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cli/4.6.9-1"]
+commit = "eb6dcae3af20c997194f0525fab741a7c42496e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.0-2"]
+commit = "b055c06bb31d13335173835d5ac477c60a63afe0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.1-1"]
+commit = "76c79cb50fb006c73b6ea8933d987e2605041c9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.10-1"]
+commit = "ce6465805a04633e3117b22eec342c884caa3733"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.11-1"]
+commit = "2c76c78b9de566293d3dc329c2aae7e4f27f564f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.2-1"]
+commit = "adb65523a5d36444cc4b6473a0872179e26ada40"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.3-1"]
+commit = "afb2bd78ca34ec39997c21e46fb871282a1e10fe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.4-1"]
+commit = "a003cbd7665f995804f8d856ecb01f3245a3c077"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.5-1"]
+commit = "c41ce8ee2d1b85d03088a09878b54a64d6b83bcf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.6-1"]
+commit = "73702bb61b448e278b15b3872f195dd8679f5528"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.7-1"]
+commit = "c28c78f554013864c2db6aae4d9c0e679af0c555"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.8-1"]
+commit = "cd99f13d0c313cfbc227637f44a49ebb0f9e481e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_cmake/4.6.9-1"]
+commit = "8d4fdf4d605933118878a9acb52791a1c1162cee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.0-2"]
+commit = "d2eece4af9ac27331ad1a1ededa70895e49e494f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.1-1"]
+commit = "d1d4193b845f1b64b561bfcd3a2a356336b08c62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.10-1"]
+commit = "184d09386c0fc3d72f466006f98a2f4904484471"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.11-1"]
+commit = "fcfde094527e7d1c9733ab40a3f536758f65fe1e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.2-1"]
+commit = "9b6ed9a9323a62d80d3023c8636b82e161959786"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.3-1"]
+commit = "8c0b35ed588f72678c956454604ba1a815a447c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.4-1"]
+commit = "2d01aa73999532545fd4d0199e075cd2932e809d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.5-1"]
+commit = "57e8d07024ecf83165cb9f8fcf57ce89e62d0c98"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.6-1"]
+commit = "b9be230d6e3b81efb41c157cb52cdb6e795b0489"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.7-1"]
+commit = "f928d3f6e30b459fb610b4c0fde9657823310c6e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.8-1"]
+commit = "282737808e82485530841a0920efd7f752d9535a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_c/4.6.9-1"]
+commit = "b85100e536bb2379f6c9656c55a34576fa959177"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.0-2"]
+commit = "440952f8f7777ebe14cf203dfd812f18f3b9fc22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.1-1"]
+commit = "9052e8bbde3f3af0ac9334889110a5106fc6e139"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.10-1"]
+commit = "46c291452eafa4e187770e2345baffbecfef4f20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.11-1"]
+commit = "fee5f2859ef3433533addb393e916e4bf8f269b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.2-1"]
+commit = "52197d07e6be0fb85dd88d8bcca808acbd5237bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.3-1"]
+commit = "caa7fc9ef84eff9c815e222b9d80723a068ad5b4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.4-1"]
+commit = "7d428cc877416bb6b71790f6a1806cf0c8e9c91b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.5-1"]
+commit = "039805ae253cca537a964174a2ddf59d9a65d0b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.6-1"]
+commit = "19130a7b27fdd745555698375aec407727e2da0d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.7-1"]
+commit = "d0720d31365f88d1005f5145e7dcc5b93f9809c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.8-1"]
+commit = "566df09df986c9335839bd0a62cbd0d81ca1149b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_cpp/4.6.9-1"]
+commit = "727aebaddfcc623cb27a73a0b9801483fee5b77c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.0-2"]
+commit = "8ed63be7b684de4341a807979758af66435762e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.1-1"]
+commit = "859d5f15077b1e266d7ef2541ea9ff6da774cbb9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.10-1"]
+commit = "88243052f5fa0f75091fb743e108cd0f9319e530"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.11-1"]
+commit = "b0c8317333206ce24ea4035702e6a4991567667d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.2-1"]
+commit = "711d935357203ebb979762765f38747c12c8d57f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.3-1"]
+commit = "f9e925141a8c57f331e0533060e16f68f7f95397"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.4-1"]
+commit = "2658b5c7feaf5787efdee9b81112684c608da99c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.5-1"]
+commit = "443b5c19f000bc0d0961e15166cb1dc41ed619c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.6-1"]
+commit = "763e067485f7771dd45a0541f19fabe6344fc38d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.7-1"]
+commit = "d7994e4d4e3f07784f3155e5c085b1fc94585141"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.8-1"]
+commit = "c5e81973371114350f7b2d5714ab268bc8caeadf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_generator_type_description/4.6.9-1"]
+commit = "8b934a26d089a43cc0d351a6f4a842f3c2cbabf5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.0-2"]
+commit = "35311c4a5b3bdfb2d8a50bd10bb2b578075fbaa0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.1-1"]
+commit = "4e609383cf6ff01f310c345389f88a85bef770fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.10-1"]
+commit = "97fd6c6901bedac2a0be7f130ac29673656258db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.11-1"]
+commit = "77dd75935156f424367e5a73fd13375990289366"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.2-1"]
+commit = "c826c7adc656c7c167383a90764dcb8e15367772"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.3-1"]
+commit = "2614864434f193b3b71076744337419a0138df7e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.4-1"]
+commit = "cfa2918fe3fba7824521c75587efdbf9699f3d42"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.5-1"]
+commit = "922d167661a10162b61df75c0f38d6e716246429"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.6-1"]
+commit = "3ee60a95a003b76d31a92cf0df994c3942a0e076"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.7-1"]
+commit = "4203c45e2db06118f5ffe5a88ef85b6967b4e4f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.8-1"]
+commit = "1d5be222acc97a9cc79216e1061a26d9f0b136c0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_parser/4.6.9-1"]
+commit = "ae5719092e76d3c6ff1f4138e59f75aadfd73706"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.0-2"]
+commit = "d62fd56ca8a97a7c2a9c5c4b285f3dd5f9d222ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.1-1"]
+commit = "42db7bb2bc850ed8db7e2571b21fcc98ac149902"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.10-1"]
+commit = "8cb3965fabe526bb34fa89ea8de43efff494a159"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.11-1"]
+commit = "13235c849a39f6df5383fa6d0f9153957657184f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.2-1"]
+commit = "8a233fcedce96146d5f2ab39475be9b8f0ba9f34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.3-1"]
+commit = "f13376be46a3ff8db06c6e8ac04371c9f02bce13"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.4-1"]
+commit = "52cb2514bde8ec8e606415c200f80e21ec8b391f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.5-1"]
+commit = "45278d2f1d122ff361767426788af60c84c161a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.6-1"]
+commit = "e4a629ada7a31adb4bb149052b7750bdf2729a92"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.7-1"]
+commit = "7f63c9c48d6412e7016a2a1ee5291647b90fc9a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.8-1"]
+commit = "7786a45faf1f65dd586d5667f9aefeeec50a96b0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_pycommon/4.6.9-1"]
+commit = "d474cc3e9dc66cea019ced3441a376daca1c9ff7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.0-2"]
+commit = "e055e7a5a5ba77e1529d07d64322d79e45cb0242"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.1-1"]
+commit = "73dbd413947c7ea0363d121d967476c8125ea0b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.10-1"]
+commit = "320d2c6a6dc6d679576329061a4d9e37b5b229a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.11-1"]
+commit = "31c8471bb397ceadc9343cd14a450ae1ead66f2a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.2-1"]
+commit = "1cd2db335b77517677a4c19fce21e9c9802f1ff7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.3-1"]
+commit = "4bfad483abc1bb0601ea6406b1de7e8b11230f1c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.4-1"]
+commit = "d20e814fe2e038b50aa6e754fc19da126df8c7e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.5-1"]
+commit = "088a5ee585c9970b5cdc42eebc6cf6c2a7083342"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.6-1"]
+commit = "b0601a4a14d4d8db98879c6d16598e31d9670e8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.7-1"]
+commit = "f5f9ef44f5f056b504fc4a52840984016b21fe92"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.8-1"]
+commit = "fe42f29ffbbab5c4a3e556060b7269ee2b0b5de1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_c/4.6.9-1"]
+commit = "ed1c40a9c4c6ab6b69e1f898b8ea14b998da5d20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.0-2"]
+commit = "7964120919e796375d23b4e3a0a42a575389292c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.1-1"]
+commit = "fd7390f5405c908338dde0f04a70c08f9e47ae56"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.10-1"]
+commit = "c145380d2ffe16ad09de5cd929f91a31eed0eb1a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.11-1"]
+commit = "bacfd576f6d3f73e0deee9e98f51eaf1f78c06b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.2-1"]
+commit = "6966012048aef77d99cd1a1c0f0de298a81c3ffd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.3-1"]
+commit = "bef252b1cedc0f99956d56fc09a1f19b59534c4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.4-1"]
+commit = "382e891005674c17a298a4802979d8178cb42864"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.5-1"]
+commit = "6a23c298c1f4098693085578bf45cf95ad4d9cb2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.6-1"]
+commit = "aa80119917745b8b79cbbea1b715849322df4dbf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.7-1"]
+commit = "064b83bfb0faaefebd64f690267dfe543417e630"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.8-1"]
+commit = "6adc417724e81d8f1e312c461ac931e41a629de9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_runtime_cpp/4.6.9-1"]
+commit = "ea97c26b37066c485b600643696f739699b520dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.0-2"]
+commit = "c1f367d561da67e797ea2f1831116f500c0e89a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.1-1"]
+commit = "0a7bcff28364a030a9077861b0bfa7065cb96ce7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.10-1"]
+commit = "45a1dc5e4b55e4c8e520a6d164086471f729f919"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.11-1"]
+commit = "e96813b5e556e4b93af0bfd2102bd08285c431ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.2-1"]
+commit = "e20dd4a54af78b7d2413c71ea9a2291b7067219e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.3-1"]
+commit = "6311df134f65a3fb5b1a8a8666b77b9947087843"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.4-1"]
+commit = "5bf5a0d16d6cf1a47dc5f952a2f62854e8195582"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.5-1"]
+commit = "c709334301f6c6a0c95302f1fc3ec9a69ce78028"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.6-1"]
+commit = "fd1279f1ad5ef2045a89173be63643acceaaec11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.7-1"]
+commit = "7f3c6a16c9a732050b8fa8eff72e2b45d82c8703"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.8-1"]
+commit = "3e77a8219d2f1bfcfb5270124b55e3a720e02bbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_interface/4.6.9-1"]
+commit = "d6015258f5370ffe54f4e60da46efb08cf4f488f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.0-2"]
+commit = "99952200d47d14928ba6ebfd4df7f226f902094f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.1-1"]
+commit = "1b49faae49c2ba4f278682f34b98d3afcfbc90c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.10-1"]
+commit = "8fd395ac5d9881b8832a0618e10b74473734e22f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.11-1"]
+commit = "c55ec5db96418e492af60e76ede65857c0832d60"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.2-1"]
+commit = "31963fcfdb423d8ab129d0b1833e30b3c297897d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.3-1"]
+commit = "aae15adb0832c95825bb906a285ef94b6cdb05c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.4-1"]
+commit = "c1a98410d5f6248fa8488e35b1382a7b9af68fe7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.5-1"]
+commit = "9b7629445c17fdb8959b1f83ab5cc4ed82cee32c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.6-1"]
+commit = "af90b27c2dfcdc7055c368ef99ab1c8bfdbeee3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.7-1"]
+commit = "4af270258002e1f464f1fe1a911ffb478fd69d15"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.8-1"]
+commit = "432401108eaf85e9195796f352237c3b3606bc6e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_c/4.6.9-1"]
+commit = "7d9073f9b8223b4fa68f071cf79ec7dd07054bbf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.0-2"]
+commit = "68a5d3b39fd5fc13ebbab48d3593bd81d86007f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.1-1"]
+commit = "de0dac564decb393ecf299f7b60b8e102b331566"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.10-1"]
+commit = "754a2043be72c15addec34df014a4ee7f93613c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.11-1"]
+commit = "5d3aff6e62dd4f88cbc2870fbdbccb7df781bbac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.2-1"]
+commit = "4a63a3e2b6b06f4d085a4edcd05c21a6c0c956ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.3-1"]
+commit = "d73e8a123926da9125739b192a0fe11b513632b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.4-1"]
+commit = "3d1e73234d6c45ee7d55bc02db960a324c596fb8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.5-1"]
+commit = "720fed1fee2e22422d50c320935063ecea8da8ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.6-1"]
+commit = "862640c5a9d599ba1935760c8673c7c44206d45e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.7-1"]
+commit = "a3b1d7a4a49f43b7f2f015bb6a0e073ce78d830f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.8-1"]
+commit = "0a3a569470e556c0a0810d2757d5c1524df0e41f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_typesupport_introspection_cpp/4.6.9-1"]
+commit = "f6f4885788200a6dd670ab742c263c96f36a3648"
+seen = "2026-12-20"

@@ -1,0 +1,845 @@
+url = "https://github.com/ros2-gbp/nebula-release.git"
+
+[tags."release/jazzy/continental_msgs/1.0.0-1"]
+commit = "63e42e7800a535151557fa5e33e421e7bb4e6a6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_msgs/1.1.1-1"]
+commit = "4d8303681a6d8c59e7a3353aff1bf46bcbbe3e3b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_msgs/1.2.0-1"]
+commit = "2a5b3fed6ea91a4c60c6fcbdbcc4258b8985d768"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_msgs/1.3.1-1"]
+commit = "2bcd6cddfe0f376fb141e978891a71a772ab7de4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_msgs/1.4.0-1"]
+commit = "6f8bb4e6a32b723ad7266d2258c41e0134514cf5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_msgs/1.5.0-1"]
+commit = "a24431b6cfc96bcc7029690a2b89eccd7efe7774"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_msgs/1.6.0-1"]
+commit = "ad2abb6236e038bda10390cff88bd0e238da24ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_srvs/1.0.0-1"]
+commit = "d2d7517b8fcb4760bc7ce7fad15a293daba2ef23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_srvs/1.1.1-1"]
+commit = "534811a03c5314b9c72a50844b8edd973112cd65"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_srvs/1.2.0-1"]
+commit = "26b8c4cf25008b93569a16305dab361a720644ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_srvs/1.3.1-1"]
+commit = "61323513d8f0554d3bc446452db1999425401f72"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_srvs/1.4.0-1"]
+commit = "10122e815daa8b46a3bba32ef51ffc7f9b03e973"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_srvs/1.5.0-1"]
+commit = "026423c70323c5b9edeae7f9fcf7136817b3337e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/continental_srvs/1.6.0-1"]
+commit = "78c3aaef91d96b98162db9a6c215381ea82b7409"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula/1.0.0-1"]
+commit = "f4b72f1aa6f170aee5e92a1cbdd34a3530206829"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula/1.1.1-1"]
+commit = "ff725dae650999c567181b8d8c0ef82b6258f8d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula/1.2.0-1"]
+commit = "ad457fd700f9b65db47192ee9d434d33fe4c0a58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula/1.3.1-1"]
+commit = "78a588afec969458e9ca37831eab1c84c858c721"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula/1.4.0-1"]
+commit = "f4e3863a2e804ab941b8b35af1a9f4b29db965fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula/1.5.0-1"]
+commit = "3ef03b21d9b11326295550c3ec6e8194e35a1520"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula/1.6.0-1"]
+commit = "7955a770aa1f5d6413f36734dfcb53751dbf5ed6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental/1.0.0-1"]
+commit = "be85e3274189e4a0de4a87670cca590193def935"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental/1.1.1-1"]
+commit = "264b5d31800b2250769dfa12d9449c158e294b3d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental/1.2.0-1"]
+commit = "d59a601b5ff3999e668a5c5732458f1435e0603f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental/1.3.1-1"]
+commit = "6eb0ad117c84969f62483b883081cee5068cdd81"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental/1.4.0-1"]
+commit = "66c067ed80de2beea8dd7a24956c67883d162cc6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental/1.5.0-1"]
+commit = "ba79e1dfec9b11cffa02e8f3b7f9f22901b148d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental/1.6.0-1"]
+commit = "eeba40b0a4c7e16d0dd96b78ab48ba4834798942"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_common/1.0.0-1"]
+commit = "3818273d2248d25dc6a64d940fca63fcbfe508f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_common/1.1.1-1"]
+commit = "e05b6710768e7c936fce7f5e05e818e62849c80a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_common/1.2.0-1"]
+commit = "3230cd6d6e6671a4ac3377ce90e2c53e83d9d0ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_common/1.3.1-1"]
+commit = "eae44a0e53069add7bae8604039a1631d14abb7c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_common/1.4.0-1"]
+commit = "aa362030b30594eaf65e60604afbe28487f4b867"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_common/1.5.0-1"]
+commit = "7066db37a8fa50c7f6338f1c0920fb6a38fab8ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_common/1.6.0-1"]
+commit = "c1c15428d27fa7eab325c901e4aed2cdc38e7a47"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_decoders/1.0.0-1"]
+commit = "587694f59ca5b84550a3c059cb932f4455ec88ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_decoders/1.1.1-1"]
+commit = "b639e69b743bc3607f6630c3fb06bede78b4ce89"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_decoders/1.2.0-1"]
+commit = "07bcfa9c3797c88532f9e4508fd657a1deb7ff2b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_decoders/1.3.1-1"]
+commit = "0fedde4c4af40c9ff9be7e951fe9732c21788271"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_decoders/1.4.0-1"]
+commit = "6e5675db1e4522ed7280e940b2c8061ca07ef77c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_decoders/1.5.0-1"]
+commit = "55df276c3cedf38e76291f9cb8b969537ce25c50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_decoders/1.6.0-1"]
+commit = "20ec81835336157df79d010d135ce71f61b2cab1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_hw_interfaces/1.0.0-1"]
+commit = "6fcec37084014842a224f0491d1f0522aa59163e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_hw_interfaces/1.1.1-1"]
+commit = "de171152283c770e441062bdba14d683b13b3ca2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_hw_interfaces/1.2.0-1"]
+commit = "03897c0e8a94732a8c1ceb428f210941b609563d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_hw_interfaces/1.3.1-1"]
+commit = "26c79fbc73777e623f7311c5a2d1eefbb252a69d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_hw_interfaces/1.4.0-1"]
+commit = "db31337055cdf60ad7699caf1f6cce160580bfdb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_hw_interfaces/1.5.0-1"]
+commit = "43a4d4a86966d5a6f35e317abf0875ea74fc413a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_continental_hw_interfaces/1.6.0-1"]
+commit = "764abf897a242aa9c713518cfd151336f2a082db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_common/1.0.0-1"]
+commit = "0711a47a1ef08b8874bd85b9a2fc7c5db627b39c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_common/1.1.1-1"]
+commit = "b713fc14d61528fafd3c9692d783badfa29cbb6d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_common/1.2.0-1"]
+commit = "87b9dbbf4fe3227cb4ebc32c6174b032e81100b4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_common/1.3.1-1"]
+commit = "808bce5393cc8be8a2de528af76361e2d01902d6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_common/1.4.0-1"]
+commit = "2c854a67605983588fd6e3fcdf93622e657d8a9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_common/1.5.0-1"]
+commit = "a7929cacebdcb1139a69cc3aaf137e80ccae20d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_common/1.6.0-1"]
+commit = "1668a62d81bba1fc018c5b21f659508562d1ec80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_decoders/1.0.0-1"]
+commit = "bce4d690bf93b7218b38df07af430822f4e63bbc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_decoders/1.1.1-1"]
+commit = "ee65a1cbea1d6897c727f2f99e87a9879e5f7e8d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_decoders/1.2.0-1"]
+commit = "4c3b94d92d3254c4a50a88e67f91fa8a9b1ae097"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_decoders/1.3.1-1"]
+commit = "abcda045fdd5c229096dbb03a4ccf34f07e4c95f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_decoders/1.4.0-1"]
+commit = "0ad523ff87d5eb3722f6b90dc31054c4dbd7b1d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_decoders/1.5.0-1"]
+commit = "1c4274c821b9d157d49f270a3b90da971d66f3ef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_decoders/1.6.0-1"]
+commit = "bf838468269ebe5d3263e83b1351a3ff017a77cf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_hw_interfaces/1.0.0-1"]
+commit = "c5fe57057779f5ed24af4f58cdda0935e3b390c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_hw_interfaces/1.1.1-1"]
+commit = "f303e4cd9b716852056cc090ec6bc309fcbf23fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_hw_interfaces/1.2.0-1"]
+commit = "fdcbe526a2b5a0e40b0ee1570c0521b7bc65dc10"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_hw_interfaces/1.3.1-1"]
+commit = "c9d0f9d61f6ba54a7026547fc4151b4fcc95eab3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_hw_interfaces/1.4.0-1"]
+commit = "fe0cabc43ce4b1e30720c4caf9fcfb8b99ecbebd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_hw_interfaces/1.5.0-1"]
+commit = "dfa278a20e584d23574c8c44c5bfa82365c551b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_hw_interfaces/1.6.0-1"]
+commit = "fa475cd451b1e9ecdd498d36f5a00a7e281ba426"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_ros/1.0.0-1"]
+commit = "791199e3f635d47abda68438893c3d0ace7a84f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_ros/1.1.1-1"]
+commit = "1ea2e1c1786898739fbac418752913930a6bc40c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_ros/1.2.0-1"]
+commit = "99c115aa4edc64866de2d6fba6113469963551bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_ros/1.3.1-1"]
+commit = "b75a4ca18a9aefd642f23d36f7de7756d3ff003c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_ros/1.4.0-1"]
+commit = "e16fd10e3758fc75480c10ab9059291786b18be2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_ros/1.5.0-1"]
+commit = "d3c48a7f93ae468a7f1dfffca46d4e693b4ccd4c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_core_ros/1.6.0-1"]
+commit = "87f2d93091934da69a71628b70057a4c37ac3ffb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai/1.0.0-1"]
+commit = "7acd7c3bd534a8b8d2be6ab64c9d65257ba691bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai/1.1.1-1"]
+commit = "a98462c88da2d449cb65dd8af183de5f19101a83"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai/1.2.0-1"]
+commit = "937d265875676d5fd711a085e8ae5175e6fcef50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai/1.3.1-1"]
+commit = "117c1308d68209cbc9f350a24785f5a85a0bf490"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai/1.4.0-1"]
+commit = "361f9ae31ffeabf42c2ea596cd52ba0953de31ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai/1.5.0-1"]
+commit = "e0939ba85e5ca121dd7954beaed226fdc7b6034d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai/1.6.0-1"]
+commit = "175bc9e3dd500a4957dae58830c10c5f0f9a9064"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_common/1.0.0-1"]
+commit = "0b8404d95d0a88d38f46a037662abd066adc102c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_common/1.1.1-1"]
+commit = "52d0ecb42fd765cc5621f1e3a02effe90fc37a1e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_common/1.2.0-1"]
+commit = "9bed3b21b391e4ce84ea3e3a6277e13acab13ddf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_common/1.3.1-1"]
+commit = "0fa9b2e987316438186395bc258f09f5f2e31187"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_common/1.4.0-1"]
+commit = "aae26d4bd8d8a92d037ebc6738f7200f2285882c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_common/1.5.0-1"]
+commit = "f97b4d3e395bcb537c23c483fced9e6a60185cd3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_common/1.6.0-1"]
+commit = "5196073c690eb4c039f6c46fc91f88c20fa22fe2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_decoders/1.0.0-1"]
+commit = "20f2dbd1bd60d2278fba52ef942388ba13e38b19"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_decoders/1.1.1-1"]
+commit = "c98523642a3378689451bd3b19a06fe2b55b30ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_decoders/1.2.0-1"]
+commit = "f6ae9b52f874383a52d0a21253ba901c667daab2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_decoders/1.3.1-1"]
+commit = "91e1cd46104f790daff22dd9440af59c57795737"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_decoders/1.4.0-1"]
+commit = "9906189e52195f62d5334aef4ead8dcf8e389d44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_decoders/1.5.0-1"]
+commit = "2f8741c17227a0c2858308bf852e36e0172f283f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_decoders/1.6.0-1"]
+commit = "2d35f3acd2aa8d7100e4672b7a5032231095622f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_hw_interfaces/1.0.0-1"]
+commit = "47a17647f66c620e14bf3329fd76fdceedddb1c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_hw_interfaces/1.1.1-1"]
+commit = "62938339bbe97a4cd01db4809e31e9aa149b64e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_hw_interfaces/1.2.0-1"]
+commit = "6153d6b2c7936f5fdf6c724af2a4d73b70d91d29"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_hw_interfaces/1.3.1-1"]
+commit = "0bba44a217faa2ec7e59890f6c3dcafe30addb9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_hw_interfaces/1.4.0-1"]
+commit = "e387033a49730821c3ba41d739c81e31893d94ef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_hw_interfaces/1.5.0-1"]
+commit = "a260bbc7ea1db82e7ff755ee3109aa057dc58219"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_hesai_hw_interfaces/1.6.0-1"]
+commit = "cc22cc063c4648dc2497f4c702836822565e29fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_msgs/1.0.0-1"]
+commit = "c5df00f718043a4d4a9052fcd342ae80a8a414e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_msgs/1.1.1-1"]
+commit = "3ff3162caa9fcdebb778acbfc0a72c8f535cce0c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_msgs/1.2.0-1"]
+commit = "a2fe5f45421ebe0504601b2132c3b5bce5912e8f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_msgs/1.3.1-1"]
+commit = "afee99bceac467cfd4f34da33c8d48d71adfff5e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_msgs/1.4.0-1"]
+commit = "0138f85dce1c0377e3d5c55bfdf7ec7f322c1ba2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_msgs/1.5.0-1"]
+commit = "35e1f9306d964270d58a3c25eab7782a681f2214"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_msgs/1.6.0-1"]
+commit = "32ab7fb70d39c8a114011a58033ca65e51880028"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_py/1.6.0-1"]
+commit = "633eca6c5b193054e343160f7919ea8b38d335e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense/1.0.0-1"]
+commit = "c5361397152c078ce2d9cd516feef4ef4eed2f62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense/1.1.1-1"]
+commit = "951b33914a1466f8d3347b1aa0024b066ba68941"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense/1.2.0-1"]
+commit = "00d399791754072300c5644d58382aa0e8e98256"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense/1.3.1-1"]
+commit = "982e8c35ceb897cbe89d999a90169419567f2ddd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense/1.4.0-1"]
+commit = "59b14e34fff48284f0558e2fd0c1aea8a107322c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense/1.5.0-1"]
+commit = "30cc2649afb7e3f5cb8e998c99e079a4eb13c266"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense/1.6.0-1"]
+commit = "db2a7c4d573b42d1ccb9aa267fdb3cb35c3d206b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_common/1.0.0-1"]
+commit = "94efded90c9ad57536e2f3866ba7eaf6a38ac8d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_common/1.1.1-1"]
+commit = "e1541e297326963ec8335976ba1893a77ed72d45"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_common/1.2.0-1"]
+commit = "bffe5758b724171216096b2039b38fc70999a33a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_common/1.3.1-1"]
+commit = "622c18728dedbd37f16af3f227f6560b997e0835"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_common/1.4.0-1"]
+commit = "961caee7686b9523fe06f4a8ba7b410a5b1f51ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_common/1.5.0-1"]
+commit = "e599da5db5999fc7c046333fab8731d663e275e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_common/1.6.0-1"]
+commit = "92b712a28886021247bf81af3b0a945d63128a7b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_decoders/1.0.0-1"]
+commit = "1f9c8debb57cf7e855a751d2e69c2d97ef12511f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_decoders/1.1.1-1"]
+commit = "c6efe5a4bf9d251330f1bd52bed24a58e597af00"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_decoders/1.2.0-1"]
+commit = "5c9fdf328ef0ef727b04858f8a3963bd9cdf10b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_decoders/1.3.1-1"]
+commit = "71c78e96b268028aa8f2c4de605e9b5b6dc690fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_decoders/1.4.0-1"]
+commit = "a7ddc253d00c78c1888c588e5d1ad21fa5c076db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_decoders/1.5.0-1"]
+commit = "a0c7054f66008ae90613e94b29354846df7e2e9f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_decoders/1.6.0-1"]
+commit = "166866a857655217fd4291a08ce196f11aef501d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_hw_interfaces/1.0.0-1"]
+commit = "948d3fe9b72042bad0a835436ee37ba278dd081e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_hw_interfaces/1.1.1-1"]
+commit = "8c15c242e1ce6aa81b3a4f580d1e6ad46ba8d052"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_hw_interfaces/1.2.0-1"]
+commit = "8b9909b7459b517eddb7b01c6a62474d29dea3ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_hw_interfaces/1.3.1-1"]
+commit = "5a9b427709e2a6d73729671af0c6af357e78ee40"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_hw_interfaces/1.4.0-1"]
+commit = "82aa98cc49c5a2424670965d5c6c09f41dbacd74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_hw_interfaces/1.5.0-1"]
+commit = "138526cd0b499edea9d76345ac5ee36357be66de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_robosense_hw_interfaces/1.6.0-1"]
+commit = "5402dfce834b59eb8d305d01df5ed00bdc9ae724"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample/1.0.0-1"]
+commit = "ae35f16e2565876965b5827af6da3b32192ad176"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample/1.1.1-1"]
+commit = "112ac695b70eaf303bc2433996f16e28854c6fea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample/1.2.0-1"]
+commit = "a04a046cceb01ac3c3e662f71d0043fc33d86c08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample/1.3.1-1"]
+commit = "748ac2693eabaa700b3b160a3c7ffe5a23662cf0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample/1.4.0-1"]
+commit = "ac5b44e478fbea8295311763c05b94f54271084c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample/1.5.0-1"]
+commit = "35aa379a150f6b2a6aa5a940e245d275ffee86d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample/1.6.0-1"]
+commit = "cd1cfc5427f8d7f1cc54bcd817f0fff995d9f07f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_common/1.0.0-1"]
+commit = "4ba29a326a90a5f94da186597bb5d0f2a8ce58aa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_common/1.1.1-1"]
+commit = "a26d237a25e970b9e51f0ebc83416b3be57dd6b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_common/1.2.0-1"]
+commit = "195bd10046edc8b3665d401bc1c348cecbad78fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_common/1.3.1-1"]
+commit = "9b22ca56b7ebf8c6d9a7bec4754b9c15184ba5b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_common/1.4.0-1"]
+commit = "106f0292734ae62517bcc14cc128bb6116121584"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_common/1.5.0-1"]
+commit = "bb1670b91ea7a5f9259f593f8ce0dc34530dc320"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_common/1.6.0-1"]
+commit = "18f048b92bbeed6c8ada7b42c89214df3954dd23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_decoders/1.0.0-1"]
+commit = "bc31143f4701b34aa5578e2903ed37fe106cda55"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_decoders/1.1.1-1"]
+commit = "18c096bdf5c3f8a87c1c2fe4be572f0575da92f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_decoders/1.2.0-1"]
+commit = "54aadfcc54c5c50d1dabb759e61d656fb7bd20af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_decoders/1.3.1-1"]
+commit = "aaf952e6d0b731012a281c755a565c5ff303111b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_decoders/1.4.0-1"]
+commit = "82c8fb1aa976c808b2e34a86c8bf63fa3083b3ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_decoders/1.5.0-1"]
+commit = "970bdfba4eca5a2cb4e7f684132a14418b8839bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_decoders/1.6.0-1"]
+commit = "c1130e2e641a43bfa6f39ac9d33ab3ea41c7f81c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_hw_interfaces/1.0.0-1"]
+commit = "9bfea2f7bfeeebdd297f067e82b5b31dbf587555"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_hw_interfaces/1.1.1-1"]
+commit = "89572e5a88bd9d038bb3c00dca7d9675796a2c4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_hw_interfaces/1.2.0-1"]
+commit = "582b41b77b9a5623d67c2a85327c6d20c9f29da6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_hw_interfaces/1.3.1-1"]
+commit = "fd5c41dcc64fb0009d1ee8361acc99f14d60bcab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_hw_interfaces/1.4.0-1"]
+commit = "4312eed11bc05f01e2486aa2d6a9c434fb2a04df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_hw_interfaces/1.5.0-1"]
+commit = "443d69864be2ecc7e505775764596c980544187d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_sample_hw_interfaces/1.6.0-1"]
+commit = "aa972e225b314a1746852a92a146992de23fa6b1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne/1.0.0-1"]
+commit = "cbd2d8b1de2bb2664fe83728f4ddd768d682d7cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne/1.1.1-1"]
+commit = "94d47e66b0151ee107a9d6ba92258271336fb93e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne/1.2.0-1"]
+commit = "edc74c0b33fa42f875f3a0a7e7fd21624c17c4b1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne/1.3.1-1"]
+commit = "375e031a2e4f3622f0ae7f10a4979293c94c112a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne/1.4.0-1"]
+commit = "d9daf0083b6073a71d7f9fb8c2282cc1f3e3337d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne/1.5.0-1"]
+commit = "1cb3187a0f3dec42fecc980c8c78ae1a5433b19d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne/1.6.0-1"]
+commit = "4d1426ff6ddaee179602660a1c088f5955b7824c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_common/1.0.0-1"]
+commit = "d33eb7716fa1b3437abd09dc2bcdbf0dd193e40c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_common/1.1.1-1"]
+commit = "0eecfb8b34191cdcef7178c77a9d7e5d576b5940"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_common/1.2.0-1"]
+commit = "73ff97f9a0e61793b67d416f147255a6c71e9934"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_common/1.3.1-1"]
+commit = "d1311cea0f1715e9d176a6b1469ca2c97e42c464"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_common/1.4.0-1"]
+commit = "eeb4293edca68b760f5e144d693f5cfce2c8eeed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_common/1.5.0-1"]
+commit = "9d7ea12da80c03ff437a66ccb2d077053052f302"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_common/1.6.0-1"]
+commit = "520da4d114f27ba09b667be9e1294a3040cd42df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_decoders/1.0.0-1"]
+commit = "64198a87eaa98e5d61ea0d076edc9361341d32f9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_decoders/1.1.1-1"]
+commit = "5b4950df1ca509be0664d24c444806fe5dace114"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_decoders/1.2.0-1"]
+commit = "8723e00771f983c5a5534c1e3e97bf8e32d19769"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_decoders/1.3.1-1"]
+commit = "c52bf0809043b9e9324bacb81372620ccfc90766"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_decoders/1.4.0-1"]
+commit = "fae76e4b0bac8e474a8973d8c220043c91f1adad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_decoders/1.5.0-1"]
+commit = "a7e17ca4df3e2ef15d3de17df42816f9ae07a852"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_decoders/1.6.0-1"]
+commit = "2ee5e69db812173a8c1ea91a32dbb40bff26ab06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_hw_interfaces/1.0.0-1"]
+commit = "2b662f0fa376019cf265ace1fa32cc33405b0983"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_hw_interfaces/1.1.1-1"]
+commit = "5fb12de60eda233ceb79c958acfbcb53b43ccf23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_hw_interfaces/1.2.0-1"]
+commit = "60a1817e28223c638e158ab881a87ffbf8f955c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_hw_interfaces/1.3.1-1"]
+commit = "850978de3ee827c541afe23b895f97c9a8b46429"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_hw_interfaces/1.4.0-1"]
+commit = "bb00393bcd7ec20768bb2c7fe43b19cc6991e8d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_hw_interfaces/1.5.0-1"]
+commit = "4208128f86175ec66f798b585ae117f35baef15d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nebula_velodyne_hw_interfaces/1.6.0-1"]
+commit = "df761cbc6810b32fa76de1b8dd51ae68ec96582e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pandar_msgs/1.0.0-1"]
+commit = "1e168a005549da1807ec21fdfbe118bfcc2d0889"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pandar_msgs/1.1.1-1"]
+commit = "1077aec53f7ad3ec9748d1015fd59f34c9498e92"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pandar_msgs/1.2.0-1"]
+commit = "dd69941cf0996fa8741407efe881c40785139433"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pandar_msgs/1.3.1-1"]
+commit = "32300c51dabb04716284db2c59322d236776fb81"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pandar_msgs/1.4.0-1"]
+commit = "6427bca751accc1244325e69455fe448c6dff1de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pandar_msgs/1.5.0-1"]
+commit = "3002952b282ac3ddfa4dcf978cc017b62ed3b9cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pandar_msgs/1.6.0-1"]
+commit = "ff244ec8ab4a67ddff41b4b16edc30e835995d03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/robosense_msgs/1.0.0-1"]
+commit = "d6e96c51d48dabed66794a6b173cb1376d72c669"
+seen = "2026-12-20"
+
+[tags."release/jazzy/robosense_msgs/1.1.1-1"]
+commit = "ccfb744d0dd7af8d7224bebbe816458aba930309"
+seen = "2026-12-20"
+
+[tags."release/jazzy/robosense_msgs/1.2.0-1"]
+commit = "2b4cfd0135c5139ebbb5ba18c381d8af6f4aeef6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/robosense_msgs/1.3.1-1"]
+commit = "7df9cc12aa89c766a563b0298760865c8c315d0a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/robosense_msgs/1.4.0-1"]
+commit = "ca2d555e8babbd2ee1c87d346fd45f381820b4bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/robosense_msgs/1.5.0-1"]
+commit = "fba37b374f6efc66b6777c682b3645a678823ddc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/robosense_msgs/1.6.0-1"]
+commit = "60712bd4a86a86d5b7681863b1be377f1adf9d31"
+seen = "2026-12-20"

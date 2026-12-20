@@ -1,0 +1,161 @@
+url = "https://github.com/ros2-gbp/mp2p_icp-release.git"
+
+[tags."release/lyrical/mp2p_icp/2.10.2-1"]
+commit = "f160589e48e80f27f5b1378dbe7dc81e044f44d5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/2.10.3-1"]
+commit = "1b1a4fb3ad495c0dbd67196388b355d70ee63897"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/2.11.0-1"]
+commit = "d8ef5cbc094df0b43e0c02f1fdb1030c72a62de0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/2.12.0-1"]
+commit = "a255c12862e4b9d2d475d563b767b90a506954e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/2.13.0-1"]
+commit = "2d399f76a97e3262f85cefd80b490fb4465581b9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/2.13.1-1"]
+commit = "35c8154c43a39afe72abd0b92b6b490d26b650a8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/2.14.0-1"]
+commit = "4e6c1b4d7dbbbc3f4fb1d98060ed0778719e40ee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/2.14.1-1"]
+commit = "072795425dc63904ce5cf74b98513c6e1eef9f5d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/2.9.0-3"]
+commit = "6077727e634222a09ca0b1561e76998e1dacf79c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/3.0.0-1"]
+commit = "46292bb92a989be1528c35137672a7b4271ed032"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/3.0.2-1"]
+commit = "0b8719e6a00ba737a10dbbfff37645f7849263d1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/3.1.0-1"]
+commit = "0029355b6b77463af977a08ce941b60201e98d85"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/3.2.0-1"]
+commit = "5c6558c156f6be0121ce07faa3daa6a48f186cd2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/3.2.1-1"]
+commit = "c4d0084e63d9e57761417a0a0b2ce1482279a5a8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/3.3.0-1"]
+commit = "618f993b3863c9718d138cef0e0760d1881c0ed0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp/3.4.0-1"]
+commit = "18b45c563a77aabe1dea52f8c0357a158f2af83f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/2.12.0-1"]
+commit = "d6b20590280e129ccbdf8b9d3f8cf414e7c0cfad"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/2.13.0-1"]
+commit = "ee6aefc3b9688f310af51da2ebedc905a0ebb403"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/2.13.1-1"]
+commit = "efceae7b05992c9356080e5895df8b62be123ce4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/2.14.0-1"]
+commit = "352311e6afdc8a7bf8e1bee9e39981b33c6f53e9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/2.14.1-1"]
+commit = "259d0cafb269673771b2e8125289f8a686bcd44f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/3.0.0-1"]
+commit = "6c8b873acf0f2bd29ab111f8a56e2d984116de58"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/3.0.2-1"]
+commit = "f519976d1496eb436dbdfa41b38a629f6657a16f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/3.1.0-1"]
+commit = "936d7e48a6f5e2bef108ac1324373206f9c8c174"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/3.2.0-1"]
+commit = "1d94b4531d3a808195d7cb7afb4e7469977e3923"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/3.2.1-1"]
+commit = "37c5eb2a006120e39c6006574740d78f861c7e7b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/3.3.0-1"]
+commit = "265d8b97e92eee03d8de1d043ea98b9ad6397e95"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_core/3.4.0-1"]
+commit = "941227cbaccc88b4a3944ff21d7161ec858088ec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/2.12.0-1"]
+commit = "51fc089fc3fb5fc8bc171c78f699573a6deb9fc7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/2.13.0-1"]
+commit = "ecca2e0fffe4d44e265efe82c0d5523211b6298a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/2.13.1-1"]
+commit = "e5066546e142e22b5cffb4ada1d1e7a61f1c227c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/2.14.0-1"]
+commit = "c407d2cba79b5bf99d92034917029d5334603dc0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/2.14.1-1"]
+commit = "95bff8658ce1647ec2d97013a38bdd80a29f4df3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/3.0.0-1"]
+commit = "9ce6fca16638f7c9e4400db2bf4755b70d2d854c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/3.0.2-1"]
+commit = "ff00ff5b7ad9fcb251cafe30712249d6744e4306"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/3.1.0-1"]
+commit = "fe0197d164cf84c802805899666438ee123877e2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/3.2.0-1"]
+commit = "df480588ec61b1c0c414b84f83cd04a70508d1a6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/3.2.1-1"]
+commit = "f21251960de556a62e27973701e01cb5dcc931f9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/3.3.0-1"]
+commit = "57adf8803433f26694955740a8f06ce9a37e6894"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mp2p_icp_viz/3.4.0-1"]
+commit = "d9a4fb0d0b05665b62f777a30ec0c4e653f285bf"
+seen = "2026-12-20"

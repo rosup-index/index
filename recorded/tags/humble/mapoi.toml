@@ -1,0 +1,49 @@
+url = "https://github.com/shimz-robotics/mapoi-release.git"
+
+[tags."release/humble/mapoi/0.6.0-1"]
+commit = "a2ed57faf08a3c6acf84b594f93c837cef85e827"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi/0.6.0-2"]
+commit = "d6b5a5fa988bd35dcf5caec416b6d7b1cd3a4f58"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi_interfaces/0.6.0-1"]
+commit = "92d75376a51b3b3b47b3717d0fb6c28f21f4722c"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi_interfaces/0.6.0-2"]
+commit = "afdd6a3caae5734e28aa6d037ebe48a1cbf924a0"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi_rviz_plugins/0.6.0-1"]
+commit = "4ab45aff92d4281c984110b716e9ed802dfb34e7"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi_rviz_plugins/0.6.0-2"]
+commit = "d40af41e01ba18683e8e7f5257372219ee920af5"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi_server/0.6.0-1"]
+commit = "634715658a562756c92bd21328a0b2a92b8ea4f0"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi_server/0.6.0-2"]
+commit = "4f12fc2d032db32d89ddad1a0d053e8a8b1b5f1e"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi_turtlebot3_example/0.6.0-1"]
+commit = "ef18b9753ebae1bc70cf65b6a043c149e89d9f55"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi_turtlebot3_example/0.6.0-2"]
+commit = "1b1a7d10fdb3cd5a72e55fff61e93d7bfacf21fc"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi_webui/0.6.0-1"]
+commit = "1ff6315dadfd213f02d1d49007431bdaf9e13bca"
+seen = "2026-12-20"
+
+[tags."release/humble/mapoi_webui/0.6.0-2"]
+commit = "5b99c549d88f7de5ac723d8532275d9b56757413"
+seen = "2026-12-20"

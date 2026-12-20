@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/rcl_interfaces-release.git"
+
+[tags."release/kilted/action_msgs/2.3.0-2"]
+commit = "deb9890c42356a031ae481b1fb2d280166441fa9"
+seen = "2026-12-20"
+
+[tags."release/kilted/action_msgs/2.3.1-1"]
+commit = "fa1f566f19158cb28b052e813237c6c8954e34c1"
+seen = "2026-12-20"
+
+[tags."release/kilted/action_msgs/2.3.2-1"]
+commit = "170e6364bf32368d7de7d36556c2e3319d6ae371"
+seen = "2026-12-20"
+
+[tags."release/kilted/builtin_interfaces/2.3.0-2"]
+commit = "76d6da230dc948b52d5466bdbd176b09ba8c83b6"
+seen = "2026-12-20"
+
+[tags."release/kilted/builtin_interfaces/2.3.1-1"]
+commit = "d81f73f979c779eb78ac6ef05a02bccd8580af76"
+seen = "2026-12-20"
+
+[tags."release/kilted/builtin_interfaces/2.3.2-1"]
+commit = "9993533f1f0501a153f5aea9d0c60a5f944b4241"
+seen = "2026-12-20"
+
+[tags."release/kilted/composition_interfaces/2.3.0-2"]
+commit = "007245793d509bf6d98de49082ba1ec5e5ae90a5"
+seen = "2026-12-20"
+
+[tags."release/kilted/composition_interfaces/2.3.1-1"]
+commit = "3b058a62aa02c26c5113c84cab8413c8ab398aa1"
+seen = "2026-12-20"
+
+[tags."release/kilted/composition_interfaces/2.3.2-1"]
+commit = "6d30161bb23eb82b2e1fb972f71697c86c521b68"
+seen = "2026-12-20"
+
+[tags."release/kilted/lifecycle_msgs/2.3.0-2"]
+commit = "028bc4c4b529c664c2827de9892a769953031351"
+seen = "2026-12-20"
+
+[tags."release/kilted/lifecycle_msgs/2.3.1-1"]
+commit = "1ae508b2a4076eec173dd15d6820ad9b6c28f910"
+seen = "2026-12-20"
+
+[tags."release/kilted/lifecycle_msgs/2.3.2-1"]
+commit = "3891a0bbe9df6e31ab1dd02307057ce68e048263"
+seen = "2026-12-20"
+
+[tags."release/kilted/rcl_interfaces/2.3.0-2"]
+commit = "ab89d650620fb24fc59172c372a68058b3cccd98"
+seen = "2026-12-20"
+
+[tags."release/kilted/rcl_interfaces/2.3.1-1"]
+commit = "1169e367ee1c759417bd76496da583f9b7cb42b6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rcl_interfaces/2.3.2-1"]
+commit = "52429b192d63a4cc10c9fe9cdfd5cdad2539ac9a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_msgs/2.3.0-2"]
+commit = "324423ff27474e0bd2069dda442d117141efe52f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_msgs/2.3.1-1"]
+commit = "11747fbe45304cbb6e8ef8f3de556d263fd4c976"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosgraph_msgs/2.3.2-1"]
+commit = "c03ab10b25dfc8d3153b0cb2fe5db546ab9b825e"
+seen = "2026-12-20"
+
+[tags."release/kilted/service_msgs/2.3.0-2"]
+commit = "75586c6634ad67b5703b85da0446c4b116a01aeb"
+seen = "2026-12-20"
+
+[tags."release/kilted/service_msgs/2.3.1-1"]
+commit = "a14a47727f7a759a1f665aca59a4596bbb481117"
+seen = "2026-12-20"
+
+[tags."release/kilted/service_msgs/2.3.2-1"]
+commit = "180859babc177cea60178be37fb0bca85536391c"
+seen = "2026-12-20"
+
+[tags."release/kilted/statistics_msgs/2.3.0-2"]
+commit = "bee7f3b860a6f556ee289cd4b407c557496314b4"
+seen = "2026-12-20"
+
+[tags."release/kilted/statistics_msgs/2.3.1-1"]
+commit = "bf1624f0938f970470582f77a95130aacd8d03c0"
+seen = "2026-12-20"
+
+[tags."release/kilted/statistics_msgs/2.3.2-1"]
+commit = "efda440f0d6b47003b371e332618901e645c01fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/test_msgs/2.3.0-2"]
+commit = "c681e1723ab88da7531103e0c4baf39f11b6f2bc"
+seen = "2026-12-20"
+
+[tags."release/kilted/test_msgs/2.3.1-1"]
+commit = "171f815fa36036ed8cf73478fc82848d68e7306a"
+seen = "2026-12-20"
+
+[tags."release/kilted/test_msgs/2.3.2-1"]
+commit = "e0a6a5a7004d7030567709e97d02c993895142d9"
+seen = "2026-12-20"
+
+[tags."release/kilted/type_description_interfaces/2.3.0-2"]
+commit = "3a314d516ac0e724274443fd1835ef4c786a4119"
+seen = "2026-12-20"
+
+[tags."release/kilted/type_description_interfaces/2.3.1-1"]
+commit = "61781d8f82480c10b7137c798704dfbdd2cc39a4"
+seen = "2026-12-20"
+
+[tags."release/kilted/type_description_interfaces/2.3.2-1"]
+commit = "ae870297dbdadc5aa675ec855c8ef1c3a37fc64a"
+seen = "2026-12-20"

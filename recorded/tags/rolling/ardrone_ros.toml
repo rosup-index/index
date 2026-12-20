@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/ardrone_ros-release.git"
+
+[tags."release/rolling/ardrone_sdk/1.0.0-1"]
+commit = "dd56f96cfe7966bd0ddfe790e89e976e654d57e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sdk/1.1.0-1"]
+commit = "74a7de9f6e7d5c84448bc68fdf1eb027b56bc361"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sdk/2.0.1-1"]
+commit = "91f5d3aee77402d0a972753fa8ef2c3e4a575be5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sdk/2.0.2-1"]
+commit = "61825ff728fbe5abfcf0ed5ad97e730921138d05"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sdk/2.0.3-1"]
+commit = "abebdeeaabb05371970252d878e5fecaf2ba7ff6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sdk/2.0.3-2"]
+commit = "b585bb3461d21a6d3218cfa4c2dcabee404d6cb3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sumo/1.0.0-1"]
+commit = "ef64ce0ea91fb0984e46ec839fe0996e4a77a8ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sumo/1.1.0-1"]
+commit = "5929e94c455cd8250fe4d974747255a06321cfbf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sumo/2.0.1-1"]
+commit = "de0e2dc31b407b642ab179f1a2dd53dec0f27590"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sumo/2.0.2-1"]
+commit = "d28d0d9097bbd2216ea9518237a6ffab9fe92c84"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sumo/2.0.3-1"]
+commit = "03651ae1b7a7efe0b9e09320e9741d49b0ab2848"
+seen = "2026-12-20"
+
+[tags."release/rolling/ardrone_sumo/2.0.3-2"]
+commit = "49a6a3d61fe1444827ddaead91b9f60905b14691"
+seen = "2026-12-20"

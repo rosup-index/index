@@ -1,0 +1,169 @@
+url = "https://github.com/ros2-gbp/googletest-release.git"
+
+[tags."release/rolling/gmock_vendor/1.10.9000-1"]
+commit = "1b9925be6ffc7e9c4db90d09409d8e1fe5a77ea6"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.10.9001-1"]
+commit = "9238f72f27bc541405d18bcea3226bdf8dd9afb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.10.9002-1"]
+commit = "c998e8dd2f8557fd09b8766b1866006018615e21"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.10.9003-1"]
+commit = "e72412dd47c369dc745fd56630fe82f10c237a20"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.10.9004-1"]
+commit = "a5900463712161be71d172f905c76c89e19ffc9f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.10.9004-2"]
+commit = "a54c33c16692e7fdc1bb3eead3f3221d4ae83a28"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.10.9004-3"]
+commit = "f54ae7a6d50e0c01b3cdd2b3d6efd8b9b15bb336"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.10.9004-4"]
+commit = "4d8e133c7c28fe5c46c223aaebcf17b8cfdcedfa"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.10.9004-5"]
+commit = "97463370c09ef3ccf85bb821ca3b8852bf108da9"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.10.9005-1"]
+commit = "c63adb937378bf0f6ed9b6662df9fb3b94f87b4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.11.9000-1"]
+commit = "01fbc1892e72dc540110aa1e522fd39ec69460f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.11.9000-2"]
+commit = "9fb0a20e0174a4b2b2d8a2de0de572d37b0f105b"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.14.9000-1"]
+commit = "e23fe82f6f1c1518fd7947dfc3683ffe054895f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.15.0-1"]
+commit = "c60fba5e11ad4a220c21762d27d29fb55ae7658d"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.15.1-1"]
+commit = "265ecfdb82eb3eb676a0cc79b071f846e859a99f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.16.0-1"]
+commit = "f2d8e60e8617ab2d878321bd9d2d75953c35f8dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.16.1-1"]
+commit = "0e2453c8100491c2f1f1fdc851983e5e9e1d0ebe"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.16.1-2"]
+commit = "f0c2960ca616ecdb3e6eab980538f08bf755a207"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.17.0-1"]
+commit = "65598f7ce2d46ea5ad26f1fdea1e2c37d6d9ca76"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.17.0-2"]
+commit = "863c8837123ed95640c049dc228abd3d1dcf2628"
+seen = "2026-12-20"
+
+[tags."release/rolling/gmock_vendor/1.8.9000-2"]
+commit = "e60c221e6d6f2cb740fa2fef0942d9695f377488"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.10.9000-1"]
+commit = "3e97c5d20b4d0e83a57f55e6115201dc01849802"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.10.9001-1"]
+commit = "4dfb31693e2408852653ecd7b549e2862398dda7"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.10.9002-1"]
+commit = "af863bba70f7b14b30375c5f52ddc3d05c787c60"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.10.9003-1"]
+commit = "6adb3673fb5c0991d434a03f5605b342e1d6717f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.10.9004-1"]
+commit = "fd66088309d161cb7a0eb73ff1225fa6f49de3a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.10.9004-2"]
+commit = "16b899925b5e9e56f39d461a250efd3ea4174b68"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.10.9004-3"]
+commit = "649d12dc0250e2b185f6da4704a239aa834782fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.10.9004-4"]
+commit = "13f4cd29a2eec1c74e094717a50e9c00f9ef55f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.10.9004-5"]
+commit = "12f22f3af7d6c72f81883acc45daef23b05ca899"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.10.9005-1"]
+commit = "5ac798d443a72abfea1daac1b733f9bfa06113ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.11.9000-1"]
+commit = "39040e59946e7912e18c44853fc23d8f92d5304f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.11.9000-2"]
+commit = "7c67f48748d9d8fb92571a8a25a9a4e60667e01a"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.14.9000-1"]
+commit = "d3ea80b69e8005afa03150a3a5145032df112dee"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.15.0-1"]
+commit = "76baff7823620c1c36ed5464b28bfd8c9b52d081"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.15.1-1"]
+commit = "fb52fceb714f4c1cc988a78a8f09bcf369c87e43"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.16.0-1"]
+commit = "97720e9dade91271c030bd8d07d8914478b6c423"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.16.1-1"]
+commit = "e0290f89eacc9aa8d11025c89dde98f390f9def4"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.16.1-2"]
+commit = "dfc7ac5c8fa2dd51b71d6f5d293b1ed0eea0b523"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.17.0-1"]
+commit = "4885de804802654b107687a12e66f6a98f6b57af"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.17.0-2"]
+commit = "b06217c0b34c2d4c372ecabeaf2e810b7debc574"
+seen = "2026-12-20"
+
+[tags."release/rolling/gtest_vendor/1.8.9000-2"]
+commit = "a63cc08aeba6cb49c006a8b773f2d081dd17fbf4"
+seen = "2026-12-20"

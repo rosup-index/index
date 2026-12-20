@@ -1,0 +1,157 @@
+url = "https://github.com/ros2-gbp/scenario_execution-release.git"
+
+[tags."release/lyrical/scenario_execution/1.10.0-1"]
+commit = "0e9f9c3441e9f4191d9ec51c97167b12785a8d2a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution/1.7.0-1"]
+commit = "4c604ec208207b5ca5873d8b36d1914ef17e5b95"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution/1.9.0-1"]
+commit = "4d484ba408a82b9ce27040a6fe0784d8c2e2db40"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_control/1.10.0-1"]
+commit = "b4661687b1c5159b186fa8df4c4899543f7ec50b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_control/1.7.0-1"]
+commit = "f5243351698c2f63eecc03c2f43398b9aa9a65b3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_control/1.9.0-1"]
+commit = "fefef63d72c0852eda079c2a83b23f63a33a2be0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_coverage/1.10.0-1"]
+commit = "5d447da2e883180eb1ed519db75fc248640c969f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_coverage/1.7.0-1"]
+commit = "690123292429f9633b95c48126e9d84581dd417b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_coverage/1.9.0-1"]
+commit = "7ba6bf9f6d4f61f428a489a1829a9cf9311dec4c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_dataops/1.10.0-1"]
+commit = "2cfa652228eb0e15cf17f5527e4511d4c1b091f1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_dataops/1.7.0-1"]
+commit = "481cbd060d16ae5cf2fd6af702ccda22dedd6252"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_dataops/1.9.0-1"]
+commit = "f55e67bce6a10dd5aa8f2427d27d91ac37899f1d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_gazebo/1.10.0-1"]
+commit = "fff72a20479582815f2a4778b5a87917982c9fe4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_gazebo/1.7.0-1"]
+commit = "157d0d409edee77ba61cb6dc29e736028b7113f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_gazebo/1.9.0-1"]
+commit = "abeb315c0fe0d6c07458c6139fc05aa112c27c63"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_interfaces/1.10.0-1"]
+commit = "7282b113a812236ed88da9f9d131e68f3ceb126d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_interfaces/1.7.0-1"]
+commit = "be9314841929db248b93e0313fabc2945273c6db"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_interfaces/1.9.0-1"]
+commit = "935b17d0fd318adb2b263d519659b883fd983a33"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_nav2/1.10.0-1"]
+commit = "dc6edd2646595c726ef76b40d8a96c9231a5af1b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_nav2/1.7.0-1"]
+commit = "1181c9163e121157647884ca0db6a208233abecf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_nav2/1.9.0-1"]
+commit = "7b2016e66e3e60901bbd37739192cd58c97a5f75"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_network/1.10.0-1"]
+commit = "5303909466cca5769b7f74f862df6427d04f2c0a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_network/1.7.0-1"]
+commit = "a11a8bd8f05f4503b1262f048d13bf3ef9a81445"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_network/1.9.0-1"]
+commit = "cb6617423d6a732fa95401e2ea19b8e01aaabd9f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_os/1.10.0-1"]
+commit = "845589616c576f5ed4dac76e03f37f1fef2e140d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_os/1.7.0-1"]
+commit = "f7e68d744996fef9a533b46a5a86c1a5d49f59f8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_os/1.9.0-1"]
+commit = "c29599773c3cc782419883988d11f13bb3da5239"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_ros/1.10.0-1"]
+commit = "05eaf99d0e3b1cf9f388857d8ba75265d8f6bba2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_ros/1.7.0-1"]
+commit = "897092f6f261ba8e89f3afc87dae9af9221cdeec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_ros/1.9.0-1"]
+commit = "a41c0dcfbee4c3653ff28382fa2ee9dcc0574e86"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_rviz/1.10.0-1"]
+commit = "9617d2cf459a54b177a61a340bdae7329558913f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_rviz/1.7.0-1"]
+commit = "397423a1c43bd44634307cdb7c9713d7da89b6c8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_rviz/1.9.0-1"]
+commit = "7b9ae256e12703bf286636429da215bed74c7428"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_sim/1.10.0-1"]
+commit = "ae1036b00cfaf99c1cfc280a391b7b037833e752"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_sim/1.7.0-1"]
+commit = "5050694867eb8a0158659d0cbcc1c6e8381c3dba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_sim/1.9.0-1"]
+commit = "cf721ce49f745d319838b26fba9b26cb2e186b5b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_x11/1.10.0-1"]
+commit = "7f9f9d8f4208209c57f118de5c322358452bf3e7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_x11/1.7.0-1"]
+commit = "4f24516e792c15fcc2b128bd3a2f8f68256660ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/scenario_execution_x11/1.9.0-1"]
+commit = "9b1a904e11d93f8c386e9ce53c45d164b77f1edb"
+seen = "2026-12-20"

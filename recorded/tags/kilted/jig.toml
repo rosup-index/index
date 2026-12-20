@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/jig-release.git"
+
+[tags."release/kilted/jig/0.0.2-1"]
+commit = "d19fdf2c99e88742b29e09dc8bd58892772d3b3a"
+seen = "2026-12-20"
+
+[tags."release/kilted/jig/0.0.2-2"]
+commit = "4e38e6042e9224bd02f507ccfd002ec984d63535"
+seen = "2026-12-20"
+
+[tags."release/kilted/jig_cli/0.0.2-1"]
+commit = "2b8859db2daafbc54e2bb2fa5cfaad6972fd47a9"
+seen = "2026-12-20"
+
+[tags."release/kilted/jig_cli/0.0.2-2"]
+commit = "d633cfcc522540525f1a34bed6176a1e5289c83e"
+seen = "2026-12-20"
+
+[tags."release/kilted/jig_example/0.0.2-1"]
+commit = "4a16aac23552b572f2cf5b455112bce4f64d75c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/jig_example/0.0.2-2"]
+commit = "de8af037cb22bc8b3f9d863deb64b4a7518b1509"
+seen = "2026-12-20"

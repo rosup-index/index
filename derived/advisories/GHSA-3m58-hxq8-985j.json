@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-3m58-hxq8-985j",
+  "modified": "2026-11-30T09:11:02Z",
+  "published": "2026-11-30T09:11:02Z",
+  "summary": "Unauthenticated remote memory exhaustion in the Fast-DDS TypeLookup continuation cache",
+  "details": "### Summary\r\n\r\nWith default settings (DDS Security disabled, TypeLookup enabled), an unauthenticated participant can send distinct `getTypeDependencies` requests and never complete pagination. Each oversized dependency set is cached in `requests_with_continuation_` and never released, so the cache grows without bound until the process is OOM-killed.\r\n\r\n### Details\r\n\r\nWhen a dependency set exceeds `MAX_DEPENDENCIES_PER_REPLY` (75), it is stored keyed by the attacker-controlled `request.type_ids()`:\r\n\r\n```cpp\r\n// src/cpp/fastdds/builtin/type_lookup_service/TypeLookupRequestListener.cpp:320\r\nif (type_dependencies_result == RETCODE_OK && type_dependencies.size() > MAX_DEPENDENCIES_PER_REPLY)\r\n{\r\n    auto ret = requests_with_continuation_.emplace(request.type_ids(), std::move(type_dependencies));\r\n    type_dependencies_ptr = &ret.first->second;\r\n}\r\n```\r\n\r\nThe only erase is at line 399, after a client fetches the final continuation page. There is no entry cap, memory budget, TTL, or eviction on participant removal. Sending distinct request keys and never requesting continuation retains an unbounded number of large dependency sets.\r\n\r\nTypeLookup is active by default: with no `type_propagation` property set, the policy resolves to `TYPEPROPAGATION_ENABLED` (`src/cpp/fastdds/utils/TypePropagation.cpp:37`), which creates the TypeLookupManager (`src/cpp/rtps/builtin/BuiltinProtocols.cpp:144`). In a non-secure deployment it answers `getTypeDependencies` from any discovered participant without authentication.\r\n\r\n### Proof of concept\r\n\r\nBuilt against v3.6.2. The victim registers a type with 100 direct dependencies; the attacker sends distinct request keys over loopback RTPS and never drains pagination. Run under a 512 MB limit:\r\n\r\n```\r\n./h1_poc 153 200000\r\n```\r\n\r\n```\r\n[poc] harvested 100 sub-dependency TypeIdentifiers (>75 confirmed)\r\n[poc] sent=32001\r\n```\r\n\r\nProcess exits with `ExitCode=137`, `OOMKilled=true` after ~32,000 requests.\r\n\r\n### Impact\r\n\r\nAn unauthenticated remote participant can exhaust memory and kill a default Fast-DDS process. This is not a single-packet kill: it needs sustained traffic (~32,000 requests / ~120 s at 512 MB) and the OOM point scales with victim memory.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "fastdds"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.6.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-3m58-hxq8-985j"
+    }
+  ]
+}

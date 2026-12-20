@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/cascade_lifecycle-release.git"
+
+[tags."release/lyrical/cascade_lifecycle_msgs/2.0.4-3"]
+commit = "18280112cb874cd2121be7bd6cf928292db9f721"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cascade_lifecycle_msgs/2.0.4-4"]
+commit = "d0a311328883c12b86c1c917e13a75c201aed13a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cascade_lifecycle_msgs/2.0.6-1"]
+commit = "034716288f76b7de5d3d4013752511648f138f63"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cascade_lifecycle_msgs/2.0.7-1"]
+commit = "56976adffd1ef12f14f6c6dc9f7dc0c86f3d3ce5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_cascade_lifecycle/2.0.4-3"]
+commit = "c3282b16c421107f3ccf10f73ce4ba0f6798b3e5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_cascade_lifecycle/2.0.4-4"]
+commit = "b4152a55c19fa7b361bd023dfccf1978ed00a13c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_cascade_lifecycle/2.0.6-1"]
+commit = "4afea9e3ef78bac95f37c9253ac5a02652bf11f2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_cascade_lifecycle/2.0.7-1"]
+commit = "e47980b0b463d261b45c1bd45bcc5433caa6e7e5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclpy_cascade_lifecycle/2.0.4-3"]
+commit = "b9c119237b8601de3d3f136fb907abcc7b991fcf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclpy_cascade_lifecycle/2.0.4-4"]
+commit = "be502eb108a6b02efc83a7c2191e3edd7c98b1e8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclpy_cascade_lifecycle/2.0.6-1"]
+commit = "2dad8a958ad7263fcabd418f5033121b7cef433e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclpy_cascade_lifecycle/2.0.7-1"]
+commit = "fd81faeff535ff950d97fd3298abec29a9f5143b"
+seen = "2026-12-20"

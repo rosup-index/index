@@ -1,0 +1,197 @@
+url = "https://github.com/ros2-gbp/diagnostics-release.git"
+
+[tags."release/jazzy/diagnostic_aggregator/3.1.2-3"]
+commit = "198d2c8af06bea61f9ce6dc639c6be7a8a7c4dfa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_aggregator/4.0.1-1"]
+commit = "58ec63b62f774cddab344197477938280209269f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_aggregator/4.2.0-1"]
+commit = "9fb5a7bf655628227d67fbaec5f0e42800132505"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_aggregator/4.2.1-1"]
+commit = "1f45346ec02b79aec789d263341bdaf879eb4832"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_aggregator/4.2.2-1"]
+commit = "adf35a07bf4f0a7aceb62bccc6f82e98c26d1e02"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_aggregator/4.2.3-1"]
+commit = "5767daccbf828f95a949e2b3bd99b7ecc8cce945"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_aggregator/4.2.4-1"]
+commit = "070b7821431a94023f727c79032585942141aeaa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_aggregator/4.2.6-1"]
+commit = "c6c6805420d79641fb4c4f32639facb8de5473be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_aggregator/4.2.7-1"]
+commit = "e05451d19785ab6d404aa0fe57ba780bb6a69822"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_common_diagnostics/3.1.2-3"]
+commit = "b269bcc4b678b37724dbaf370d138dc16fd5b620"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_common_diagnostics/4.0.1-1"]
+commit = "3fe0b74f218b61dc3f96a15ff0516ed741c91490"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_common_diagnostics/4.2.0-1"]
+commit = "7c16ee5cb6bf54093e2d76a5a0732b679fa431fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_common_diagnostics/4.2.1-1"]
+commit = "63df07968b261e3b11fbe4a1ea95e448d5aa0af2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_common_diagnostics/4.2.2-1"]
+commit = "01724b05457be3a6bf08d1cb313ca22ebae25dd7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_common_diagnostics/4.2.3-1"]
+commit = "d2553e92ba4cd1a139abc8ba842216fb13bd9f2b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_common_diagnostics/4.2.4-1"]
+commit = "1308b28f51aea861510ea12ed6b80fe7fba21a51"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_common_diagnostics/4.2.6-1"]
+commit = "50c460500747284af96934814e1a15c4e71df415"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_common_diagnostics/4.2.7-1"]
+commit = "82423dab769f94a0ee294012a034d0d101fbc93f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_remote_logging/4.2.3-1"]
+commit = "99833d0847e69ce9fc722ebb44c3c870655fb656"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_remote_logging/4.2.4-1"]
+commit = "d333daa6eaf8b87b43f0e9af57d43bf5108ce2e2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_remote_logging/4.2.6-1"]
+commit = "f69d934036f152fb2b4519a943bb623774e9d935"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_remote_logging/4.2.7-1"]
+commit = "8f9c5f50828023c709d180e5cc5095bd3e5c3798"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_updater/3.1.2-3"]
+commit = "065b406337071a2c3de3b53dd1eb3d59a5955644"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_updater/4.0.1-1"]
+commit = "81b80ccd00ca7bc60df4fd13e87467452206f833"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_updater/4.2.0-1"]
+commit = "af4c66e5425273589528e80b64e97999ebbbed80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_updater/4.2.1-1"]
+commit = "8eec70691fa50040dab0564f7553273f2f76615a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_updater/4.2.2-1"]
+commit = "0ac9289698382ce40b7fc52877b38ab7dc784426"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_updater/4.2.3-1"]
+commit = "73727d832225bb57f84825dd80f5983ffe7a66bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_updater/4.2.4-1"]
+commit = "46ba239d4674471a0b65801b96fb5aa399566a50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_updater/4.2.6-1"]
+commit = "f8fbf12a911c5ff179ee878a927944c20e41473d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_updater/4.2.7-1"]
+commit = "cacd1def22b9c418d0674ab13060ffbe277e6c5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostics/3.1.2-3"]
+commit = "5b26998e35920e1f180210c14e5867457a8769d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostics/4.0.1-1"]
+commit = "a95a3cd32b67d7c9e05c4f2064a0251033592c1b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostics/4.2.0-1"]
+commit = "f440ce580a9b0e829fbac478c0a4b90ea9a309a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostics/4.2.1-1"]
+commit = "904ae24d5e00bd38b48157ff4446b384090e42b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostics/4.2.2-1"]
+commit = "19fddf3d2749e4917fbda6a3e89eabcdb45c00ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostics/4.2.3-1"]
+commit = "fbb8f5751c8e4599792d9501f8e4a05a33f441ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostics/4.2.4-1"]
+commit = "67124de1707ad93ff1e477a4aa17be0972987277"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostics/4.2.6-1"]
+commit = "c4b000440a3b36dbb6dbc94bce0da6d5015311a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostics/4.2.7-1"]
+commit = "5368b12348c3568ebe4e752ca2a5c8b76eaf1575"
+seen = "2026-12-20"
+
+[tags."release/jazzy/self_test/3.1.2-3"]
+commit = "ed1378c9aea4b4842ab523e4bf35f8818464da46"
+seen = "2026-12-20"
+
+[tags."release/jazzy/self_test/4.0.1-1"]
+commit = "89c4cdea9659c17d41aeb8e1790801f7ad60fb26"
+seen = "2026-12-20"
+
+[tags."release/jazzy/self_test/4.2.0-1"]
+commit = "9b0bf8b563f17fa5110f9f2da50350cca6cb5a7d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/self_test/4.2.1-1"]
+commit = "7c06341055f2de2b1e15f547c4aec55aec612c46"
+seen = "2026-12-20"
+
+[tags."release/jazzy/self_test/4.2.2-1"]
+commit = "dacaee6e2647eee39b86da51bbe5c6b7d5e6932c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/self_test/4.2.3-1"]
+commit = "ff76e0f4dbfe1d6be8b10fa104d1dfaf70140cc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/self_test/4.2.4-1"]
+commit = "e5b28e1edbe341c17f579111ab40c3b859c89192"
+seen = "2026-12-20"
+
+[tags."release/jazzy/self_test/4.2.6-1"]
+commit = "a6632bab2035127a1cd9125fb125f3fb4b23ae04"
+seen = "2026-12-20"
+
+[tags."release/jazzy/self_test/4.2.7-1"]
+commit = "1237cf4d4dff09dbae4c140fefb7efadf6addf96"
+seen = "2026-12-20"

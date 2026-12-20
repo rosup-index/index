@@ -1,0 +1,165 @@
+url = "https://github.com/ros2-gbp/leo_robot-release.git"
+
+[tags."release/rolling/leo_bringup/1.4.0-1"]
+commit = "8b627fdd1a0299524b5a87ce6916785ac9c3c042"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_bringup/1.4.0-2"]
+commit = "154a4f309420538c58de02ee7b89b87c39a8c43a"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_bringup/2.0.0-1"]
+commit = "8919309b4bf2cc863c799517bd300c49c7fa2fab"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_bringup/2.1.0-1"]
+commit = "04268b2bba64bd8f3725343e2a2d5fe294023203"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_bringup/2.1.1-1"]
+commit = "2112bfdc5c75b7a7cb377fb9a78148186bb29d62"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_bringup/2.2.0-1"]
+commit = "6df0f6e6e5b2486a723c3643d683b67117f572b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_bringup/2.4.0-1"]
+commit = "01162a43974f725b76364bd15115e24ded233e40"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_bringup/2.5.0-1"]
+commit = "332ef614ba797088279835d97dabc98f7ea60cf7"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_bringup/2.5.0-2"]
+commit = "c400f116075f6bc0cec59770ce1d6323bfcc0203"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_bringup/2.6.0-1"]
+commit = "abba416a48bb1833eef8cfc3e8241c084da6a2ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_bringup/2.6.1-1"]
+commit = "74321afe99ff72620582700b85166ad2e31c3895"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_filters/2.1.0-1"]
+commit = "58052acc7e3c951200f1603e8b9b3623baf4094f"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_filters/2.1.1-1"]
+commit = "bb29e7d1a0e0aee15cf72e1ec98b644bbef72207"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_filters/2.2.0-1"]
+commit = "f0fa5d6c5002d48f2017f9876236d75a81ba6a9d"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_filters/2.4.0-1"]
+commit = "13a1c876efb62ae97a2c89a2ceba1feaff24ba30"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_filters/2.5.0-1"]
+commit = "a5d8718070d04cad26fa50efb12d62fa4dcadcb3"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_filters/2.5.0-2"]
+commit = "eb901c1d639e8b93b47254096ae082e22bc0a764"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_filters/2.6.0-1"]
+commit = "3821f3484e3f25d3c20eaff20a6ec47e405ae3a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_filters/2.6.1-1"]
+commit = "c1b64f7d9837a99e47c010c094218db0e7d457c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/1.4.0-1"]
+commit = "92c34565e9ccff80b5a3d0e95deac44562515146"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/1.4.0-2"]
+commit = "b980ea332555df1757a3033b9b08b65c02429a89"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/2.0.0-1"]
+commit = "1ca20d1d34c91e4adf87c18605d4697eb219c074"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/2.1.0-1"]
+commit = "f5be2985c69b2265103cdf8816c2e7f87dd81369"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/2.1.1-1"]
+commit = "9376056b92bd80fa27797670ab71dfc5fbb01540"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/2.2.0-1"]
+commit = "3098ed011a9603fafd9cc8976d8cb0436400e99e"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/2.4.0-1"]
+commit = "2db17e56f7d92d7835588b930f7d2b1d3a803e51"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/2.5.0-1"]
+commit = "ecf8193de2df624dd18ddd3c2314d6bb3d63daba"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/2.5.0-2"]
+commit = "e0c60779ff57f2d10743b60555aa996023f69de3"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/2.6.0-1"]
+commit = "944ebb4ef57d1559ab1bec7821618e088c889ce3"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_fw/2.6.1-1"]
+commit = "9702265765951ba61077549b0cf677fcbfd0cb45"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/1.4.0-1"]
+commit = "5a8d6977525dc3adaf38deb33ffe85a34e0a9968"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/1.4.0-2"]
+commit = "3f64d1fce3f3eab2a066b8cdb34964381cb8734a"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/2.0.0-1"]
+commit = "e1c3a45ed7361442793269ed0483a7fde9376d37"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/2.1.0-1"]
+commit = "1c7e7f2aace436e40c4c629f5bd4bc7ee5328dfa"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/2.1.1-1"]
+commit = "ae7bafe4495e612e88d4ad3828bd93c7899d1e83"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/2.2.0-1"]
+commit = "c3d03e908c0acbba8cdd69c6ee2709274270e713"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/2.4.0-1"]
+commit = "a54409fe24abbd32c09473006f287836ce010ebb"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/2.5.0-1"]
+commit = "6faaae9791064f72516eb880dc143cd00a71c117"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/2.5.0-2"]
+commit = "50828fe790beeadb365466a726e10538abac3794"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/2.6.0-1"]
+commit = "08ebf677aab2908cbece85b9102e33574174a1d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_robot/2.6.1-1"]
+commit = "efd33bfa8d207d8a487944f1f1907582484518e1"
+seen = "2026-12-20"

@@ -1,0 +1,125 @@
+url = "https://github.com/ros2-gbp/rmw_zenoh-release.git"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.0-1"]
+commit = "0575a5cbf5abb9c853b61939248345235dcf3ec9"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.1-1"]
+commit = "bd758994166b36de98ee1fb1bc2a40f9eb66b2e1"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.10-1"]
+commit = "b2890149d095af240856cd4e9f75602f1dbc634f"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.11-1"]
+commit = "2178cac1aede3d96fe1e3702a2187d22da1b6692"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.2-1"]
+commit = "fbe47b514353c99297d4b9bfdd380c117241d77b"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.4-1"]
+commit = "284219c5595b884716393ca514fa06fe9cf6ad31"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.5-1"]
+commit = "a914f33bf96ca81ce9c2884c8930690b390d2fef"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.6-1"]
+commit = "b6115529b88ecaa405001f9cfdd2c4038dfe5094"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.7-1"]
+commit = "2677f09dc8b71c6cd910b75f3a4664f66f349277"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.8-1"]
+commit = "43eb7ebcc92d3dd6e1ab9203247c3800e2b53947"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_zenoh_cpp/0.1.9-1"]
+commit = "79eeaa2d2bdeac4e8741d9ecf0da2079c2777415"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.0-1"]
+commit = "68cf7f89e54766f72b6e4e7b18f75338330d1fcd"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.1-1"]
+commit = "fe756a0d00ec5de46efb19b383d5364a91082b38"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.10-1"]
+commit = "23de6b51e1cd11085b45ae58c5c6771d4b3a05d2"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.11-1"]
+commit = "f5cd37b5fda6fead80f61a21fe5f18cd982f41f9"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.2-1"]
+commit = "b2dffb903914c30b6e9dade9c16fa1f1ce90b71d"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.4-1"]
+commit = "fce51952e70d48ab5e5145e2c2206b4a8fc19ec5"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.5-1"]
+commit = "afa224bd3a4c9a691671720523e9a36d43a85736"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.6-1"]
+commit = "40733812118f524f0ddf16c3d293211f2cb990a7"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.7-1"]
+commit = "9b5bb62b1e942af9253e3d94b980da2f091a522b"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.8-1"]
+commit = "2be12dc82583022bc8707e15b0a90f8f5fb1a978"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_cpp_vendor/0.1.9-1"]
+commit = "5ca0c0cdb09bb642c543e2b40caf7e23b53f6d75"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_security_tools/0.1.10-1"]
+commit = "d73c1d56e804c578f83c77f8660fcb4db551ebcc"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_security_tools/0.1.11-1"]
+commit = "458741b5c2d08e0edadd7ab7a3f02ead388d838d"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_security_tools/0.1.2-1"]
+commit = "609b4a43cd266185f7b4bd56eeab8c4f44a51ae2"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_security_tools/0.1.4-1"]
+commit = "7e80e3d1f45d3569d15c31efb474314592ea7967"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_security_tools/0.1.5-1"]
+commit = "ba0d5e656122d8ec1b9787e35f04151ac180d959"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_security_tools/0.1.6-1"]
+commit = "8e50623669a6a7c58d6ca9949dca3c75e452ce64"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_security_tools/0.1.7-1"]
+commit = "f09ff96bdae3f5debdb42572e90afb2cf2aceb3f"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_security_tools/0.1.8-1"]
+commit = "287be394afef05067ffa6cb248e34fd8abd74b6c"
+seen = "2026-12-20"
+
+[tags."release/humble/zenoh_security_tools/0.1.9-1"]
+commit = "9b9f54a3eedf49138f01a90e119b123d4a2286c3"
+seen = "2026-12-20"

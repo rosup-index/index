@@ -1,0 +1,509 @@
+url = "https://github.com/ros2-gbp/microstrain_inertial-release.git"
+
+[tags."release/rolling/microstrain_inertial_description/4.1.0-1"]
+commit = "9b9fcee92da6e53a1f261c3f22134b2e0a633daf"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.10.0-1"]
+commit = "ebfaeaeac63508e7b964898ebb54176979fbfd25"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.10.1-1"]
+commit = "fd15ec67bee9192b817945ef8df7dce2232fa325"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.2.0-1"]
+commit = "17130110c6f974f44d2da6f3717bcb40eb7b550d"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.3.0-1"]
+commit = "b9ca3aa67ec99327754a8eacf7401c07d193f423"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.4.0-1"]
+commit = "872a6ec93d23a1df64741068b7f0e0e1eb93b7d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.5.0-1"]
+commit = "273169e511a3b00479e38f81bc430465e08602aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.6.0-1"]
+commit = "bcfa3173c639a7a1d81ea60a6935ae28ddaaa35a"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.6.1-1"]
+commit = "b9fcaef35695584b87d3864ae580487130c557c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.7.0-1"]
+commit = "98e26bb42fa8105ef76dc98374021fc6495ce68f"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.8.0-1"]
+commit = "5e627cbd9ea5a2f07d7c47d2a454cb20e06673ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.8.0-2"]
+commit = "0a1fbc7d586788149f92d84f30d748ccd06448d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_description/4.9.0-1"]
+commit = "47c7c3cb42c63199ebb0948fa0d6515a8453ae0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/2.2.0-1"]
+commit = "b497b3c57ea57cb37e355b41b34c682ff64e26f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/2.2.0-2"]
+commit = "9dd2363c56217394df92e1f00c837d446a878fc2"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/2.3.0-1"]
+commit = "fd527e4f36be2e49f2ad1d22bff2899ccd037bb8"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/2.4.0-1"]
+commit = "a1b592ce2c3d1b372113d738fd235ffb54d4cde3"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/2.5.0-1"]
+commit = "2d2388b2ce1f3e73b515c1f05f8444a9ecfeb312"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/2.5.0-2"]
+commit = "f4f80b8d11a54d2a05a452d6071f38ae5ee57150"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/2.5.1-1"]
+commit = "21ecf88faf54b8602b7a38d4a6823155ed53acc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/2.6.0-1"]
+commit = "8d83d9a557daa567bffa5f747b96bcd5ab85b59f"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/2.7.1-1"]
+commit = "660ed8b2d082c44cd964796f4b2164763d7e8a46"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/3.0.0-1"]
+commit = "fef6be8a4d5515f2c0fcfa1c65f1842a6ac6f377"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/3.0.1-1"]
+commit = "0f07b53bcfadb2ae81fef80d64d2fb76edb4cd14"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/3.0.1-2"]
+commit = "77a8f9555a342b7de2f7c6e58ff49ff4e8e5978e"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/3.1.0-1"]
+commit = "ec26fee29137884ae76732e702cc345c3af0da29"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/3.2.0-1"]
+commit = "8a6922678fc2a7d288b894d7f9534004124f9c00"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/3.2.1-1"]
+commit = "7644b81136362cf21affef62778c7f9d5fc72c15"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/3.2.1-2"]
+commit = "c5203fcdffddd5099e0bf9e6d5e19c1432fb588d"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.1.0-1"]
+commit = "e1754d7b6b36f74f7a70dd81e8875474e17fbd47"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.10.0-1"]
+commit = "bb95203cc7f188f159da2cb506f782021bb776bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.10.1-1"]
+commit = "53750b06b0173f115a08a0d4595ff96f123a4e85"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.2.0-1"]
+commit = "3384c75d4ed35def68b8ef36f5a89c235645bf6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.3.0-1"]
+commit = "511879424371ef2b4fd2f6b9a279cfe7f6139417"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.4.0-1"]
+commit = "8e5cb8e24f01de6a83098d7816861282426d68b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.5.0-1"]
+commit = "f8a1d6dcff334c7dbe6f805e8348b8f5a594219c"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.6.0-1"]
+commit = "4e9f4d13fa03d36b0a8fa9b05195ea24b4e71275"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.6.1-1"]
+commit = "d5429362b6c1a5a894bfa739da355e2c8fd668f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.7.0-1"]
+commit = "cd076fe357be21580ebe2d6a2c8d9b75618befe2"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.8.0-1"]
+commit = "1ac9acd53e2208f2b7932437652135cd47759834"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.8.0-2"]
+commit = "e1009a8296a5f586ce4bb0113eef50d4ce337414"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_driver/4.9.0-1"]
+commit = "4313609c78207a9cbd5c67681d42cc795c0deb89"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/2.2.0-1"]
+commit = "dc0df39dcd0516c823f9818e1784370c75980412"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/2.2.0-2"]
+commit = "2a734aab9bbe8c7a971a5fd7ce1aa4201d894e69"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/2.3.0-1"]
+commit = "ebc47e0ae0bad0c791060dfe9f72dd8966f2fd49"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/2.4.0-1"]
+commit = "9ca8c60f2a1cf0472f48af9cfce1fdcdec991e65"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/2.5.0-1"]
+commit = "ea6accc44b07a1d40f84264e6918b7b96c5bff02"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/2.5.0-2"]
+commit = "93f603a25e8252d5e27f54e70b81cd5d9671ebcc"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/2.5.1-1"]
+commit = "622d504c6cf96c6c8a5102016bb960c9c9b1481d"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/2.6.0-1"]
+commit = "c30eb3d17684cd82e1d8ae1259b34e85b400ef3a"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/2.7.1-1"]
+commit = "a27261e61b9006b90d4039159bba8b2d627b010e"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/3.0.0-1"]
+commit = "b7599ebc75a0582aee4bda22701b81870c377d2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/3.0.1-1"]
+commit = "acd3d736fb823fc1986d6e2b1d6613110280c888"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/3.0.1-2"]
+commit = "0a11c7ede858286a9db03c69ffc4227ee4e7612b"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/3.1.0-1"]
+commit = "88e1c4050f93fa8bbe3c7f4f0c5d9ec73787b97f"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/3.2.0-1"]
+commit = "eb0a8c8a73515679f85e3cdedd504737c972b4d5"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/3.2.1-1"]
+commit = "b0866f4f3e3711db1df4493eb39eabfb2616edb2"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/3.2.1-2"]
+commit = "322de65e0bfbc68537c58a88bbe69ed5e4eca598"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.1.0-1"]
+commit = "934f9fccd8cec06a8317e4c525c257225cb54e60"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.10.0-1"]
+commit = "ad06f6f63afe7c0b3acb0768687bdd1ae4917f0a"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.10.1-1"]
+commit = "23daaacb4cae0835e77a3775a32efa6a3479ad0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.2.0-1"]
+commit = "c09a3c4dc6a937c420b1080adf6bf9e6c5dc6e65"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.3.0-1"]
+commit = "5781a7e495a5d40b544bda08d97b3366cde8a6c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.4.0-1"]
+commit = "20eec396cc8b70405d524d236a419958cf90a67f"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.5.0-1"]
+commit = "83c7db9f184244e0542c02d6cf226e1bba5324bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.6.0-1"]
+commit = "16668178779e2b95bea9c11925a0245cd4c12be2"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.6.1-1"]
+commit = "11c9799629f33a71e4d4926d4e2aacc113fac862"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.7.0-1"]
+commit = "a05cf69eb8901772cb1cb1c00c3318145577de3a"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.8.0-1"]
+commit = "a6ca1c1c990a9b910fbf88ef2f04b3f1746b1132"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.8.0-2"]
+commit = "1765586a799caee0fb1f23feef33774af6edacb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_examples/4.9.0-1"]
+commit = "5a41e9ae5fb6756f7c8058c201568ee56042c2fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/2.2.0-1"]
+commit = "13a309428e7ede8f1f400933d9f63f2d47095d3a"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/2.2.0-2"]
+commit = "7f0c2fbdd6274fa2319bc890ebcbfe95c89e1678"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/2.3.0-1"]
+commit = "62fbf3db6159de37448dc5954a8d200df794a84f"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/2.4.0-1"]
+commit = "5c97bfeb669bdcea009a36fbeba7f3036cef7a87"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/2.5.0-1"]
+commit = "247617e326f528991945327dc9d5fc19e60af175"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/2.5.0-2"]
+commit = "ac96c8fb38e0cf7872f1e4d7a35f71a594e06349"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/2.5.1-1"]
+commit = "a755477d0c4f63be2ae4aae0d7694fc27f3b7b91"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/2.6.0-1"]
+commit = "721be509170afe2c5983c530e806bf50563753d3"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/2.7.1-1"]
+commit = "9e1350ffc66cd7b0568310ce12456924cd31dde9"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/3.0.0-1"]
+commit = "4123b114b82492df02e175a49d2b7fa527877393"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/3.0.1-1"]
+commit = "d27b21dcd811372f6b23a2196c97ca5902ddd639"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/3.0.1-2"]
+commit = "f18f6b1ef56934cae86cf346c33c51619634229b"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/3.1.0-1"]
+commit = "fe4e095cb84f9e46cc83952718d14b77fe891044"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/3.2.0-1"]
+commit = "4caeccbe75b6b135b3ba8d7e45042e8a9bcd023d"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/3.2.1-1"]
+commit = "e44b3b61dd3bd796f65de140ea4fba412cf842da"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/3.2.1-2"]
+commit = "9e3b0c6d8aad92ade9ea3990380080605d282616"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.1.0-1"]
+commit = "bfd0dd5ddbacf3be11ede16889183a3fe6ffb566"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.10.0-1"]
+commit = "e79cbdc7eee15cbf12194d44b58935c29cb84649"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.10.1-1"]
+commit = "df600852d72cc2a4eb661f9602d6754c16abb2ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.2.0-1"]
+commit = "0d4519d37867b318c1a0cbe5f7175d03c1f3681d"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.3.0-1"]
+commit = "25dfc5a557004e2f71383cd20bc807d3f4c2b680"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.4.0-1"]
+commit = "491c39c8910a364c2f88349fec836dbcb198f1dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.5.0-1"]
+commit = "6240337c9571e0de2fd7194741116f0105a47ec7"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.6.0-1"]
+commit = "ef105750afb88e3fcfa4a40d0c8324eaecbead47"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.6.1-1"]
+commit = "2aa70ea2c59d90c79fa2776f3adfeb7ed72097bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.7.0-1"]
+commit = "6a3d41dda9ecaaeb3cc1f4643b3f0fe77ba56a15"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.8.0-1"]
+commit = "f1f77f7eb3a46de6ad9d52d9e3a9e15699e630ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.8.0-2"]
+commit = "940f6e111d3ca5cb8f5119f799160f85d932fa19"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_msgs/4.9.0-1"]
+commit = "647c16d63537bf02f16de37316a86643c940ef04"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/2.3.0-1"]
+commit = "9313a890c94d6288599d360de1beee519c01a995"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/2.4.0-1"]
+commit = "5f814de20e4834d64e1a06397c10c338c34ca2e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/2.5.0-1"]
+commit = "a123af86e893372c28b42a2df3ff55ab5519abd5"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/2.5.0-2"]
+commit = "c7f5099d1c8ebc7668b96783adf63c6dabc213fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/2.5.1-1"]
+commit = "808f1baf2e44e6d325b8c0d8f3fc06aa08b3f118"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/2.6.0-1"]
+commit = "ce06d93e5a5e889c422c6e025af12996591a4706"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/2.7.1-1"]
+commit = "69bba66378fd84450ed7dab53b4451f153525937"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/3.0.0-1"]
+commit = "ba9c3650fb59920e4ca2f2fda2f7f534bbbc1527"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/3.0.1-1"]
+commit = "0de67da3495471f6d7e0bc00f9c6aef6bb43273d"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/3.0.1-2"]
+commit = "9a3432ed95a5ce980d5aa23d45782f6519e91a04"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/3.1.0-1"]
+commit = "b2e2d4b2dde8b2c7444b17669f8b4216531e0a44"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/3.2.0-1"]
+commit = "3d2e34a90490dbdbd3aad1330b372f6ea43af773"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/3.2.1-1"]
+commit = "2bc61a144b6f071c09dee78f46b28e962b9db7ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/3.2.1-2"]
+commit = "bae6a3f7d413f075a0f2c546fbaa9534c9bb0cb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.1.0-1"]
+commit = "cc99e3976806b4ef60eeb1278084ccf3e4d9b75f"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.10.0-1"]
+commit = "07298c5dbd59037d34ca6a0dc8bb9a742f31ea17"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.10.1-1"]
+commit = "d49308e078eb45ab70efd74bdef1f8ff5337cb20"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.2.0-1"]
+commit = "6dd4ba7c1bd4d2111f35ca6554ee97744d7cdb7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.3.0-1"]
+commit = "6bf54c3d71ef19c28bea5a873b658a9a1d0dd61c"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.4.0-1"]
+commit = "bf0778695ebf5e99022c4dd81789ab1c6773f193"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.5.0-1"]
+commit = "1108a0977b5245c5778c9d4c11de7a0b08b289b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.6.0-1"]
+commit = "3dd0ff3a2da1561d4b659164f547f7ca8d37c721"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.6.1-1"]
+commit = "bb0bea59a329365dcc59a39367fa27e3d482da1d"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.7.0-1"]
+commit = "55218888768228accb5d52a2c08dfd4b0ef107b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.8.0-1"]
+commit = "f3061e4b643394101b6e8adfc12c151881244a98"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.8.0-2"]
+commit = "a3c2a28afadacc901a40b8ea37b9881b2c88e9bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/microstrain_inertial_rqt/4.9.0-1"]
+commit = "80a23be4e229f1133b2b18ddf7ef8fb77d8260f4"
+seen = "2026-12-20"

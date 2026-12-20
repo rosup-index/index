@@ -1,0 +1,57 @@
+url = "https://github.com/ros2-gbp/kuka_drivers-release.git"
+
+[tags."release/jazzy/fri_configuration_controller/2.0.0-1"]
+commit = "a15b55c8b5e5ddcc4e1118aff4ddf1e3d0dc384d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fri_state_broadcaster/2.0.0-1"]
+commit = "e3cd2cc3c022176ff52726ba95cbfa46ea32fc7c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_group_impedance_controller/2.0.0-1"]
+commit = "8340944d7829587a7e45e50856bc53f6b6f53876"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_control_mode_handler/2.0.0-1"]
+commit = "a610462234fabe30c77cf2a8e266982047dbf83c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_controllers/2.0.0-1"]
+commit = "efaa3a584934f88eba1487ce517e178a085a64ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_driver_interfaces/2.0.0-1"]
+commit = "ffc88c6a64b4c4d69709a6c4574a5a5549024f05"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_drivers/2.0.0-1"]
+commit = "a12a8aaf5eb8e20f0c3e63a69f98f0d685b324ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_drivers_core/2.0.0-1"]
+commit = "f803658b29a5317017a8f200f19b8f9dd000977a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_event_broadcaster/2.0.0-1"]
+commit = "b5325333f66a8de45742902167ddb58bd8b56a73"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_iiqka_eac_driver/2.0.0-1"]
+commit = "43bf39dc3e805d57c89a99f8e4f92b7afd045784"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_kss_message_handler/2.0.0-1"]
+commit = "02cea89c173f918cc16d56d21ad4f277858965dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_rsi_driver/2.0.0-1"]
+commit = "d9e7eb52222017f5ca1c6423c4f4c3f805999697"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_rsi_simulator/2.0.0-1"]
+commit = "c6601282c58bc803abe764d9020ba8c456b67b40"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_sunrise_fri_driver/2.0.0-1"]
+commit = "3fce77cd1f6905e171f7ad2a6e6840913825227f"
+seen = "2026-12-20"

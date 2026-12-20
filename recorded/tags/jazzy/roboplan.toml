@@ -1,0 +1,277 @@
+url = "https://github.com/ros2-gbp/roboplan-release.git"
+
+[tags."release/jazzy/roboplan/0.4.0-1"]
+commit = "beb426a71e130f456a932783ea3f55633a79f292"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan/0.5.0-1"]
+commit = "14ffca3316a6623288b0e5028f0292c7e026b5b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan/0.5.1-1"]
+commit = "659bd47b0f2b25601df603f64e0bd7f6621af309"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan/0.6.0-1"]
+commit = "005132cc4e66acaa99b7e75c2b96e12d7043fe2d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan/0.6.1-1"]
+commit = "c8a91a1ee173b2c5948c1148f7bf10d01c1e6cf7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan/0.7.0-1"]
+commit = "ed47ba3e91636f653aab09692160bc52443fd132"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan/0.8.0-1"]
+commit = "1c4275514d2f7252620494d5b53c16b7ca4ad48e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan/0.9.0-1"]
+commit = "1108be2c7f62e0d27b912bf62fe255cbaa9f8b03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_cartesian_planning/0.5.0-1"]
+commit = "0d98a23ffc9e86bb57db430ae5efc1e26d67b72d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_cartesian_planning/0.5.1-1"]
+commit = "7425a117bba6703222bd7eec1ec1390aaf8ec29e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_cartesian_planning/0.6.0-1"]
+commit = "3e12cf9b3884bf84023afe68978db4743b47f44b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_cartesian_planning/0.6.1-1"]
+commit = "802860d9772b7866e13cef33a61ca573540771a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_cartesian_planning/0.7.0-1"]
+commit = "4ddaabe395d07c84f8318a9706d0ab963beec91e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_cartesian_planning/0.8.0-1"]
+commit = "9b1358b28bab8ab40da9ca5eacbb937d3e45300b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_cartesian_planning/0.9.0-1"]
+commit = "789e4eb20c64380eb4696b642db179e85a150838"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_common/0.7.0-1"]
+commit = "ca32b3ce71c962c169bf9cef8914966b52655803"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_common/0.8.0-1"]
+commit = "5dd6152e2c43d33fbc8cff5fe1267d47bf4c7cb9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_common/0.9.0-1"]
+commit = "e9bf597a77f40fbcfaf27d9344681c7050c4262b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_core/0.7.0-1"]
+commit = "2a03e76ec45a234364e54f7286d2e975b77df9aa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_core/0.8.0-1"]
+commit = "085495df5650eca7fe48c369f2734ce9a56b58d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_core/0.9.0-1"]
+commit = "7cf797dd1b7fcb7dacb9fb84b02d6b76654476e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_example_models/0.4.0-1"]
+commit = "9e43bc08eb75a1cda434a04dae4951e1c8ce2e76"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_example_models/0.5.0-1"]
+commit = "8d567d10dc5afd4e12fe0cfbbd6d93053e62258e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_example_models/0.5.1-1"]
+commit = "458aa39fa33d985c6da71d4fd7fb02b680dfc6ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_example_models/0.6.0-1"]
+commit = "d4bb744adbb74dbef765077f4a3ead1505113f82"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_example_models/0.6.1-1"]
+commit = "f9cc1e51d1a1260f453feabf6514dc0cd562071c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_example_models/0.7.0-1"]
+commit = "ddd1b5e8ecbc3998c4aaf7c65f19cdf80ee27d34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_example_models/0.8.0-1"]
+commit = "6962f2311cf4e436d9149b14e75e18b51b72c17f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_example_models/0.9.0-1"]
+commit = "43d3bcbacb242a06d32f49588145cbc656ad0d1f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_examples/0.4.0-1"]
+commit = "01b0d89803369b92dddef09bd7eadb44d4aff2af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_examples/0.5.0-1"]
+commit = "ad82c8ed24d848a47a25ef9a7dee802192ae574f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_examples/0.5.1-1"]
+commit = "1e0de5620c6e28c45b4808e623fe9c7bf9f1dcb1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_examples/0.6.0-1"]
+commit = "78209f00ce4516094be00726eabb828571ae9171"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_examples/0.6.1-1"]
+commit = "a15942082601d0955a082d2b88facf341de19965"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_examples/0.7.0-1"]
+commit = "617594368ac18bbc1d9ad62bec1627998b94edb2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_examples/0.8.0-1"]
+commit = "c4c780579f53ca03bb143a028c899135b6d5ea34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_examples/0.9.0-1"]
+commit = "a8076004dee06285aeb5bf3f5c32cce7aaad8399"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_oink/0.4.0-1"]
+commit = "a14b9d60219c0732897a23af66ece74d605bf865"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_oink/0.5.0-1"]
+commit = "f7c1794c89d268b06c89593991d129de83b267af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_oink/0.5.1-1"]
+commit = "a0503cce29489b79932cff79fadf95e63e1d6eb8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_oink/0.6.0-1"]
+commit = "e009dd7b70a2dea10cecc196bfa05e87b9947570"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_oink/0.6.1-1"]
+commit = "edffecaeddbd5d448c70199eb1efa7ca03a9ef54"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_oink/0.7.0-1"]
+commit = "7942eb70336ff210722c28e31266582fece077bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_oink/0.8.0-1"]
+commit = "f832245c749d2e9818cd88043b42147fd371e295"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_oink/0.9.0-1"]
+commit = "a0e588757ca0aed4e96812bfe89a14ddb7617c37"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_rrt/0.4.0-1"]
+commit = "79ff82dbd5b9c8ceb5d2379ea5874d61eb6c4409"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_rrt/0.5.0-1"]
+commit = "8bc46d341df66f3025d1826eb47feecf83d25c3c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_rrt/0.5.1-1"]
+commit = "b87c239f91c77809a196c2b49d3864243fb747ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_rrt/0.6.0-1"]
+commit = "bba61776904898b330ae36c12edde4ab17d18b8d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_rrt/0.6.1-1"]
+commit = "eb4dedf1fd4ac1462a09851371920f44e4294f9d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_rrt/0.7.0-1"]
+commit = "8b0a655b3fc02a167a697c45a7570857e67289af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_rrt/0.8.0-1"]
+commit = "2206e3d5a99ac25df791c7720058263c3f7d5e25"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_rrt/0.9.0-1"]
+commit = "5f2628833ebccaafedcf9b632861e321d335aeec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_simple_ik/0.4.0-1"]
+commit = "3cff6e20ab62ee0f926ced12b53714f3850b0ac6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_simple_ik/0.5.0-1"]
+commit = "16be3e14844080c1554da7874936b9a127586d85"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_simple_ik/0.5.1-1"]
+commit = "920fa4afbefa2ffd74908bfa02fb5b932205560d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_simple_ik/0.6.0-1"]
+commit = "170711c4ad4465970c427e4b90b837fb6b634493"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_simple_ik/0.6.1-1"]
+commit = "214ef9ef3554582ee36028d147dd3dd4d005e7d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_simple_ik/0.7.0-1"]
+commit = "583d41ff256e5e69934bb2224470afbeae6ae3c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_simple_ik/0.8.0-1"]
+commit = "129d4c2873d91bdfb7434aab2b6c892d80f1e83a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_simple_ik/0.9.0-1"]
+commit = "06280586c8bef0b6490dc6224d18029b104c9e20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_toppra/0.4.0-1"]
+commit = "91b97b43af53b5ea16c01ccbf5983e02786ed5f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_toppra/0.5.0-1"]
+commit = "d52c0fbd2e361e7a048fe51cf467bd53b6d74659"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_toppra/0.5.1-1"]
+commit = "113f002035da84c6060feec01e9bdcba21598931"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_toppra/0.6.0-1"]
+commit = "bde30145c2101573809701b25786d40e00b5e960"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_toppra/0.6.1-1"]
+commit = "69a29695b7e018d0d6c2fed7a2036b5764e28407"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_toppra/0.7.0-1"]
+commit = "b67f9e3ffcff3a25e51c3b1cd8a87783148f4ab9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_toppra/0.8.0-1"]
+commit = "2cfe760c4ad9bf9c711681af16890a323256bf89"
+seen = "2026-12-20"
+
+[tags."release/jazzy/roboplan_toppra/0.9.0-1"]
+commit = "d9ff2bafd27bf06c74143cff9996dab506c09940"
+seen = "2026-12-20"

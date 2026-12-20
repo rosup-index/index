@@ -1,0 +1,517 @@
+url = "https://github.com/ros2-gbp/open_manipulator-release.git"
+
+[tags."release/rolling/om_gravity_compensation_controller/3.2.1-1"]
+commit = "543d60360d9734f7bce3910e45b417f1e793290f"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/3.2.2-1"]
+commit = "27e348aa92051fbdb49d2021664bdc305c7ec4b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/3.2.4-1"]
+commit = "50adf4955a74750dbcef231996d1576ea0fdb5be"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/3.3.0-1"]
+commit = "8f3dbd9bc6915fa373600330f1063c8824f19c9a"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/4.0.0-1"]
+commit = "a55acc59cf1d487c3a79b299d1cc6c59bb74f954"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/4.0.1-1"]
+commit = "007fdca55aaa661e79cad65ba4898ac79f6394c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/4.0.5-1"]
+commit = "8185fe4df156bc99b7d5f71615f03361f248ce8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/4.0.6-1"]
+commit = "69ec800e060bcd9d50c974fea9f37f78608f6bc5"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/4.0.7-1"]
+commit = "0b311701bcbd5fdd3484ce0dc9c894dd7821e7a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/4.1.0-1"]
+commit = "9a6c0bfd21adfc5f5b4bb62d4b473b998dbd7590"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/4.1.2-1"]
+commit = "58fd944d00d766896d4615f0be2c8d20142d8066"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_gravity_compensation_controller/4.1.2-2"]
+commit = "9dd483ada787a013c2c592780b0f54d0b0039f46"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/3.2.1-1"]
+commit = "968fd80aec87e2c769cc827ed190a3d699320d3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/3.2.2-1"]
+commit = "18b4fda94d666dc8068c48a3693525850715b466"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/3.2.4-1"]
+commit = "ea0131b0d41e1a583bd8547d194393e6fa241679"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/3.3.0-1"]
+commit = "92d9d152ce84b54eea84d9e91f2ce2aca01b6ca9"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/4.0.0-1"]
+commit = "3ec54e0eb95a4702b9299aaaba9e925f980a4bff"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/4.0.1-1"]
+commit = "7f33b3f6f9d8549114ec3bd0b7da57aa0f82cb53"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/4.0.5-1"]
+commit = "ef217b48c5741431c79b5c30ead7a8367403931f"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/4.0.6-1"]
+commit = "ad4f0c2f732d5984cab1ed6d74493279baedc2c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/4.0.7-1"]
+commit = "4cd3bfa7808745207db128fbe3c8bab7248e66bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/4.1.0-1"]
+commit = "362585e0884012a7b98dded153ed4a6d2fa63924"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/4.1.2-1"]
+commit = "26146ae2b5c00af8151f1e87ff3db3f48c4c5360"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_joint_trajectory_command_broadcaster/4.1.2-2"]
+commit = "9b490aff99d60c49e259f401dc0d0f8724492810"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/3.2.1-1"]
+commit = "57bb3ebc03cad2f2fb57e2a1fb9daf7d513a9891"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/3.2.2-1"]
+commit = "87b8973b5a16ad8c18265e008427353ec7a3bbe7"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/3.2.4-1"]
+commit = "70eed882193a2b97d29eba2aeb06b978f6c8fb57"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/3.3.0-1"]
+commit = "18e968c8c1a4f6ae770c32b62633d7b2927ca440"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/4.0.0-1"]
+commit = "aeea3104f6f266895ae9e6d5aa4d899a356a0d95"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/4.0.1-1"]
+commit = "ebbe604bc684224a7265c2667141d801859532bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/4.0.5-1"]
+commit = "1dc39ae6d1d10a46103708d929a820748aa55b67"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/4.0.6-1"]
+commit = "66b34ff16689c405e58a1f89ed3136361044094f"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/4.0.7-1"]
+commit = "052330a8a7de46d2d1b3ae2f240e75ed9e243b82"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/4.1.0-1"]
+commit = "6c513565d8cfaa6700dc0559161c206a170b0ad3"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/4.1.2-1"]
+commit = "3958dde31cd058810c3d782bb0f903019939511a"
+seen = "2026-12-20"
+
+[tags."release/rolling/om_spring_actuator_controller/4.1.2-2"]
+commit = "bdd0f36bba2c6ef18f7e828678d0b8fdc6edb92f"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/3.2.1-1"]
+commit = "1aeaebd2c892d234faa0ab6416bb4d48850e2fd2"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/3.2.2-1"]
+commit = "b3dad4796ea3dd532bde6cbba526fbff5f06e937"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/3.2.4-1"]
+commit = "38324f65076e723a3f3799f47a718f47420992f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/3.3.0-1"]
+commit = "7bdac2a346e83d5e5f42fd174c93b2e03e195855"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/4.0.0-1"]
+commit = "d195d12bc04f23bd66a53cb5a8ef72032ac4573f"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/4.0.1-1"]
+commit = "ba8f82d8b61ca7d3f30be42409a07a515e5580b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/4.0.5-1"]
+commit = "acc86dc583ee7da27d4b09a90cf980a32ee348e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/4.0.6-1"]
+commit = "224d1515b2ef58db6d448041791afa15c532268c"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/4.0.7-1"]
+commit = "20769bd8ddd4379049993b30278d91d3fc71a4f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/4.1.0-1"]
+commit = "fa6a8579b7eb3b759c24798ddca8c03eae984b4d"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/4.1.2-1"]
+commit = "5ae9d724529740ad76d5f987b68bb66a2455db38"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator/4.1.2-2"]
+commit = "44676802c3777b82cd570ab80421ebfc10450aa5"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/3.2.1-1"]
+commit = "5cf88f9adf5281a8c6d8e5befbe24c457f0cd45a"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/3.2.2-1"]
+commit = "3263f6acc1217a73ca71797a521cd9ef34da39a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/3.2.4-1"]
+commit = "78b36c99915fb15f1077cbbee5de0de2be86fcee"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/3.3.0-1"]
+commit = "f1ac464d01b2db5bf82295efe6b7ab16b82b7efc"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/4.0.0-1"]
+commit = "dc2b39eed0d5b807cf987f08627c1a80e0472f41"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/4.0.1-1"]
+commit = "2db4ac16de3c83e1bc2157b4da74585ad13e0c34"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/4.0.5-1"]
+commit = "a37f6dffdb02216bb3b1f84f439fcd871a5c3747"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/4.0.6-1"]
+commit = "c86ca9fce6af53b6e46af0eb4a6e34b47b518584"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/4.0.7-1"]
+commit = "6a18b66aae005bf2072802ba3580a3424bb8cdc6"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/4.1.0-1"]
+commit = "4d5d55b67f88314b570151168f20a65e8c1dcddd"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/4.1.2-1"]
+commit = "1895b03501b921a92c6981213cb47baff26dd35f"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_bringup/4.1.2-2"]
+commit = "cf2796f8748cb7928f5398264eb5c88024dbdeb4"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_collision/3.3.0-1"]
+commit = "3a66d62d50f48a1c700ab28f4c7e3c9287a261ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_collision/4.0.0-1"]
+commit = "e8d3fadaeb6d0ad050812656e3fe0b65a82c0f1c"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_collision/4.0.1-1"]
+commit = "749e7af43b69caba5ea8290ab13be447d0d21499"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_collision/4.0.5-1"]
+commit = "f54a8832d137f8a476a9d5a25145bca281c239f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_collision/4.0.6-1"]
+commit = "8a1f40a21d155076eee628052a49b861a7d47d79"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_collision/4.0.7-1"]
+commit = "e44a591b1f7142ebe094519533e4450029d17fbb"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_collision/4.1.0-1"]
+commit = "926fa0e2680e582246ca5f875fa64c780e947ca8"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_collision/4.1.2-1"]
+commit = "4ad1c6d9ea6ed05078c29463d3ca3379c02d2d37"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_collision/4.1.2-2"]
+commit = "5eba21f29a5cf78e2cce13a6c4388e0ce88fe4a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/3.2.1-1"]
+commit = "2e2493631ea760de36924a6a78d790ef65a3c728"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/3.2.2-1"]
+commit = "60fc42bae98d8cdb761ffb4022bc7f0f7973693f"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/3.2.4-1"]
+commit = "a833d01c1e1408bba1c115aade4db13169702e02"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/3.3.0-1"]
+commit = "df685d16f697e9e5bb294fc794fbc780d581a610"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/4.0.0-1"]
+commit = "ed3bba841b91cffdfc5d10cb29086f128344bf2e"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/4.0.1-1"]
+commit = "caaf67ac9ecc08c25956054c0249e3cb0070cb74"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/4.0.5-1"]
+commit = "df2234d5980d81f790f29a69c53ad4e1eae31a0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/4.0.6-1"]
+commit = "2fb94c0fcd29234f26c14adc99633b977985daf9"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/4.0.7-1"]
+commit = "77a749205010cf95d3c0bec9c1ba6ff66e356b4c"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/4.1.0-1"]
+commit = "c0af5dc2ab2e178229b5f9241aedd597f6bfcb24"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/4.1.2-1"]
+commit = "97c539b2d5c8ad15eb231ecf2d3c519c738f740b"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_description/4.1.2-2"]
+commit = "125d64724ec5385f1536d1568347e1e16f1f6217"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/3.2.1-1"]
+commit = "2536737e7e314e4156ce18bd70124dad829cdf88"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/3.2.2-1"]
+commit = "1d9293a15ca18ef6c00f139b9003272475ae9cc2"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/3.2.4-1"]
+commit = "ba92ae5c9ddc63ca90ea363337c65e709ba8a0da"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/3.3.0-1"]
+commit = "7587357a8c8dd6734b0fc546d7b5a098d25f694f"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/4.0.0-1"]
+commit = "0143843a0de419e9fda58d67cdd2a9508687f9d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/4.0.1-1"]
+commit = "4d77bd117526ca5a976f530176fedc8619b29b7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/4.0.5-1"]
+commit = "90ae44591de64b721158f2ebac1dfa9c3371fd11"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/4.0.6-1"]
+commit = "e33160813f2c8ffd7c91ac4012761ce07817cf7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/4.0.7-1"]
+commit = "024ac6b979763630d3a8e975e9b80e99b7a7d26d"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/4.1.0-1"]
+commit = "6505281fbd64ae7e311ea747d6153c9506facd26"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/4.1.2-1"]
+commit = "1b8f6bbf5124ffa88c42078d1bb64fb820ef8126"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_gui/4.1.2-2"]
+commit = "319286080a356cf7e5fba6af5b9392d7df9c4c54"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/3.2.1-1"]
+commit = "707be305f48750f54042a5aaeb719116885071ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/3.2.2-1"]
+commit = "388372f656e19d83d051d4c2df8946239795946e"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/3.2.4-1"]
+commit = "6a3ff34336975ed049cf6d75be3414eb073e70d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/3.3.0-1"]
+commit = "8aa3ec60dad8b42c65b350d66f588368ad38f3d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/4.0.0-1"]
+commit = "751007849d49438239c0c864e05d4a3d2abfe8cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/4.0.1-1"]
+commit = "fc56f9adbaf354533b51454601759be8307ca636"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/4.0.5-1"]
+commit = "e8ab4526914a07d2f07039e27c3227520a1da021"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/4.0.6-1"]
+commit = "338a2e51bb9b11b6f46217c328c4ced8949bd8ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/4.0.7-1"]
+commit = "7643db0d4de59ed32c21674182096ed1304450fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/4.1.0-1"]
+commit = "545ff136845521b4bbdc8a1ee6a03fc0fdf83c5b"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/4.1.2-1"]
+commit = "9984ca1cd2d9624694c704f40fb07bd8de8df020"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_moveit_config/4.1.2-2"]
+commit = "3365ea45416cfd7d14261de96c8fd8de81fe5429"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/3.2.1-1"]
+commit = "ee190707f2a9de732f1095c46f8f45c0c762d802"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/3.2.2-1"]
+commit = "0f487dd3f9aa598d1c927c9bf399eba10ffc5121"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/3.2.4-1"]
+commit = "8c37f2d40e4cb91364bfe459d62f8e93e874e34d"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/3.3.0-1"]
+commit = "62e0a50e4af35cd8568bcfcd730371ac09e1e658"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/4.0.0-1"]
+commit = "d946d1938200c97101d5dceeeac149c9f9bcce5f"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/4.0.1-1"]
+commit = "65389b4b7fa190528d353ece82c50e159a3c7ada"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/4.0.5-1"]
+commit = "9d8fa032d2e1223dec40b3197ad261a311402918"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/4.0.6-1"]
+commit = "e79f3dad14032b0175704773f115f0c9fea745df"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/4.0.7-1"]
+commit = "878ada04273395c45c4ec4fcfe95c95e09a5ee94"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/4.1.0-1"]
+commit = "edc8ea456fa621f9e95d9a1e3d8975d65c411b86"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/4.1.2-1"]
+commit = "13d877cce8042a2afe300a78ace318eae8c5f246"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_playground/4.1.2-2"]
+commit = "a1afcc7611e3922db606923aca2dd2c89ce5312d"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/3.2.1-1"]
+commit = "afa1c67e0b8789613a104299b208da1787771876"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/3.2.2-1"]
+commit = "9769634438ba2f1caa7cd93681ddbb325fc8ef27"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/3.2.4-1"]
+commit = "2f4601f1930ddcb6304812ace5f193c28dcbe6eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/3.3.0-1"]
+commit = "41d288a691c57f19836504da467a63d6ab28a290"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/4.0.0-1"]
+commit = "0a1c5a283923facd1240e6b9cd0f0f36389b4593"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/4.0.1-1"]
+commit = "dbae50a0cbc068d290dad05bb16b93c627b6ad1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/4.0.5-1"]
+commit = "b8e8242bd9dd81cf93ee1d83605bda019069f52c"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/4.0.6-1"]
+commit = "d23dc799811af1f8fcf8c586169baa4b71d1ee28"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/4.0.7-1"]
+commit = "6aa4a2ac0fabfd432b502545cc0cd0e13b31e087"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/4.1.0-1"]
+commit = "17d18d1dc8e589fa2b48de8f76d6427995de15d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/4.1.2-1"]
+commit = "2b770590af2484bf964f743d8f7c1b6316a98147"
+seen = "2026-12-20"
+
+[tags."release/rolling/open_manipulator_teleop/4.1.2-2"]
+commit = "2305e2e27d1826f195339e5806693846a05edfa2"
+seen = "2026-12-20"

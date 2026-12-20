@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/astuff_sensor_msgs-release.git"
+
+[tags."release/lyrical/delphi_esr_msgs/4.0.0-5"]
+commit = "40943a9fa02f60a082cce90f72c9d70fb378aa36"
+seen = "2026-12-20"
+
+[tags."release/lyrical/delphi_mrr_msgs/4.0.0-5"]
+commit = "89f9ae10ae75583357b200506cc576a57fea08b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/delphi_srr_msgs/4.0.0-5"]
+commit = "4e150a984b836b70f1311dc59c6c8fffcb919fa0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/derived_object_msgs/4.0.0-5"]
+commit = "9c39c56e1fb908366d2b921dd533481af9d9bc98"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ibeo_msgs/4.0.0-5"]
+commit = "b862f300ede8814fba7803e5a654cbb0d3c67e96"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kartech_linear_actuator_msgs/4.0.0-5"]
+commit = "cff84d5841810e7807f20c83269213b570c33351"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mobileye_560_660_msgs/4.0.0-5"]
+commit = "adaa4bff03d35ec8df79e9886bddc3f9dac5a11f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/neobotix_usboard_msgs/4.0.0-5"]
+commit = "159da242baa34dbfd29eeda50404b3c7e0f28bd3"
+seen = "2026-12-20"

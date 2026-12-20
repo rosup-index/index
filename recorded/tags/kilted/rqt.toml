@@ -1,0 +1,81 @@
+url = "https://github.com/ros2-gbp/rqt-release.git"
+
+[tags."release/kilted/rqt/1.9.0-2"]
+commit = "ae0b5ee6c484e072554b15984093f4bbc1ae8946"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt/1.9.1-1"]
+commit = "bdd635a1556c6df0b75cb6bccb36bf9f8f94d7d2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt/1.9.2-1"]
+commit = "bbf77eec4fc74447fc0ba5cd11cf4b017be43891"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt/1.9.3-1"]
+commit = "86da00eb00921a7a413d7deaca5e7f12b21983b2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui/1.9.0-2"]
+commit = "bcd7088b75d6f4624451fc38600e8678af0f6eec"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui/1.9.1-1"]
+commit = "86c15d3fd44981b2a6048518535397850363e74d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui/1.9.2-1"]
+commit = "534d647b31d43a918263c48e247285ea113f8acf"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui/1.9.3-1"]
+commit = "e08271bb081faa8a9645ba1bb4e4281e5f33da39"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui_cpp/1.9.0-2"]
+commit = "244285b611b3d115e64213c7c94620fa6261a8da"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui_cpp/1.9.1-1"]
+commit = "1ec947408acbcfbebb91bf9e3e26fc955668cdfe"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui_cpp/1.9.2-1"]
+commit = "f2043d13fa3809a8cbcdb33a953cf87cd381eac2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui_cpp/1.9.3-1"]
+commit = "64286245a23e6c0fceca9d6d58c24a98f8b57448"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui_py/1.9.0-2"]
+commit = "c488da0613578edb0c9b9b26006fdbee3e10057d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui_py/1.9.1-1"]
+commit = "3ea41d22e15113afc7a211675bbecb3f325f4e47"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui_py/1.9.2-1"]
+commit = "1595a93746247e35143bdb48f483f1dc56966376"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_gui_py/1.9.3-1"]
+commit = "c9daa88e52d6839c0b03dbf726c1cd4443f8cca4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_py_common/1.9.0-2"]
+commit = "872b82cd03837ac6e02ae77a608603d94712571a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_py_common/1.9.1-1"]
+commit = "a2ea96410f84e7306ae30daef24b72d6832e1ca4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_py_common/1.9.2-1"]
+commit = "b301e6083b8080d592f3d87b56f064b0fdc57acf"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqt_py_common/1.9.3-1"]
+commit = "80caad4d69900fad6d7d2330d844532fb4f1ef96"
+seen = "2026-12-20"

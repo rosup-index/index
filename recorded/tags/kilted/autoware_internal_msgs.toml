@@ -1,0 +1,21 @@
+url = "https://github.com/ros2-gbp/autoware_internal_msgs-release.git"
+
+[tags."release/kilted/autoware_internal_debug_msgs/1.8.1-3"]
+commit = "7cb33d7647501335ee42668b344c7feda9e2dda6"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_internal_metric_msgs/1.8.1-3"]
+commit = "0c2a93ef6b423a5c58e88f74e7528547e1485d25"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_internal_msgs/1.8.1-3"]
+commit = "8ff3a92b3d136dfbee14d75c9646c947cdcb1c96"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_internal_perception_msgs/1.8.1-3"]
+commit = "aa4f73644e9b310f69b2a67bb724a4156e89cbd7"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_internal_planning_msgs/1.8.1-3"]
+commit = "df8488451fd1e166c0e7653109361bacebe32648"
+seen = "2026-12-20"

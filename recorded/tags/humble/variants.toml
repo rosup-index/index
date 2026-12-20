@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/variants-release.git"
+
+[tags."release/humble/desktop/0.10.0-1"]
+commit = "6459921eda853474cc15df2bdf1228479c63e7f9"
+seen = "2026-12-20"
+
+[tags."release/humble/desktop/0.9.3-3"]
+commit = "7c419c747d01da18e25959af0596757f4ad7c29c"
+seen = "2026-12-20"
+
+[tags."release/humble/desktop_full/0.10.0-1"]
+commit = "a47f052fb2393dcc217944068975064b2ab3020c"
+seen = "2026-12-20"
+
+[tags."release/humble/perception/0.10.0-1"]
+commit = "2e16118c7eee6c0b31314b2f6d406449687a0e5f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros_base/0.10.0-1"]
+commit = "0017343a06fad0444e4792cfa54d4e89d4d49ecb"
+seen = "2026-12-20"
+
+[tags."release/humble/ros_base/0.9.3-3"]
+commit = "43ea5294949694baf2c004c7f6bac0f26bce8550"
+seen = "2026-12-20"
+
+[tags."release/humble/ros_core/0.10.0-1"]
+commit = "695dfbd84d7dc8cf8e9a20c7e520331b6efffed2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros_core/0.9.3-3"]
+commit = "76f0118dfc29c571586ad707b908b18cdb9fb3db"
+seen = "2026-12-20"
+
+[tags."release/humble/simulation/0.10.0-1"]
+commit = "344e6c8287249596d9e6013cf3e8371b0c254d2c"
+seen = "2026-12-20"

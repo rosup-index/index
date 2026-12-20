@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/rqt-release.git"
+
+[tags."release/jazzy/rqt/1.6.0-2"]
+commit = "74f9483352ef59abf5b390f088660c02914ee74f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt/1.6.1-1"]
+commit = "c3ad7c0816cbb38cbcba10cc70cb25c8e9f09766"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt/1.6.2-1"]
+commit = "eef738123ffc43c4f43b1334df95f83abc1e4d76"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt/1.6.2-2"]
+commit = "b1efbe79e8b68e0220489cb6736ec3b5a908061c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt/1.6.3-1"]
+commit = "9e8083a3d886def7b4cc9e40baaa7abc177300f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt/1.6.4-1"]
+commit = "4859722fbcc2ef9c8063f87f095e5dd5483609a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui/1.6.0-2"]
+commit = "8eec9c6a8d6951524a0d1fe98f9640ef8ef40267"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui/1.6.1-1"]
+commit = "feb696abe3b4314985437e8936202bffd0b6cbb0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui/1.6.2-1"]
+commit = "582ad099e1543951c4e4b366c9f033f735a93440"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui/1.6.2-2"]
+commit = "894eef88e05bbcb8174d85affaeca3820539a6a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui/1.6.3-1"]
+commit = "a4511c41a63b2a9333cb1d7cba22ab5f7d21696d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui/1.6.4-1"]
+commit = "537c16bceb87a37de7d99d17509bc1507d6c2e8c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_cpp/1.6.0-2"]
+commit = "0ff9411e1fae5cdb1942231565a13b10a85d001b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_cpp/1.6.1-1"]
+commit = "2240b985334224e1c8bef7651cda65861a347ad8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_cpp/1.6.2-1"]
+commit = "812c8a6f1fa9350ca60fb1dd5286b83ffacceb67"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_cpp/1.6.2-2"]
+commit = "d5df149ebf38b392d3a442a808b9524e2adc2519"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_cpp/1.6.3-1"]
+commit = "1b2900a298ad6763c43a87dcf3cd4845865e4b9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_cpp/1.6.4-1"]
+commit = "5aad4cdf4bfead6c67ba160d49683f8c6123ceb2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_py/1.6.0-2"]
+commit = "90003d619c3aec91e9532590d384395add0a0571"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_py/1.6.1-1"]
+commit = "74466a68ec4c06fca94d72bb9916b224d0780d07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_py/1.6.2-1"]
+commit = "5e0f00b06dca395c8b891273b88f5fee3de3e604"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_py/1.6.2-2"]
+commit = "227106bc4bd2518ce3b5e4af912b32abab1fa465"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_py/1.6.3-1"]
+commit = "71c9be766e0ac2e85f8374b720d48ce2e2019d17"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_gui_py/1.6.4-1"]
+commit = "cc09f97a98841d545a95e9a80687a53ac7042f7f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_py_common/1.6.0-2"]
+commit = "80e2f847182d27477df1159a9022413c4fcfd186"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_py_common/1.6.1-1"]
+commit = "f95de7d5e9fb52310c7af1a715c1976636615cb0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_py_common/1.6.2-1"]
+commit = "d1a4ec314d15ff36d1f76b1c2c7bd0f66046c66e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_py_common/1.6.2-2"]
+commit = "7566baf8819ab855c560af07746211fc7e29458d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_py_common/1.6.3-1"]
+commit = "5d03c8289436058a6ecd2f850a24de5ebb559856"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqt_py_common/1.6.4-1"]
+commit = "5b4bc82b4db3fee444d31dddeb2eda6953e7375b"
+seen = "2026-12-20"

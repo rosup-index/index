@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/nao_interfaces-release.git"
+
+[tags."release/humble/nao_command_msgs/0.0.4-3"]
+commit = "d2c8ba2433026a3e928f1db9c92b5409cc0592aa"
+seen = "2026-12-20"
+
+[tags."release/humble/nao_command_msgs/0.0.5-1"]
+commit = "7790e581f49c7c8f45c73a46c7df8e2ea7c03e1e"
+seen = "2026-12-20"
+
+[tags."release/humble/nao_sensor_msgs/0.0.4-3"]
+commit = "edceeca0480a7f81e696c949176db6688e01ad4e"
+seen = "2026-12-20"
+
+[tags."release/humble/nao_sensor_msgs/0.0.5-1"]
+commit = "49b38dc041758a1e9adb51c108267631493fef0e"
+seen = "2026-12-20"

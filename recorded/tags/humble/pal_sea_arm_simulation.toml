@@ -1,0 +1,21 @@
+url = "https://github.com/ros2-gbp/pal_sea_arm_simulation-release.git"
+
+[tags."release/humble/pal_sea_arm_gazebo/1.0.4-1"]
+commit = "6ebc7b80d17d6e7e253fbd58c1d62cf7ccaba8a9"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_sea_arm_gazebo/1.1.2-1"]
+commit = "eca5b7dd2ac5c2e078b286e05f8990c414996ee3"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_sea_arm_mujoco/1.1.2-1"]
+commit = "911c8b1eeac743de17a0390d4e4d41a48d1147a2"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_sea_arm_simulation/1.0.4-1"]
+commit = "a0d23a57c0dc730dff06c5e7dd0b80515b324028"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_sea_arm_simulation/1.1.2-1"]
+commit = "3749581fa4414ca2586be1854019258ac1e9e5a4"
+seen = "2026-12-20"

@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/libhri-release.git"
+
+[tags."release/humble/hri/2.3.0-1"]
+commit = "c28ce89bc5685ed0cfa79464880fa9a18c852a77"
+seen = "2026-12-20"
+
+[tags."release/humble/hri/2.5.1-1"]
+commit = "96cbadba5c5e041c662ec8cb28b48d717025a869"
+seen = "2026-12-20"
+
+[tags."release/humble/hri/2.6.0-1"]
+commit = "072570c035e0c24f9fcf2e3364d94ab91f2c324e"
+seen = "2026-12-20"
+
+[tags."release/humble/hri/2.6.1-1"]
+commit = "c79d736778c07869954c223d22eb8a7395108f67"
+seen = "2026-12-20"
+
+[tags."release/humble/pyhri/2.3.0-1"]
+commit = "e3267e8680011b03fd129d61fb659e716eaf8619"
+seen = "2026-12-20"
+
+[tags."release/humble/pyhri/2.5.1-1"]
+commit = "0dcfad37d64e5ebd0ae9713c61c4b1e10a31eb7f"
+seen = "2026-12-20"
+
+[tags."release/humble/pyhri/2.6.0-1"]
+commit = "24434a4d6dcd44e21f7ce818e4c2ffdab4361e5c"
+seen = "2026-12-20"
+
+[tags."release/humble/pyhri/2.6.1-1"]
+commit = "2705e8f705e87f7eb5240e63fad5b6f3d47111cb"
+seen = "2026-12-20"

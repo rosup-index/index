@@ -1,0 +1,57 @@
+url = "https://github.com/ros2-gbp/ros_battery_monitoring-release.git"
+
+[tags."release/rolling/battery_state_broadcaster/1.0.0-1"]
+commit = "0d64cba7565af1681c145bd00be7bd87a8b4b744"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_broadcaster/1.0.1-1"]
+commit = "0829341ef53d742e002141a289a6645a3f66b49a"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_broadcaster/1.0.2-1"]
+commit = "1306b05795016f684a887462087e881efc99a8ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_broadcaster/1.1.0-1"]
+commit = "ddf87288450a8fcbe48dab0648022e16313e78cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_broadcaster/1.1.0-2"]
+commit = "647c829a5f09c57c7446d88c9d6c1f72c57445ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_broadcaster/1.2.0-1"]
+commit = "396b0f203d49f435ba7765a8a464a6b60396c721"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_broadcaster/1.2.0-2"]
+commit = "1835a131f1f499c99d3576be59e94927441c37a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_rviz_overlay/1.0.0-1"]
+commit = "3440c215e463be37cb5f6c309babe8089d2d2151"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_rviz_overlay/1.0.1-1"]
+commit = "94ae1da742e4a3b1343a68d8f4e7c53466d723dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_rviz_overlay/1.0.2-1"]
+commit = "6ff67636cf6c2465f28062c0624d3301ef5c0711"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_rviz_overlay/1.1.0-1"]
+commit = "08ded4c5a5f5ffbf286f634a12f72065d0ad8b8d"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_rviz_overlay/1.1.0-2"]
+commit = "0123e35ae2c954448bde3cffcaac488d0d6c0605"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_rviz_overlay/1.2.0-1"]
+commit = "c716cc2728c5e573e7b2b659b8c8ea9f46a34ef8"
+seen = "2026-12-20"
+
+[tags."release/rolling/battery_state_rviz_overlay/1.2.0-2"]
+commit = "7a4b2ccb32dc90b49ac9963ca3c420931b8190f8"
+seen = "2026-12-20"

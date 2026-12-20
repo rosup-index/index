@@ -1,0 +1,57 @@
+url = "https://github.com/ros2-gbp/rmf_ros2-release.git"
+
+[tags."release/kilted/rmf_charging_schedule/2.10.1-1"]
+commit = "328922746ce007acbb3c65cd1d965f6ef90e8a6e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_charging_schedule/2.9.0-2"]
+commit = "d9dc578dd0f55a44bf329a6fc69aa0ac59e51d40"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_fleet_adapter/2.10.1-1"]
+commit = "ceb01027e55a78bd57ac9b55307b8e20aa73c190"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_fleet_adapter/2.9.0-2"]
+commit = "c2a149d117af6ddbc8bc613c89fa2991c0946a95"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_fleet_adapter_python/2.10.1-1"]
+commit = "fdd3a8fcca5dbf1b118262d9da857c97d24ce17f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_fleet_adapter_python/2.9.0-2"]
+commit = "ce1cb849556fb47023abbf346847d9a6c86c9dc9"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_reservation_node/2.10.1-1"]
+commit = "c6a9111db5159cab621d0b0a279478c160593c71"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_reservation_node/2.9.0-2"]
+commit = "12603d473d789c034dc4408d9ade78eccd2a02eb"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_task_ros2/2.10.1-1"]
+commit = "3d7c78ca58f7a0fc658fd7a7f148b25d18c4588a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_task_ros2/2.9.0-2"]
+commit = "31a4edb02bb2ecedd085642a09721d5cfc32d6ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_traffic_ros2/2.10.1-1"]
+commit = "14d7d0222a6a42c82f4c45ef99b1990ae64cf381"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_traffic_ros2/2.9.0-2"]
+commit = "dc1eabfd1dc7bc14766d0f63ac6e69228485ec8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_websocket/2.10.1-1"]
+commit = "e18f25e3b90b846447b22bcc34e3a0a8f5859a7d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_websocket/2.9.0-2"]
+commit = "eddbe12f78aac3a9a5c55268c29c554563e382dc"
+seen = "2026-12-20"

@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/topic_based_hardware-release.git"
+
+[tags."release/kilted/cm_topic_hardware_component/1.0.0-1"]
+commit = "765ada862d32068fffe07d5baaf030def1dea09b"
+seen = "2026-12-20"
+
+[tags."release/kilted/cm_topic_hardware_component/1.1.0-1"]
+commit = "ef16525fbca0b98c0654d97e8501c9d69bffc1cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/cm_topic_hardware_component/1.2.0-1"]
+commit = "8cb3b24b379238bffd92dab78ad79aecc1223cfb"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_command_topic_hardware_interface/1.2.0-1"]
+commit = "4ed479681e27a2761b03457293d4670ce36619f2"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_state_topic_hardware_interface/0.2.0-1"]
+commit = "25e9f73a8bb851242da38157ba30354967dd656d"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_state_topic_hardware_interface/0.2.1-1"]
+commit = "b817e9158fb4757f8c2c1ff3a1554ced7271f1b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_state_topic_hardware_interface/1.0.0-1"]
+commit = "5c9c4b77e8859488b3171004a545cff25eb36cb1"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_state_topic_hardware_interface/1.1.0-1"]
+commit = "6d129338bf549341cd21ae562d1d4d2d87a0094d"
+seen = "2026-12-20"
+
+[tags."release/kilted/joint_state_topic_hardware_interface/1.2.0-1"]
+commit = "e389a0269bc393e791d8dff1f19e3fc0f87bce9e"
+seen = "2026-12-20"

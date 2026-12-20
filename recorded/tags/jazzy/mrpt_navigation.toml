@@ -1,0 +1,621 @@
+url = "https://github.com/ros2-gbp/mrpt_navigation-release.git"
+
+[tags."release/jazzy/mrpt_map_server/2.0.0-1"]
+commit = "92089f958ac091e2e69946f1d1dcf639bf1f44bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.1.0-1"]
+commit = "20f77e90b56c1ab4e1fa297c93d642856848d8b1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.1.1-1"]
+commit = "ba71d887041986413bfa60902ea457b6c9d0c610"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.1.1-2"]
+commit = "ad806d0a4c12e4c7dcee911f736efa6d916bddf9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.10.0-1"]
+commit = "35b9d3533a75c4844da54bc01753c073210cce0c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.2.0-1"]
+commit = "74ed88f79cd2ad6391cdc1493229a9b41d911f5f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.2.1-1"]
+commit = "377b6cfc08ebece9971e1c1b4dea05a14861fa69"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.2.3-1"]
+commit = "827c3b587635d1205d3390b574a033da1597e364"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.3.0-1"]
+commit = "bb8876fa715e9d7d72f4ed1ce0421ced436928c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.3.1-1"]
+commit = "2c2eabc88f8c5fd16b89ae90cdd470683cd3c274"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.4.0-1"]
+commit = "fbe762205f2991619056a9b69e32771ff23411d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.5.0-1"]
+commit = "9bdbf95c6b4df7c37be73c108091e7108c67bb8b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.6.0-1"]
+commit = "7d64971cf673c1b15192acd6865c3516396fa0ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.7.0-1"]
+commit = "af8a12477ea6d21a8d6749da55e095046f86a122"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.8.0-1"]
+commit = "f252d2dd61cd91c50df18d130403921687af5c4b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_map_server/2.9.0-1"]
+commit = "dddc738601d78face3818c31476c45edc54363f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.0.0-1"]
+commit = "d7df35e67f6b0580158ca3828ac356166d40cac6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.1.0-1"]
+commit = "319d37f264e1f0db35c3b246a5f66d4cdc07a6ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.1.1-1"]
+commit = "5eb3bf55693fbbe721956157c0abdd0a49df799a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.1.1-2"]
+commit = "733127f750203987cfae03479de62d9a8254bfa5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.10.0-1"]
+commit = "f8830314885ea91ed8a536fe78e52f7c13e375eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.2.0-1"]
+commit = "7ace0a8738f6fe554e80d4e8e048e0639a2c1735"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.2.1-1"]
+commit = "2d3c4aa036b3f249da5eeb73c97cb107efe20bbc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.2.3-1"]
+commit = "a95b5c3a9b1d06bfd1aedac718ee1d71579933f8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.3.0-1"]
+commit = "838ebb606a4eb6a437a9512b5c6c3365aa75fa2a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.3.1-1"]
+commit = "44f789092660ef3d2c42066e1bfac123455914a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.4.0-1"]
+commit = "1c2825b5682de66c0f488136f5b6d4c6536dd399"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.5.0-1"]
+commit = "2cba938777f720292ff261b7c1c0e1bf134c981d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.6.0-1"]
+commit = "952820ffd26766f26370e82801381e9581943729"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.7.0-1"]
+commit = "c55d0a985941c0e022c768b7dafba227a501575a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.8.0-1"]
+commit = "3060ae199642a25b4d918950cd92b453d8001daa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_msgs_bridge/2.9.0-1"]
+commit = "cbaf6b3eeb205866777843e62e26fb9220d3b147"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.0.0-1"]
+commit = "f8493efed334b478b6b0dba852b3eddcaf52b271"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.1.0-1"]
+commit = "812a604f89f86ceb6dec91d220bad54bbdebcbf1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.1.1-1"]
+commit = "dcd856be1f70ea765d5ab915a128b20bed6618fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.1.1-2"]
+commit = "74104ced48094fcdb8419f387f1f5d5ac371229d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.10.0-1"]
+commit = "4b5b347798b313ea50f6b32732bcbb1d86917198"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.2.0-1"]
+commit = "08e5c25b87edb04a25f549478c8a8945929b06a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.2.1-1"]
+commit = "c3f9086615dd75bc23761f6f69b21dcae305e0ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.2.3-1"]
+commit = "cc227f539233c5847ac196ce8ab95d7ba9d6e4a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.3.0-1"]
+commit = "2a955de3f75f1ac087890ef4d2e7a844ffb62a3d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.3.1-1"]
+commit = "95490ffd56fb68b12729590bb925bb7007f77920"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.4.0-1"]
+commit = "ec16e48d2f91963576edff0a764e464de13c869e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.5.0-1"]
+commit = "f554b932bb9c293622cb222155162a698c3353cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.6.0-1"]
+commit = "b0bd0eb1455c9ffd80c4ea96d441d02e8220359f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.7.0-1"]
+commit = "c8c6c9d1230f5bea064b67eda61625833bff7160"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.8.0-1"]
+commit = "4f61394a8ab1f0da2f9d105d22a140ab2df78d0c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_nav_interfaces/2.9.0-1"]
+commit = "bcdcd20cbe78066e4639131412f456991b9f337b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.0.0-1"]
+commit = "035efef98238b83663969b20d590b4a9e71392f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.1.0-1"]
+commit = "9ea7cd85d5e7164329a1b25a54a3cb5e90b7374f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.1.1-1"]
+commit = "8238ffb7c670a2401f424016b51d4274754ffdc6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.1.1-2"]
+commit = "d8efc07a8d30eaf945837dbef923b636591ab856"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.10.0-1"]
+commit = "1e5372e540599bb36f9b4d1d668e8458c3ce443c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.2.0-1"]
+commit = "3fb95bcbf023d2e4f4700656fb65794ef062d186"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.2.1-1"]
+commit = "8b7f21de956e6b83eeafdaf70cfdd72c9edd283e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.2.3-1"]
+commit = "81afbf9a269ab0b38addbeca157b41f9fe6a3a75"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.3.0-1"]
+commit = "8b6dd91afb3185f532e47c59500f891752841b42"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.3.1-1"]
+commit = "3ab51590cd221fb49bb80281c9dbaa8ed65d4ce5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.4.0-1"]
+commit = "2f34ed305c65c3b57e5c879d695d5f4cb796fafb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.5.0-1"]
+commit = "424f888a8076d16e279b3012abd1561edb3968ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.6.0-1"]
+commit = "bc199586fe4c7a8fcbb4f3118c29a3b272e16df6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.7.0-1"]
+commit = "c8761eb58db4e7f424e35aac3504c6ffcd04c79c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.8.0-1"]
+commit = "1155075eb345c67c57268294a29a3024c7240e4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_navigation/2.9.0-1"]
+commit = "4f85ba79816f53b071904404002c32ee1dac2d05"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.0.0-1"]
+commit = "42fe01f7a0284e7edcbf9462c5ef917f9655da6f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.1.0-1"]
+commit = "d7fa93e90102f943aa1635b0f1f9162beac5e052"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.1.1-1"]
+commit = "4fe27d16855a8bb10f5bf70bf16e6a4353c64c6c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.1.1-2"]
+commit = "d860e485735e0807ee95c2100d8cbbe34faa4c0c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.10.0-1"]
+commit = "39a8b73d8963fd0e9804dfa3e07289a5c7ec8055"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.2.0-1"]
+commit = "052f34b7b3f9b24bfd84535992ba7e46bb3d4137"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.2.1-1"]
+commit = "d18b615270856711566b67c50fe6b00a3a4f0b1a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.2.3-1"]
+commit = "aaf093fdc72e03caf02f852badf13296b8b83a9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.3.0-1"]
+commit = "931aab6b343d64ce5bf009cde4426d3798319947"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.3.1-1"]
+commit = "1a51434b1edfec7adff90ab0e7b9f178f218b59b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.4.0-1"]
+commit = "b9ca6b16ae5d86043befb5486aae68200b4493c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.5.0-1"]
+commit = "db8ff3ce4371976647613555cf6d3a163aa4d16c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.6.0-1"]
+commit = "e9e1bab822af104c7ff58fc72543b1e9db8652a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.7.0-1"]
+commit = "62cba08d0b79d91092efd0b935d4c2537f636df6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.8.0-1"]
+commit = "a44cadfd51cf6b4c80d65e5e9dfaf9994a3f790b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pf_localization/2.9.0-1"]
+commit = "d1d8014f44a461887413f0be1ec1977bbde98e5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.0.0-1"]
+commit = "0462967f0064b6e1b86770463c1a272722891046"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.1.0-1"]
+commit = "279357e20ea112ee87641757f66761efd7dca0c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.1.1-1"]
+commit = "71a61b50be44869ee97b3e50a20504922122c8f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.1.1-2"]
+commit = "5ce2433ce7275cbd54061f76c01c0cdf5a0ac6f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.10.0-1"]
+commit = "54e5db70c524375d025e5dfff1f59c52eefbe3e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.2.0-1"]
+commit = "725d88d70e50d2d27b02d3e71a53fbde981e4dbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.2.1-1"]
+commit = "86e3698cdb4502ad1a7ceeb27f08ac57667c92ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.2.3-1"]
+commit = "daf996a3d0fd18f54b2661587c4af9e956736856"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.3.0-1"]
+commit = "f9e722e142a2adf29e42a23084c22c28588f6040"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.3.1-1"]
+commit = "229442b8efd8f756b2c8b91898ea43ca5479eff2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.4.0-1"]
+commit = "6710cce4d6eef1c696a515740606cb2437091227"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.5.0-1"]
+commit = "4a91afc0082e4c7f07333434cdb8468cf780b8e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.6.0-1"]
+commit = "2ac6e573e0e3a7bda93a99658ac2f6c10b4df28b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.7.0-1"]
+commit = "d013f56afa882805e1f036c911aa732d2b0d01ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.8.0-1"]
+commit = "fe53e5dab23b01c432b593e7c5209f0769ae4287"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_pointcloud_pipeline/2.9.0-1"]
+commit = "c1b9fa52bd01825fa9921c9a238d701d74b74fd6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_rawlog/2.0.0-1"]
+commit = "a4a2fe484e1d358d8892a0ea2e385242c8457034"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_rawlog/2.1.0-1"]
+commit = "38ca48003de501aabd2b41ed891c944386262747"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_rawlog/2.1.1-1"]
+commit = "72eab9b8848f4ed196d662e5ae8c276438b1780d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_rawlog/2.1.1-2"]
+commit = "50ce94ce737d1979d5ccc802cfc95b56adaa0147"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_rawlog/2.2.0-1"]
+commit = "9b407c307e165d1a47442e4ce8f9faf4eaa5116b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_rawlog/2.2.1-1"]
+commit = "f5dd347c42c5216c67ea30a249ecbc8227a7cc29"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_rawlog/2.2.3-1"]
+commit = "2554fc75863ff955453db4da54358465a6b5e758"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.0.0-1"]
+commit = "5287aff260b81aba178025561e8e034d67731044"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.1.0-1"]
+commit = "0ab5901c4fb450ae10c9909f23a77284ba9aa0b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.1.1-1"]
+commit = "52679183c558dafd28664a62d157ebc7bba5b32e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.1.1-2"]
+commit = "34353dc608a6fcc914e6e2d939422de7dcf50014"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.10.0-1"]
+commit = "d1d5e127b99a9bfddb93d7b0909725b63d69dc4d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.2.0-1"]
+commit = "a4bdbc37ebde3f84b0ccb68e699d347837e3ec91"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.2.1-1"]
+commit = "23b826c90921c6245e500ac49bec099990167fbc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.2.3-1"]
+commit = "44589e0cff756e8efd5bf16dd4bd997736d56afa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.3.0-1"]
+commit = "2058d6aa1fb42898ca610672a9da74ce6fbe946d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.3.1-1"]
+commit = "ee34fe170794962515c890ff7612448b174e0fc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.4.0-1"]
+commit = "a76bb539a4a6aa03a27a980b88a8108503ad719d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.5.0-1"]
+commit = "dcffd2add85251c6daad1e215670cbc132e744da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.6.0-1"]
+commit = "391a375003720ba911c929f999b9cf7ab5cd5b28"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.7.0-1"]
+commit = "0171b5363dc2f8bb2a5b2cd846f573c68f5c4c66"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.8.0-1"]
+commit = "73b082a7d05c711db596035e5cd9b2ac51d5e395"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_reactivenav2d/2.9.0-1"]
+commit = "4c0937fe330ab430caf1cdd3c7b3f3e314205a62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.1.0-1"]
+commit = "52b70e13287ff8b614a81c3d72eecc3a3c2ee296"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.1.1-1"]
+commit = "b09edea0b49ea8041bf8c08c00005c344a7a80b4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.1.1-2"]
+commit = "15c432ebca9332d0060bdc2bbe84138f239df2e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.10.0-1"]
+commit = "b195e2f2bb48c57efd30d6659f6a93d9bc03551f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.2.0-1"]
+commit = "c87a1ceb6530ae55f52c651fa2a595d9b991b920"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.2.1-1"]
+commit = "0fc036ccaaafb6bd13bd24e44dce430f1cbb7bc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.2.3-1"]
+commit = "a5b66a3506548c77f709eb251c727e76624dcb4c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.3.0-1"]
+commit = "cb63d51c1522f0e11d391d1193bc573ba6cfb8f2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.3.1-1"]
+commit = "88f74b02c9978973963cac633d2966e58c8c1323"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.4.0-1"]
+commit = "091f67615ce7fa0698e70f3ec5085b886e84d64b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.5.0-1"]
+commit = "4b20bfbef3314bfca992f5fbebccdf8e96315c61"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.6.0-1"]
+commit = "d5565f621c0517da2e25feed7dc48e1049717e51"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.7.0-1"]
+commit = "9c7da26d824667875c839c83084de2628d3b9b26"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.8.0-1"]
+commit = "e0a0e0f300187cf5d1887c1cf1a8b6d0190e0713"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tps_astar_planner/2.9.0-1"]
+commit = "74541a6dd417b390cc93cc03fb3f8bb9d91b8ff7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_trajectory_follower/2.10.0-1"]
+commit = "3824806e95fc9716f679ebf2747908ac87265f6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_trajectory_follower/2.6.0-1"]
+commit = "c04e7be3d10d574ec066423565e018ff0d77d669"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_trajectory_follower/2.7.0-1"]
+commit = "a3b9acc37aa828f7e690a6a39f3b6d0ae267805a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_trajectory_follower/2.8.0-1"]
+commit = "423613c335ede6b08ffd5a527d603196885d329a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_trajectory_follower/2.9.0-1"]
+commit = "0c75dac75666d7c892266e381e0f1cfc0b57a234"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.0.0-1"]
+commit = "bbd3bc5e0d3ae3d77bb0b7335bcd8033b6d1dfb8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.1.0-1"]
+commit = "4e5186649185afde6222135c4a11d319ee192561"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.1.1-1"]
+commit = "457eb187c962008a3ab3b45c6a6164686d42d4c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.1.1-2"]
+commit = "1d6c2ac86752262cff8ef32f6b0181e12636b790"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.10.0-1"]
+commit = "10e602be79f5b0a7946957b21dce9abd61a19b46"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.2.0-1"]
+commit = "1042b2472e59500e55ca0b4955929df637ecec08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.2.1-1"]
+commit = "6629575507b04e976d167ae0e7d78db41bcbffbc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.2.3-1"]
+commit = "b0634dd9ea96f1d691192184ba3eb26d137f1106"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.3.0-1"]
+commit = "7f3209df946cf215dae37812ac2c737030114890"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.3.1-1"]
+commit = "4b8ee34663257fa6b3253a281218eeb6d7c0016f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.4.0-1"]
+commit = "4ac896692702d48fa58e337afba4a96cbebfa6b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.5.0-1"]
+commit = "e865d04e33de80c88150c07c89fe66f090ec87ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.6.0-1"]
+commit = "21bc59b118ee91964f073ecd00def245a6e452fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.7.0-1"]
+commit = "a270fcc8aa23ebacf9b9aeba0154ecaec602d168"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.8.0-1"]
+commit = "a9b46ab46b252523c0100a010b4890ef6bd14c0b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mrpt_tutorials/2.9.0-1"]
+commit = "600d8ded609dfda3358fe742a2de07efd5d91d0b"
+seen = "2026-12-20"

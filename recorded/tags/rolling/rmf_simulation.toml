@@ -1,0 +1,301 @@
+url = "https://github.com/ros2-gbp/rmf_simulation-release.git"
+
+[tags."release/rolling/rmf_building_sim_common/1.2.0-1"]
+commit = "4fb6cc190e1ae69dd151b44d3a83019d7e71d6c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_common/1.2.0-2"]
+commit = "ec0884b769501e81773eacfd8592a62adb830cb7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_common/1.2.0-3"]
+commit = "0bc6d0f3184e616db188c9b8a6fc1486de28cd0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_common/2.0.0-1"]
+commit = "55562b0d0a6e7b1df9dd1c1fac463f57ed4c3b76"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_common/2.0.0-2"]
+commit = "b9d9a47caead44d2ef8e3ef1e386d51a7aabb219"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_common/2.2.0-1"]
+commit = "17096bc38d2cd5cee1c7fa92e00667fa9885b77b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_common/2.2.1-1"]
+commit = "1276030a79c103b06cdd7ad1b85dd8fb61965376"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_common/2.2.2-1"]
+commit = "66617f27fb75aa34acb51786afea4462863e0750"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gazebo_plugins/1.2.0-1"]
+commit = "978d2213d7145d4b90bc55c359399f7079711ac5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gazebo_plugins/1.2.0-2"]
+commit = "4602a14dca8310920abc2160952ac830f9312825"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gazebo_plugins/1.2.0-3"]
+commit = "087421825a83a1b69de97139987f43646f7a5c46"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_classic_plugins/2.0.0-1"]
+commit = "c397e5b82d873abdab8ac17b90fbc8c1c7966925"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_classic_plugins/2.0.0-2"]
+commit = "784b64ad89fc1da7e2d306c0127febb0b4dc963b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_classic_plugins/2.2.0-1"]
+commit = "e30fbabdb54a2ebdde4a9878c78b64a6ae8df200"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_classic_plugins/2.2.1-1"]
+commit = "6a65121171a0f05219f67ddd7ae7707c10691e25"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_classic_plugins/2.2.2-1"]
+commit = "de0ae996fdefa4fd820450cdf7500d75ffacd72c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.0.0-1"]
+commit = "6b9a7e90a2bb922feb31e20789fa11632a607217"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.0.0-2"]
+commit = "4b63680f1c9cc1faa56cdfabf88f85acbf01a26f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.2.0-1"]
+commit = "697e7871f1b1bb6797494ba8152eed3e2334c069"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.2.1-1"]
+commit = "6756d9776a5a83d10e841396996196b236217389"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.2.2-1"]
+commit = "f8d1faf75223f81f20d3732ee297fc92f9a9acfe"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.3.0-1"]
+commit = "8e4b91292e99101a38c5b2b7691e71ca2b62da69"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.3.1-1"]
+commit = "f3c5c78133e8c0ef3bb80c8ee536f8edfeedb243"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.4.0-1"]
+commit = "f4456eab04356539da4fdccccde696260e82c7d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.4.1-1"]
+commit = "6ce450a3c292b4e9b659417d175babbd30addb1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.5.0-1"]
+commit = "8a0963b5284ab68acb15c33cd0ecbe56c159a36b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.6.1-1"]
+commit = "f22e4b73a75b61a3a022cd02e0d44f3b528fd587"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.6.1-2"]
+commit = "eccc037d4d913964b02a3932cc40871184a64102"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.8.1-1"]
+commit = "dbf956e8d83a2e92b6301609ea52c21294212fba"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_gz_plugins/2.8.2-1"]
+commit = "59d354b5bfd7947eccfc4ef594b7052db93cb390"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_ignition_plugins/1.2.0-1"]
+commit = "502ca87af0d0121049fc4c156ef3bd0690922bd3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_ignition_plugins/1.2.0-2"]
+commit = "20544cc0bfc5bdf6eaf5b914c9ada9482fc1e65a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_building_sim_ignition_plugins/1.2.0-3"]
+commit = "9e71e6e391f27c0495a5108ff5dea7cb07ad47bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/1.2.0-1"]
+commit = "a1284b4f91fa89a6fbd46a93e4fece699db9b724"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/1.2.0-2"]
+commit = "e52a65a398336d6fb02950b329f98de538039ce1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/1.2.0-3"]
+commit = "1adde6013f3441136cab874cd3d5d05b9d637e03"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.0.0-1"]
+commit = "6e402c9ceb7517844234b46168f2eb70986b7250"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.0.0-2"]
+commit = "5aa05f6cb76a23eadd78ce9747870f85afaf1dba"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.2.0-1"]
+commit = "d6ee64bfef6621a812e38192abe9ab1c8afb3e66"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.2.1-1"]
+commit = "d9cc3f802ebef0a5ffa97cd3af56fedaa0a7b1b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.2.2-1"]
+commit = "49806ae5d30956bc1b71762e199e6a12cff9213a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.3.0-1"]
+commit = "371553c07300ad54c579e7ea87e6f30314402166"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.3.1-1"]
+commit = "245842bcc3f4636bc2428abeb846b427290b0c79"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.4.0-1"]
+commit = "c7a63ccec313159d5bccd39763f14eeada4c3454"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.4.1-1"]
+commit = "bf398a6237e30e0c0a49a6c5dad3b9dd11760b05"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.5.0-1"]
+commit = "0b995ed747de14f844679cd73fae9a2950f4ef3a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.6.1-1"]
+commit = "d40c8f3e36fbaa91023fd69f3dc5bf64352e23fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.6.1-2"]
+commit = "e5dd541f9af889d584910de61321be5a2219b83a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.8.1-1"]
+commit = "9128633fcae0ad513268680b181d3553f4d48b8a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_common/2.8.2-1"]
+commit = "30d434ea1c0b45bd1ad26a99f8e7aebab1ae1b24"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gazebo_plugins/1.2.0-1"]
+commit = "963811d82b93753e375b5687921403f1f505e211"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gazebo_plugins/1.2.0-2"]
+commit = "a687299085f18b2c09cb9ecbdd05f89d5fd87299"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gazebo_plugins/1.2.0-3"]
+commit = "cc79a3bd68d1de47ed4c77d1181809791301bf67"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_classic_plugins/2.0.0-1"]
+commit = "9a971b73c0604a2d042b91af39838c5b763d8c0e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_classic_plugins/2.0.0-2"]
+commit = "c9dc247ccfd2943ce49a8302835dc2d75a30e1f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_classic_plugins/2.2.0-1"]
+commit = "bdadf037298f50d682bcd4fbabab5d9ac482d92e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_classic_plugins/2.2.1-1"]
+commit = "acbf204bd28c7b9a79b65ece447db0855498aa05"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_classic_plugins/2.2.2-1"]
+commit = "d2d6635ca1b5d03a4f735f9fb874748e52458e39"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.0.0-1"]
+commit = "2e3697e00dc611c46cfe492b17b2e61a8cd8622b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.0.0-2"]
+commit = "cd0ff85c8f4e91e0a5bb472c1cbf78df4934a884"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.2.0-1"]
+commit = "3f1724edbda897a5936e99a2456dd7dc49daf99e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.2.1-1"]
+commit = "455f87c48725a515735c0c1503b10ecf40be7ac6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.2.2-1"]
+commit = "6c2ae0269eb3105b16b6b084c5cd5754691b650a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.3.0-1"]
+commit = "a425bd472d1fe00de98dca3672d7256d039f719c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.3.1-1"]
+commit = "57d2f8669ceb4e46130fea9a9ad3e677533b12b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.4.0-1"]
+commit = "11d58025c76c49d43b177e2530189772ed8da5ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.4.1-1"]
+commit = "dad8ec1cc0372d0ea54d0c7460353cbef3e988b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.5.0-1"]
+commit = "1e99c73cecf3758622ee742b4d2dcb052b07f28c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.6.1-1"]
+commit = "eff87a3491e5c7354b7c6bde19f4634584e6324e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.6.1-2"]
+commit = "f45d2bf5d2557ecc4e784c7151eab06ff135981c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.8.1-1"]
+commit = "c50259909e8b6209afe7697db51a933dfd3f337a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_gz_plugins/2.8.2-1"]
+commit = "4d04fc286918b67d4e57532ad3e26c2e4a4c8b3c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_ignition_plugins/1.2.0-1"]
+commit = "73cb1b3b852c2a4dd9bc8731c2f0697a50243d6f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_ignition_plugins/1.2.0-2"]
+commit = "bb209893d042cec21cc977475aef89be8c762411"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_robot_sim_ignition_plugins/1.2.0-3"]
+commit = "001c7645f3a4177923b999a1ace13ee12a9ab7ad"
+seen = "2026-12-20"

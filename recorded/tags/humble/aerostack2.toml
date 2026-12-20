@@ -1,0 +1,1697 @@
+url = "https://github.com/ros2-gbp/aerostack2-release.git"
+
+[tags."release/humble/aerostack2/1.0.0-1"]
+commit = "62f3ada5b064bfa4a1504fe9ecc05a2904eb9afc"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.0-2"]
+commit = "0b8fb9e7c6876dab0a22908071b17c18ba62a5c5"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.0-3"]
+commit = "c78b7a30a8cdc7c11784c83a86bfdb24f7464647"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.2-1"]
+commit = "331a57c2e65514a989ce07f5c123579bf32f89e0"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.3-1"]
+commit = "c95228923e426ffd4afc13337eaff54cbdebeb45"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.4-1"]
+commit = "1fc449301d040ca8917a394b3fa444667c4ec21c"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.5-1"]
+commit = "537ee3c960596d327484fbaf9feef7192a19c92e"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.6-1"]
+commit = "f4d4897ac41c850cccfc2ac2137ebfae62185f72"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.7-1"]
+commit = "8ff5215d1a19ab438bd196b27d925e0242d7a8cb"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.7-2"]
+commit = "6ceca25c01c99cca7b41c8dc6c68d5a643b62977"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.8-1"]
+commit = "f88c7d8ab965b1ff4e8e46a95e2a69c311f9b739"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.0.9-1"]
+commit = "5eb425a6429b064b363e05f7b1dec9e162b3b555"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.1.0-1"]
+commit = "de30fb7b986743103373739da16c539118e12176"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.1.1-1"]
+commit = "0893412847ea4c01a4e11562ad24fb8ec083269f"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.1.2-1"]
+commit = "776fae02bea034dc11800445d23781b5fba22cde"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.1.2-2"]
+commit = "7b070b24ce3ec0b5cbb4e7a0048c3d3fa0aceeb2"
+seen = "2026-12-20"
+
+[tags."release/humble/aerostack2/1.1.3-1"]
+commit = "fdbc3f3bcbb7d9b07e363f5ec7eab8ea48236831"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.0-1"]
+commit = "2515c3e390b637fb937824221a2b5d748166fda4"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.0-2"]
+commit = "e6aa217e34a91309f11779aa3e9afcebe0ede5fc"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.0-3"]
+commit = "7a9b9f19a4061100097761e488b1d15e067ba3ff"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.2-1"]
+commit = "e809a9295dd8714cb2974a726ce55d46b5590904"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.3-1"]
+commit = "7c44bdf3af4c5598dda6e8d3755fd25adc4e3278"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.4-1"]
+commit = "5d4578a1f8f837e4876e3adc9424ed753be80798"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.5-1"]
+commit = "ff2797be53dcc0d8b74ca38669a211120930a058"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.6-1"]
+commit = "40e5dc8cefc220cbdec5134fa1bab3b4f82995db"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.7-1"]
+commit = "67d16fcf29b5ebf2833698af3ff90adf27781bae"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.7-2"]
+commit = "490dd3a3549b88413fbf634584deac4f6bc7ba1d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.8-1"]
+commit = "e819f6650b572fe14339124e97a48b9b27fe8179"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.0.9-1"]
+commit = "0e13db2456c4c8c601a3ffddcaf400b1bf7d9c69"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.1.0-1"]
+commit = "8c6a93b01f7a3eeca64cd0ba11fb913ebb8a2a48"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.1.1-1"]
+commit = "df3f1b225f4e572875a6a9a9a965bff823de0771"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.1.2-1"]
+commit = "ccae2def860ece6e70d11071a9d9562cb873d52b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.1.2-2"]
+commit = "639e07c60fe1c3178b0df0d30a7942181afa4870"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_alphanumeric_viewer/1.1.3-1"]
+commit = "3d4cc6a1cf54c5fcd778fcf8a67c054c57885775"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.0-1"]
+commit = "7052dab25a63a6ed02fb977a0e886404e466f30f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.0-2"]
+commit = "b95fb98d6a47c7cbe864a11d2fbf62a1bd75611a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.0-3"]
+commit = "e8b5c613e139fc888f17fa4699bb377f14f5aa62"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.2-1"]
+commit = "148324ef1aba5afc0f96f0f0d182d16f37114798"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.3-1"]
+commit = "cdd84a520c7b6afd2e94a0c1451142a16b3839cb"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.4-1"]
+commit = "25a2577d518a2571b2a4e6c8278adc0bcd97210d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.5-1"]
+commit = "cc7a048319fbf0173479d7c9622667c5b28eed8f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.6-1"]
+commit = "ed166974169a8ebad347e48b715d78b4bb2c6fd4"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.7-1"]
+commit = "13231fdfc75b854ded350b2810b9d8591b966d24"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.7-2"]
+commit = "44184c0a5f500f75c3e6f2551c334b9fb256e43a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.8-1"]
+commit = "852dbbe00edb9e71c08bf08acdd70bd0f4fa6e99"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.0.9-1"]
+commit = "d67929b36df0b7d1524c45c657043ff23a0e7193"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.1.0-1"]
+commit = "a96bae6b7fe8fca9d1ae0c52cad6ad4f09631a71"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.1.1-1"]
+commit = "571e9b7b5ade8a9a2d7965da18748eb88b2eb7c5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.1.2-1"]
+commit = "2c357258ad9bcc9802284d1d7bb6fd38b8b4d1bd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.1.2-2"]
+commit = "d784a506714485a331434c42966821f76a534407"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior/1.1.3-1"]
+commit = "703b88effe1b5ae493218be94ab7f105b332bcf7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.0-1"]
+commit = "c2e832624a2e2bdf38411a86b108acfd3b964a08"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.0-2"]
+commit = "5eea62bb2fc18b4bca9431b9529025d78996ac3c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.0-3"]
+commit = "0edcbf991d33d524d26800a35282eb4deae1bc25"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.2-1"]
+commit = "fca32938499f551e44757809f0fcdb7b13134aa5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.3-1"]
+commit = "d1f9b4e5e004f4cf50339b91c935d02c832ff846"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.4-1"]
+commit = "feca53bad2c698a7a1ecab41539fc5617c42f12c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.5-1"]
+commit = "c3a41bc4008f8b910f3ca9fcce26203d08f67ea3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.6-1"]
+commit = "443097cb895112f35048f0102881aab8f1986e6b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.7-1"]
+commit = "a35bbe1cdb31b90ae041e7f717b7ef18a2c38e0c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.7-2"]
+commit = "cec3e432e4353b75e0a4c88e14b6360058304098"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.8-1"]
+commit = "48185ce65621958c740a1f5f1520c0f81b0f006b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.0.9-1"]
+commit = "375073b46eb5d48620fd61cac2623d644d360b7a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.1.0-1"]
+commit = "22044be3af4ce404151abd36dcfe65a31defa6ae"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.1.1-1"]
+commit = "49703c7f7beb9b9c378811ad4d5039df3f30dd21"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.1.2-1"]
+commit = "8a2905fd0814015c5a2d35b6b6fcb77496284644"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.1.2-2"]
+commit = "809048ecd5404d6c2d37f27f49084c33b93998bf"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behavior_tree/1.1.3-1"]
+commit = "ac1fd5688ccafecc957e4330a38bdef312d82995"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.0-1"]
+commit = "b16ff3c29840bdde175852eca887789d306d40fd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.0-2"]
+commit = "7589b6892b122ee7034ea97a1952cb84bdc6f852"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.0-3"]
+commit = "ded733bf83a6ee8734a7f0f5b69818cf339bca58"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.2-1"]
+commit = "5f83ce9296c05f8f9a9db080794bb261d9053ceb"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.3-1"]
+commit = "f4da2f66cbafb520810ad4ae3b47261728cf6688"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.4-1"]
+commit = "ed444f42b36ddde36953e478bc00bbbe1d353daa"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.5-1"]
+commit = "8df50f4057c7f4ad88c5fbfb672b568dfb6c63ae"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.6-1"]
+commit = "7836e939347ba4dc7ebdc69fbcd78411a8c9d50f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.7-1"]
+commit = "ea49246992143545939707ca6abfe6e6ed8f2cd5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.7-2"]
+commit = "14ec432d0debfeaa365d2d98390742be390462fe"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.8-1"]
+commit = "60c792ebc2eebb3131194e091c426ddfa893518a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.0.9-1"]
+commit = "84948825db4a15afc7a373527dbe34f1380518ff"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.1.0-1"]
+commit = "8867a83359459ac70dee1d8cf7e6330e9aea7577"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.1.1-1"]
+commit = "7a4e224ffeb6d7272d2bc0240bb241a2f473ba0a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.1.2-1"]
+commit = "c0c46d0054245687805987289e1cbef89b2c5c31"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.1.2-2"]
+commit = "0ad8032e064d29f5b09cb6de287ba4c741e307ed"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_motion/1.1.3-1"]
+commit = "e886c42e39a98f0acd6e4f7394d641bf945a55d8"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_path_planning/1.1.0-1"]
+commit = "691f99edf89af8c64974c229d235d235e42d4873"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_path_planning/1.1.1-1"]
+commit = "83fc04361da4cbbd7afa9939fa69a68121bc391c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_path_planning/1.1.2-1"]
+commit = "490510663ccf423ec2828d6e9e34988e667d29a6"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_path_planning/1.1.2-2"]
+commit = "30ea370e6de7ec7140bf997856e54c31f823afc5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_path_planning/1.1.3-1"]
+commit = "9000607b67703a449be18174af8b2d780ae8717a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.0-1"]
+commit = "b6264ae12da9d8977b2e127517e1fc6c3660502f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.0-2"]
+commit = "21f56984d865fa203e4c39c31839e1a62520f5b5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.0-3"]
+commit = "64e2b430ce1e6b17d4584ca6c68e4f0d55dd371d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.2-1"]
+commit = "681971b7b6b22fa511cf3ae363f88262378424ab"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.3-1"]
+commit = "c164a1401c6d75c3f532f698c560ccfffba2b897"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.4-1"]
+commit = "718bca9e849f07df6381bacb8ed77d6eace74b69"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.5-1"]
+commit = "bdecc473eb461d558fe2ad5f9baed68856230754"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.6-1"]
+commit = "693736185b9ca9a319d40056967b89bf37388dd9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.7-1"]
+commit = "13b51d8e2d0ab9e0607d08465b93cc570dccc133"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.7-2"]
+commit = "27f76e78a0e9c9a309c5515832503e6ebad00aa4"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.8-1"]
+commit = "2d467e4076cec3eda7831d8d8a1175a1ce8c1998"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.0.9-1"]
+commit = "9eaf25ad5fe901d4f7da6e9512d9063da4ceb87d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.1.0-1"]
+commit = "73de7d30b204576f3f915a418f0f21b2422a8fc3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.1.1-1"]
+commit = "02783e3b13c56ac1e085ec6c1d21d09e459afe2b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.1.2-1"]
+commit = "47a694262b1a442f973bb108a454971302c3b988"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.1.2-2"]
+commit = "cdf075e5cf3b6eaed89e87baf436ef6f6c164196"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_perception/1.1.3-1"]
+commit = "22e5598acb2117d77b6e107b6d21064ecd52fca9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.0-1"]
+commit = "7583d4c3583e2f492d7acbc7dee24e5db6e2a0c7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.0-2"]
+commit = "3f78612804d0e593112273085fac192441a87b99"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.0-3"]
+commit = "c333ae61c30000931619dd8c95eaf5d5bb3ce1b0"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.2-1"]
+commit = "086a5153e8142d184be8c379bda89d941062ea59"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.3-1"]
+commit = "795f657d40edde141a2c907f5616442c3bd0bc52"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.4-1"]
+commit = "055608db57345f4b2d789270700f543c51a7c3a5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.5-1"]
+commit = "bdf6497fcadd5da2324a38415a99c9b9b139fbbb"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.6-1"]
+commit = "9a78aa1712f6bd94f090a6e264bbfb251e6b8519"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.7-1"]
+commit = "1cd2c29572f0e510b67abbedcda788b60dd80b16"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.7-2"]
+commit = "191b51a1acde6edcb2fff253af66293e8840d03f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.8-1"]
+commit = "1d8e34587ed3c1338564b9fc09825c3759a16201"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.0.9-1"]
+commit = "a380572985fc6653a2c4d611150a6240578d69a8"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.1.0-1"]
+commit = "ea944d99891fccbf542c75df0df09ad67971a8b3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.1.1-1"]
+commit = "8a3c592c5d6347c5e15412d731dec99224dd0668"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.1.2-1"]
+commit = "9e3f2a2eea89b9155c8dbe9b26f1e7d220c52aec"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.1.2-2"]
+commit = "746fcf5a010f68f342e509cd4a3062e0dcb520c0"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_platform/1.1.3-1"]
+commit = "3765c5dc505747946205087e07515c4792a143eb"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_swarm_flocking/1.1.3-1"]
+commit = "82f72b4436a0a186b1763939e43a4c66b62d8cb3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.0-1"]
+commit = "ae4b10b44d92a3757abda61e13a99c6149342c26"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.0-2"]
+commit = "4aa6e241393fbff8a00644f9b7d123219190d8b8"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.0-3"]
+commit = "b18fcda91134e86fc7ef7ae272326b67ad88f84f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.2-1"]
+commit = "1712ad707a71b6cc6e62978b93e0b114e6ad3587"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.3-1"]
+commit = "affbe8241426cc6429b1bbbf5a64e84e778493bc"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.4-1"]
+commit = "efe5fb4dc6678a3470b69f5b24501fd3f752fc9f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.5-1"]
+commit = "38444aa88cb7c6143a706d4453e72d07576a8028"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.6-1"]
+commit = "4ffbea1894cae1b58bfce34d883305ce6ed8da20"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.7-1"]
+commit = "cb0e2a49e83796c03b7076a6d4f4de6e4b6018bd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.7-2"]
+commit = "3649a8e9e21a6f25bb1164561e7e3af676cb0960"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.8-1"]
+commit = "2314e6bf231d94eff1a779ddfd2708078ed41f67"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.0.9-1"]
+commit = "41848e80f53cd81c96a7621abcf823b28333c1d1"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.1.0-1"]
+commit = "0c45dabb5a3acaa6ef20d1983758a8e8f3062bf2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.1.1-1"]
+commit = "4a52ceafffa4f64d1d7dc95d984a6489f198eb66"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.1.2-1"]
+commit = "040bad545e15a517786d19f07cf8e1c5dc82b887"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.1.2-2"]
+commit = "f8fc75527118aa94b5e9d8c64e248b38124aa842"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_behaviors_trajectory_generation/1.1.3-1"]
+commit = "1b4b4f1da9c1cde39e2cdae57f4a2312e824b8f3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.0-1"]
+commit = "8ee96e8d0ee2399e5da51b97183ea78a797b3bd2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.0-2"]
+commit = "a3e0afacc0cfae2c0fd941c98114ad00c838eac2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.0-3"]
+commit = "5f10445a72be58d97fb10b18520674df8ed2492c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.2-1"]
+commit = "1028397354c732af52a9a76e41ecddf94911260d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.3-1"]
+commit = "da94cfb6c027283c846930a407b0ce5109c4e901"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.4-1"]
+commit = "e15b2f03ecc8dc3ff44bcd9a64824304af457b56"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.5-1"]
+commit = "098fa948139199f9eef22f76b4645657fc43317b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.6-1"]
+commit = "696f376c3f9911c89e87c2b1ed49f2c03cbf2eb2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.7-1"]
+commit = "cdc941479fbc156d08439b3f35be0025075febaa"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.7-2"]
+commit = "540ffa31893573b95cb35089413b8b27fa985568"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.8-1"]
+commit = "8dbc9b78ebd2765b0fba18f1ee5b683ae82be1b7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.0.9-1"]
+commit = "0bd7b1143dfda1a72f4461aed669304081bddcec"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.1.0-1"]
+commit = "e16bed9bcc2d958d6230f7402054a187ebd3ab6a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.1.1-1"]
+commit = "e0bd37680376b9859257159de7261c695cfe114b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.1.2-1"]
+commit = "d959974a08752883835cbe2e553e34df300e18dd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.1.2-2"]
+commit = "52061131f8e1ae6bd1b953d0ee87e4650584f7d6"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_cli/1.1.3-1"]
+commit = "5db9e12084a375462f65fd0c5a5645f69d0bc1cb"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.0-1"]
+commit = "1449106fdd1f8df5784cc5fcacfe8709d39cb614"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.0-2"]
+commit = "c1f0e79be7b67b1c0a3f1a5643d2fbb38657906a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.0-3"]
+commit = "72ee994476f7de2b342df4a0c064282e2c952e2c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.2-1"]
+commit = "8f56337850a8b29b9506c0448c2b23c43ee9ae7d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.3-1"]
+commit = "88af74f13541f31a6dc03ee6a68eacf26068c26c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.4-1"]
+commit = "4177b43ab9dc0fde8db73c7148f5539dcc0ee6d2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.5-1"]
+commit = "14679e0572086e778f50a13b0dde02bdc4e946f7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.6-1"]
+commit = "f70a9a3f97e6e8d81d3c16bf3bfa0aafb373c4d3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.7-1"]
+commit = "b8ac8fe2ba12c3e1ac5a11aa6ce49698a2b5b997"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.7-2"]
+commit = "93eb39a535bcf1d1eff0e1fe51bfaea78f804863"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.8-1"]
+commit = "38308ee6f93495ca01154a130674176cbee6e290"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.0.9-1"]
+commit = "2750ac8d241a03a5316a9cedd2146ec85d49acce"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.1.0-1"]
+commit = "718a11744af8492d9d86a25e816e3ed6f7abb327"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.1.1-1"]
+commit = "7043fe431d79fbf13e1a9c88f7a4636afa5202f3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.1.2-1"]
+commit = "4cb30c031a47cf4b21e65091e08b39b1e8904807"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.1.2-2"]
+commit = "df7c26a53f50f318429209e51eb1bf18ed63e31c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_core/1.1.3-1"]
+commit = "2ed092e45a890c3211b19e579f9b99b8a75fa821"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_external_object_to_tf/1.1.0-1"]
+commit = "52b17dda5cfcd9a5e322440acb3ec30b3fea05bf"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_external_object_to_tf/1.1.1-1"]
+commit = "854357e6e931801d901d14028970234ae1c0bc16"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_external_object_to_tf/1.1.2-1"]
+commit = "c2964a0eb3b1d1f6f817fd34df782c85bd5267be"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_external_object_to_tf/1.1.2-2"]
+commit = "4c04602d6207f604f0ccac8331a09d4ad99955db"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_external_object_to_tf/1.1.3-1"]
+commit = "0d53cce167ecd7bbf8e2ce232ffbe13aa988ce15"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_assets/1.0.7-1"]
+commit = "aa2a191c16b25fb79b3c87bf6f7ffbe161ce0535"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_assets/1.0.7-2"]
+commit = "192650907f8b3526c5d5b093d5cec8de4b202d41"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_assets/1.0.8-1"]
+commit = "c17bf40272a5cdd3efd48298c0a04f1c986bd3c9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_assets/1.0.9-1"]
+commit = "f4b8db1d1f2f44ee50405d379e170509b1f76343"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_assets/1.1.0-1"]
+commit = "5f9d7167306ebe783c366752f78f88e906fc8283"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_assets/1.1.1-1"]
+commit = "c8bb70b4b0da791b8e4bc78bfcb60c86ff5b6da3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_assets/1.1.2-1"]
+commit = "b3eb880c65bb4a3e2fa2dbc02de4b00d3acfa8fd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_assets/1.1.2-2"]
+commit = "215ad5cc829a23ba18ea136381bf053f06987eda"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_assets/1.1.3-1"]
+commit = "c35af8f65878fa41b380d4154e0c2bf8188fe90a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.0-1"]
+commit = "685842570a79fe819cab001e7e14475223aed344"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.0-2"]
+commit = "9e1b14f399123f9af490b500a60ec28382227370"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.0-3"]
+commit = "4849e308ab4c8ed8641a4fb8fe403df2c2a0301f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.2-1"]
+commit = "995dfea25411ad775117c674adf8a57b8bd3bc15"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.3-1"]
+commit = "43d95279ac22f8b58bcc8197dbcdd36893f6253c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.4-1"]
+commit = "4e5b94e11e1b94405cfc3983236510aa5de57bf7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.5-1"]
+commit = "504a4a2ef11e4d59abc446371c0c84976894d553"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.6-1"]
+commit = "8855f1dab80b37ad2eeca057e90bf1844195edf0"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.7-1"]
+commit = "41226a9472e29702cf065fcc5ba29096e851bd0d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.7-2"]
+commit = "9645eafcb54becc558a1cbcef72a0cf5bc830c00"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.8-1"]
+commit = "c6f2e140efbd01f767b8548498b19dc498bb46ee"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_gazebo_classic_assets/1.0.9-1"]
+commit = "9312346effe0c1026eb46344f561461cad78bdb7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_geozones/1.1.0-1"]
+commit = "587df161f99072a3c42b8cef5bd217639d4ab309"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_geozones/1.1.1-1"]
+commit = "62c99e9932de0900e170d156b33d17e7b8beed61"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_geozones/1.1.2-1"]
+commit = "fe19cd59e7f47f126750db4a6b6622a43c8b3b01"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_geozones/1.1.2-2"]
+commit = "fe58fb8522136af56b330dcc1406ec1d4b75fde4"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_geozones/1.1.3-1"]
+commit = "98feef62618ab44de5f36c75b8c2727a9b97cf27"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_ign_gazebo_assets/1.0.0-1"]
+commit = "58de84ee4da37a4fda733689d8593d164a9eea3e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_ign_gazebo_assets/1.0.0-2"]
+commit = "e40730f35ac73eb22b23c78edf041030f6dcb4f5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_ign_gazebo_assets/1.0.0-3"]
+commit = "a740471179dfed32721bb117425233ffe898a4b0"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_ign_gazebo_assets/1.0.2-1"]
+commit = "baa880a77d8f59cc8485a2850c90fdfcc430b83b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_ign_gazebo_assets/1.0.3-1"]
+commit = "2f9fbd16daf84f4c68007e9e6838088fb0cfc5cf"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_ign_gazebo_assets/1.0.4-1"]
+commit = "1bb393066b30634252feb0321f866118de3632ba"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_ign_gazebo_assets/1.0.5-1"]
+commit = "7f42c114272c6a6d6982c53311faecde5f59b382"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_ign_gazebo_assets/1.0.6-1"]
+commit = "469c1f4172ca8ca5f96a991031b1418dc78d5047"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.0-1"]
+commit = "23be6fae03ada63d4e4129fbf4f528af82498d7e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.0-2"]
+commit = "a09fee7de277545c1401a080e1559844a9d0ef71"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.0-3"]
+commit = "62fe6c1a2af2ebad4e1d6215e3b75b523901f5b2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.2-1"]
+commit = "7e6f17e8c6c1dd0882b94b4e5d967b59cbf778ca"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.3-1"]
+commit = "7a33e8057e1bac2fc43ed08dd7e9bccc6bda310b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.4-1"]
+commit = "aafbf0bff645169a171caa872e885d0f78657399"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.5-1"]
+commit = "2ec5945ee8590b33bb2656a7903affcb25820fef"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.6-1"]
+commit = "5cab0462b5c60f6c072f8c91ed2ab108d18e7c61"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.7-1"]
+commit = "b4673df869d78efaa417a834628c2cbcbb827c3c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.7-2"]
+commit = "af96bc9ef31f7e71300956b9817fd8c33f2e006b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.8-1"]
+commit = "c97e79805a323bf209fdb2686af8ff7504fae3b3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.0.9-1"]
+commit = "dc8e05b57d8e648c5362238354a26fcbe81ec2a1"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.1.0-1"]
+commit = "2ef83995115166402adcac4228b73c246beabfc6"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.1.1-1"]
+commit = "1213834d181d931902ce1011f97258be0618fc9d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.1.2-1"]
+commit = "04af04b436d724afb2a88a90358ef7f15a115a1f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.1.2-2"]
+commit = "0d28951409f508e267a9f209d28fe511e20334f1"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_keyboard_teleoperation/1.1.3-1"]
+commit = "db1006b725a1b8362996920d14e2a51407015c51"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_map_server/1.1.0-1"]
+commit = "ec539bed27e4d1904a6a35b788d2a18d18d4b21a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_map_server/1.1.1-1"]
+commit = "f71b7f7e59373ec7c963fc2231d2d8ccbfecde97"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_map_server/1.1.2-1"]
+commit = "e3d9dccff93aca10765700cae5731cba28231028"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_map_server/1.1.2-2"]
+commit = "b8795510e0bfd670bfc0ea8e3e935e51a98479e6"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_map_server/1.1.3-1"]
+commit = "77059b198d3081f1099c2f5f1583e460ef4ffd19"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.0-1"]
+commit = "a59a0ea9f83e68d9fffc5a69563107176809e166"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.0-2"]
+commit = "ece246127a05be22fbc403edaa80e27ed10c6299"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.0-3"]
+commit = "0c1d58572d6090de44ae19aada1102eede3927a7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.2-1"]
+commit = "44da059bb429b6e7b88a7aef358006b568586186"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.3-1"]
+commit = "50f6de3ea2dc197a7908fd9322a4bb2bdb094e5e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.4-1"]
+commit = "c4a5a0f198b1d641e0d74a17c7546ef828a5c002"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.5-1"]
+commit = "86e9d7739fdfec0d84df2f28bedd1961709b987d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.6-1"]
+commit = "b3730ae24153e75fb83916326e83630c4ed63f66"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.7-1"]
+commit = "1006bdd3967fdd2c9e57d330fb2b694e6e3db290"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.7-2"]
+commit = "c2d084c7cd307c8ad6407985a7be9235735aa64b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.8-1"]
+commit = "9b0dfc23ff3b41bbf6b0c908d3a6aa549f9b80cb"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.0.9-1"]
+commit = "c9dad76ba951010ddb50bd53d500a933bc9e7c42"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.1.0-1"]
+commit = "b54b983ad031d9af5a9cc54e846935260064a508"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.1.1-1"]
+commit = "556e6df8e46506c232fdec10d1d0596d358c266d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.1.2-1"]
+commit = "b5b028c2381330c88ac2c78f170c3248cc4f1307"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.1.2-2"]
+commit = "99fd9f67bb23890ce7e691c6ff2c74e5a7c376e2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_controller/1.1.3-1"]
+commit = "c5049f5501ed6c12098d43a8f52c29254deac504"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.0-1"]
+commit = "36e313278be543b34558aef03e6f243fea2591f0"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.0-2"]
+commit = "79dc73e0f71cf6d3ab6183f63b59184d790e0e52"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.0-3"]
+commit = "d130284797d1e6a5c9afe4539c452e7a9b829d53"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.2-1"]
+commit = "9e2658fb57f87613678479ea43516001bb04aadd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.3-1"]
+commit = "013d9b4da138970adadff284b47b4243d5802c47"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.4-1"]
+commit = "3ccb60fb33d996a539b6e3d85e95f4c880a5ce18"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.5-1"]
+commit = "1f653c14b59d8a6f24d0768306b3d5dbc5869b06"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.6-1"]
+commit = "e4dcc41eefaab6e4a242a5182370368ea5008b22"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.7-1"]
+commit = "4fe759aa53c904deaf4d728fde306830dfd6317f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.7-2"]
+commit = "02746639c51f7d12c42d970f96b9d8f6225c8497"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.8-1"]
+commit = "2cff57fd7eb9c1878fb0995715c33ac21783858a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.0.9-1"]
+commit = "68698697f6b25496a6dfe02db85014cb7a46d211"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.1.0-1"]
+commit = "7d1e7c8bd4d083113f2a7ef9c60a67be54f26117"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.1.1-1"]
+commit = "aeba6f1b4dde4c8114876bdc09db099da3ab6a3f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.1.2-1"]
+commit = "6ec999cf27eb425641afb2b2857a6ae8cc4ba50e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.1.2-2"]
+commit = "97e7422c42d4e33d18198630e7dbcd6537221133"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_motion_reference_handlers/1.1.3-1"]
+commit = "39191bc69e8e64a2f221cb68266727f359f8a559"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.0-1"]
+commit = "0d319d4957c0228808e6be3c3114db7a1003bd1a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.0-2"]
+commit = "5b7052f792a042ca7d763debc80a3eb1c05a23f6"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.0-3"]
+commit = "7feeca412cb27bbbc769e20c818e2d9914e99b5e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.2-1"]
+commit = "bc91d5fb3b1749105d38dd0cc7f14948df7122e6"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.3-1"]
+commit = "262bbcd62a8ecf2c09f20b255c203fdd41e576c7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.4-1"]
+commit = "34b6013e86f1e5ab9cb6845ad668c14eaa541c76"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.5-1"]
+commit = "e3703596c7d3014f15b90b6375134363b7702df4"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.6-1"]
+commit = "0542a57cfd0402248f410f4acf79946e1755828e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.7-1"]
+commit = "a0e14920e99abe532e0b758197df42423235845b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.7-2"]
+commit = "c6d25afed7c9384997cfe40c37dc729cffbd0b21"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.8-1"]
+commit = "f39e82ce13538a615a0722e820c2d240c7c61772"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.0.9-1"]
+commit = "92091dada004a37fb515b12504a1b509f37cd303"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.1.0-1"]
+commit = "323dcb9aa7cc22bef729a3716a0a262a83b1ada2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.1.1-1"]
+commit = "551ab1030831e303de03c9a08597970f1b9c7845"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.1.2-1"]
+commit = "bd5e7706f59c48838b8e909d13bb1aa0d297c5a9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.1.2-2"]
+commit = "e4efb118caf55e2d7a7c367079c7a4cf9fb99ea9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_msgs/1.1.3-1"]
+commit = "97d5a36fcd42bcea6f2b7493a5af11c55a5c61f5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.0-1"]
+commit = "0cf4971541dcdc3a76a41e672ee00e481e253700"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.0-2"]
+commit = "895146dcdad109dd6f9908cb866284ef91eec198"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.0-3"]
+commit = "560879c17adaf11595f829efe5f800837cb3a2ee"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.2-1"]
+commit = "008ab9c619ac60d5a121e0464628f0b4786b5b4d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.3-1"]
+commit = "b80512d55cfa5e1c90cba88cd7809ba555cea4ab"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.4-1"]
+commit = "e068dcc8588886ea91425cb9f0a76eb89c5d55c9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.5-1"]
+commit = "ebaa0647848a4cd38a15b6b2c83a282ff0b6b97e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.6-1"]
+commit = "7120a627af6730928735c1a0ccee28985491d3d6"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.7-1"]
+commit = "1109574dc1fe6b853ca263fa024aa4dcb7d4baf5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.7-2"]
+commit = "4b75882d78f763c8f026b1d41aae4e6cade1fc1d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.8-1"]
+commit = "ef1eee1b7feeae201ec9855f6a14b3c7539dc3f9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_crazyflie/1.0.9-1"]
+commit = "877180b81fca6da042b87ad478cfdaa0a128c7dd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.0-1"]
+commit = "cf48efc42b682a7fffbd6eb733a564dffd3a75c7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.0-2"]
+commit = "91d7503495414be5a346a9178a063876c7c35344"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.0-3"]
+commit = "34aecaedc499df3f88fd05f2018e7f04555ced29"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.2-1"]
+commit = "4ba1b1232ff9929cbd2b3d8b828695bfb61f45b8"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.3-1"]
+commit = "60050bf10e3bdb04ac43c58c2e3885b7a9ba284e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.4-1"]
+commit = "fa14d1c49d1deebcddd3583cccfb7c57a3de6e75"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.5-1"]
+commit = "8faf4007dfc7692797ce362bde19a501d0d44fdb"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.6-1"]
+commit = "b22dc796cd37884b47305bf6bf5191ec584d89c8"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.7-1"]
+commit = "804a8d8d26538b64fd623e2f00caf43fd4881bb9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.7-2"]
+commit = "8d103f419d596771fd0349e5bb93d5514c6f5afe"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.8-1"]
+commit = "4330692ff430ae9c241a99e3fced38029b59d48a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_dji_osdk/1.0.9-1"]
+commit = "2d5f0a6c8d021bc52ba1895d61523d26e6951c13"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_gazebo/1.0.7-1"]
+commit = "de8630050dfc231e7bd1835fd55b7368cc79bb9d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_gazebo/1.0.7-2"]
+commit = "5f235f4ce16f5286ea2316a26405ae398f5f08c9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_gazebo/1.0.8-1"]
+commit = "cf3a56deb0cd206dd1dcc4f5f514ab6c313a1f02"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_gazebo/1.0.9-1"]
+commit = "d948a2b04dae166cabbbfffaed9d2f80201449b2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_gazebo/1.1.0-1"]
+commit = "93d9a547b788cc1fda364fd122463e709e11c49e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_gazebo/1.1.1-1"]
+commit = "d73dcf72dbed234d095e2a205fed3688105557a1"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_gazebo/1.1.2-1"]
+commit = "f07b39f339cfe15c85ae4b7673053be2fbd9b930"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_gazebo/1.1.2-2"]
+commit = "69c8744cc5bc45c9ed6dbcd50b9a3713356d8e59"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_gazebo/1.1.3-1"]
+commit = "584a5c8d089ac213354f668889077a65908054cd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_ign_gazebo/1.0.0-1"]
+commit = "34cf08a24be0629a61820ba707cf1adb938b87cc"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_ign_gazebo/1.0.0-2"]
+commit = "4268b22b838fa9efd100b6872cb4661efe66b644"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_ign_gazebo/1.0.0-3"]
+commit = "a8a8a6a305dadaf8d58e993da66579c6c261e71d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_ign_gazebo/1.0.2-1"]
+commit = "6f8d7cec79dfae8a561f7aef2aaa1e0a40f72e9a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_ign_gazebo/1.0.3-1"]
+commit = "c4276e9820484b28dd3a2221c22ec33114806e7f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_ign_gazebo/1.0.4-1"]
+commit = "fcbf2db462210308c77b756092aa30b3ac925e91"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_ign_gazebo/1.0.5-1"]
+commit = "08108fd0b0565ee6063f26649d086136a013af50"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_ign_gazebo/1.0.6-1"]
+commit = "13880fcdf11e72774384210968cd1c2483155088"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_multirotor_simulator/1.1.0-1"]
+commit = "6fb77e14aba576f5d754e66fdf6cffe78435d53a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_multirotor_simulator/1.1.1-1"]
+commit = "8960b870f0e12b84ce8b76fcf2808216a8826530"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_multirotor_simulator/1.1.2-1"]
+commit = "72ae4f32a42e9a0946e033fd1f7b1f2a10d3469b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_multirotor_simulator/1.1.2-2"]
+commit = "95fc2cb0ea09fa736b92b8dcf48b1917622d4a0a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_multirotor_simulator/1.1.3-1"]
+commit = "e561caaf7db02a658e4455505edd0a38987ac587"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.0-1"]
+commit = "9bd2a8f5ea4981a2a48dc0035fbf53046253cff0"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.0-2"]
+commit = "d64ea7c7d12b09537049b0ac2b3d091a48dbbbfd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.0-3"]
+commit = "dd92d037a2cf2d60394dfbe9e80b5e0eacb27aab"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.2-1"]
+commit = "f6f24ae3ce44f6013aeef3605c1ea122edc0f056"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.3-1"]
+commit = "193467d89a54b632907350a64f27de4c3aeb2ecd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.4-1"]
+commit = "62d81bade24281d8001929bba55c37a7dee498bc"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.5-1"]
+commit = "185a5876df05b2f08fa24890ec0e9448f204ecad"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.6-1"]
+commit = "d2049b6e69381f2182a495b494741d16da8cc5d8"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.7-1"]
+commit = "1ca2889dcb86880334bb85ced87156a8a67cea02"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.7-2"]
+commit = "d6ad4362b40609f4dbadc704113ef5a7d2b5d383"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.8-1"]
+commit = "ffa70eb761125709b88124a9eb495ba47e106314"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_platform_tello/1.0.9-1"]
+commit = "84292f2e9c28c54cf24bb965b10d80bd7b659496"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.0-1"]
+commit = "075a646bc284810d43a6dce92174823c802c55d1"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.0-2"]
+commit = "f56cadb76348aa941eadbe4e7c1deb2af1301dff"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.0-3"]
+commit = "7f24240f124dd7c40805fdc2cb9ea869edb44682"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.2-1"]
+commit = "164bae430f7b266e62e765f8c7d0c21f71e554bf"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.3-1"]
+commit = "c8245aa36cc85290e7903a22d4f3256b24d3516c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.4-1"]
+commit = "c303e08de8d6105cd54dce4d4a71a1518026c425"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.5-1"]
+commit = "4554a588dc148fcedc7acb6bef56ddc6098b24e5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.6-1"]
+commit = "55d89788eee50fab94d9df8177639830be5e3c2f"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.7-1"]
+commit = "bbac6157f07f87e8cfdc81a51d9bea8dc29b96a8"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.7-2"]
+commit = "a783cebdb04a2482468831b8e499405e1e13d600"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.8-1"]
+commit = "9640e816d708ae3f62942ae965d37242b65ee1f0"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.0.9-1"]
+commit = "940180b62e09e7cc7eb59daacf020e478d9b40da"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.1.0-1"]
+commit = "fe594501e1e4b46c23d4ddc482a6f148efb6946e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.1.1-1"]
+commit = "4e28f4d25b25d30ca85c7686ed054d131c6f0f0d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.1.2-1"]
+commit = "19c739b0c97a393a4101608419830eaa1d444926"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.1.2-2"]
+commit = "323e802adf76f4936b62c7cc0aaf23399b864c67"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_python_api/1.1.3-1"]
+commit = "e971a75320b8423000ac97cfcce54b4f77508555"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.0-1"]
+commit = "a307f1a2208aa2881c85eb41ce7e5f8981e6cbb4"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.0-2"]
+commit = "771e5c10cebf03b46d3b52ecb485f9a6ad67d932"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.0-3"]
+commit = "d985de37361e033e74c2518d41a521e4c86273e6"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.2-1"]
+commit = "52c1432c6bc31e54ea04207d42f631404d3c46d1"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.3-1"]
+commit = "93c76eb1d686ceaeefaf08de427e397438b45efb"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.4-1"]
+commit = "41b728c00c514a91728da623faf02a763a68f847"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.5-1"]
+commit = "1e5d6e26e3a07226a5ab33ce9f00e884d2a4d116"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.6-1"]
+commit = "7682a98485b4d6e1a2cf3dbe980d87846407ede4"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.7-1"]
+commit = "1e6e2b12a055638b7173b2a63918639bc24098df"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.7-2"]
+commit = "cec50a901e42058b6973307776ee0586ede551b8"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.8-1"]
+commit = "5ca0eb56ddb29ccd8e6f166b34b454a324cb6a2e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.0.9-1"]
+commit = "f1f6384eb9f8eed8d93cffd25b8788014f572351"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.1.0-1"]
+commit = "d0fd01e5df63ac91218f9a64b4cd3d0982069962"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.1.1-1"]
+commit = "953e9364c8a4cd84e2bd1eb8c1d325eb430fa7c3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.1.2-1"]
+commit = "1216d902d4f53404c8f24a84041c4ee1732ce8a6"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.1.2-2"]
+commit = "0cbd65b93ff5c95d393f8bda0b052a203cf117de"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_realsense_interface/1.1.3-1"]
+commit = "7f977cc334bb7437983c8be41435a4ffbc13f99b"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_rviz_plugins/1.1.0-1"]
+commit = "4352afc6025c593c8b86b0a48bba06796218188c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_rviz_plugins/1.1.1-1"]
+commit = "d5ea19f99e5cf2537853800f351c71c9d067e742"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_rviz_plugins/1.1.2-1"]
+commit = "6754981b4f010fb9f5f933ec5560a3ffef61b548"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_rviz_plugins/1.1.2-2"]
+commit = "4139d43fd1a98c8ceea67915c4cb72ae471c73ae"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_rviz_plugins/1.1.3-1"]
+commit = "a8024d471da5f6f42e9ec40bb98aecb13d3e903d"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.0-1"]
+commit = "ea32ff99d03aea434c87f05138390b68a41e836c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.0-2"]
+commit = "de20c30928e2d488a58c8927df30eafa62252eab"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.0-3"]
+commit = "aa1561cfc5a10b3fcd4d1fe99819cd43acded4b2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.2-1"]
+commit = "6a9801b9a3ff115f22496f4b56829ed0ec443ecb"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.3-1"]
+commit = "91c09305d50b73ac4bd735ae794d8ea41b3f57cf"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.4-1"]
+commit = "2016cbea6b115d46912120218c1ba6e3363ef3dd"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.5-1"]
+commit = "43814d3f2f35304c86f91def8af8f8a4e5be07ea"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.6-1"]
+commit = "b23a4eaacf948a014a1c3d776cab7936eb436765"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.7-1"]
+commit = "7e5cd862c18880b11dcc45663a07f9b13be80a75"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.7-2"]
+commit = "8f6ffadad77191e7d2974193d7c7209c62b3ecd2"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.8-1"]
+commit = "0fa734d820d59f9f72be3dbe64404e110643049c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.0.9-1"]
+commit = "7c9d7b30b2f9d216b32b0825552bf6d7c7aaaed9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.1.0-1"]
+commit = "109d059329104c8d4ac5c9a90b23d8410fdb17ce"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.1.1-1"]
+commit = "a7e158a661567a45a63cf868f3eeff3ea96166ea"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.1.2-1"]
+commit = "5ea56a3932abbdd5e78c8255d124cf69a19822ed"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.1.2-2"]
+commit = "6f9d979edfce64149ec283e8c0811b16a296e29c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_state_estimator/1.1.3-1"]
+commit = "dc132ef405ca509bd755244e74dc6a080da9aeb5"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.0-1"]
+commit = "b0b2b01c09225bf16feb79b631416b5e4ed0984a"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.0-2"]
+commit = "cd13ffc81d626e6dc3eaef0f04a13f605b3145e7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.0-3"]
+commit = "c2fdf0746b0629726cfbf2ac316ea433871eb879"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.2-1"]
+commit = "61355a4dc4c1904ffd4c5bc6aab1165f58e9314c"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.3-1"]
+commit = "f64128a5556ec3bdef20cc844b5b00c0436c8a62"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.4-1"]
+commit = "e694fb6ed795cceb7dae7dc6d70f79084098543e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.5-1"]
+commit = "b5a11fd0f1c18fb551d98aa6a9ca5665edf12789"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.6-1"]
+commit = "00c8680854066f3274ef7e5dd8f3db759be2a8f7"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.7-1"]
+commit = "c3f1cb4024d54fd4a531b4ae4e25bf635665c5b3"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.7-2"]
+commit = "d126f06361cfaade98a4361c677b332e9958945e"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.8-1"]
+commit = "c61fabea26150c8968c38c0c3a2de5445dd77835"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.0.9-1"]
+commit = "9f6ac2c312e44f1a352d1d1dca3c3068997b2106"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.1.0-1"]
+commit = "fb281ebd07c2014d732a1297e40d2ff3eef9c4c9"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.1.1-1"]
+commit = "8f6182033e99d126c313404f05ce2bd386ad59da"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.1.2-1"]
+commit = "89a541dbcdfac1bdfaf054445b2eb5c45b548fae"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.1.2-2"]
+commit = "8ecfa8ac19a2751ab1ad67ba5e6876b6af1fc237"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_usb_camera_interface/1.1.3-1"]
+commit = "fbf579f91f671bc365822992726fade19ee6ae04"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_visualization/1.1.0-1"]
+commit = "77fe79b871cac4152d712312cb381e7bf0a24476"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_visualization/1.1.1-1"]
+commit = "233d9296d6396d6bdc1b6fe4561b79faf5045475"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_visualization/1.1.2-1"]
+commit = "102e90c3cc5fa1d5548f47a8e2ad479b55eaacda"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_visualization/1.1.2-2"]
+commit = "2d5b0893ceb173b39624bf787e1c14bc0f2c4606"
+seen = "2026-12-20"
+
+[tags."release/humble/as2_visualization/1.1.3-1"]
+commit = "b3e5c24a874b520fff15414d451c4170cf70f82f"
+seen = "2026-12-20"

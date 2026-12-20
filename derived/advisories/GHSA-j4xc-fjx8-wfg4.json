@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-j4xc-fjx8-wfg4",
+  "modified": "2026-11-30T09:18:25Z",
+  "published": "2026-11-30T09:18:25Z",
+  "summary": "Buffer overflow via unchecked key_len in AESGCMGMAC CryptoToken deserialization",
+  "details": "### Summary\r\n\r\nThe `KeyMaterialCDRDeserialize` function in the AESGCMGMAC crypto plugin reads a `key_len` byte from attacker-controlled CDR data and uses it directly as the length argument to three `memcpy` calls, writing into fixed 32-byte `std::array<uint8_t, 32>` destination buffers. With `key_len` up to 255 (uint8_t max), this causes a 223-byte buffer overflow past each target array. The developer-acknowledged `// TODO: check key_len` comments confirm the missing validation was known but never implemented.\r\n\r\nThis vulnerability requires an authenticated DDS-Security participant (post-auth), as CryptoToken exchange occurs after the PKI-DH handshake completes.\r\n\r\n### Details\r\n\r\n**File:** `src/cpp/security/cryptography/AESGCMGMAC_KeyExchange.cpp`, lines 538-572\r\n\r\nThree `memcpy` calls use `key_len` from the CDR byte stream without bounds checking:\r\n\r\n```cpp\r\n// Line 538-540 -- master_salt\r\nkey_len = data[pos++];\r\n// TODO: check key_len\r\nmemcpy(buffer.master_salt.data(), &data[pos], key_len);\r\npos += key_len;\r\n\r\n// Line 551-553 -- master_sender_key\r\nkey_len = data[pos++];\r\n// TODO: check key_len\r\nmemcpy(buffer.master_sender_key.data(), &data[pos], key_len);\r\npos += key_len;\r\n\r\n// Line 570-572 -- master_receiver_specific_key\r\nkey_len = data[pos++];\r\n// TODO: check key_len\r\nmemcpy(buffer.master_receiver_specific_key.data(), &data[pos], key_len);\r\n```\r\n\r\nThe destination buffers are defined in `AESGCMGMAC_Types.h` (lines 84-87):\r\n\r\n```cpp\r\nstd::array<uint8_t, 32> master_salt;\r\nstd::array<uint8_t, 32> master_sender_key;\r\nstd::array<uint8_t, 32> master_receiver_specific_key;\r\n```\r\n\r\nEach `memcpy` with `key_len = 255` writes 255 bytes into a 32-byte array, overflowing by 223 bytes into adjacent struct members and adjacent memory.\r\n\r\nAdditionally, the `pos` variable is declared as `uint8_t` (line 532), which wraps at 255. After adding a large `key_len`, `pos` wraps around, causing subsequent reads to reference incorrect earlier offsets in the data buffer, compounding the overflow.\r\n\r\n### PoC\r\n\r\n**Step 1:** Establish a DDS-Security session with the target participant (complete PKI-DH authentication handshake).\r\n\r\n**Step 2:** Send a CryptoToken message via the ParticipantVolatileMessageSecure endpoint containing a crafted KeyMaterial CDR payload where:\r\n- `master_salt` key_len = 255 (instead of the expected 16 or 32)\r\n- The remaining 255 bytes contain attacker-controlled data\r\n\r\n**Step 3:** The target processes the CryptoToken:\r\n1. `KeyMaterialCDRDeserialize` reads `key_len = 255` from `data[pos]`\r\n2. `memcpy(buffer.master_salt.data(), &data[pos], 255)` writes 255 bytes into a 32-byte array\r\n3. 223 bytes overflow into `master_sender_key`, `sender_key_id`, `master_receiver_specific_key`, `receiver_specific_key_id`, and beyond the struct boundary\r\n4. `pos += 255` wraps the uint8_t `pos` variable\r\n5. Subsequent memcpy calls read from and write to wrong offsets, amplifying the corruption\r\n\r\n### Impact\r\n\r\nbuffer overflow in the DDS-Security crypto plugin. An authenticated malicious DDS participant can corrupt memory on the target, potentially achieving code execution. The overflow size (up to 223 bytes per memcpy, three times) is large enough for reliable exploitation. The TODO comments in the source code confirm the developers were aware of the missing validation.\r\n\r\nPrecondition: The attacker must be an authenticated participant (completed PKI-DH handshake with valid credentials). This limits the attack surface to environments where the attacker has valid DDS-Security certificates.\r\n\r\n### Credit\r\n\r\n[Pavan Nallamothu](https://www.linkedin.com/in/pavanchow/)",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "fastdds"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.6.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-j4xc-fjx8-wfg4"
+    }
+  ]
+}

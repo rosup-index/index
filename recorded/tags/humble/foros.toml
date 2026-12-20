@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/foros-release.git"
+
+[tags."release/humble/foros/0.4.1-1"]
+commit = "931a4d64ffa441cb7259b239387fe457e54910c9"
+seen = "2026-12-20"
+
+[tags."release/humble/foros/0.4.1-2"]
+commit = "d5b07dc63208f826b6f351ad1014c96113d1bf23"
+seen = "2026-12-20"
+
+[tags."release/humble/foros_examples/0.4.1-1"]
+commit = "c93206146e24fa29f1feed49176d90a8867fafd9"
+seen = "2026-12-20"
+
+[tags."release/humble/foros_examples/0.4.1-2"]
+commit = "6ee5fffae4ee5fa9f21e792a9a83423479337693"
+seen = "2026-12-20"
+
+[tags."release/humble/foros_inspector/0.4.1-1"]
+commit = "a05305a87a03debbfbc8dcbb240770d38b43946f"
+seen = "2026-12-20"
+
+[tags."release/humble/foros_inspector/0.4.1-2"]
+commit = "a8f99a4dade3f6db666dd7b2627ba50f59a03d8e"
+seen = "2026-12-20"
+
+[tags."release/humble/foros_msgs/0.4.1-1"]
+commit = "272be36109cc5579ec013715e4f19b85c15260ec"
+seen = "2026-12-20"
+
+[tags."release/humble/foros_msgs/0.4.1-2"]
+commit = "a2621dabcd63ebb67347338b2a126b0694d198c1"
+seen = "2026-12-20"

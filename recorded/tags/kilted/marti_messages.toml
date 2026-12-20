@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/marti_messages-release.git"
+
+[tags."release/kilted/marti_can_msgs/1.6.1-2"]
+commit = "16e69296f59622f16dbb9f18eae09e0d67dd57f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/marti_common_msgs/1.6.1-2"]
+commit = "543f588e7b6caccf75c9f860ad69de8e2ff32fc9"
+seen = "2026-12-20"
+
+[tags."release/kilted/marti_dbw_msgs/1.6.1-2"]
+commit = "c8f3ef3ed064e462eb96c158787788a8751d19b5"
+seen = "2026-12-20"
+
+[tags."release/kilted/marti_introspection_msgs/1.6.1-2"]
+commit = "4a017073bf10273db33fdf4cf9da370d60fcd736"
+seen = "2026-12-20"
+
+[tags."release/kilted/marti_nav_msgs/1.6.1-2"]
+commit = "64a8833c01649a31390aad73ffa0fa1ebf7ef742"
+seen = "2026-12-20"
+
+[tags."release/kilted/marti_perception_msgs/1.6.1-2"]
+commit = "7bd8c9e0ccd141a8196f290498643de998f29a85"
+seen = "2026-12-20"
+
+[tags."release/kilted/marti_sensor_msgs/1.6.1-2"]
+commit = "35c9af0574b0b92c4cd505a1a8c21a0e853d38da"
+seen = "2026-12-20"
+
+[tags."release/kilted/marti_status_msgs/1.6.1-2"]
+commit = "30c0dcc1a76d1ec973df2cb68fd2055506eff94c"
+seen = "2026-12-20"
+
+[tags."release/kilted/marti_visualization_msgs/1.6.1-2"]
+commit = "454ef884b4d50b2d1de1da71c51673dac7a3473c"
+seen = "2026-12-20"

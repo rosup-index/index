@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/turtlebot3_home_service_challenge-release.git"
+
+[tags."release/humble/turtlebot3_home_service_challenge/1.0.4-1"]
+commit = "263ebea22483a2e79930b886ea2329efaf92d535"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_home_service_challenge/1.0.5-1"]
+commit = "45eaa5b1bc6794fa44202aa7e69c903811c222db"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_home_service_challenge_aruco/1.0.4-1"]
+commit = "27720daf5123818b417e8095c265da34522a7bc8"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_home_service_challenge_aruco/1.0.5-1"]
+commit = "3a517965982a1b5c379d66cc24c3e8c593ceb9d9"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_home_service_challenge_core/1.0.4-1"]
+commit = "39ae3f9f743d865e7931f35ef9f601a72bca01e8"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_home_service_challenge_core/1.0.5-1"]
+commit = "09c924d3c06f0abd720451ef9c55ad6e4fc98892"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_home_service_challenge_manipulator/1.0.4-1"]
+commit = "c0a510f4e94d6c1ae4f0af24ef8c8090b50b3789"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_home_service_challenge_manipulator/1.0.5-1"]
+commit = "c3d5fd53c8887f62159fdbd355211f08e71e15fd"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_home_service_challenge_tools/1.0.4-1"]
+commit = "94ff763ef68c8686ff6fc7245748477e27298aee"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_home_service_challenge_tools/1.0.5-1"]
+commit = "373819624c8075258965779e69b5a84d0c1d5c16"
+seen = "2026-12-20"

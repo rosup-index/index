@@ -1,0 +1,89 @@
+url = "https://github.com/ros2-gbp/autoware_msgs-release.git"
+
+[tags."release/kilted/autoware_common_msgs/1.6.0-2"]
+commit = "ad3b29cb6e063cc5339c2b65c2519763243d72ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_common_msgs/1.7.0-1"]
+commit = "a7ff6cb2585fd7a752bf553337655a8926b01472"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_control_msgs/1.6.0-2"]
+commit = "0696cd9422a99b36337c45e2ce88964e1fc3f3a6"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_control_msgs/1.7.0-1"]
+commit = "580f8b8df716f73748042b8bd0840b417fff7103"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_localization_msgs/1.6.0-2"]
+commit = "a989d1a6e42ddcc4c916a894e483996b5d39af78"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_localization_msgs/1.7.0-1"]
+commit = "faacc2cd2492f5f6e9caba95371be4186735c22e"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_map_msgs/1.6.0-2"]
+commit = "120d78fc57103b9e8503c839d2af006998e6cb60"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_map_msgs/1.7.0-1"]
+commit = "9659b7a537f3dbd9ae83ba92e739f023a39eaa4b"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_msgs/1.6.0-2"]
+commit = "681ec357463d26d55113e387e217c689838cbd94"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_msgs/1.7.0-1"]
+commit = "13fefad70a747b5d86c29fc3c131de337ce2dc84"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_perception_msgs/1.6.0-2"]
+commit = "c784361328b50bfb48e5c2023d0683c8c2c4ea47"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_perception_msgs/1.7.0-1"]
+commit = "1f8b94f8222dfc6c58a53903c39adefb271f11a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_planning_msgs/1.6.0-2"]
+commit = "00a82492a4c9c88db708af623ef9ed4526778fa0"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_planning_msgs/1.7.0-1"]
+commit = "552fb8ccb6c28471a0a674828f6ead0ad39279e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_sensing_msgs/1.6.0-2"]
+commit = "aa7d6334484e0fd3ad1500d03ead481dcd00b4bc"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_sensing_msgs/1.7.0-1"]
+commit = "70eea1f51b005a80523db37000ce7f454c8b82a1"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_system_msgs/1.6.0-2"]
+commit = "d26b7e203aec2cf1875e71e673ce874bc385bfd9"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_system_msgs/1.7.0-1"]
+commit = "8559694012d05caa1dfd0acf252e3024040091cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_v2x_msgs/1.6.0-2"]
+commit = "28b7c40369ca15f113817a103a69695008dd94f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_v2x_msgs/1.7.0-1"]
+commit = "b81e202c050137836810e76649a5c8dd52d8648d"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_vehicle_msgs/1.6.0-2"]
+commit = "180c7ef57f0b6c146cf1785f2c74c90ab91d9efd"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_vehicle_msgs/1.7.0-1"]
+commit = "7f5682e5cbfe22d088c25ae8ccbd0ddb2ad492f7"
+seen = "2026-12-20"

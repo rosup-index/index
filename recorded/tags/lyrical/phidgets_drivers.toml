@@ -1,0 +1,69 @@
+url = "https://github.com/ros2-gbp/phidgets_drivers-release.git"
+
+[tags."release/lyrical/libphidget22/2.4.0-3"]
+commit = "bcb47148c5069865743d5dfc7ca12698fb9f71bf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_accelerometer/2.4.0-3"]
+commit = "77e278b683debdd2229dfa4b1f8ae55933d59f72"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_analog_inputs/2.4.0-3"]
+commit = "2e1637c4a43e36422cdd60361aaa5c65487226dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_analog_outputs/2.4.0-3"]
+commit = "8e9bf4216c178f260c61d8ad51f17b21ebcc2c96"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_api/2.4.0-3"]
+commit = "bbf13f871ca8d3768427c2e6977c8c202771aa40"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_digital_inputs/2.4.0-3"]
+commit = "a07933294676fc075ace0c7a15f0acafe82c3513"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_digital_outputs/2.4.0-3"]
+commit = "f205efcc4157e3b74906c232d24f78f217c3b7bc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_drivers/2.4.0-3"]
+commit = "b505422687383162a39ae8cca86fe35a1cdade3a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_gyroscope/2.4.0-3"]
+commit = "5b841617729281ad00d393037e8c7656f9975583"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_high_speed_encoder/2.4.0-3"]
+commit = "7d1d3f94a25056ab134a7eaf99efdeb7469b39d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_ik/2.4.0-3"]
+commit = "136e2ede6e516e6258b78dceb8e2082c95909db7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_magnetometer/2.4.0-3"]
+commit = "570673644ef4c57c7905859b6776a365b50ce523"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_motors/2.4.0-3"]
+commit = "975b3770dba1611cda6895ea5f0ce0d1d53dd8d2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_msgs/2.4.0-3"]
+commit = "574bba7a2d407df6edab56a7ab6fa78fef558c46"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_spatial/2.4.0-3"]
+commit = "eb9974edf4c8789aaa46b24511912ed1dfbeec76"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_stepper/2.4.0-3"]
+commit = "88ac4dd61688ab7ffba29dd6e89890914a96e58a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/phidgets_temperature/2.4.0-3"]
+commit = "ef762d781c23dddd011714c419aada75e45ab33d"
+seen = "2026-12-20"

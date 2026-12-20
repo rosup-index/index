@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/astuff_sensor_msgs-release.git"
+
+[tags."release/kilted/delphi_esr_msgs/4.0.0-4"]
+commit = "f33f68b81f5ab022e3b8f5de11c019a9eb306029"
+seen = "2026-12-20"
+
+[tags."release/kilted/delphi_mrr_msgs/4.0.0-4"]
+commit = "690d51509b2df005f185300dcb34798df20b203f"
+seen = "2026-12-20"
+
+[tags."release/kilted/delphi_srr_msgs/4.0.0-4"]
+commit = "23795ba2f96b166a11acb95f31b4cd65946bd7e3"
+seen = "2026-12-20"
+
+[tags."release/kilted/derived_object_msgs/4.0.0-4"]
+commit = "7f0ef35355c91912269585b2875616c61391b193"
+seen = "2026-12-20"
+
+[tags."release/kilted/ibeo_msgs/4.0.0-4"]
+commit = "3cc59fef8c4b3910e4bb8bb7a0e0b87b95dcad55"
+seen = "2026-12-20"
+
+[tags."release/kilted/kartech_linear_actuator_msgs/4.0.0-4"]
+commit = "663415994926ec85cf6e9584979a3d1fca9d239f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mobileye_560_660_msgs/4.0.0-4"]
+commit = "07f3b609f364ba40f13a597447e194933d975684"
+seen = "2026-12-20"
+
+[tags."release/kilted/neobotix_usboard_msgs/4.0.0-4"]
+commit = "5583e8e9d07d976453db734ba46d560595e9f9f2"
+seen = "2026-12-20"

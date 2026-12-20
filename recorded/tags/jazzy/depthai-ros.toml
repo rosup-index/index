@@ -1,0 +1,281 @@
+url = "https://github.com/luxonis/depthai-ros-release.git"
+
+[tags."release/jazzy/depthai-ros/2.10.0-1"]
+commit = "c80994e114a0b162c772b0ad499f9dc6982671ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai-ros/2.10.1-1"]
+commit = "3b33ccec2ebf621d2932374e799e6c5f08de0013"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai-ros/2.10.2-1"]
+commit = "cdc487473ccf48ccf15a67d9a6eac824b2df0b5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai-ros/2.10.3-1"]
+commit = "35ee868529b9b08b55041387de3670c67a5daaad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai-ros/2.10.5-1"]
+commit = "e05e77e6b4b4c668d4a99030220fce9ef68df761"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai-ros/2.11.0-1"]
+commit = "75e173efa0916398e287027590cec93d9ee9324b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai-ros/2.11.2-1"]
+commit = "8bf61bfc1f61a950b355cdd6b98b436369881906"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai-ros/2.12.0-1"]
+commit = "36caa32b0ee5cffc55923ad9ca19f35b15778f8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai-ros/2.12.2-1"]
+commit = "5c7770a03f30f38176409ce24e61c1e39eb154c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai-ros/2.13.0-1"]
+commit = "df08b241e2f44bb9513f829b20125f451ee5072e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_bridge/2.10.0-1"]
+commit = "65d029c64cb020e7c5b21befa35cc5e5cc9d3ea8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_bridge/2.10.1-1"]
+commit = "e3e759286e8a64dc356dc9b9b7d46e87f65ad438"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_bridge/2.10.2-1"]
+commit = "2a94ce030e6cbed5807a5b0405c8b56fb956d380"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_bridge/2.10.3-1"]
+commit = "dc6ab0704c58d11783fd71886cab7d1d3a0412c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_bridge/2.10.5-1"]
+commit = "56f95fea68e9afc81a213fb5472018158aa77a0d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_bridge/2.11.0-1"]
+commit = "e85a265f119ae1e5001efa499f2b3a09a2a21167"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_bridge/2.11.2-1"]
+commit = "5c3faad72f5970ee32a74012da36ce377a1a3dd8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_bridge/2.12.0-1"]
+commit = "ea4a451fc0241d0d95ebe19670c6478c269c9e95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_bridge/2.12.2-1"]
+commit = "8f640d27f5679f21999d1c4f54b39964d3b296ea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_bridge/2.13.0-1"]
+commit = "c68f70a7f2eafd96a09fd306ad00f3269cba8780"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_descriptions/2.10.0-1"]
+commit = "5c8f7798dd92860fa8e6ae9c3683042ac8ff40d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_descriptions/2.10.1-1"]
+commit = "17a307160c2397657d95e13f659c906749528eb9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_descriptions/2.10.2-1"]
+commit = "9b1aa37c38dd2daa0306afad52f738f7058a55e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_descriptions/2.10.3-1"]
+commit = "d133c032aa1c3f1099853147774fb6f26c3da94e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_descriptions/2.10.5-1"]
+commit = "1f19cfd29b8b42e5bf586ee37503b91be6b3a735"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_descriptions/2.11.0-1"]
+commit = "a3a796a59eeb7f1107fcccf5fbeffe84ca9d9bf4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_descriptions/2.11.2-1"]
+commit = "162a80cdd16a5f503c993a72e34571a01bda9a64"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_descriptions/2.12.0-1"]
+commit = "4e83bab26b04a4842d334a8480673a6b66c6117f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_descriptions/2.12.2-1"]
+commit = "765a0964219f14e7341f9a7e122893a76bd4d3fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_descriptions/2.13.0-1"]
+commit = "af92a84cd88b500a55cd1cbbd4736c695ed8a1c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_examples/2.10.0-1"]
+commit = "1830cee35b19673de07dc2ecd6fb1343d55235e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_examples/2.10.1-1"]
+commit = "9cf6f669f3238bf94c331e9f1d7d7b054197e662"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_examples/2.10.2-1"]
+commit = "d734a390b4045623a9b7c7e82358d657604d7376"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_examples/2.10.3-1"]
+commit = "d782deaba8ee9b4ff1a2c7552f43b2964e8072c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_examples/2.10.5-1"]
+commit = "dd6e003e1addf30b1d6f2b8aacbd98a0cb08b2bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_examples/2.11.0-1"]
+commit = "c6683723d4bbc7ee659c27033dd27cd192a61221"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_examples/2.11.2-1"]
+commit = "4eabae61875e841e06b1769abe898c9a8c8a2afd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_examples/2.12.0-1"]
+commit = "1a943effa075fc872790e97e5f2e9acb162e83e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_examples/2.12.2-1"]
+commit = "d93c17d6714a3fc52360d6e97e31c005f5ea9f18"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_examples/2.13.0-1"]
+commit = "8687eec3580cc62338f9d89044b4658c1fab500a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_filters/2.10.0-1"]
+commit = "c6e177928d878eccc46f6821108ada320518d62e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_filters/2.10.1-1"]
+commit = "b7f494bc702d23e8f84c1773d504a6a2d73e742b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_filters/2.10.2-1"]
+commit = "1f30831142dea45f67737019cc65c7e3539ce5e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_filters/2.10.3-1"]
+commit = "f72cd680978cbdb881fcd37dcf2deb02d52cd489"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_filters/2.10.5-1"]
+commit = "cdc0e7628376af9f810379cbcd15c9c473f16562"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_filters/2.11.0-1"]
+commit = "bc8546984e258f90fde4df8c6ce76482b892d841"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_filters/2.11.2-1"]
+commit = "c620cc7193d2c9b7f161b1bbbff68a7e64ceaf96"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_filters/2.12.0-1"]
+commit = "367075cfdbfcb023da8ceee0a2336a3647c5cc83"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_filters/2.12.2-1"]
+commit = "387286c84851f4f57c894c9aebe16791218edac7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_filters/2.13.0-1"]
+commit = "d7f0ba1738fbcdd54dfe3366e4766a5fc203ae4f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_driver/2.10.0-1"]
+commit = "35e25b137570b1ac0e93cd9cb8cb38de6718ce9d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_driver/2.10.1-1"]
+commit = "a0828a80e01b5655e6fe8d4cab0a9a8e0e9715d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_driver/2.10.2-1"]
+commit = "50411c8839eb2d6c905a3b9d678af6d0c0aef14e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_driver/2.10.3-1"]
+commit = "9f409e91f5fa3fbfd09da1a1165428abb1c16219"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_driver/2.10.5-1"]
+commit = "046e1428c899e064db53810fd01b71aed2724789"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_driver/2.11.0-1"]
+commit = "ad136cf649e8bfdd235a20774f9836e8a436900a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_driver/2.11.2-1"]
+commit = "a04c6ca39a6bb82ad4fbeea4efc14c9b6559edad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_driver/2.12.0-1"]
+commit = "d57d0637b2890ad25f15c149428a9d2af5dcee56"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_driver/2.12.2-1"]
+commit = "cbf291ca5bc079a77b78320e82201a14ee53eab6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_driver/2.13.0-1"]
+commit = "731e8ebb4f0afa659a9e23e96c73a9a04223682b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_msgs/2.10.0-1"]
+commit = "c608aaa9aad5773506878fa49a01368d0f849fcb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_msgs/2.10.1-1"]
+commit = "43af8436e28e4ea676f64b5a5863781a52a89f2b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_msgs/2.10.2-1"]
+commit = "ca83fa94dd62b9c0a292aa093a506f4c2d821404"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_msgs/2.10.3-1"]
+commit = "bf6919a0cdb92c90029cc38fb8e79d4884b6694d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_msgs/2.10.5-1"]
+commit = "61745fcbcaf9909a4288d87734b3bb6ba17f5e88"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_msgs/2.11.0-1"]
+commit = "c46d2ee11821bb1f2110e9a1a31bf83384649973"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_msgs/2.11.2-1"]
+commit = "c39505e930ac1a6c762ac4038ed18d071a5f2daa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_msgs/2.12.0-1"]
+commit = "083c76c855f8efd447f78f48560e987e34f8e55f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_msgs/2.12.2-1"]
+commit = "601ef9dd557f3572dd4e2558f08e0218a86e875d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depthai_ros_msgs/2.13.0-1"]
+commit = "fe40f3d4c6357868a92f8d4fbe7415e2069585ac"
+seen = "2026-12-20"

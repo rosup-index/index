@@ -1,0 +1,9 @@
+url = "https://github.com/MOCAP4ROS2-Project/mocap4ros2_optitrack-release.git"
+
+[tags."release/humble/mocap4r2_optitrack_driver/2.0.0-1"]
+commit = "7e14c38d91555edf6f61b922d5da0a278990b0c5"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap_optitrack_driver/0.0.3-1"]
+commit = "6e31a70d2c8642c34656315d7ca96d9f674a4cdd"
+seen = "2026-12-20"

@@ -1,0 +1,133 @@
+url = "https://github.com/ros2-gbp/rmw_zenoh-release.git"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.0-2"]
+commit = "5c31583c8570997d8cfeba608c26aee53bf78206"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.1-1"]
+commit = "ea690cb6dd0a166cb8452ea90934aead90570a01"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.10-1"]
+commit = "bdfde9d53afa734b0f81951fdbcce3e5d6b21d90"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.2-1"]
+commit = "9f59ccdf0319936917d5948c81013ba9054cb575"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.3-1"]
+commit = "0c10b55c212741e8087ec61c608d8c22cea16598"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.4-1"]
+commit = "81995f3a8cf7a2ffb8a62f51c32753d46c0c2ac5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.5-1"]
+commit = "d95fb00d9d61f75d56c36e31d095df9ca868c9e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.6-1"]
+commit = "e63865360be4ec58900418611cfec24a390df76c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.7-1"]
+commit = "70c38f56ca02ce69042a302efd618e5c0fa9b251"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.8-1"]
+commit = "4c389ee5cd0228118617c773b7b2e86859b081e5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_zenoh_cpp/0.6.9-1"]
+commit = "235e64545652198b2806a8eefe314fa538512e75"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.0-2"]
+commit = "3f61b1b3951a7c179be5a8275acd47d0f882638f"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.1-1"]
+commit = "4284bd242345049a52c1b8f726ef8aad8b870460"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.10-1"]
+commit = "05a38fd9b2becd4abc0fcd32f1ecee03cb78c92f"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.2-1"]
+commit = "367115879c1df8d9eb26791e781d9519e132d925"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.3-1"]
+commit = "cfb0f73d6af9152061aa2531d97772f05a8890f6"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.4-1"]
+commit = "7611886923b287b962d652d8be283d041d91ac04"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.5-1"]
+commit = "f97e4cc75550f05661b482582804cc5669f8fdaf"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.6-1"]
+commit = "1e7515070a726dd842f30269c3194c790d9c950e"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.7-1"]
+commit = "a1af3264b973a997af6d045111620ec8bdb4d6ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.8-1"]
+commit = "517883bfd0e7210f6b2847523dcaa8e29a2eb191"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_cpp_vendor/0.6.9-1"]
+commit = "41cda6e43688358516dc6286fe83bca252ac0e95"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.0-2"]
+commit = "1b3c8a1ff05c62a9ecf352b65d85a95ce0721d9e"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.1-1"]
+commit = "d8f88776436f03aaaa3da7f55d22b809f99d0246"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.10-1"]
+commit = "5e8d2a5018f276079ff219f240725393be19c29c"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.2-1"]
+commit = "9ce1ce2d077cf9030b6b217054a96ef4516d65d7"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.3-1"]
+commit = "2df422d2dd72e80e26702306ae02b03bc425f3bc"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.4-1"]
+commit = "b1d2c677db85772445fedb8f569ef2b6d9546995"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.5-1"]
+commit = "bd782ff51a66ecf574c2997fa99ff67280869d3e"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.6-1"]
+commit = "2a0a21e47e895638d1f4b58db339f34d5593cdf7"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.7-1"]
+commit = "d5e0ffdf6862b49e8cad11b00b92ef6b7c67a918"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.8-1"]
+commit = "a63294a698750330bb7e108755322e467826d16f"
+seen = "2026-12-20"
+
+[tags."release/kilted/zenoh_security_tools/0.6.9-1"]
+commit = "01139d331275ceb4e35b062d8cf751fcb4ea69cd"
+seen = "2026-12-20"

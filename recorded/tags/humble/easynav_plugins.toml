@@ -1,0 +1,193 @@
+url = "https://github.com/EasyNavigation/easynav_plugins-release.git"
+
+[tags."release/humble/easynav_bonxai_maps_manager/0.5.0-1"]
+commit = "db11586c49f86f87ee21aad86028293225f7c144"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_bonxai_maps_manager/0.5.1-1"]
+commit = "ab8e5d60364678cefb08d93be64946fc57d5865b"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_costmap_common/0.5.0-1"]
+commit = "9b1ed4564ea8fe327b0d5e786fcfd6aa7fc5b5c1"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_costmap_common/0.5.1-1"]
+commit = "2a9f4c6ad465d0b66bb200a7fbf08d443f536aea"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_costmap_localizer/0.5.0-1"]
+commit = "c7c813936e1d48260a95e25707680cb9bacc7468"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_costmap_localizer/0.5.1-1"]
+commit = "7e16515295b665e77314e17ae889843d9f677627"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_costmap_maps_manager/0.5.0-1"]
+commit = "95f049c3045afcadcf32800be830347d6d3afce0"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_costmap_maps_manager/0.5.1-1"]
+commit = "a8034198cfec5838d4d30c892e433ce36a3205bf"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_costmap_planner/0.5.0-1"]
+commit = "4385356bf6b5a22167fe251dab6f80230c10f512"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_costmap_planner/0.5.1-1"]
+commit = "c37dfdc1d82e94553d03f70023ccf62504e23333"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_diagnostic_recovery/0.5.0-1"]
+commit = "32ce2287d3efbb75ddde837e76c6805e480e26ea"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_diagnostic_recovery/0.5.1-1"]
+commit = "fe7f2aaaf0463017b2ba1f9dbb5073000aaf2190"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_fusion_localizer/0.5.0-1"]
+commit = "f9fd0e774b1b832f81c376666671af8b718b41ec"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_fusion_localizer/0.5.1-1"]
+commit = "683eb98d06b728cdb09b593a680deda827ac145f"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_mhamcl_localizer/0.5.0-1"]
+commit = "516cc8b27bb82072aa76206ff3cd36cdd86efefc"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_mhamcl_localizer/0.5.1-1"]
+commit = "fd3394a502c3fae8b765bf93bb5c9a6e0e99b39c"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_mpc_controller/0.5.0-1"]
+commit = "e70e96b57536cb6945abb18abac9ac3923ce9b26"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_mpc_controller/0.5.1-1"]
+commit = "5d22b1ba1666cd2ec85caa2cced9ded481c32b95"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_mppi_controller/0.5.0-1"]
+commit = "6c6e478bab0a060213fbf8cf79fadb3f2b64006f"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_mppi_controller/0.5.1-1"]
+commit = "e961b72bf2884e51a1bf6e7c96c5c00c7133454f"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_navmap_localizer/0.5.0-1"]
+commit = "80789bdc12a281633f83f741204c1e365183ad96"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_navmap_localizer/0.5.1-1"]
+commit = "a8fffa3e9b46174d0ff65cf20d64693862d99949"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_navmap_maps_manager/0.5.0-1"]
+commit = "55243407e1560e75bee3b0d13530b04fd7699148"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_navmap_maps_manager/0.5.1-1"]
+commit = "acd3581891d3431b529844ecb73fbf7af71617c5"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_navmap_planner/0.5.0-1"]
+commit = "2f074096e7cccb405500752c658b03dfe83c0740"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_navmap_planner/0.5.1-1"]
+commit = "b60f5ded057d6d6a8091619591bf3d030ca63268"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_octomap_maps_manager/0.5.0-1"]
+commit = "a3d9bc50a541c485d9d7d051615c00a3dd2b3fd5"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_octomap_maps_manager/0.5.1-1"]
+commit = "c99bc522aead2872cf4be4d534515fd60b57f59b"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_regulated_pp_controller/0.5.0-1"]
+commit = "09976cb90a4cc5964a0ba48238d320cee124c9e7"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_regulated_pp_controller/0.5.1-1"]
+commit = "459f5ac408cd5c4381d2630b4514fe8e900b24de"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_routes_maps_manager/0.5.0-1"]
+commit = "0043a1ad9ecbe63b7e86b32bc54cf0647815bfce"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_routes_maps_manager/0.5.1-1"]
+commit = "197c0c6128948708ea1039aef518eb2191888ddf"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_serest_controller/0.5.0-1"]
+commit = "f9eb7fdfd742f04bbbe060a0aa1ffde504a4eaed"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_serest_controller/0.5.1-1"]
+commit = "df8d0e4bed89f1037309fb496fea5994c9aaef27"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_common/0.5.0-1"]
+commit = "1b5c33c98a8c931f1190236f30aca09bbcf57452"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_common/0.5.1-1"]
+commit = "c96ba4d5178a1b0992724592ac43b5e498334ff6"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_controller/0.5.0-1"]
+commit = "2815a69d5ba82599478646ccb0a01749a65839c4"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_controller/0.5.1-1"]
+commit = "65be70cf1ee202b1ecffc00ff046604924be0ca9"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_localizer/0.5.0-1"]
+commit = "188a25b6436afd474086d7a6cc633eaec66c8229"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_localizer/0.5.1-1"]
+commit = "31b90de9479396c122e69d7154470d732143b2da"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_maps_manager/0.5.0-1"]
+commit = "496a092f35457ee58436417ec19f06d4d70b7d1c"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_maps_manager/0.5.1-1"]
+commit = "2d4f5486e2deaddd3a9d90e4fba24b472d50d993"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_planner/0.5.0-1"]
+commit = "33353b1c95d9621e55ed2160b356a6ac431efe52"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_planner/0.5.1-1"]
+commit = "68ad54aaeb9a62079d72b9796485b95701481949"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_recovery/0.5.0-1"]
+commit = "0b4df76128125a1a120db79f9b56cb9ca71078d1"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_simple_recovery/0.5.1-1"]
+commit = "4b35e3f112d96760f17c6b90f7c37a1470162d6f"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_vff_controller/0.5.0-1"]
+commit = "c80452e7b4a3bc3e6d79eaf7f54208fa96a33717"
+seen = "2026-12-20"
+
+[tags."release/humble/easynav_vff_controller/0.5.1-1"]
+commit = "bd7ee5b9fd15afb12ec6dc31a7e85e79f5782c23"
+seen = "2026-12-20"

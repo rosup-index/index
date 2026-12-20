@@ -1,0 +1,29 @@
+url = "https://github.com/MOCAP4ROS2-Project/mocap4r2-release.git"
+
+[tags."release/lyrical/mocap4r2_control/2.0.0-1"]
+commit = "29b8f4e40c7155600cbf71a6be4d372ce6594b7f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mocap4r2_gt_tools/2.0.0-1"]
+commit = "c3d924542e5444f4b28398dd5aa75d17cbbf9a91"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mocap4r2_marker_viz/2.0.0-1"]
+commit = "450458fb9d3c791cd42f1632c5df0c324d29ddeb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mocap4r2_motion_tools/2.0.0-1"]
+commit = "733d0d9e60af21f537fdb3174cbe04b29eb32cbd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mocap4r2_robot_gt/2.0.0-1"]
+commit = "320e4ac5a8af52a49a636d34e0cd48794065d9a5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mocap4r2_sim_driver/2.0.0-1"]
+commit = "06fe2394b315ba5894eac2da81c95d5f1d59af95"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mocap4r2_tools/2.0.0-1"]
+commit = "f191aa33e78cc407933d2fbb2fba7f32440ee01f"
+seen = "2026-12-20"

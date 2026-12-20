@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-v5vv-xh5g-6h84",
+  "modified": "2026-12-04T13:29:54Z",
+  "published": "2026-12-04T13:29:54Z",
+  "summary": "rosapi (Humble): any call to /rosapi/delete_param terminates the rosapi node (unauthenticated denial of service)",
+  "details": "### Summary\r\n\r\nOn the `humble` branch, the `delete_param` service handler of `rosapi_node` reads a field that the request type does not have. Every call raises an `AttributeError` inside the service callback, the exception leaves `rclpy.spin`, and the rosapi process exits. One request from any WebSocket client that can reach rosbridge is enough. All `/rosapi/*` services are then unavailable until rosapi is restarted (the stock launch file does not respawn it).\r\n\r\n### Details\r\n\r\n\r\n`rosapi/scripts/rosapi_node`, `humble` branch (head `fc1a7afa`, 2026-11-04):\r\n\r\n```python\r\ndef delete_param(\r\n    self, request: DeleteParam.Request, response: DeleteParam.Response\r\n) -> DeleteParam.Response:\r\n    params.delete_param(request.node_name, request.name, self.globs.params)\r\n    return response\r\n```\r\n\r\n`rosapi_msgs/srv/DeleteParam.srv` has a single request field, `string name`. There is no `node_name`, so the handler fails on every call:\r\n\r\n```\r\nAttributeError: 'DeleteParam_Request' object has no attribute 'node_name'\r\n```\r\n\r\n\r\n### Proof of concept\r\n\r\nStock ROS 2 Humble packages (`ros-humble-rosbridge-server`, `ros-humble-rosapi` 2.0.8), no extra configuration:\r\n\r\n1. `ros2 launch rosbridge_server rosbridge_websocket_launch.xml`\r\n2. From any WebSocket client connected to port 9090, send:\r\n\r\n```json\r\n{\"op\":\"call_service\",\"service\":\"/rosapi/delete_param\",\"type\":\"rosapi_msgs/srv/DeleteParam\",\"args\":{\"name\":\"/any_node:any_param\"}}\r\n```\r\n\r\n3. Result: no service response; the rosapi log shows the `AttributeError` above; the `rosapi_node` process has exited. A following call to `/rosapi/topics` returns \"Service /rosapi/topics does not exist\".\r\n\r\nControls we ran:\r\n- Humble: `get_param`, `has_param` and `set_param` calls are answered and rosapi stays up.\r\n- Jazzy (rosapi 2.7.1): the same `delete_param` call is answered and rosapi stays up.\r\n- The result is the same when the ROS graph runs with SROS2 security enabled, because the failure happens before any ROS communication.\r\n\r\n### Impact\r\n\r\nDenial of service of rosapi by any client that can reach the rosbridge WebSocket port (which has no authentication by default). Web dashboards and tools that rely on rosapi lose topic, service and node listings and parameter access until an operator restarts it. The rosbridge WebSocket server itself and the robot's other nodes keep running.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosapi"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.0.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosapi_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.0.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_library"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.0.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.0.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.0.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_suite"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.0.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_test_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.0.8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/RobotWebTools/rosbridge_suite/security/advisories/GHSA-v5vv-xh5g-6h84"
+    }
+  ]
+}

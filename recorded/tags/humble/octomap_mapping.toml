@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/octomap_mapping-release.git"
+
+[tags."release/humble/octomap_mapping/2.0.0-3"]
+commit = "42119da1b8794ca98953d05c8776f6463c66dc7b"
+seen = "2026-12-20"
+
+[tags."release/humble/octomap_mapping/2.3.0-1"]
+commit = "0d055ac2ac9b3b23bdb11e65f4eb941a666d9280"
+seen = "2026-12-20"
+
+[tags."release/humble/octomap_mapping/2.3.1-1"]
+commit = "2f88321aaca4eb9711249a4673b6dc26815f36f2"
+seen = "2026-12-20"
+
+[tags."release/humble/octomap_server/2.0.0-3"]
+commit = "d6202772a965d91d6c98f947f51001cf617c3d96"
+seen = "2026-12-20"
+
+[tags."release/humble/octomap_server/2.3.0-1"]
+commit = "605711d841555cf3b4d06895042351356f047266"
+seen = "2026-12-20"
+
+[tags."release/humble/octomap_server/2.3.1-1"]
+commit = "f6e2bda9efdc7c284af1a7b52a5cf1e7590019bc"
+seen = "2026-12-20"

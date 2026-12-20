@@ -1,0 +1,613 @@
+url = "https://github.com/ros2-gbp/launch_ros-release.git"
+
+[tags."release/rolling/launch_ros/0.10.2-2"]
+commit = "b8b0424bbcd7e89682f1f2a1bfbe006787e6c1e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.12.0-1"]
+commit = "e8d8cd3ff400253f07e8bbc58aa2c36a63a417ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.13.0-1"]
+commit = "e091ebd028ab49dd5ee06693a7e3e3ed1fcf449d"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.14.0-1"]
+commit = "78dc94fa0955fb5e00b39b3557eb4c33ea09de82"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.14.1-1"]
+commit = "1ede5f7e57a47226464bbd3315eeb2752b2539af"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.14.2-1"]
+commit = "7fda139a35c40d364c445ece034abcfd547cfa0e"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.15.0-1"]
+commit = "af347562316f44b3d311e2fd6875ef38d5700c8e"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.16.0-1"]
+commit = "0057f83fa8d80a906d6691da80431cc2cee0f316"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.17.0-1"]
+commit = "b4ea3ad1c31fb2ef0d7d8a614c6bcc07191e6a41"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.17.0-2"]
+commit = "3816f29e200ba81e6af929d58a28530803dc28a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.18.0-1"]
+commit = "f8f53bb03dfb4ab318c80018965835128f9d4fe1"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.19.0-1"]
+commit = "18d12d1928cd77ed17d03be4551d0fdbd48d388b"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.19.1-1"]
+commit = "96d0a3b6d2b13d79e87f35352f7dc28297de00ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.19.2-1"]
+commit = "c3b240ea2a08c8530510860c36441297e0e26c61"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.20.0-1"]
+commit = "1d078250c451b10101b66625d66c570663f8f97c"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.21.0-1"]
+commit = "3f50adeca9c9633ad640fb15b67ac8ee6430b838"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.22.0-1"]
+commit = "bafd7943c5aa5d111c70c3cecdba7d356a480e0e"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.23.0-1"]
+commit = "24ddc03bb42c36e6b348c81d827702ed1c59edce"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.23.0-2"]
+commit = "fad84ddbe621534273672bc77b42dca098b419bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.24.0-1"]
+commit = "6337f8489d5dd5c4eed8a496d07c8b6a84d1bd6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.25.0-1"]
+commit = "56bf7a686694b3af76769cd5ff825b2e90a660ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.26.0-1"]
+commit = "0e3d1d3035caa97c28964dbfa947a1a037ec8858"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.26.1-1"]
+commit = "23ea982c8f3ce71c308e0413805b9edf121ea9dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.26.2-1"]
+commit = "6c30b4fc039eaab98b72299b4fe7b7d51136cfca"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.26.3-1"]
+commit = "1ebc7f6c67b77703c8c62a67789a4fd95cef5bb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.26.4-1"]
+commit = "004eeafcb846dea38275b71e528cf44154740494"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.26.4-2"]
+commit = "6b35ec131ecdba2cff50d48f240651dbbc5a4398"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.26.5-1"]
+commit = "0c573dbc153b41d34e2167e16fbcadd02018ab13"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.27.0-1"]
+commit = "883958f6ab7f07da9883d237f0916824f6edc332"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.27.1-1"]
+commit = "80e9c859399b87303518b296d707334ec870baf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.27.2-1"]
+commit = "80640e6394ae66a05d6fbe44ec3d06b2427ca037"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.27.3-1"]
+commit = "885f07b1f49d8282bf32416292add18cf8388053"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.28.0-1"]
+commit = "73c8a10057b1ae5f5d383e6c0c7fe0d6b0011e34"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.28.1-1"]
+commit = "a7b1eceaeee1fa4064c04f2ef46161d73fa26a5e"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.0-1"]
+commit = "e92344d9ff96dd5ecbf4702bc0fb9b2f066ca88e"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.1-1"]
+commit = "5561923a4a082e616ca2468e1f816afe81dd9fde"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.2-1"]
+commit = "47fcd043622f4f6a45c61292843d5576a3cd6ab5"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.3-1"]
+commit = "783709c59de483e31fcbf516188e2767816d4ff1"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.3-2"]
+commit = "001fa5aa7d5f4470b37800e6f7318d9ffb44e858"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.3-3"]
+commit = "d349e642d27aca4e2541ef6ff15c2b64d09d51e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.3-4"]
+commit = "75f126dd0f7ac72ad1856172a256a09bcb9a7ac3"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.4-1"]
+commit = "59178240c042072a0eb4958a1a1e2115ef5e729d"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.5-1"]
+commit = "0729e22e20e0d57a67f2312ce9e2061bc06eca30"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.6-1"]
+commit = "6078855cfb0b07f1e04ecc6ccc116568cd3880cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.7-1"]
+commit = "0a81bcfc17e43d33d512d75a664a08719bf71f59"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.29.7-2"]
+commit = "dec60be0f2bfecfd40ee859282b93fa3f0521333"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.30.0-1"]
+commit = "204329ce07696201eb1152606663bf542c12e93f"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.30.1-1"]
+commit = "8faaa7eafac3f15c0d4d4b169c441b2c7ba7d817"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.30.2-1"]
+commit = "dad44137920f4dbe95571c8d6965e60c19bb86fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.30.3-1"]
+commit = "a6463e1e63b3908d0cc7b2f765c5ed79f199de53"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_ros/0.31.0-1"]
+commit = "f3b1c9ad3ea3515dab36cf1b3ec472375af1b7dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.10.2-2"]
+commit = "915febf809ddcd2d2a084261e3806bde1403cba4"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.12.0-1"]
+commit = "c76aabfa8dbc5f40e70381c9b167a0cf6aaec33b"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.13.0-1"]
+commit = "d8244e3a5048d3058389d66f3b067c37886e7abf"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.14.0-1"]
+commit = "190e598a506d80ee1c41c4bd07f5e6972415a590"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.14.1-1"]
+commit = "2e0c36e04ac2934f8b020d25c0210caa36c9e212"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.14.2-1"]
+commit = "a9662bb19e2b63e65bc1367f0a931f51daea12c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.15.0-1"]
+commit = "ef416e444789b461f9560f7f4e222f628f7f574a"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.16.0-1"]
+commit = "a02916fb6a628fdeeabcc5bb474f9712d290243f"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.17.0-1"]
+commit = "8f1c9546ae9aadb2a05c297fdc39d8342703a07e"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.17.0-2"]
+commit = "96daf7ab3bd8a257850a1874d7c77a8bf7c6da92"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.18.0-1"]
+commit = "e57b20066e1789ef3c8c992e6ee6a156e6f46cac"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.19.0-1"]
+commit = "eae6e616d6f2c80e9ea7b8b6fd2cd6f308add959"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.19.1-1"]
+commit = "4211d4c16b3f852decdeac645c3a99f079e09c0d"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.19.2-1"]
+commit = "4b11134423550eec739f0485c4f13e466d30bef8"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.20.0-1"]
+commit = "58fa07c0e222fb23b89c26c20fbeb4c5988fe730"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.21.0-1"]
+commit = "3e8ba60e77d744c5bb6fbb1e5699cb8727e8e2a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.22.0-1"]
+commit = "630949df044390f56f485e52eb49db29318bd98a"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.23.0-1"]
+commit = "4c9900d4314444666ef737e4c87a5115c32a7dd1"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.23.0-2"]
+commit = "53a97bb011dc547bb17e714d66dbbfbb428db684"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.24.0-1"]
+commit = "b355a2ef0f48d2cb5e0ea33be90ebb73997e4841"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.25.0-1"]
+commit = "16310cb8ebfff69a5a49b102d9a9f6715bc77333"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.26.0-1"]
+commit = "64afd07159b19b9bfaaafe2027931a8d7e30573b"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.26.1-1"]
+commit = "7a93ba0819eb64e6ba7c1c941cf7b3e4d85f399a"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.26.2-1"]
+commit = "dee4fc93064e1af15dcdc99437e959034ce1af92"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.26.3-1"]
+commit = "b0e08a6f18f9c0297ec09a304c40d5972348930f"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.26.4-1"]
+commit = "0c2ec4decbacbbe7d80f34299dfcdce5729f3f49"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.26.4-2"]
+commit = "2d1991f6105e894d93dd89600c6673e15a467c48"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.26.5-1"]
+commit = "2114758a55e4d75e380d9f0befe0d5860f786234"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.27.0-1"]
+commit = "c79171e1d8084da9538901ba148dd3e118984694"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.27.1-1"]
+commit = "8076077b2f2a2494abee6fc723d165f3ace7db01"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.27.2-1"]
+commit = "841f2b9893bfef6d15c70afa2f5bbac9c15e5062"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.27.3-1"]
+commit = "d27270ce8c6d4582f38bdb308157a948fb1eb0a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.28.0-1"]
+commit = "3c999ac944ce2b65440d9c0cacf6e2ec9d263b57"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.28.1-1"]
+commit = "6db737643d9349479f82402e208435dcc627ce67"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.0-1"]
+commit = "5f71692ef4c5cdc6b34da1afac68c05368df3c32"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.1-1"]
+commit = "9dfd97ec5b396d7fc521eac03350d23da4e27a0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.2-1"]
+commit = "45b82be59ed79cf4db4e032df38325913c07cb66"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.3-1"]
+commit = "d7026d0743be075b5137d8becb3053947bbcf367"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.3-2"]
+commit = "b024f07f2d33759424715fc16ee7ff2f51e954f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.3-3"]
+commit = "0e198f6d219674ec4c1d889c7bc2abfc56b03463"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.3-4"]
+commit = "c20ca0910a5bbc577f75054e221b04616b242e61"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.4-1"]
+commit = "3f589dbe971f20c931a64f6bbdaa625270fca735"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.5-1"]
+commit = "3684141f5cbc4033b2ef64700bae871505de7982"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.6-1"]
+commit = "ea55e23d60317cd39e20269798fb1b0273fa1e50"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.7-1"]
+commit = "61566ee0cc1707b7029e53c3944783b81fe820f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.29.7-2"]
+commit = "59f144f5d9d7f03f33a39656371259b973390779"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.30.0-1"]
+commit = "3cff923858881fb2815858d85b9d12c1de8ada03"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.30.1-1"]
+commit = "ae0c8015aa205d8cbf2b63bb10dca0fdb687c242"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.30.2-1"]
+commit = "274fa54d05c308bb20825c1b94f62bb2a9da985b"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.30.3-1"]
+commit = "d1f6f0bec320df9a7f10cf2429aa380e47e7d214"
+seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ros/0.31.0-1"]
+commit = "2c308fbf3548549290b960fd9549872ef7ba5e1d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.10.2-2"]
+commit = "d99414ea90ef1f91467916586db534dc5ba67bf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.12.0-1"]
+commit = "77c49505130fc1c5ac8a156062ebf547d2c21199"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.13.0-1"]
+commit = "823ea9155d1c4b1c47ec31dc89ba62796fcb7ca0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.14.0-1"]
+commit = "087d7bc65fde0ea778110d97926afbfd25dda428"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.14.1-1"]
+commit = "d0f2182b4711449cc0a1abade8e45bdce6b0ba3f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.14.2-1"]
+commit = "be3098b5519f9a182200bfe1aeed411f9c69e3c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.15.0-1"]
+commit = "f868f67a14b43946d7dcb24b4837454c2c455664"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.16.0-1"]
+commit = "0db88524e500180e0616222854aeadc78da5c4b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.17.0-1"]
+commit = "dbd54ebb88a545496e37d1cfbfedb2e8e2626daa"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.17.0-2"]
+commit = "252dd3a55c2a529910d4d93bad80dc42a1b66589"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.18.0-1"]
+commit = "f94b99d64f12133440dfd33363049a17e1ea3263"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.19.0-1"]
+commit = "28ba3334c81a0af4c401cc57f8c368b7c17d4d99"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.19.1-1"]
+commit = "0cb1eea6391a32e3e82d0a56610bc2e899b34935"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.19.2-1"]
+commit = "1840f9a68cf512b759dd1c3366b2ab54fd0b6fde"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.20.0-1"]
+commit = "cb59cf4a0093309cb2e4ad4fe726bc86060cd8c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.21.0-1"]
+commit = "e58b79bc0caebfc3823187101d56ea3515121355"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.22.0-1"]
+commit = "33e393bb1f8201adf615f53ed175025a87438d4e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.23.0-1"]
+commit = "e24ec0ff35ca419281baafcc7797b0c8602c095b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.23.0-2"]
+commit = "c8b60e803323bf9ec65f6bd1f25a391aa3737c74"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.24.0-1"]
+commit = "d7d9b060209d271fcbdceebbb57ad27c3b8e80c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.25.0-1"]
+commit = "eba27644a6737d8f6415a265110fa10a949af2fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.26.0-1"]
+commit = "1a0767af358cb04ece9a868ff9b2ac904d569a5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.26.1-1"]
+commit = "3bdfa213357d43899ff75dabb0e2db6ba1d92b54"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.26.2-1"]
+commit = "643555b01fa0c3cab25d362f788bbb1c82dabf50"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.26.3-1"]
+commit = "cac4e4ea68274a1cdc072d59425e8d0a6179d11a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.26.4-1"]
+commit = "75740eb5733ddd2b86db90c4e67ce0171b635f6c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.26.4-2"]
+commit = "47ce1fdba83d940a3245178e56a7e0398e10f93a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.26.5-1"]
+commit = "29396e59a59dbb392509581b7ebc4aa1988715a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.27.0-1"]
+commit = "b9146b0155a40be3643287744649508e9af30dda"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.27.1-1"]
+commit = "c4b9f444708c6dcf993f1083f569584be2080340"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.27.2-1"]
+commit = "372b2ba78d3f9f05464d0eae44947450b4d134ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.27.3-1"]
+commit = "cb00244a1f8c1c8f8aee22f4b98f0b8b67bd7b80"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.28.0-1"]
+commit = "aca901c9b0e85a4a91e769306ce929b5f2520450"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.28.1-1"]
+commit = "ddd252b3ad5ee8509240af5840f74c2e174dd69c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.0-1"]
+commit = "21f48b67c33cbda83c3dbb847fc65e7cd2e7dec4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.1-1"]
+commit = "fc3076b8cd46834f4fb5b52d95be85451178e253"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.2-1"]
+commit = "0259ed80915590c0982c535b3dc053f8063c17e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.3-1"]
+commit = "7ad76160991602577dd91030c74c7325f1df0212"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.3-2"]
+commit = "968aee91664344c95c62c5bbaf11f892b326165b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.3-3"]
+commit = "c990204781033a5439a028e13c814e078d64408c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.3-4"]
+commit = "9f8ea21c7f9cfe89e12d89b6543404a528406ac1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.4-1"]
+commit = "4270d375835cc6c6a8a0a9f0833db8aa0ebfee43"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.5-1"]
+commit = "d804a0b80e117dfe1f0688711d12e7c7b9bbefac"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.6-1"]
+commit = "fa1b458ff1ed81d126b1906582f862630c1b249b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.7-1"]
+commit = "511c183b2e9d84e7caacb4a21b80db34f72d7490"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.29.7-2"]
+commit = "bb95e9682039067e233572077d1318535f15b134"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.30.0-1"]
+commit = "d8d88ce96cd310adf4c4767ef436b30bc9701e03"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.30.1-1"]
+commit = "476078dc4d1e957024926e3b8c8ecb49e3817292"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.30.2-1"]
+commit = "0f8e91e57e001d58eeb5570b33bad056aca92488"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.30.3-1"]
+commit = "d719fed5cf6b3a401ba635a886adfc373362f13f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2launch/0.31.0-1"]
+commit = "c18c5d5a213fd3c85d875e363e2c321e594599ad"
+seen = "2026-12-20"

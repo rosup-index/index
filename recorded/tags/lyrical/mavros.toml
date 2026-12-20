@@ -1,0 +1,129 @@
+url = "https://github.com/ros2-gbp/mavros-release.git"
+
+[tags."release/lyrical/libmavconn/2.14.0-3"]
+commit = "6cb0c77ab8297971aed946aa5dbdc88751527526"
+seen = "2026-12-20"
+
+[tags."release/lyrical/libmavconn/2.15.0-1"]
+commit = "1d41a3bff0637475bcb4c3caf7e5de295f88216d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/libmavconn/2.15.1-1"]
+commit = "fc7b48014e6d4ae5c41899ccd3c0ff6c2c8570d3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/libmavconn/2.16.0-1"]
+commit = "c343590941b1466268c3bfa1ccf882a24a5ca383"
+seen = "2026-12-20"
+
+[tags."release/lyrical/libmavconn/2.17.0-1"]
+commit = "38d18a2e193d46d1956871a297c9e3e436fe5407"
+seen = "2026-12-20"
+
+[tags."release/lyrical/libmavconn/2.18.0-1"]
+commit = "e626be3624a07dd97917fbcbe291e6f3c7f96d85"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros/2.14.0-3"]
+commit = "d0944bc4366a2fb4e6f1f0b0404c3bd4c074bf48"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros/2.15.0-1"]
+commit = "3cd5bf4fcfea299aa32f095d297fa5d41c6a6f48"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros/2.15.1-1"]
+commit = "deeccdf46912c2dd5465878c040cdc6ccea4e836"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros/2.16.0-1"]
+commit = "cff3652d595f540f5be3c28c406c008bf0e169b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros/2.17.0-1"]
+commit = "a935e73d30642fc6ef898c5371add619fc55a889"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros/2.18.0-1"]
+commit = "bbc68ef5a00c853a7524a76637b8206aa18f888e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_examples/2.14.0-3"]
+commit = "1450d46acb2d1bcb3d4bf53aa291af8c3c8a4360"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_examples/2.15.0-1"]
+commit = "e9b5e62f22c5ed77f2b708b81c911f74021ee849"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_examples/2.15.1-1"]
+commit = "c4e5c53e1ac25f806a6aa016e608afaffc748e07"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_examples/2.16.0-1"]
+commit = "3a66a0f4585f3ba5cf5b4fd868f715254a0b3602"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_examples/2.17.0-1"]
+commit = "0d7c2b0b7de7aa6b0968667acac4482f4f4c3cc2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_examples/2.18.0-1"]
+commit = "707c6d5f305fe83cecae14970a27736c4acf87c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_extras/2.14.0-3"]
+commit = "8f18dd90da1a6cce3b667ea3f25112b3f6d46013"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_extras/2.15.0-1"]
+commit = "7b712e7f1a36242ac461d117fdf778155c1dd618"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_extras/2.15.1-1"]
+commit = "3ada3958674b48e18b74e2810f6dd1ab1965d8ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_extras/2.16.0-1"]
+commit = "08f92200b80885791d588dedb9fb822b6b22571c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_extras/2.17.0-1"]
+commit = "1173eab5b47098811c8711464b631453df8aeba0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_extras/2.18.0-1"]
+commit = "1479f6be4e96b7fe68191370b26ce05308bfcb4f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_msgs/2.14.0-3"]
+commit = "ad73d31cf8108f43e8319d0d35ee57d80d4da37f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_msgs/2.15.0-1"]
+commit = "e4ada5de762b84b0e88e8f36b3902ddd3d1bfb9d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_msgs/2.15.1-1"]
+commit = "de48e152f448bee0e43fc416c5a5e4c4e4b0dcbd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_msgs/2.16.0-1"]
+commit = "7edf74014d8725f429e107b72da7a1a52654ad15"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_msgs/2.17.0-1"]
+commit = "e209b579b7e7d0f3c82dbcaf1c0de19c9219f340"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_msgs/2.18.0-1"]
+commit = "dd984e27f8560296bfaa486dc2ee8e58a82f0f87"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mavros_px4_events/2.18.0-1"]
+commit = "3dc8be90e1df50a06b456d84939d6f6416aace6b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/test_mavros/2.18.0-1"]
+commit = "58e32d543d05504024317d3505732a5e635e42b8"
+seen = "2026-12-20"

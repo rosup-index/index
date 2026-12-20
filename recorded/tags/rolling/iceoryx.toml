@@ -1,0 +1,337 @@
+url = "https://github.com/ros2-gbp/iceoryx-release.git"
+
+[tags."release/rolling/cpptoml_vendor/0.99.0-1"]
+commit = "db62d3e61eb0e3558494bce814fc9a614b1fffaf"
+seen = "2026-12-20"
+
+[tags."release/rolling/cpptoml_vendor/0.99.1-1"]
+commit = "d24b2abda3c73fe706c095928cab79ea0a73e915"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/0.99.0-1"]
+commit = "dbfedf5b7fb089752da02a3afc4b3ccb2bdaf939"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/0.99.1-1"]
+commit = "da1c00b3f6172ec01de90899d88828cc2e1a553a"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/0.99.2-1"]
+commit = "08e8b163e5fb8c591966f058bc88729b857b6c6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/0.99.3-1"]
+commit = "f70008d05dea5dc5e5f0abe9a91a92474ac7f422"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/0.99.4-1"]
+commit = "869a04244fd684c8bc32bddf882943a94be2084e"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/0.99.5-1"]
+commit = "5173b4aa858bdf5bb51d6ed6d261f3e7f0cb0d6f"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/0.99.6-1"]
+commit = "81aab91460fad42595fe9b69714a142e4181cc7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/0.99.7-1"]
+commit = "3196b7d5186313cf79388e3f4a85514591cb6cd3"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/1.0.0-1"]
+commit = "fb008d6d83a2b702e53580477cf55ac7430eaf32"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/1.0.0-2"]
+commit = "2e96e2f9c7f0d2975f52fb8a1531289b4eab9eab"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/1.0.2-2"]
+commit = "531342dd5281c54f0c3657b47fd1a59df0c1a031"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.0-1"]
+commit = "9151d91f670f6ea92d3a57deaa35273f68c05051"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.1-1"]
+commit = "6fc787974c998e1c4fc71a3abfac217ad86221dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.1-2"]
+commit = "0407c4f9658bdc622c11dc9f2c8034efd969a48e"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.2-1"]
+commit = "3e0546718c95a113fc64ceaccd4ce203541e1b91"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.3-1"]
+commit = "7f3693175b6b1b8af462d83de6c63c5c3d53389e"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.3-2"]
+commit = "7db6eefe05c2a1439455bc22a72fdf08d4fdb8c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.3-3"]
+commit = "1d06873e1f3497f6aadb41262e64fbe72f4e4678"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.5-2"]
+commit = "f6f0f193c162705e3119217cb2b7dac927f1c648"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.5-3"]
+commit = "9b28c2683cbecde3fae3909380d5299c0c32b438"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.5-4"]
+commit = "2f4edf36ac01ec273d38112b06ea38216efe2dd1"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.5-5"]
+commit = "b786ef1c655328235deb93898624923fd00444f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.5-6"]
+commit = "3f602ea2d2f9f5ef21c9ce9cf4065a278918d3d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.5-7"]
+commit = "c0776a147c2b601e53b61ba71c9c063de34ad3d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_binding_c/2.0.6-1"]
+commit = "5fce790143d8ece31178fe3dfde6dbb50b1f9999"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.0-1"]
+commit = "2d8c325d48bee4c9620c04a76303c49b7d600c20"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.1-1"]
+commit = "45e86ee9ffaa2a5c866cb31a4f32b4d76a551e16"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.1-2"]
+commit = "da9dae550f469e0fb4823519ff0e969331f6be42"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.2-1"]
+commit = "011cc0b59f4c1387f2325563507e7da2549096d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.3-1"]
+commit = "4212ef7e19652182e677ac23bf254c57fd29661b"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.3-2"]
+commit = "15a1bea41b31990a2c9024206eecbf65d2c6ab3c"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.3-3"]
+commit = "f28828f981c706b9c7306424af99d921e560f87a"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.5-2"]
+commit = "a59a0baca8882298cad79bde61d34b64f210424d"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.5-3"]
+commit = "33d436244d48cd6999e091c86954a956fd2974b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.5-4"]
+commit = "ff946c8e0c7e008e6ba2d659cd3ba7d79cfdb2cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.5-5"]
+commit = "8970f0f7b3e819ba7aae5af2a5363d3efde96d86"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.5-6"]
+commit = "bb30ee06dc9f427c3f5a8cd4583d6c4024e2c441"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.5-7"]
+commit = "d1c96d2529fe0322e89b3632004eabdc74bb3f67"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_hoofs/2.0.6-1"]
+commit = "e887bb60383c03098d022e900d32056f5d3e124c"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_introspection/2.0.5-2"]
+commit = "1e4f41be95db39119067ed66d3c3978abd8ca9f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_introspection/2.0.5-3"]
+commit = "2cb4afa7678545e2836a4b8222902ae0ecac8cfc"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_introspection/2.0.5-4"]
+commit = "f643080b814840239e21b257fe272778409b0b96"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_introspection/2.0.5-5"]
+commit = "eeda99c1353716c901f989e2aa975c640ae03251"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_introspection/2.0.5-6"]
+commit = "8b0c111c421b82935112b5182db1bf165d996164"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_introspection/2.0.5-7"]
+commit = "065258d52e165188d7ed4dd262e51509b9b323cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_introspection/2.0.6-1"]
+commit = "3227be0421595d79331bf556ab41951c24ec6711"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/0.99.0-1"]
+commit = "f0a643ded51fd6c1524749d3956c1eacb2bf73c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/0.99.1-1"]
+commit = "df7e081fe63b62e7be2067e01bb8d45bc8814526"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/0.99.2-1"]
+commit = "6f67dc8e8907d2103f08509437a019caef31cc7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/0.99.3-1"]
+commit = "811c218ec720e8d5460bfb9a2d95fd209dcd8788"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/0.99.4-1"]
+commit = "b5d3ace14171c96d46c9cb5d7ff1818d16eea9c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/0.99.5-1"]
+commit = "9338c5b532b5aa22d7b3a273633096a2022cddd6"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/0.99.6-1"]
+commit = "4981f23f404f4a5941e4db4eafa1187acd85d3a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/0.99.7-1"]
+commit = "6fc9383ae8a296f11a4eb5b9f770e58bcb73ea12"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/1.0.0-1"]
+commit = "3f7458a54065c02451dddd9fa4bed17356a1675e"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/1.0.0-2"]
+commit = "8da3bfa7b43385e5baa3d13d7f142c6a585acb9f"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/1.0.2-2"]
+commit = "e3f8d6be255fbd67786bcf8ea6693631e1fde755"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.0-1"]
+commit = "5baf349237f97a924722b6529b9b1700192189f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.1-1"]
+commit = "279f96bda8fc3539a238ad5dc0fba903c40948dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.1-2"]
+commit = "11dbcebf850e76279e3d82df440f291453cd6564"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.2-1"]
+commit = "4b64f009a86377211576f4568020d5dd366fc6de"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.3-1"]
+commit = "4712d779e0bfcbcd42aef80089275b2df18c01a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.3-2"]
+commit = "0ba94eb6e40ea5f54c723432ee44cbf0b0676ab8"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.3-3"]
+commit = "f760f2fc12cff1c7082c610bf0ed407d2d6c3156"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.5-2"]
+commit = "d98efc9e97f520c64928629776ea87c534420eab"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.5-3"]
+commit = "7293d518a29129ed4d3dc748cc61d24b8d35bf74"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.5-4"]
+commit = "5b4fbffec7b2511c596b6e7b6357042a1d4f17a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.5-5"]
+commit = "9b8d8e7f7fa37a5e54a1a9efb34970862fe63229"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.5-6"]
+commit = "1aac5d3c9d6ea8facc77b7ad70df5a34c1261239"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.5-7"]
+commit = "51b07f3f5ec76a09268469d5e69aff64a8e6ec69"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_posh/2.0.6-1"]
+commit = "0659322c56049c1bd3ac442988ae3211312e2e72"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/0.99.0-1"]
+commit = "10c121ef8f0e30e17f352cfd20197e0fb876ae4d"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/0.99.1-1"]
+commit = "58ffd40fbe7cdd39162f1d4cc0a4673836d72d27"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/0.99.2-1"]
+commit = "37c69e1a06abfc490bf1fc21fb62843b8cff0da8"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/0.99.3-1"]
+commit = "730f5d5e7229e0b6ed198b05e942c3a65b6a4407"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/0.99.4-1"]
+commit = "7850afb899e5a7b3e3fd039839cb6a663d4c7d51"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/0.99.5-1"]
+commit = "8a940f2e4327f3cf2be73a2e68e465c022f73bc4"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/0.99.6-1"]
+commit = "13cef5f9e1e86ee70836f7d46382b60b9db0aadd"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/0.99.7-1"]
+commit = "6aad77d6bab2095edb5ba0a617fabf116d4b868b"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/1.0.0-1"]
+commit = "770c58921d2e25d77851705151dee84e790a82d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/1.0.0-2"]
+commit = "38e8422e2e4b5f27287caaf10394d365ce3b6975"
+seen = "2026-12-20"
+
+[tags."release/rolling/iceoryx_utils/1.0.2-2"]
+commit = "d2d68164ea089b3e0373b9d66728268ebaab1ab9"
+seen = "2026-12-20"

@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/resource_retriever-release.git"
+
+[tags."release/kilted/libcurl_vendor/3.6.0-2"]
+commit = "b26ef2fdd10a94ae7bd9e88176f7332018520e9a"
+seen = "2026-12-20"
+
+[tags."release/kilted/libcurl_vendor/3.7.0-1"]
+commit = "162213d6edf2a0e7d76b1edaac57f832f08ddad8"
+seen = "2026-12-20"
+
+[tags."release/kilted/libcurl_vendor/3.7.1-1"]
+commit = "6c818d02a44830b1eb0539994203822eccddec99"
+seen = "2026-12-20"
+
+[tags."release/kilted/resource_retriever/3.6.0-2"]
+commit = "58f32041aaa380ae10c2730df13b22f1da52f82e"
+seen = "2026-12-20"
+
+[tags."release/kilted/resource_retriever/3.7.0-1"]
+commit = "6a8e3d49ea352b61fded273a4125cca87c134675"
+seen = "2026-12-20"
+
+[tags."release/kilted/resource_retriever/3.7.1-1"]
+commit = "1dddf4412b51c3be998874a35ffc89c036f4a677"
+seen = "2026-12-20"

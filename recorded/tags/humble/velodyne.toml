@@ -1,0 +1,81 @@
+url = "https://github.com/ros2-gbp/velodyne-release.git"
+
+[tags."release/humble/velodyne/2.3.0-1"]
+commit = "f98fbd2057d5099595e19ce972d5556a6bfd4a2a"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne/2.4.0-1"]
+commit = "06bd9415d2179c25759af88d63450a807ca7ff14"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne/2.5.0-1"]
+commit = "53f69e115e0f6dd157e6a6f13dd353269feaaf42"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne/2.5.1-1"]
+commit = "725738bb4c75beb774207fbc67ec2286e9420ad8"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_driver/2.3.0-1"]
+commit = "a13f7de439ae86b7d97464515b307131660e9840"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_driver/2.4.0-1"]
+commit = "5d5a0f30230e5a5e8fee0e456eaec849e651f3b2"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_driver/2.5.0-1"]
+commit = "6de8fe2d0f3d8b05f901bb1a4a14c623ca51667f"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_driver/2.5.1-1"]
+commit = "4cb2bd05b80fd5a555b65c06b0254b95c14301c5"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_laserscan/2.3.0-1"]
+commit = "05c13a4e975b50f9b9ff57a96081f206a827e5d3"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_laserscan/2.4.0-1"]
+commit = "33171195e6a37e96e7a10efcb48ec41320427912"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_laserscan/2.5.0-1"]
+commit = "be0ebfe0f3fbad4048ff63d40f5e1648f56861df"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_laserscan/2.5.1-1"]
+commit = "f2a28e9b259be7363acadc110b36b63a8eb0850d"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_msgs/2.3.0-1"]
+commit = "d810a11959af3ab23e5950fb61da81d0b7fc6c45"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_msgs/2.4.0-1"]
+commit = "e9849c9be82195b8d27bbe5f6ea81b24cd6aa3fd"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_msgs/2.5.0-1"]
+commit = "0a974836afe2401449323ddaa86621320a24b76e"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_msgs/2.5.1-1"]
+commit = "4ff302f2641ccd00f26e1b3a44b063eb9df2d3a4"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_pointcloud/2.3.0-1"]
+commit = "01a6c3e40339004ada8d0e50391bfe571cfbfc08"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_pointcloud/2.4.0-1"]
+commit = "03305af055a6072358fc3ecd51328f7a43979ec1"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_pointcloud/2.5.0-1"]
+commit = "cf4ab4a9644801bbe1571b7172b601ac22b39427"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_pointcloud/2.5.1-1"]
+commit = "01a28685ab14e3ead2283b45202e0d1115596b51"
+seen = "2026-12-20"

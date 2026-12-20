@@ -1,0 +1,177 @@
+url = "https://github.com/ros2-gbp/crazyswarm2-release.git"
+
+[tags."release/jazzy/crazyflie/1.0.0-1"]
+commit = "b384eb5cd52791561f02d750248585b78bb61a2b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie/1.0.1-1"]
+commit = "6701a1101ccb6f6b52c3cdefac62b5865447f4df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie/1.0.3-1"]
+commit = "b6be69e410d4711613625bd29c7d4db99be4aeb7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie/1.0.4-1"]
+commit = "7a75b088bf7be20257414e542b779ae7ee474b20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie/1.0.5-1"]
+commit = "77c1396602912d50d71236a0cb0cc9c5ae4b4eb2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie/1.0.6-1"]
+commit = "f73eca0d2458d72d29bf24f18558e0e8604364c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie/1.0.7-1"]
+commit = "4f10a2b8284cc1f44e1c380cbbf19d1b333b7c21"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_description/1.0.5-1"]
+commit = "9148ecf93c85f3bba31aa3edbaa8c0a2dc3a54a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_description/1.0.6-1"]
+commit = "fcdd917635d56e12ae09726a31282d57aae95a31"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_description/1.0.7-1"]
+commit = "d0b30c5ae85a2ac2df2732dc8e28d1938d788441"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_examples/1.0.0-1"]
+commit = "2a2d2858b6ce89f6a67376e57157e05365e9e8de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_examples/1.0.1-1"]
+commit = "cb71daa112b0c2828d7c31e473ee6d13f72c7876"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_examples/1.0.3-1"]
+commit = "634c530e2263012014f8821d03ba808269dfa0cf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_examples/1.0.4-1"]
+commit = "198d749bffa513233adc3a97f05d184eeb8058cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_examples/1.0.5-1"]
+commit = "c4b1eb0acb771730d6358bf039be476a2002e78e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_examples/1.0.6-1"]
+commit = "b741531c441212ae88176a761005a0aac2052367"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_examples/1.0.7-1"]
+commit = "05c773ddaeaf3a8e86f187f5f59e214562fc2ec2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_interfaces/1.0.0-1"]
+commit = "4f9228ae03280fb55752a9ff16968626ac457a6c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_interfaces/1.0.1-1"]
+commit = "5c6cbac286915b3b4eccadc14aaf889efa1f6b01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_interfaces/1.0.3-1"]
+commit = "89817a68ab02ee4103a5b3cd8b69ff70ee8d52d6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_interfaces/1.0.4-1"]
+commit = "deef3728393699e2b32ac1dca6716ecd574738cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_interfaces/1.0.5-1"]
+commit = "4c3c485429d65479e62e80e9ce01edc66f9b6c48"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_interfaces/1.0.6-1"]
+commit = "162191c74bedfdae4fde64a0f892375cca74477a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_interfaces/1.0.7-1"]
+commit = "307b8b288352f70949678d617eba5bc97abb1fe1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_py/1.0.0-1"]
+commit = "77f7e9ac9539641cb444fde621c75e0e5bdb5bfd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_py/1.0.1-1"]
+commit = "a02a6deecfdcff2ac46add3b44886583f19149e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_py/1.0.3-1"]
+commit = "a0b4227ab0abbb7fa2af57013e2fffa546dd3fe0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_py/1.0.4-1"]
+commit = "07f3f183058837717d80adf00c6bf5cf3fde93ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_py/1.0.5-1"]
+commit = "79d3a060d4d94de57dac685693dd33ba090f62a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_py/1.0.6-1"]
+commit = "ff839ca08cc1fa5e8cc738b65f719eb2be06fc62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_py/1.0.7-1"]
+commit = "1a9943b01ab2a7a301b8829c16292b4127a78cab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_server_cpp/1.0.6-1"]
+commit = "943e9303b6de87d7a2261b71d4c20fc903eda3a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_server_cpp/1.0.7-1"]
+commit = "c08c3e2e1088db54cb52106973b62cbfba0ee508"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_server_py/1.0.4-1"]
+commit = "f327f5ae83c9a32db9051cfdbdfb8fd748a34745"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_server_py/1.0.5-1"]
+commit = "da95d10c5f131f80f8e912019154ab380638d537"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_server_py/1.0.6-1"]
+commit = "3fcc896822513c1a34f5c56edf05c21dcaa21c3c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_server_py/1.0.7-1"]
+commit = "6dc9a86262699ebd774754daa2eb373c99414808"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_sim/1.0.0-1"]
+commit = "24096bfc79883a4cf8e2e514064665d540b392e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_sim/1.0.1-1"]
+commit = "64a6cfc9cfd7dbd52706c5f4cc30c93cfd85e682"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_sim/1.0.3-1"]
+commit = "5aa89466f5eada73fad2755030adb0ac92d1aa2c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_sim/1.0.4-1"]
+commit = "b47426267149bfaa162f365a3190e92816ed5e57"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_sim/1.0.5-1"]
+commit = "acaaa37c199d8a1e16cfbe968f9965340666081d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_sim/1.0.6-1"]
+commit = "5063c7f1c8d6edb9381c76431a8f8490415ea9f9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crazyflie_sim/1.0.7-1"]
+commit = "72fa9ddd3655567a1fb42b6e100b95f32204ae66"
+seen = "2026-12-20"

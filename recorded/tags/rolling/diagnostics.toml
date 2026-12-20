@@ -1,0 +1,505 @@
+url = "https://github.com/ros2-gbp/diagnostics-release.git"
+
+[tags."release/rolling/diagnostic_aggregator/2.0.2-2"]
+commit = "f4d7d418a0ce1d0baff2d6c348e7d163bbd83fdc"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/2.0.5-1"]
+commit = "42b2e2b54a6ce5e4335636c13ec6f6b3e28580c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/2.1.0-1"]
+commit = "13fffea447a36e47ddd4c8ed0b0bbf2971f353b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/2.1.1-1"]
+commit = "737d2b68b54404706de94115f2844e7e29879a2d"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/2.1.2-1"]
+commit = "0702d1fe98143251a4abb2cad11b13bea451075c"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/2.1.3-1"]
+commit = "2a854d28c8fe2d6f96aae596747ddf4a7e732155"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/2.1.3-2"]
+commit = "d6eb98649fffff681471b2a5597530cae5a54867"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/3.0.0-1"]
+commit = "5c0ac1173b53fdd32731fb1da0ec38325fc948ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/3.1.0-1"]
+commit = "bcf08184e9a3e99792c77c253d3ebc40420d598e"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/3.1.0-2"]
+commit = "f56ab746bcd50627d484f9dd5c8a34aa657f1251"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/3.1.1-1"]
+commit = "501c2d45eb15b9d9864130f923b646c4e008655f"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/3.1.1-2"]
+commit = "a58560c5b92166166a8d2f78d2d0d5f4484fb194"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/3.1.1-3"]
+commit = "c6c7ff291684c799475503eb852eb11a70975425"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/3.1.2-1"]
+commit = "fc127965c783bb06540265d91b7edb04a1880554"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/3.1.2-2"]
+commit = "bc8e1fe9852d7981af18522da2dac09bb5d182be"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/3.2.1-1"]
+commit = "29f598258673ea715e095432d235d96d4ab39aaf"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.0.0-1"]
+commit = "9eae7862f96b9261b40e925a658efc6411ab1ec3"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.3.0-1"]
+commit = "e9698037223496271effb84aff0efa4ce892ca76"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.3.1-1"]
+commit = "37a392e96761542fcda890216b400d1bf36bd09a"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.4.2-1"]
+commit = "7b382e7a3a48cbdcd6ccc38931a514c99e111e0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.4.3-1"]
+commit = "c493e733249ae79bc20e4eb2e10598e14102b48d"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.4.4-1"]
+commit = "11089f16ab97a92cc8f648e6bc0eb2a96a9b2a02"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.4.4-2"]
+commit = "04b0bf13895f65a34d55056421d198e145b34ccb"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.4.5-1"]
+commit = "8538ab46585d6591ec3a1fa619523c1065352f4d"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.4.6-1"]
+commit = "38e0533fd9f64e36c8b9206f375aca159e4259a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.4.6-2"]
+commit = "7130ba366c42d3cc390823d80e73f4090d11d7cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_aggregator/4.5.7-1"]
+commit = "16fab707fe0070ea4f021ca96845e4bbd71994b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/3.1.0-1"]
+commit = "2f01e05ebd8ca13f2d57e0634680bc1e45307292"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/3.1.0-2"]
+commit = "ee09053354ce871d3741cf0a74ab14129bc5e98e"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/3.1.1-1"]
+commit = "d07661f0364ebab7397e0a9394df4319547d38e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/3.1.1-2"]
+commit = "9669ea025754dac79c309f9716159b1894cab356"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/3.1.1-3"]
+commit = "9c485c2080a7eb52cdfa6b8b6f0447298449f9e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/3.1.2-1"]
+commit = "7253de9e843eaa6b56fdf3afae9e3858ba21099e"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/3.1.2-2"]
+commit = "bbd30e90671aa730e6952f43988116c7e7da156c"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/3.2.1-1"]
+commit = "f52ee2a00a716557d3e8bc8396f237c7e8776d03"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.0.0-1"]
+commit = "15367c8cf67fd925085c57a12dea344972236bc8"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.3.0-1"]
+commit = "6934d7e693f26a3d0b55b1069b1defbf8b099ddc"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.3.1-1"]
+commit = "4b20f4229b1705462fbe5e03bb836b7a57cb4ba1"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.4.2-1"]
+commit = "060142005083ab51e591f86cc4818c7a396cd7ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.4.3-1"]
+commit = "a76ebbf0a49bc6ba499dfa9b8ab0222726b21416"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.4.4-1"]
+commit = "d561b4a68b427d9a28efdb1103f81408eef21110"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.4.4-2"]
+commit = "838a56865902785fc2a81b3f5a73cc6b3aae8a88"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.4.5-1"]
+commit = "76139db8daf7bde51b98a9eaa5dc77b0353b7778"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.4.6-1"]
+commit = "cb2d4abe0241b05e3799c9185cb7b61788e745cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.4.6-2"]
+commit = "1f399516cf076ee6a5d10f541f3bd11e9f207109"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_common_diagnostics/4.5.7-1"]
+commit = "f1c6aaf890bb7c5d6eacf36446d3c5eac3d3f080"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_remote_logging/4.4.3-1"]
+commit = "48603b039ec83f37ac648e4a4bc696eb631fc027"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_remote_logging/4.4.4-1"]
+commit = "9fcece39b7e26b4f35afe30f32eb4926da219ef9"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_remote_logging/4.4.4-2"]
+commit = "e411483813b9bdef8ad13f46c183eced71f0237d"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_remote_logging/4.4.5-1"]
+commit = "25b6995f235fe99dffe550fa3f9481ace605032f"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_remote_logging/4.4.6-1"]
+commit = "b76821cd9891526a8862e41fe2d9700ae0bac147"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_remote_logging/4.4.6-2"]
+commit = "20350a42268de4363120cd3143710131468e5073"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_remote_logging/4.5.7-1"]
+commit = "1a0ebc2da064799cc9d1c8174a93aba80f7af80c"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/2.0.2-2"]
+commit = "432069c8eabd07ff6b4b93eadc33454aa0ae783f"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/2.0.5-1"]
+commit = "891d531481b5dddf73fc6b7d8858ef83f82a0f0d"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/2.1.0-1"]
+commit = "60f6c070f6c20923e7b4928cd331a64abe6c78cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/2.1.1-1"]
+commit = "29d7b3fe32e8373cae32ca6517418889f8c41098"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/2.1.2-1"]
+commit = "e8d1ad17954e7288b5aee45153790ea0126623c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/2.1.3-1"]
+commit = "963effcdba5e56a994802bb0c9ad15f6afd1c446"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/2.1.3-2"]
+commit = "4815c845381365698584945a2bbf4638d76474e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/3.0.0-1"]
+commit = "d4e3481e89c4dda5a3adc4784cf62f3b08cbbe93"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/3.1.0-1"]
+commit = "07686fc9a9729412c72a75779fe9487547047176"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/3.1.0-2"]
+commit = "78411820c3501103af3622959889e4c75e35d65e"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/3.1.1-1"]
+commit = "2ebb5e99442e6f0e0769c3f5716e833501c64dbd"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/3.1.1-2"]
+commit = "d626a54e36799d739edde7f96d12206e4c8dabfe"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/3.1.1-3"]
+commit = "0df9aeee108e309aabd3b2dc115aa82cfec0f12a"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/3.1.2-1"]
+commit = "e7efb9455e1d8c20e213bbedec06c999b29943aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/3.1.2-2"]
+commit = "41245bea5c8ea077a8f916f5895a05f33daaa8ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/3.2.1-1"]
+commit = "9bf6cdc2165b6579cf0c1975d55b590159e99e6f"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.0.0-1"]
+commit = "c4bceea2dcdf9cf3dd7b252fa2951ec175008b71"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.3.0-1"]
+commit = "5fda54c4badfc0919a59725806a4d7fe3bf34c30"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.3.1-1"]
+commit = "06e42e306472072aa04ba4bf4b17226f61fc4597"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.4.2-1"]
+commit = "d29ee6dfb625f0638ade6ebd887bc0d1904fce8c"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.4.3-1"]
+commit = "b7fd75240ccfd82adfe7fd7af33cf31502f8bdeb"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.4.4-1"]
+commit = "5d56ee1120820357ea23085b1847ec1710b2f30e"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.4.4-2"]
+commit = "5ad69b84b63b98203b25d6de60f80753462da2da"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.4.5-1"]
+commit = "ce41d18c35541473814ff5a7cbc14cfbad591685"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.4.6-1"]
+commit = "747aac3ea467b121f0a64e107d3e307183b5ff48"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.4.6-2"]
+commit = "8d9534ae816722aa7b3946df9830e39c489def73"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_updater/4.5.7-1"]
+commit = "21f583fdbab197cbed77a4eec8222adf15f44c70"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/3.1.0-1"]
+commit = "04e0d46b68c4a2bf20da3bdccc9f4b101e613ebd"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/3.1.0-2"]
+commit = "cc8e9fc4c57040ed2a8b09937263399891ff7f71"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/3.1.1-1"]
+commit = "ef98ad79e2885c9e88cc69f4a6729e77eaf80551"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/3.1.1-2"]
+commit = "fe284b7ddf6c43a14d4c7b6c8727f5c64d3c5895"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/3.1.1-3"]
+commit = "7f52f3f04630fe189359eaefe0245474e4903e22"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/3.1.2-1"]
+commit = "9215d6ffc07b71356974d7f31fe0e3b7a551b7d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/3.1.2-2"]
+commit = "2bf49fdc69434a3efbb180fd032724f9bd08d623"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/3.2.1-1"]
+commit = "5bce9a076b493671bdd97e47e97811355156a164"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.0.0-1"]
+commit = "dfbe5c7f8328059cb385efe88204522680c9a347"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.3.0-1"]
+commit = "bb781272c177c0c8ba52a463b92b22b5967fe6de"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.3.1-1"]
+commit = "ce42e22097ad15f7516fde4b083340ca50eb47ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.4.2-1"]
+commit = "2eade1d89685cf15ce24ec1a54077326dea5d275"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.4.3-1"]
+commit = "d4fc42f9cf3daefe7fce53a25451f376c53428b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.4.4-1"]
+commit = "7ebd3f4662e5f591ecd34e2fef4695272494b326"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.4.4-2"]
+commit = "eaa56e37af4175d4c8391ee08fb46eaf6d29d493"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.4.5-1"]
+commit = "a5f5d1e92e6d076b92894dde9085e46b91644dfb"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.4.6-1"]
+commit = "152c43840c66e911a1843de56ed6a968b5ea8895"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.4.6-2"]
+commit = "695b0e9bcee8062453b951c80456955d7434f4eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostics/4.5.7-1"]
+commit = "c459786a8710ef135e2f7debce569afe9eb4ea0e"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/2.0.2-2"]
+commit = "68896f836c24846066ced100b6857c734d59f01e"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/2.0.5-1"]
+commit = "f9f025bd25b4026bb172cecf6029e2f4ba23bebe"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/2.1.0-1"]
+commit = "38ab580eaa4bfab24e0c73c4596c6e89d6928dab"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/2.1.1-1"]
+commit = "e630ea12befd7f3ef4b34e7f7e3b345fe519cf5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/2.1.2-1"]
+commit = "fd843593b80635e9f8f5361badcb891a714c9d0e"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/2.1.3-1"]
+commit = "2c2a0693bc53fbe2cd276163e71834fc4a0eac14"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/2.1.3-2"]
+commit = "4665bf2ddc52b9f747e4ff9e21be7ff5bce679e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/3.0.0-1"]
+commit = "29e57a611e9739450ff667e10865fd85714b5a62"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/3.1.0-1"]
+commit = "f4d29651bfff7a0abeae28a607c206fb94a5cdf5"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/3.1.0-2"]
+commit = "d47a9b97606cadcf513dece0f42e9c50528a3b78"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/3.1.1-1"]
+commit = "0363daba1683910080c5d8829aa9dfecd96c2963"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/3.1.1-2"]
+commit = "1b41e04774d4c6ca514795ea772e41f272430e56"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/3.1.1-3"]
+commit = "ea4acb96c65e39db3af837c7164fb09951197dce"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/3.1.2-1"]
+commit = "4ae58efbc7f7d8bd46e9c712c8ccd53496b9c83f"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/3.1.2-2"]
+commit = "0523466d245a2269a68fa1f6507e0705d6d03748"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/3.2.1-1"]
+commit = "ad8c8050b853538686f7c3b7a761df165a0fcb82"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.0.0-1"]
+commit = "ae3e1467116836f3c5d43688e43504975e8cb543"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.3.0-1"]
+commit = "baa221523eafeaaac658094bb670993d92fcd410"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.3.1-1"]
+commit = "18f69be6ad19cc20d53bd3313b93d9a89bb34881"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.4.2-1"]
+commit = "b8e10fc8b358a9af8f85433fdb2ace07e7a1d504"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.4.3-1"]
+commit = "a4272b7e87eedd2727ece978c53987eb119309e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.4.4-1"]
+commit = "222a83ab8d450d7e7aa978e4327b69e1158bde8d"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.4.4-2"]
+commit = "d462ac798e28b01d8532a3bb6827494dd8ed9749"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.4.5-1"]
+commit = "9e7e3f8afc1966ef495dcc123d9d9da28f1cb452"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.4.6-1"]
+commit = "50e8655a7cc4228c2171284ad6eb1953d01b41ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.4.6-2"]
+commit = "03b7c127cad76083a1407982b9a592eb1cf55e00"
+seen = "2026-12-20"
+
+[tags."release/rolling/self_test/4.5.7-1"]
+commit = "15829a0cf9f898da561cc718405ada6e49bf41d4"
+seen = "2026-12-20"

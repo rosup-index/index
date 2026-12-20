@@ -1,0 +1,497 @@
+url = "https://github.com/ros2-gbp/ament_lint-release.git"
+
+[tags."release/lyrical/ament_clang_format/0.20.4-3"]
+commit = "e6ff29da9b50d8e54e3c2a4ef2983b7866d851fa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_clang_format/0.20.5-4"]
+commit = "e0b92b9db3f54630d7dc1fe73b4d5a81c96baf92"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_clang_format/0.20.6-1"]
+commit = "521b93ad4134306953dd672140650af51a644380"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_clang_format/0.20.7-1"]
+commit = "d92713ed92b3cacdaf01c7f0c28697e2add459c3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_clang_tidy/0.20.4-3"]
+commit = "79d1a22cf24b377612a407a32186f9f0ae76c2f9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_clang_tidy/0.20.5-4"]
+commit = "3aeb28e19a163b69d9e4e3c2d83843c5ddd528af"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_clang_tidy/0.20.6-1"]
+commit = "28fe67db4ddb2acfea81d63b33641c873231da94"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_clang_tidy/0.20.7-1"]
+commit = "fbb0f9d3c05267b68704cdb99c6c9b18783c9e03"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_clang_format/0.20.4-3"]
+commit = "75b6f6e387f56ce8ee2e7db5a6da6d5dd2164ceb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_clang_format/0.20.5-4"]
+commit = "6829a9cdbfc41e9e554bd0c86790927f108d5555"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_clang_format/0.20.6-1"]
+commit = "c5f896709028267bd32b900e167382fa8cb80aab"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_clang_format/0.20.7-1"]
+commit = "bd9947ab01b7f5fa243ff4574725b8a799671d1a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_clang_tidy/0.20.4-3"]
+commit = "c216032b53f7bd9c7ec2fbdd9258e07f37f79f17"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_clang_tidy/0.20.5-4"]
+commit = "1a209a7fca377c01aed50223e22c712c0be2d8ad"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_clang_tidy/0.20.6-1"]
+commit = "778fbbdfe6c92a21e58c3aa68260e931427ee3f2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_clang_tidy/0.20.7-1"]
+commit = "04a2d41ddf76bac23e0aa2952b04ce6d7a4bcbf6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_copyright/0.20.4-3"]
+commit = "b32d9d109a7e33f6cd79abdc991bbdb15d527fe3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_copyright/0.20.5-4"]
+commit = "1efe7a457ea9cf814e50839bcd0cc17551e63a07"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_copyright/0.20.6-1"]
+commit = "05ffb0cb9fe71b467b530e79096dd8b2a8ea2c3c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_copyright/0.20.7-1"]
+commit = "f612346c06561633160fa6597cdb1b52ebdf5670"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_cppcheck/0.20.4-3"]
+commit = "2507c5f2c329f7905a9dd58b40bc42b09df0a32e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_cppcheck/0.20.5-4"]
+commit = "ec8fc6f089211c7d2cfa87e0288e3fa667ec1c22"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_cppcheck/0.20.6-1"]
+commit = "44e3bca9e92947eceb183f00a9e6c2ae13e80fe7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_cppcheck/0.20.7-1"]
+commit = "4f88aa3eb51e9ce6cd68c0cb66a122d6b0de5344"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_cpplint/0.20.4-3"]
+commit = "6815ed9dff9c5643905bb7eea995a786b3e8cec5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_cpplint/0.20.5-4"]
+commit = "13e43234c724cba8b9518ed0f24fb1e26c1e3b0b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_cpplint/0.20.6-1"]
+commit = "f8327a511f155835da140a4db41a7eaedae36bd9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_cpplint/0.20.7-1"]
+commit = "9a48086e6bc259a2508b08dbacac50e8d61bfb2b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_flake8/0.20.4-3"]
+commit = "28007d113ab4a4cceb14c70671882227b6999a96"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_flake8/0.20.5-4"]
+commit = "ada366ba11e1c2d5dc7305fdd9f3d3e85fd016f1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_flake8/0.20.6-1"]
+commit = "55364aac2aed0f855224758709c78edbecb4e7ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_flake8/0.20.7-1"]
+commit = "cffe0faddcb529572667199a238ba85ac47a979b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_lint_cmake/0.20.4-3"]
+commit = "5dcaf246fba4b887e3f27f1d20bc4a7315cbafa8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_lint_cmake/0.20.5-4"]
+commit = "ef1601442b2a0b445eded431eb8ea160011c0043"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_lint_cmake/0.20.6-1"]
+commit = "2421f38462af87757a0f1481767f3618b7d0e2c9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_lint_cmake/0.20.7-1"]
+commit = "51f17edfa73eeba4e7a3a56f602806af7fddec91"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_mypy/0.20.4-3"]
+commit = "d46ebf6b297fbfa5d309f71ab82471af82e15eb2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_mypy/0.20.5-4"]
+commit = "3df1940d0ec454657fd4d776184512090d96d33d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_mypy/0.20.6-1"]
+commit = "343efde1148b40269e8cacfd2fcf8230b46c4da6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_mypy/0.20.7-1"]
+commit = "bea7828869aa04af71d526d02c0e37363975b5fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pclint/0.20.4-3"]
+commit = "c02d3c396952b507d52e588528f20e624014be40"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pclint/0.20.5-4"]
+commit = "30eaad7d5ce8087e55bbfbdd42d5e38dba7a9a78"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pclint/0.20.6-1"]
+commit = "6e6d193aea4a4deb1e1705774be93c3bb052a388"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pclint/0.20.7-1"]
+commit = "740093a2a95711fbf7f817a0a1d3e1dda38dfb1a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pep257/0.20.4-3"]
+commit = "18401f448a1360c480de24111de053e38d0717a4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pep257/0.20.5-4"]
+commit = "c0fed68ad8d41d4c23cf893c8f1491185dd75acb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pep257/0.20.6-1"]
+commit = "ccf4052b12dc486c3257db40131d0c878e6022e2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pep257/0.20.7-1"]
+commit = "e3e2dffe96bf1403ebb8d763871958df1bcba9fc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pycodestyle/0.20.4-3"]
+commit = "8e43cb371710e9c5404cb8110dd421879d6bcbf8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pycodestyle/0.20.5-4"]
+commit = "85a8d42db220f4a9fd2bb82623b8d0a6bf41ae8f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pycodestyle/0.20.6-1"]
+commit = "9203986912a568fd701805c6b9ceed4e31f7026c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pycodestyle/0.20.7-1"]
+commit = "2c6d333e47abef5f2815b49a145508474f02a960"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pyflakes/0.20.4-3"]
+commit = "726a02a302ba3cb697f22d7e6aae21b134af308b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pyflakes/0.20.5-4"]
+commit = "78ffe6adcc5d293da9839fcc1a4c10288e23745c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pyflakes/0.20.6-1"]
+commit = "65834cadef5094f702446b7f17bab6ae3c1adfdc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pyflakes/0.20.7-1"]
+commit = "ae9c9f142b2a952376f0843248fd4d52e32fd5de"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_uncrustify/0.20.4-3"]
+commit = "dca25e352cd72b0d301d3bd335a9487f417116dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_uncrustify/0.20.5-4"]
+commit = "512f2fae82d068d5861b167a94dc832c905cf1c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_uncrustify/0.20.6-1"]
+commit = "884c793a439e53eea59cc39f17136f8c0b251de1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_uncrustify/0.20.7-1"]
+commit = "d4e86b97bb01a4492b1a4b4e4d7cc2fbfb5da937"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_xmllint/0.20.4-3"]
+commit = "e7552ac3eaa772436589bb6045f4c27a6797f757"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_xmllint/0.20.5-4"]
+commit = "287cb841684d3c78b7f1f1e9b430142efb927d6e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_xmllint/0.20.6-1"]
+commit = "27086d5f511966a865351ddac01e1e0a06e959b3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_xmllint/0.20.7-1"]
+commit = "c134e9e8286a111a32165e710e481d5f50c8dbb0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_copyright/0.20.4-3"]
+commit = "aa45c13313a11758eff266e619c7f90790de5596"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_copyright/0.20.5-4"]
+commit = "74eb64ea8bfcaaf659dd7a6c4b3040c335b84131"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_copyright/0.20.6-1"]
+commit = "a5d063d8e5624467e68c174f15c9a467c2aeb62d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_copyright/0.20.7-1"]
+commit = "f08605924e2a6fe0b1fceb108aa3f203ec9986bc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cppcheck/0.20.4-3"]
+commit = "80cb4fff0cfae96620eac1ed0deb85a08b62267f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cppcheck/0.20.5-4"]
+commit = "f9a7fa0d290d9fc01fa17f5a4ab37afa9972969d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cppcheck/0.20.6-1"]
+commit = "13d0a2462da3e2961f155f8beb81f378c534d6c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cppcheck/0.20.7-1"]
+commit = "6258b955ba09b085fb6c0bd805810ef89d41a9c8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cpplint/0.20.4-3"]
+commit = "03fdba2556d2fd682b5e43aa5834d45c5c0b9a4c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cpplint/0.20.5-4"]
+commit = "7f72ab10fdf44daee00aa5a60ce04c864ed6740f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cpplint/0.20.6-1"]
+commit = "5003c86d144cee3e993a9d7d9a0de83795a47aea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cpplint/0.20.7-1"]
+commit = "bdb1dc48b4a9ae875087732a06a1f43965bc2c25"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_flake8/0.20.4-3"]
+commit = "2b524185838ecfebde0c493f58185ffa40909732"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_flake8/0.20.5-4"]
+commit = "5fb21d8ed81918458f099f01710c0a9d1cff01e9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_flake8/0.20.6-1"]
+commit = "232908054d2cd99daf959786ef7ca7cbf120a262"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_flake8/0.20.7-1"]
+commit = "61242c29884361b5cd81ee7aebe5e6b9266d0475"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint/0.20.4-3"]
+commit = "5d92aab9756891b53febf268b1233313b819aa5b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint/0.20.5-4"]
+commit = "8a8454ba1c5903fe8823c6b22e6a67c0576da8d8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint/0.20.6-1"]
+commit = "48cb8a1f442a6ce70029389970f27ea8ef94172c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint/0.20.7-1"]
+commit = "603cf360d3fbe1f64aadd3656786df6a490247f6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_auto/0.20.4-3"]
+commit = "5abd65a829d0700f944a16e1e573b628881f44cd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_auto/0.20.5-4"]
+commit = "bcf1b8a6515e3b2cf87c965dba834b8f56f22d8b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_auto/0.20.6-1"]
+commit = "37503be0578f7576749bbe0ea1fee3a325331d27"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_auto/0.20.7-1"]
+commit = "741e6a7c60303f31070a2efa5abfdb76047f30db"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_cmake/0.20.4-3"]
+commit = "8ac1bbea8ab7fc9fd885af3fc62218e5276a639f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_cmake/0.20.5-4"]
+commit = "ebcfa70c8a3741422b88b0071e32813ae0354c03"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_cmake/0.20.6-1"]
+commit = "a25eb15bc10ac0b8a978254c668c07a75748342b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_cmake/0.20.7-1"]
+commit = "3f42e53026f188529d3cb6eabacb837fa182f941"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_common/0.20.4-3"]
+commit = "02d44f2b1393ef8ce10833372ba4abc751ee11b2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_common/0.20.5-4"]
+commit = "ea7a00bd7a6e09b01091416a4809ac74fefaeb20"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_common/0.20.6-1"]
+commit = "a09260a801c999025561a3aad0c87dc83fc2628a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_lint_common/0.20.7-1"]
+commit = "49eae3dd41db4a81954d7f05e4b6ca9f9249f19e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_mypy/0.20.4-3"]
+commit = "5949a41a9fe0a1d36617b12578a8f238b9477b4b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_mypy/0.20.5-4"]
+commit = "72f44d5ded936c051777493ad8bdff01322b1d63"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_mypy/0.20.6-1"]
+commit = "8bef8f120077f207b53ebb1aa5986a9bc65f7eae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_mypy/0.20.7-1"]
+commit = "81fc4dcc422fc23cea9aadf8387e5e5cbd37daa2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pclint/0.20.4-3"]
+commit = "50f0d7277075654bd1ade9066436ac7cdea58d82"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pclint/0.20.5-4"]
+commit = "d1cace6700b7171248b12bf25ab93077e1993a8f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pclint/0.20.6-1"]
+commit = "215577c8583c9f9df6ee0bf33d97334ee15a9e95"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pclint/0.20.7-1"]
+commit = "8b724562ffcf6e058d629d2a202e043e9200e494"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pep257/0.20.4-3"]
+commit = "bd17fb166fc90c50c96d07f53dd91602ff7d5c73"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pep257/0.20.5-4"]
+commit = "29fe6771915fed7a4205146f413ceda2ba8d4fee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pep257/0.20.6-1"]
+commit = "788b240e3b701c6208afd68913b9c9241f14ea6c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pep257/0.20.7-1"]
+commit = "d05969f2bc1ee09d6592d6c8a8c5c0b186491863"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pycodestyle/0.20.4-3"]
+commit = "5ca61fa247c89a065bd8d7bd43df3e786c782ba6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pycodestyle/0.20.5-4"]
+commit = "c593104acc68a8e5dea5ba88231c330502d53936"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pycodestyle/0.20.6-1"]
+commit = "8efce6c5e4cd3ba0f664855d783b8b5dbd695f05"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pycodestyle/0.20.7-1"]
+commit = "2239bcac2beee59e3f5f6c26a4f8ba1dba146935"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pyflakes/0.20.4-3"]
+commit = "db7b6f5b21f356624acd2530337ef0a1504fb6a8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pyflakes/0.20.5-4"]
+commit = "5277d5a5d38931776557dd01d0cf4daa36140405"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pyflakes/0.20.6-1"]
+commit = "5c4b4c91d45be740fde8fb4f6cdb9abbcd270c98"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_pyflakes/0.20.7-1"]
+commit = "47e0ba72c1c248fd43b2333872a7cb66a4072b66"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_uncrustify/0.20.4-3"]
+commit = "9a951e0a3c884148e4bd62c7d4f54795e3efb82d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_uncrustify/0.20.5-4"]
+commit = "7aeb3e13c88f00f9ec25c2d773ddcf7764e65e7f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_uncrustify/0.20.6-1"]
+commit = "e28316ba160b08b56c6dc81125adf5ca7164feec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_uncrustify/0.20.7-1"]
+commit = "2aa4d01ba32096bc281f4b7dd229f36ccf1d389f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_xmllint/0.20.4-3"]
+commit = "7efea415137402aad60ae252ff70564d15601a58"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_xmllint/0.20.5-4"]
+commit = "89fe344d5e541679596f4f813fa1c669ddd3f293"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_xmllint/0.20.6-1"]
+commit = "f54d686372f7fa4e454bb83420690751ad7ba97e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_xmllint/0.20.7-1"]
+commit = "21ae5463bad79ac35cb09b387d649f91052c4fac"
+seen = "2026-12-20"

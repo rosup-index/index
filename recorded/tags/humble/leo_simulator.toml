@@ -1,0 +1,65 @@
+url = "https://github.com/ros2-gbp/leo_simulator-release.git"
+
+[tags."release/humble/leo_gz_bringup/1.0.0-1"]
+commit = "cd3c3c993ae5f99efb2dd69bf6f1edc616da9682"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_bringup/1.1.0-1"]
+commit = "35d72eef6f776928053acfbeef594c101cf4b2a0"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_bringup/1.1.1-1"]
+commit = "4b1b74cd0a406873999b2eadf0c00dd638dc7eb1"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_bringup/1.1.2-1"]
+commit = "4a440bf90366ab23c1d6a0df3838c2ba730c77ec"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_plugins/1.0.0-1"]
+commit = "f80d43d4cbe541b4f55584d26696b14728e3f1d4"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_plugins/1.1.0-1"]
+commit = "cbff8e8e5a2bdab8781e01c13f4eec4576b9d3a1"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_plugins/1.1.1-1"]
+commit = "ec24b218f99e616c1bb445ece33a9308aaabafe4"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_plugins/1.1.2-1"]
+commit = "e5ebbb0b886c8bb87e9cc744ae4a1967ee06332a"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_worlds/1.0.0-1"]
+commit = "8b418073550472792162c0118f90e4cbddf75313"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_worlds/1.1.0-1"]
+commit = "a7be42a97ca545af9fcd2040157035c63d6f8bfe"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_worlds/1.1.1-1"]
+commit = "434b4b63ed1ce61ca07b1a9176b0ae372c47c285"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_gz_worlds/1.1.2-1"]
+commit = "fe7a28857d1d3e7f6e457b9daa20dbc02c9c727e"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_simulator/1.0.0-1"]
+commit = "803462c91cb4f7e5ce497241a4003837e79572b1"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_simulator/1.1.0-1"]
+commit = "6055585e0dcff6f15fc0f4cb999879fb36faccc0"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_simulator/1.1.1-1"]
+commit = "5788232b34c2ee8243fb78d503f760d37cc54785"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_simulator/1.1.2-1"]
+commit = "7939ff297afaac2e95ccf0cc66d947955c503daa"
+seen = "2026-12-20"

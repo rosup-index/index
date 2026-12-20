@@ -1,0 +1,505 @@
+url = "https://github.com/ros2-gbp/image_pipeline-release.git"
+
+[tags."release/jazzy/camera_calibration/5.0.1-2"]
+commit = "10b54e468f6e143084085afd7a0608f28466dca1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.1-3"]
+commit = "a964e757e664522d9a441d9fb17b69c2b5a3ac1e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.10-1"]
+commit = "8b3ad1796a665207c45967a768718bec4614529e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.11-1"]
+commit = "e6b01d885ca3d482e9f4e490b075806954e274d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.12-1"]
+commit = "1e3db5eec4d94690864d6eca2d3d4ae9b2f15c75"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.13-1"]
+commit = "7da22f5052a185ba45a0025fefbe4e2fe696318c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.3-1"]
+commit = "9f12a0ceb1addfe5ced8b8efe83f6584bdcf90a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.4-1"]
+commit = "8dbb7a4d835dcbadef8929cc9b82e8ae291e598f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.5-1"]
+commit = "98365c250f2852359c783344748aff57934e4b8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.6-1"]
+commit = "ff339468e68654e4eace9d01f5d492399d32ca92"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.7-1"]
+commit = "00a693792bd2dfd9de7ddb967672b3c026b3f215"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.8-1"]
+commit = "72df82181721392b966afe7dfa14bb9811f871cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/5.0.9-1"]
+commit = "208c8ac0efbdd9781129cee98553cae28a4b656f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration/6.0.0-1"]
+commit = "6a26b9dabc5420c2a7bfe8fb35f0ad0da2431bc1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.1-2"]
+commit = "f6c4ba1481e84cbdd1dc94de879f18b292854f49"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.1-3"]
+commit = "9724a33599f520768a49ec59093a76c6b30daaa8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.10-1"]
+commit = "c17e5f19ac0cff5c5efb3d5ad232cfbac954ff70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.11-1"]
+commit = "799667fa4cb2a7979cda2a9819406eefb4413110"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.12-1"]
+commit = "b7e599eb2368506b6dff68b3c0cbdcc08afd60e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.13-1"]
+commit = "340e15b6e8b5f66f6673d68bf060fa445457c069"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.3-1"]
+commit = "3d76f9cda42bac566b4aacef07f7a77e700aca08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.4-1"]
+commit = "199ab5962f4bf9363ab0b37820ee5fceb91a0d60"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.5-1"]
+commit = "c2d8a66c24aba21280fa0d2199bb8c806cf1293c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.6-1"]
+commit = "8cea049d165acbcf8727b7d0e2e54cf000a665ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.7-1"]
+commit = "a19999107eb7122ea5ec7ec22fb28a5a4fe94b4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.8-1"]
+commit = "f9440cf7f1df46324e431d469593e05ccdfb57ed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/5.0.9-1"]
+commit = "5f87fa235565f42e1c6808318723ec9b9d454d30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/depth_image_proc/6.0.0-1"]
+commit = "9e224efacc2e1f0d1748896c494f59c80af09b01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.1-2"]
+commit = "ecb5df208b7c7d8da14e00a9150bd06e661e50bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.1-3"]
+commit = "a4a6574dc166e10d15dd83dbe3f8acdafa34dec1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.10-1"]
+commit = "b349181150ed69e1f4089c4700c9bdbc4309d904"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.11-1"]
+commit = "4bd8d2d06bc08dcf1c15e301b8e24c96c2ecf21a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.12-1"]
+commit = "597473ab71d83316b9b579f9c5f93e034c220820"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.13-1"]
+commit = "b8613d52230138c16caef0021ae98eaf7aa9b15e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.3-1"]
+commit = "4771e574c1ddc6a6005187153b6aae739fbd6c3c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.4-1"]
+commit = "c714cee87edfff8a390f892ac07ec39681fa2e79"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.5-1"]
+commit = "c6626da25e434e0f7236469a7582ee23dbfa3ac4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.6-1"]
+commit = "46507398dd6a67c1de605f1618733599fb3570dc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.7-1"]
+commit = "de4d01b44c18c917862a1fd8d803f3177d979568"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.8-1"]
+commit = "384a543f8ec5c3fc1849ef1a924f1cbcf6340ab1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/5.0.9-1"]
+commit = "7f84a451379fccedc4aac13e5e8a79b512961ba4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_pipeline/6.0.0-1"]
+commit = "1d299310bfa14d2be784416f16413258a6358208"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.1-2"]
+commit = "49ca445e43f326e56192109d9a74483fbae08d5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.1-3"]
+commit = "c5e017f304f10b5f50c80e0535098a386893c571"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.10-1"]
+commit = "d2a808de10320a1c97c3f8c570c5d96dbb6248f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.11-1"]
+commit = "d9b07f0f6a0df465020f193c3e7bc9869f8caf4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.12-1"]
+commit = "370f2c53b03806d80eb5bf7f85238a1ffb671ff3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.13-1"]
+commit = "7ea84a561738e70da4337a59704945ec2feecb8a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.3-1"]
+commit = "8f312a11961d568b3d933b386160cf4b5dfce1da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.4-1"]
+commit = "4ada1f984eac6d7c4ad344a4a21e2c6deaa9239a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.5-1"]
+commit = "7687efce2210d5773d319f713ace37971ae2a7f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.6-1"]
+commit = "74c340e608e4b6d889745e003f6bd42863a12892"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.7-1"]
+commit = "add32e20b394a57ce1cbf0cc2cb3cd7c3b6fb95a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.8-1"]
+commit = "77cf302f6f83ccb3c1066f5e0e5cf908fad9f034"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/5.0.9-1"]
+commit = "67af47ff3650679123d8cee955c19b73b78f89a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_proc/6.0.0-1"]
+commit = "3bd2de240efe073598b1d175e9acdd1790d25f53"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.1-2"]
+commit = "d0f38e311204682a4e8270670b611369ab7ad7be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.1-3"]
+commit = "c4e0f661bfb6b8d580dd97dbc9da6659bee9657f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.10-1"]
+commit = "bafc84efeb052aa06fa3c7ffdd3fefd1946904d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.11-1"]
+commit = "8bcb7275b9e6df60236f4b5d235e854fe80c4b1d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.12-1"]
+commit = "9f5aac8580c56004437495627762b77084449174"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.13-1"]
+commit = "1ff6560bd74024df0b527e7d6dc780f3c3dfb4ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.3-1"]
+commit = "d2632f2af485f23c69adf09202a7ef46ebf00002"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.4-1"]
+commit = "898bddc760b97e838d8edf0f39d97f1bec07049d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.5-1"]
+commit = "6a7591ae84692ae81e0b830206340a0ac6b50a74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.6-1"]
+commit = "6a3c26e1902e5a4f65aa3151977a10f036661f6c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.7-1"]
+commit = "f6b49029a643b3c503e55776935a0c63e6026cc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.8-1"]
+commit = "ab8c9c4866a3b2894999252fd99d06e170dda953"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/5.0.9-1"]
+commit = "054db8cf56855a58c6c2235258bbeed3ee0e3b5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_publisher/6.0.0-1"]
+commit = "1561c08094bb500e58647af81b832ba5f047ed93"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.1-2"]
+commit = "1f2cb699fc864f51fc329d68e9fedb7ff44f3275"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.1-3"]
+commit = "84c4621d08f01cbe11bcf140676d9151f389adc0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.10-1"]
+commit = "173a61e5e98ea2f868b18e86531b1aa1cd17ae86"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.11-1"]
+commit = "e82713a00bd48054d495150d69fa59765425f34e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.12-1"]
+commit = "79bed3271ae940cf3397013757319a0671c78613"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.13-1"]
+commit = "fb12ddac6fb54111bb35a6e54e5ebf7f04612e31"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.3-1"]
+commit = "77b928b4f3eefd14f294543daa5b38cad9f4e14a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.4-1"]
+commit = "f9648c9be7f8b4d9923990b4b106fd89cc62652c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.5-1"]
+commit = "399cfb0bf0ec25562937aefaa8ee96c23da1b200"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.6-1"]
+commit = "81e0f58ed91246cdc3a55ce51ebc4f100afcbd90"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.7-1"]
+commit = "8ea117bd200fafd8904c40eddcc8cbe056841464"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.8-1"]
+commit = "53f75d26a850361f8e1c3f57cda59dc08e48eb34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/5.0.9-1"]
+commit = "5b3eac6a9b8a5ac21e6ccab149c5afd2bd987037"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_rotate/6.0.0-1"]
+commit = "6f50b477fe78c75e4f65dcbdafce4b95b185b85b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.1-2"]
+commit = "d7076179c6db392405ae2055d47dde7842df0cd1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.1-3"]
+commit = "49fd99cc1c40dda793cea06205b889957e6e116c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.10-1"]
+commit = "9e4e8a4b3993ec48a8a22dbfb00a35380dc5adc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.11-1"]
+commit = "0e2d2e84d5075db4098b5257f0e4cc3a9e375f05"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.12-1"]
+commit = "7bfd786b20f9168f5f7d058b4c80f1b976cb29c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.13-1"]
+commit = "52d109059130279a83dfa5808ba0151c09df96b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.3-1"]
+commit = "1f945a0be9b988cf6ca06c9d128df99d8a841dfd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.4-1"]
+commit = "3421ca8f0da7cf0d33b8a11f27827498969623de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.5-1"]
+commit = "6107e00b524eedf34cfcabc548002d48fbef0234"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.6-1"]
+commit = "a59da39f33ec7486af7cdd0d9076dcba06ec6b42"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.7-1"]
+commit = "d8d2cd7a19a6a95f4607bd9c9e222a6f052b0ab0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.8-1"]
+commit = "23110bc8a8ea63759472d735a4cfd2ec07aa58d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/5.0.9-1"]
+commit = "0e92f7913d782d2de9e84ee3e2fcac05e85af0ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_view/6.0.0-1"]
+commit = "50fc5692a43d3b03d01005cd44c625f29b59d3f8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.1-2"]
+commit = "0174606f8ccda4d5c4f6dbc91ffac210119680b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.1-3"]
+commit = "ef8e572e7b89d015b0c81c98f5bee900d2b34d02"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.10-1"]
+commit = "2ac092eb7169f271ef4493e5d6e253f7c06db623"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.11-1"]
+commit = "b645bcf7bf1ea6fb64f6ed15abb7c99ea39b4b2f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.12-1"]
+commit = "0125b05efc40cc32255dc97c408504ee0f7c8d48"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.13-1"]
+commit = "d35a7da4972253af88bd426cf6deb0676f8a491b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.3-1"]
+commit = "a3af331da66a1df19d2d99e2bbfde8a2d6cee0a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.4-1"]
+commit = "6d3fa2be3c370299c54309c5aee81fca0d2a323f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.5-1"]
+commit = "8b0dd016615bead703ae791b3dc68dcd4f12201a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.6-1"]
+commit = "e7afa4ed95f2a2eed1d3af46d8955f86db06e5fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.7-1"]
+commit = "4dfbba9cbf12962e35f5fd951aa71492696736f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.8-1"]
+commit = "366e7e52622b6d94fee99a950a23d849532d2a60"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/5.0.9-1"]
+commit = "ed8d43800a59eb10653dd550f2bdff8bda960202"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_image_proc/6.0.0-1"]
+commit = "2c14d3a477346c9d8b9ba8f22e655beb24d2dd0c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.1-2"]
+commit = "d58b4799af4c69bc7307025dcffd76ba9214080b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.1-3"]
+commit = "aa5d9209d9f6dad33ae4d6708dd8ed30a5bdb99e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.10-1"]
+commit = "c3758c19f1b17fb510a35d6ca77ddd03b0134d6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.11-1"]
+commit = "e2188a558a0bc560720b546f3e8fbc8cdd1e4d80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.12-1"]
+commit = "738ebe85225a9efd82b2f909ecb2110dd63b7e58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.13-1"]
+commit = "47f223bbd314300cc985ccc68e6fdd9fadaf1c8d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.3-1"]
+commit = "606f8cec0c02d7bcb6d9414973c7c0f4db260b48"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.4-1"]
+commit = "3fb7c70cbffb0f133cc2983d97c44a327868b1d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.5-1"]
+commit = "0576855249982fcc9c42a1e0ea5c3dc09d5064d6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.6-1"]
+commit = "bcfbc32cdf0f901c34abd4a2a1ac061ada9f92a5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.7-1"]
+commit = "5f248844689441763c91c8f9a4ec9e5268c73546"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.8-1"]
+commit = "632b5dac3df8d9b4400bd0cb0b0141fd124b7929"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/5.0.9-1"]
+commit = "dcb21649d9a9829910f3a1eda0571e46bb3ec275"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_image_pipeline/6.0.0-1"]
+commit = "98cdf902a3797a2277154d62cdcaa65743435d2d"
+seen = "2026-12-20"

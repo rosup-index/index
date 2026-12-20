@@ -1,0 +1,21 @@
+url = "https://github.com/ros2-gbp/ament_cmake_ros-release.git"
+
+[tags."release/humble/ament_cmake_ros/0.10.0-3"]
+commit = "6acf4d960db2b92025ba4ca3e86b5d5240f817d1"
+seen = "2026-12-20"
+
+[tags."release/humble/ament_cmake_ros/0.10.1-1"]
+commit = "16d6e0f56b14e4cce3e2695a6ea6f1f1adb869b1"
+seen = "2026-12-20"
+
+[tags."release/humble/ament_cmake_ros_core/0.10.1-1"]
+commit = "16aac14d0d5e831c5aab38a5cd6783552786dd06"
+seen = "2026-12-20"
+
+[tags."release/humble/domain_coordinator/0.10.0-3"]
+commit = "a4d43c5a4862a6257d19702b6637d417abea5a18"
+seen = "2026-12-20"
+
+[tags."release/humble/domain_coordinator/0.10.1-1"]
+commit = "ebcb7de648731706683cb3677be7c9eb7ab2ab80"
+seen = "2026-12-20"

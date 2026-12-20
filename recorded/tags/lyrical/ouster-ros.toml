@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/ouster-ros-release.git"
+
+[tags."release/lyrical/ouster_ros/0.14.2-3"]
+commit = "0f36375395eff4a60443a23f7c23f6a0e93e3d7e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ouster_sensor_msgs/0.14.2-3"]
+commit = "52c050fe45b01544fe578f79021b398ee0d92720"
+seen = "2026-12-20"

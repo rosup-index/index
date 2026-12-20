@@ -1,0 +1,93 @@
+url = "https://github.com/ros2-gbp/rosbag2-release.git"
+
+[tags."release/kilted/liblz4_vendor/0.32.0-2"]
+commit = "1f3529be4c56c6cb252470c3c4146e6c9bbac54d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mcap_vendor/0.32.0-2"]
+commit = "2f00a464bdeb573fb01de439c6d1ed10d081e7d8"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2bag/0.32.0-2"]
+commit = "26615bbda7552ac254e5391156b4f1bad39cfbc2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2/0.32.0-2"]
+commit = "cc178fb9cc1f73c5f653992b4c8b05878ad98984"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_compression/0.32.0-2"]
+commit = "75233677ae947820246b807c03cba44ef1107c4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_compression_zstd/0.32.0-2"]
+commit = "d2059c2c686cf435f5062a4370f71874a1a09dde"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_cpp/0.32.0-2"]
+commit = "28b9c83c61974a5ac0fb8c347dc6d55312766fb8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_examples_cpp/0.32.0-2"]
+commit = "e77048b012154491d3f7958a5e5b1b39e0f98e11"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_examples_py/0.32.0-2"]
+commit = "81c1096b731ae6482af94f5653fc9bc1db41bcfe"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_interfaces/0.32.0-2"]
+commit = "72f73d3dc60333a4bc83515fab8a750f22683ff8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_performance_benchmarking/0.32.0-2"]
+commit = "bb2f554ac2c0d96d1db786ef6cda1e97b33d5657"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_performance_benchmarking_msgs/0.32.0-2"]
+commit = "9e4b15bc622d41956728dd0c6347fe9b92f9ddb5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_py/0.32.0-2"]
+commit = "80e1285654c7c6da225d88c21b9477bdbd345c8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_storage/0.32.0-2"]
+commit = "11dbc0b2222ea0a95bf3e0c1f7968e4525594e50"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_storage_default_plugins/0.32.0-2"]
+commit = "434d1c03b74cbad32717f8155184fe1866d5e39a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_storage_mcap/0.32.0-2"]
+commit = "d8680678ef20723c75f8fdede597d505080936a1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_storage_sqlite3/0.32.0-2"]
+commit = "6c6d488c5a01785ae8024f0305af8c7602143534"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_test_common/0.32.0-2"]
+commit = "0c8ab84d212a364275dc044943c981874282b831"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_test_msgdefs/0.32.0-2"]
+commit = "1b8030c86f999a40cf1a504eb065aca449071e5d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_tests/0.32.0-2"]
+commit = "a63584be4d6b7121cd933046339d9a91e3b04ce5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbag2_transport/0.32.0-2"]
+commit = "6acc13da75d1f4f67dcd6ab6d544ac0c3c104066"
+seen = "2026-12-20"
+
+[tags."release/kilted/sqlite3_vendor/0.32.0-2"]
+commit = "244517a207e299e26aebfd2765d7776ce2a2b638"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_vendor/0.32.0-2"]
+commit = "85c152057d60616aad474a9ae1481be30378aad2"
+seen = "2026-12-20"

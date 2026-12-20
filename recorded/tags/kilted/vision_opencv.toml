@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/vision_opencv-release.git"
+
+[tags."release/kilted/cv_bridge/4.1.0-2"]
+commit = "1d006accb6486947f4a7494981b50138bc247d27"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_geometry/4.1.0-2"]
+commit = "e66f876e1ecf1e50cef988574950b0c42852f5b5"
+seen = "2026-12-20"
+
+[tags."release/kilted/vision_opencv/4.1.0-2"]
+commit = "3b5ed9087f9a7fc508680173618c8bc1f8081421"
+seen = "2026-12-20"

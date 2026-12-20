@@ -1,0 +1,421 @@
+url = "https://github.com/ros2-gbp/rosbridge_suite-release.git"
+
+[tags."release/humble/rosapi/1.1.2-3"]
+commit = "0738813ac3a02844eee64994bd577af84936fd8f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/1.2.0-1"]
+commit = "af72666d5ffc98e97ae07c9863d4004767a08f26"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/1.3.0-1"]
+commit = "e0968667345e6ed5ff3c9fdb6bd353b7cd61907a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/1.3.1-1"]
+commit = "8b2081f818870eb4b1b66161a7c7cfdacbd73e25"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/1.3.2-1"]
+commit = "40ee5cd1c114b0c2d8bdcf25e8ce41312a424258"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/2.0.0-1"]
+commit = "10b1bce1482151ea3ee7b4d6374b39639e2b940b"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/2.0.1-1"]
+commit = "4d4a8098a1eb4a75f75c20d00d412a6f4c81f33f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/2.0.2-1"]
+commit = "4cb2b9ff25ecc688ff9324e6e01675cf805875d8"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/2.0.3-1"]
+commit = "b42e2d606e12c646a70cdf13859411dd1f7ef98f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/2.0.4-1"]
+commit = "cc550aac4ba07156ba50c4f5b621a0d3978cd3bf"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/2.0.5-1"]
+commit = "28564b92475f0d51174eb17137303142df9e096f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/2.0.6-1"]
+commit = "679fc36e3ee9858131052920526d926448b4fda3"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/2.0.7-1"]
+commit = "c6cc07a470b3f297a1156d41deae1a25b7d3dd22"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/2.0.8-1"]
+commit = "d4ceb3b79c3619430cd0866d514123110c2f576a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi/2.0.9-1"]
+commit = "93ef92e7a153310fdcc938711a7a5ae2c3d37651"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/1.1.2-3"]
+commit = "af0ed1ed57ecfcee7b968ac8442934955df85771"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/1.2.0-1"]
+commit = "4534af6f47fb007b496730529b2d60044f7139c8"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/1.3.0-1"]
+commit = "b63052e71e79d73bf4871801ef50731814a87703"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/1.3.1-1"]
+commit = "9126b2288cad31d5157341361c5035c6b328d973"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/1.3.2-1"]
+commit = "27d90ef79c05fba1b4562f18a3db5bc8392240d7"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/2.0.0-1"]
+commit = "e47120977bf336ff6f7c92abfcf6cbd72b2d6c4d"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/2.0.1-1"]
+commit = "4b7f30b95e6518ce189d98f29fd30118c4c4d589"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/2.0.2-1"]
+commit = "ab09c164b92a58e1df04b52bd718a926ab818367"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/2.0.3-1"]
+commit = "24684d9e292f3df59016e64a733516a09602e3e6"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/2.0.4-1"]
+commit = "cf0a35dfca9e7386d6d4b46da6153209266ac209"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/2.0.5-1"]
+commit = "6bf5107d8ca438d5438993b4c4d4dd1b7c035a8c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/2.0.6-1"]
+commit = "b6f50c0a69ebc46e19de3b80068302f550354f77"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/2.0.7-1"]
+commit = "3f957ba77ff0107a772defee0cb74d2090aad635"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/2.0.8-1"]
+commit = "5a61853e50ff9717b65a212edb44d397cf060942"
+seen = "2026-12-20"
+
+[tags."release/humble/rosapi_msgs/2.0.9-1"]
+commit = "f83001ae3389b6202990f552edbd9d8199bff3ed"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/1.1.2-3"]
+commit = "b33c7bdab41598a9d09bdee582f730e7aaffcdf7"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/1.2.0-1"]
+commit = "8bbe536060bffb5a37822eab4b0fce1897e92758"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/1.3.0-1"]
+commit = "02b71778e988d1de9ab10111ed30f1b1f68a9714"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/1.3.1-1"]
+commit = "edbb4419b9e085815ce9a881db1eee5f5d65bd68"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/1.3.2-1"]
+commit = "36cab72767ca46ccbd1fd4197d8d4c4dbf519598"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/2.0.0-1"]
+commit = "bbe1bca7c967600b8e8c353a48c12f0058a1c287"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/2.0.1-1"]
+commit = "7e64f42e8ad3aab207f4953194d35831e42cf0bd"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/2.0.2-1"]
+commit = "3b93fec7524003ffc3ff19981ce5801621269185"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/2.0.3-1"]
+commit = "3dd07471621369ae1f84f212b745effe679dc669"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/2.0.4-1"]
+commit = "8dad035404c32f16ba45e5848c62e7917cb5644f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/2.0.5-1"]
+commit = "7c1765bb28e0fbc86350459ea5a00dabf268d281"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/2.0.6-1"]
+commit = "21b201e8e39f27d498f9c18569d1a79dc2f70a53"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/2.0.7-1"]
+commit = "b7e979699b704e8a344269ac0349a0ec8a919bd7"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/2.0.8-1"]
+commit = "4c9b9e10a582066d996c50df19f7a1657ce49d5c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_library/2.0.9-1"]
+commit = "eba2657026c26ebd59d981869f00cb1b7999cd5d"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/1.1.2-3"]
+commit = "924e3323a28d0cf9585b786183a8fe46c45cebe7"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/1.2.0-1"]
+commit = "98e14f53c9dcdaf3af0323254c62681a5ae6ca82"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/1.3.0-1"]
+commit = "ef29bf322260c349563e7a58775567a70ae76851"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/1.3.1-1"]
+commit = "1ebbece86dcbf4820fb5d79bac9f6ad36677c3dd"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/1.3.2-1"]
+commit = "fa82e807f24cd7c74e7ffe613b5a6f87185bf379"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/2.0.0-1"]
+commit = "ab6f4dec396cf80804b698f862f2789b58463fed"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/2.0.1-1"]
+commit = "be73de724ca6833af3efa00bc0d3b7273860eae6"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/2.0.2-1"]
+commit = "311fc1b5c41a178603aa42929eb2ba2b584630f4"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/2.0.3-1"]
+commit = "fec0bf59ac51779d712e59777e62e7866e7d7511"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/2.0.4-1"]
+commit = "521e7df417e21cc417555fa079500b2882dad94b"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/2.0.5-1"]
+commit = "29c1d683a0cb44a499998f8c3fa49c97ebbf8b43"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/2.0.6-1"]
+commit = "3e6e3e636fd44e0711fbd872b5fec65eb1612e56"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/2.0.7-1"]
+commit = "19c9725c71495414121bbc5c8a836e699fc63913"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/2.0.8-1"]
+commit = "eb4e62a7f5c588aabfc814291dfcef27442bfbd8"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_msgs/2.0.9-1"]
+commit = "f807a242fadceb1307ced307c646779ea33cf724"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/1.1.2-3"]
+commit = "dcd581e39e58b65506b7ac72146b7dfcd29d2abb"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/1.2.0-1"]
+commit = "3b07c2dae967edd9891f873b50045e03d5282458"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/1.3.0-1"]
+commit = "f49ce8f97a222c29505b5e5adedddd98777463db"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/1.3.1-1"]
+commit = "469a2281cb659189734e9ca71dc6d92e53aac684"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/1.3.2-1"]
+commit = "61908847e5106cb1360e80daf5869581de3ba0ff"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/2.0.0-1"]
+commit = "0c34574304cc6cf72ebea6ebdc5fe901c85fadd3"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/2.0.1-1"]
+commit = "6e91c9097f7a72a205098c993da4ab350ddafdf4"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/2.0.2-1"]
+commit = "457eada910458af85c5376f6d9048335b0ddee14"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/2.0.3-1"]
+commit = "18dae54bdbeebd747fbbaeb4ca16b003135d83ec"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/2.0.4-1"]
+commit = "bd52717f9acab2d9ea3116be406f517c255673f0"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/2.0.5-1"]
+commit = "4697ff327dcd392cfe08cbce3b225283719cf503"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/2.0.6-1"]
+commit = "0233e2b6a230879558f62c56acc9c3746bdd8121"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/2.0.7-1"]
+commit = "c4c75e52e2a29b31a52c79ab8a8847b36111d0e5"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/2.0.8-1"]
+commit = "00736ec821e48fbce9fd1a0603558dcea815806e"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_server/2.0.9-1"]
+commit = "cbe4532b235a311fe0dd92bf0776ef1c0849f3ef"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/1.1.2-3"]
+commit = "a7be533af9d524d516277d486729af8c7f9c899c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/1.2.0-1"]
+commit = "5e1ef4531c3b5867bf8810c01b5d10ecea994f89"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/1.3.0-1"]
+commit = "78219cd8b26177938716166f1222730bba661788"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/1.3.1-1"]
+commit = "345ed8d56372bb578bd75d773756463c9e9e4e7c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/1.3.2-1"]
+commit = "4612473f8c91c0485f3a31ee7adc632c2f7b9204"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/2.0.0-1"]
+commit = "3d714b0194b4db3952ef5d7597008b089b6ae74d"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/2.0.1-1"]
+commit = "926052076fa81766d8528b403914290179d47b24"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/2.0.2-1"]
+commit = "5b3b8f21e03bfb537dba12f2898a5ab9662453bd"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/2.0.3-1"]
+commit = "d5ccb1003d23f913b3fc556cb3b0cde8146324c4"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/2.0.4-1"]
+commit = "dee157331f166cb9204fb337ba113478f389d79b"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/2.0.5-1"]
+commit = "96840ec2efecf3d12b046a9e61b88342b65ff21c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/2.0.6-1"]
+commit = "071436b1910d7f932f68e6cf0b4412f60225e913"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/2.0.7-1"]
+commit = "7c57ce55eba28226e299ee3f1c634cc6d9ecb249"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/2.0.8-1"]
+commit = "89834bf8b67a974ab1f85142cee5781b6a516aa9"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_suite/2.0.9-1"]
+commit = "717f23b863321131786ced9abae70680d7e7f46c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/1.1.2-3"]
+commit = "8d1d855a77820ae48664affd176e5c281b0b9991"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/1.2.0-1"]
+commit = "28e90c134379b0f98993bb5414bbed71ad13cf38"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/1.3.0-1"]
+commit = "2dbaef94f76db3ed9e0a1358ef214113bc258a5a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/1.3.1-1"]
+commit = "9720b1616bc8f35efb8a478cc477a088c00065ab"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/1.3.2-1"]
+commit = "6754ed7379a4e0268597111bdef2e62a7f6405df"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/2.0.0-1"]
+commit = "5f5fe5d4ea888125df9039dba0d4216ef0250adc"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/2.0.1-1"]
+commit = "db742a981419df4f323b83ed82ceae6546975026"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/2.0.2-1"]
+commit = "c2d6416b3036f9b2ce3577b6e97f39114a4ad789"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/2.0.3-1"]
+commit = "2376b88c51becffac2399bab458b11b46f344ed9"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/2.0.4-1"]
+commit = "aaccfeeb6db69a74b4edfb22119dcd3c163a5032"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/2.0.5-1"]
+commit = "f9069c2fce60a77daffbdae6002115f78ac6d8e8"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/2.0.6-1"]
+commit = "389cf7579bea880ce04ee74b6b72b6000099dbe5"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/2.0.7-1"]
+commit = "017022a166599946c45a0eb0ed5416b891c3b3db"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/2.0.8-1"]
+commit = "f2ec327b0d0ccb4cd166da0baaf1cbbaa70fd497"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbridge_test_msgs/2.0.9-1"]
+commit = "039567f391a8fd5959409f43d630115bc2969f7e"
+seen = "2026-12-20"

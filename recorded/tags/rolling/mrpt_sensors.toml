@@ -1,0 +1,313 @@
+url = "https://github.com/ros2-gbp/mrpt_sensors-release.git"
+
+[tags."release/rolling/mrpt_generic_sensor/0.1.0-1"]
+commit = "bfb923ec29170c34ca7def87c987728ef7d75bc0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_generic_sensor/0.2.0-1"]
+commit = "468016a4270ac9fbb618920a34a2969687997468"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_generic_sensor/0.2.1-1"]
+commit = "0b2f01cf0ebe09f5a0dd139d1432cc0067a38064"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_generic_sensor/0.2.2-1"]
+commit = "5df565b1f278a2e1f6ff72368ff2721242cdb01f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_generic_sensor/0.2.3-1"]
+commit = "9c49dbacd270358d92865b9ae645a838ebd319f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_generic_sensor/0.2.4-1"]
+commit = "912608d692ecd64865bce7f823b59418bcf17a1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_generic_sensor/0.2.4-2"]
+commit = "f6977e91e3134931be68e4ba7a912bee146791b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_generic_sensor/0.3.0-1"]
+commit = "115762ae61ed8c6e2cda5fc575c23f6c006417c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_generic_sensor/0.4.0-1"]
+commit = "5c22d9bcd570cd3efccd052420995748106bbd50"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_generic_sensor/0.4.1-1"]
+commit = "e4eba81198c8c7945907449bcfacce649cfde71e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_generic_sensor/0.5.0-1"]
+commit = "6cc615d8747ca76468d29b4241c40c7d56c147f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.1.0-1"]
+commit = "9f9f0e41276bfad5f765c8dab73e1c810a27f52f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.2.0-1"]
+commit = "47638e5fdbe168ace7f9be1fc3a2d39efc633621"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.2.1-1"]
+commit = "c42263b0081b22168aaeff6a3118f27b11d83716"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.2.2-1"]
+commit = "d1403272347e64bfa0bb47579209cd5e0f85899b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.2.3-1"]
+commit = "f96854a0179b96d0f314831f90099c6e9eac52a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.2.4-1"]
+commit = "ed55089394bb44e0d744730fec5d3353d572cd8d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.2.4-2"]
+commit = "caa84ac5ea1e4226196bc311947a1465b38c9227"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.3.0-1"]
+commit = "e7200fbd57434da705b3f602026fdaeac96528b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.4.0-1"]
+commit = "4c0ff3bcbf7187603c933e8e5b1dad37564d2660"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.4.1-1"]
+commit = "ac083960c93008d0bdb941f8e0e3d34116ccc02e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_bumblebee_stereo/0.5.0-1"]
+commit = "e30257489447f8e6a566266bd0df95e99d34b2ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnns_nmea/0.1.0-1"]
+commit = "dd3680acaba18434202a2f81fa5ae7c3e48a36de"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnns_nmea/0.2.0-1"]
+commit = "a6453d9318ca6ba4ee08c892943ba5239f89fb1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_nmea/0.2.1-1"]
+commit = "083f283c5a524a95b6ee533907d12be7a6f39f12"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_nmea/0.2.2-1"]
+commit = "dfde52d671efd770534c453b203b7609cc2d3c92"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_nmea/0.2.3-1"]
+commit = "bad2e14e8055bcc1b24cf7af43d984f5e2b75d19"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_nmea/0.2.4-1"]
+commit = "690c032738ba6332644c38443ff6f3baac53d46a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_nmea/0.2.4-2"]
+commit = "f940777c8db6a347d5a0b8d2fb64cf87c336ff40"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_nmea/0.3.0-1"]
+commit = "f885566144f20fa3dfeeed39cb5b5e591eac3519"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_nmea/0.4.0-1"]
+commit = "10a3778d7b71dfd9da8e9d4a70d76cf71736b4f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_nmea/0.4.1-1"]
+commit = "eb3476354b818a379176899c17313a8c08307177"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_nmea/0.5.0-1"]
+commit = "d3581c0991e58d9bda5aa55a2b8c03dfd8a035ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_novatel/0.2.1-1"]
+commit = "8e25869ca4f51a6eb2beb836653819165629e89a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_novatel/0.2.2-1"]
+commit = "4a9311cde31eaec50ec91c79bb4ff5ffeb183208"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_novatel/0.2.3-1"]
+commit = "479838fcf32f37be59a42a1e8a025f3dda0ffc5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_novatel/0.2.4-1"]
+commit = "18181c8b49924a9fd973227bc4a2cc532c82a0ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_novatel/0.2.4-2"]
+commit = "a3507dfe3f113c281903e8f8e39f5832689d4b27"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_novatel/0.3.0-1"]
+commit = "d02eed6f811b321038257393e65b586ded1267e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_novatel/0.4.0-1"]
+commit = "51bb7481851515e7ebe4918636c56c22df6a6b37"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_novatel/0.4.1-1"]
+commit = "9d1d982a86579e8e8b8df64f09ec52cea8583048"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_gnss_novatel/0.5.0-1"]
+commit = "3310756c95918a61b84dcda91548509fa281c173"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_imu_taobotics/0.2.0-1"]
+commit = "162b2e05cc21b54fa48563fd50b0fea4ba95583b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_imu_taobotics/0.2.1-1"]
+commit = "ab307ca0433db8b8a5c143685b60a227e3b81080"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_imu_taobotics/0.2.2-1"]
+commit = "0f8b74f4d2ae8ce873007def165f4ed57a79f656"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_imu_taobotics/0.2.3-1"]
+commit = "2e8f5f720340576209ed4abe820edd84d5eebaea"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_imu_taobotics/0.2.4-1"]
+commit = "0f0e1d971ac17a2b22ef6c75c150eb2a089fec77"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_imu_taobotics/0.2.4-2"]
+commit = "d69db79eca0da2f8b4537d274fc26abf681af279"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_imu_taobotics/0.3.0-1"]
+commit = "7b671d311a7e9cf54f1133870598e29ee7bc5844"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_imu_taobotics/0.4.0-1"]
+commit = "cb44ea04a6148e740355b099dd14beb25a52a04d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_imu_taobotics/0.4.1-1"]
+commit = "72580940ee914096ed88e92a8edb58edba78e18d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensor_imu_taobotics/0.5.0-1"]
+commit = "60c43c051a9dc2be5cdd704eb86898cfd8d4fb7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.1.0-1"]
+commit = "d6071a9421092cd5e3abe8346e53a93eeaa6456a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.2.0-1"]
+commit = "aeef75f506e95dc7084db36c5d59a4b94ebad20c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.2.1-1"]
+commit = "fb93741809912780e7b8984988682e68ac49408c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.2.2-1"]
+commit = "a9027d2614f833e7dd80ab2d370d85d8671f204f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.2.3-1"]
+commit = "795f7a35d73a4c86406cc5fc2cb95788d38e598a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.2.4-1"]
+commit = "6689c3602840481b23a70cb204b8eb9437913cd1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.2.4-2"]
+commit = "72e787f8178ef9e2dd63b6f323a48f5a61a1c8aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.3.0-1"]
+commit = "065ba882e57c1291d77f400573b8567a21306280"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.4.0-1"]
+commit = "f66e88a105a8fa304183e49086fdeec411331712"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.4.1-1"]
+commit = "5a8231fb2b2e7ce8fb05907896ad9f9afd2dcf05"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensorlib/0.5.0-1"]
+commit = "71955ee70801aef3da2be3b5036dab52d6d63a1f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.1.0-1"]
+commit = "af16f2723ef9781a4045ca4b284759ca7573ae45"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.2.0-1"]
+commit = "6362aa257f23ffc5e78d6a081309fa3bbefbc398"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.2.1-1"]
+commit = "ccc18caf98d0614b042b370d1cb073c3c1a7269b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.2.2-1"]
+commit = "7bc627ab40b6b1385ea77212fc8fd46ac937a231"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.2.3-1"]
+commit = "2f08ea1849ee105bc70366e689e772ca47dea7cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.2.4-1"]
+commit = "50f1c594888c9b7021bdd6e0bff62dcfd5193954"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.2.4-2"]
+commit = "92dbf8be06426b13a1486287b1c0e865511c875a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.3.0-1"]
+commit = "a122cad523d916c30a9e2ae3c3090ec551f88438"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.4.0-1"]
+commit = "ca57f34a60eac47509c1e27e4fab24c5851bfaa9"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.4.1-1"]
+commit = "6f015fc561dba7707ba0b4194d971169e755e417"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_sensors/0.5.0-1"]
+commit = "6427c976a572e5219ba716b110e684636e955410"
+seen = "2026-12-20"
+
+[tags."release/rolling/novatel_oem6_msgs/0.3.0-1"]
+commit = "a7edb252d442fe7a87ac39ffcf5821b8eba159bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/novatel_oem6_msgs/0.4.0-1"]
+commit = "56b556384820e496f627dcf3901b127facfe10c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/novatel_oem6_msgs/0.4.1-1"]
+commit = "e5f3c915681a8fd43d8bab7f5cb080efc7ec02d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/novatel_oem6_msgs/0.5.0-1"]
+commit = "4396eea50e5ecbece44afef5de1208e89514ef95"
+seen = "2026-12-20"

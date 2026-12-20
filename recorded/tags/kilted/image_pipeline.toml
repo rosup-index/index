@@ -1,0 +1,145 @@
+url = "https://github.com/ros2-gbp/image_pipeline-release.git"
+
+[tags."release/kilted/camera_calibration/6.0.10-2"]
+commit = "0a4a48fe453a23329bf4aae408aa23fa6016ef66"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_calibration/6.0.11-1"]
+commit = "7ca68e61fcb471e3c89d63771fb8c66e875446ce"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_calibration/6.0.12-1"]
+commit = "91bf51f50561c230b60dc03a0b26bd221a0d3e4d"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_calibration/6.0.13-1"]
+commit = "5f0e9ed9c602a5eb02c1cf64453437ac113cb225"
+seen = "2026-12-20"
+
+[tags."release/kilted/depth_image_proc/6.0.10-2"]
+commit = "c8d5744a2ae27854946ef710d42afa79aeaaad33"
+seen = "2026-12-20"
+
+[tags."release/kilted/depth_image_proc/6.0.11-1"]
+commit = "71c04b6c7167c2eaac357eaa79a5619a23bc02d9"
+seen = "2026-12-20"
+
+[tags."release/kilted/depth_image_proc/6.0.12-1"]
+commit = "7c30e907ac142c88d7e30232e350205b34467e80"
+seen = "2026-12-20"
+
+[tags."release/kilted/depth_image_proc/6.0.13-1"]
+commit = "0508f2d5eb4f14390fec1801306450420559ef69"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_pipeline/6.0.10-2"]
+commit = "f68697dc82328ee2df163ba63dbc494fe98302a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_pipeline/6.0.11-1"]
+commit = "ae5cd0efe921e3de15a94632caecec019099c62d"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_pipeline/6.0.12-1"]
+commit = "3396e154939e7cca309c6fbbde6e26851fd9efa2"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_pipeline/6.0.13-1"]
+commit = "c256d39eef063ef996ddd30a37e77a11b0f359e3"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_proc/6.0.10-2"]
+commit = "0909234bf2f9fb979510a5e382c3a9617d5bba04"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_proc/6.0.11-1"]
+commit = "b2abc708d06728574c309069b6622440b87853c0"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_proc/6.0.12-1"]
+commit = "ae85a9a3147ff5daa1ffe2737fc037da4b96d558"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_proc/6.0.13-1"]
+commit = "2dc7d7f1c48299f9c3707f49d596c28d470b6b96"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_publisher/6.0.10-2"]
+commit = "6d0b378efa8115126dffc67267338fe95bb6ce3d"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_publisher/6.0.11-1"]
+commit = "54811928ce3d9bc0848885b42df4879456515e67"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_publisher/6.0.12-1"]
+commit = "6c96a08b1929b6c15d50bd916eec45be6d9703ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_publisher/6.0.13-1"]
+commit = "307e04bf64920f93c4280abb7bb7871738d82c73"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_rotate/6.0.10-2"]
+commit = "beba9b0612e6c69fd2ec0e342aafb18c0187680e"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_rotate/6.0.11-1"]
+commit = "3d2e86d51b789e88a226d27c72e9dc24e4458436"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_rotate/6.0.12-1"]
+commit = "b192cd435d72583a19df73defb5b29f2b3aaf0d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_rotate/6.0.13-1"]
+commit = "ac62115622214686c2a50f2c7a0c50ecb5407e6b"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_view/6.0.10-2"]
+commit = "7f1616baaa80b061fa1b240a5a23fa3d67d08d13"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_view/6.0.11-1"]
+commit = "1d8c560bdcdb995d1ed3d342a535acf0a696d80a"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_view/6.0.12-1"]
+commit = "611698c71613056356ff1c79bb15ccd1bbecc615"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_view/6.0.13-1"]
+commit = "05d39baed734884f161c23030f3fc23a5375c2d7"
+seen = "2026-12-20"
+
+[tags."release/kilted/stereo_image_proc/6.0.10-2"]
+commit = "10947bd6e9a96638c6970a46e29eb11e8bca93eb"
+seen = "2026-12-20"
+
+[tags."release/kilted/stereo_image_proc/6.0.11-1"]
+commit = "9a6dacd31398f673952a3b6a3dbc3cd19ce4f85c"
+seen = "2026-12-20"
+
+[tags."release/kilted/stereo_image_proc/6.0.12-1"]
+commit = "70fb8ec8e90385c63c2a53bc72fb08ea2a8ff4ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/stereo_image_proc/6.0.13-1"]
+commit = "8b65fab2dce175633cb7830d2ce692c1ab3034ab"
+seen = "2026-12-20"
+
+[tags."release/kilted/tracetools_image_pipeline/6.0.10-2"]
+commit = "a713eb191d1106aa2090b6dc8016fce0b12cd468"
+seen = "2026-12-20"
+
+[tags."release/kilted/tracetools_image_pipeline/6.0.11-1"]
+commit = "7e3d227c49edad13dc564e291aeabb2f4c3efc52"
+seen = "2026-12-20"
+
+[tags."release/kilted/tracetools_image_pipeline/6.0.12-1"]
+commit = "efce272dfaae5a181dab1b78ae08f5ab29ec529c"
+seen = "2026-12-20"
+
+[tags."release/kilted/tracetools_image_pipeline/6.0.13-1"]
+commit = "8cc6b5591069c8cf0fed31fcdff598a0a40e880a"
+seen = "2026-12-20"

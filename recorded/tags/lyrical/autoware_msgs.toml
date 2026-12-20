@@ -1,0 +1,45 @@
+url = "https://github.com/ros2-gbp/autoware_msgs-release.git"
+
+[tags."release/lyrical/autoware_common_msgs/1.11.0-3"]
+commit = "33ef40d4db9e3f22bcaa2e690dc8a319a8fbccde"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_control_msgs/1.11.0-3"]
+commit = "518f677affb9e2b2e5f0aec31dca8de8dd213f2f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_localization_msgs/1.11.0-3"]
+commit = "13976763ca20c73334697440f6630f88dcd12305"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_map_msgs/1.11.0-3"]
+commit = "a6e88b5ab36d1e34421e7bd75b5c61ea3a8419eb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_msgs/1.11.0-3"]
+commit = "7cec1bcff4fb4a492c7d07aff9dae4aec0f45bce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_perception_msgs/1.11.0-3"]
+commit = "4b0c73e2c70f9db6c6a9d43b419fe7ed1640cff7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_planning_msgs/1.11.0-3"]
+commit = "f5aa2ae2950d122c6cfe3f04db9d70a4ab227c70"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_sensing_msgs/1.11.0-3"]
+commit = "111462c5a6ecf12fa141776e3df4c1b9d6fd5677"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_system_msgs/1.11.0-3"]
+commit = "31b612afde8e064112137cec3e843292abc8d59b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_v2x_msgs/1.11.0-3"]
+commit = "4322fcfa97cbbb192edbaa4818b1964d5b0b117f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_vehicle_msgs/1.11.0-3"]
+commit = "4f29bcafa36909a2418cb340266593a0e7eebdb2"
+seen = "2026-12-20"

@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/dolly-release.git"
+
+[tags."release/humble/dolly/0.4.0-3"]
+commit = "41f3672d20dab6b42086fa188556992b426ee518"
+seen = "2026-12-20"
+
+[tags."release/humble/dolly_follow/0.4.0-3"]
+commit = "7136630c92fd90c878ebaaf1d23a1bce5049c43f"
+seen = "2026-12-20"
+
+[tags."release/humble/dolly_gazebo/0.4.0-3"]
+commit = "1faae2586d9bff0da482d5d2dcb4716e649790f7"
+seen = "2026-12-20"
+
+[tags."release/humble/dolly_ignition/0.4.0-3"]
+commit = "a1879098defd0ef21e2c823a4ea32884571037c1"
+seen = "2026-12-20"

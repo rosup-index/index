@@ -1,0 +1,253 @@
+url = "https://github.com/ros2-gbp/autoapms-release.git"
+
+[tags."release/jazzy/auto_apms_behavior_tree/1.4.0-1"]
+commit = "4fdd229c2133ef6e40c40d2c692cab3bb0ec6989"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree/1.4.0-2"]
+commit = "217175630cf5d5f1c48871ad164fa4bc977e7f86"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree/1.4.1-1"]
+commit = "0c734e15002e719f1e3287ea7234b58bded87b8d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree/1.4.2-1"]
+commit = "6ac90d6d1df8d883c946b252e9d389ab164077a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree/1.5.0-1"]
+commit = "51c6e077d7ba41186171549fd4da9720d00b5546"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree/1.5.1-1"]
+commit = "6d51617b1d4ab288f6eb2f40b8336279dedf3c08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree/1.6.0-1"]
+commit = "3a1da954aa34537c6ae339269e9059d20b5ea0c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree/1.7.0-1"]
+commit = "099b1df21ec427337a665a1d5ca378512992a42c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree/1.8.0-2"]
+commit = "0fdd0f2124dc55fe27065b438d11244e777288f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree_core/1.4.0-1"]
+commit = "60ef067a5ba72ee1c5a846b88aef7372e7272e70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree_core/1.4.0-2"]
+commit = "67e8a90504bbe6acb81da7489e7597c710368260"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree_core/1.4.1-1"]
+commit = "52e7ea88bb33280800988e130305f709c93355e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree_core/1.4.2-1"]
+commit = "0e41eb4d42aa2d4ce796577dede68d9f3ee334b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree_core/1.5.0-1"]
+commit = "23b44e954f112074dc291a923820e8702070d113"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree_core/1.5.1-1"]
+commit = "3c575937be6a456950214f8a7499a2bff2264c79"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree_core/1.6.0-1"]
+commit = "cc3fc2fa3bbce7817bbcc7c6a0ca8133aa357816"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree_core/1.7.0-1"]
+commit = "f83d99c3db662af0df99de74439ad9d1ac2f1c88"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_behavior_tree_core/1.8.0-2"]
+commit = "b0f7712fa9b012cc0c7036ca5fe7c3dcc4456fd1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_examples/1.4.0-1"]
+commit = "28a84f5ad804c30202834831116c26584fadd77f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_examples/1.4.0-2"]
+commit = "29f499cda680497a5f43c9ce2646eb5b1101317b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_examples/1.4.1-1"]
+commit = "aea3d2f6f7f879fca5dcbb756e385219744f6b6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_examples/1.4.2-1"]
+commit = "14b585828a85aaaaa6eb87cbe8982c6f3a14c96c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_examples/1.5.0-1"]
+commit = "00b8a93c2c37caf6cf9146e9d313263035f4f8c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_examples/1.5.1-1"]
+commit = "d0c343da295e4413e1fff33c1544400a7503152d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_examples/1.6.0-1"]
+commit = "0ff1856ae5b9b72cfad37ef5bc33388560de18a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_examples/1.7.0-1"]
+commit = "baba0100e161e0a10cf9c51ff21272670e98f03e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_examples/1.8.0-2"]
+commit = "20d7e097b4ea43170a65f2e0e5f6905df29ca0f8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_interfaces/1.4.0-1"]
+commit = "d418848e220c875ab62b849f0044d28c70973d06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_interfaces/1.4.0-2"]
+commit = "eef9b0840ac7de25bf40c7bae8cf6df0ed5180a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_interfaces/1.4.1-1"]
+commit = "78226f4a4e6ba8a7799ad34f353823bd1f25f51d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_interfaces/1.4.2-1"]
+commit = "0a24bf49aba5e1e0e67f3ef3252526321b746bca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_interfaces/1.5.0-1"]
+commit = "18a653a2951356623b006e7a6c93399856629ab3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_interfaces/1.5.1-1"]
+commit = "6e1fd25ecbe676b815a6a130ee91407abd71ac1f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_interfaces/1.6.0-1"]
+commit = "30a3b457fbce03eff5d7660dd964ce4f6982570d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_interfaces/1.7.0-1"]
+commit = "423938cca86701d3e88020e316494c3e35accd58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_interfaces/1.8.0-2"]
+commit = "8f1619f97a67c18a4d8efd3710512160278cd5c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_mission/1.4.0-1"]
+commit = "0c9b4853999503d180b448c9d49c5470890f4e1e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_mission/1.4.0-2"]
+commit = "8c91f81e710a7f4b25edc144ee4beb018aa88606"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_mission/1.4.1-1"]
+commit = "3ab4c4e150001753b8894cb7844a00b389236a8b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_mission/1.4.2-1"]
+commit = "65699acf527a0a878481062a1f3f897d5b103df8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_mission/1.5.0-1"]
+commit = "cd4d363454e71f415a4b715e48bf6d7de895d8ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_mission/1.5.1-1"]
+commit = "6d5d6e56d858d4c0c8ad06dd50a2def654f01cd0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_mission/1.6.0-1"]
+commit = "ed36fa1b1e93c5b8001d0e642a0f91ea79820bee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_mission/1.7.0-1"]
+commit = "13c83c1e56c3fae75d9b45157291fc992bfce289"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_mission/1.8.0-2"]
+commit = "3414dc6fc5cacc0b82247d1aa53cea499dc3c0d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_ros2behavior/1.4.0-1"]
+commit = "24f1b7be723c73e299a6fb86b00245b3bb09837e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_ros2behavior/1.4.0-2"]
+commit = "83157679f36f411fe1ab0a579138e293104cef8b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_ros2behavior/1.4.1-1"]
+commit = "93ec9daca9594942e952347560424086640dfe6e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_ros2behavior/1.4.2-1"]
+commit = "2280812e45fb87aad7df4f001e36fc7d3d627115"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_ros2behavior/1.5.0-1"]
+commit = "81f95bbca2e8fa7918932143d4b7adcf7185bc4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_ros2behavior/1.5.1-1"]
+commit = "8eb5e57e71a09410c173da9005b235931ed46404"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_ros2behavior/1.6.0-1"]
+commit = "06fea3e0a7148571632aa73eda74c3e26760d1d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_ros2behavior/1.7.0-1"]
+commit = "f9b27fdfbcf67311cc9e1156f4beffafb7d4d36a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_ros2behavior/1.8.0-2"]
+commit = "8d53216b93fc5f9f2ff933e023d173a928947342"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_util/1.4.0-1"]
+commit = "5f423dcf719579c01475407bc2eb432af48a8d9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_util/1.4.0-2"]
+commit = "5e820603e4cc5bd9f66e3226d8b9806ed0232bda"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_util/1.4.1-1"]
+commit = "afada802d89c730d18e85603d0ae22d7d75f2a94"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_util/1.4.2-1"]
+commit = "89f84cd4e2f5897bc936a5c71cb40785275969e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_util/1.5.0-1"]
+commit = "766cfd5733346e68f4c11740a0f4088227496fdd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_util/1.5.1-1"]
+commit = "8e071ead1893b29645470ce08688316246241743"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_util/1.6.0-1"]
+commit = "971104c36f4db47bedb177ea3b4f8dbc2fbf8fb5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_util/1.7.0-1"]
+commit = "ab58c46502ce253ad7d9ae7cdd308e0b1bf35272"
+seen = "2026-12-20"
+
+[tags."release/jazzy/auto_apms_util/1.8.0-2"]
+commit = "c1654f2b4e2cce1eb89f2bd1121baaa80ddb4d6a"
+seen = "2026-12-20"

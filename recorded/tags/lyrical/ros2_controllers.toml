@@ -1,0 +1,897 @@
+url = "https://github.com/ros2-gbp/ros2_controllers-release.git"
+
+[tags."release/lyrical/ackermann_steering_controller/6.10.0-1"]
+commit = "02d3650688a9bf1b4399e866b60eb432d7643a35"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ackermann_steering_controller/6.10.1-1"]
+commit = "f5ec58fb2481ebd5dd48e24e5cd74b11db56b8ea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ackermann_steering_controller/6.11.0-1"]
+commit = "38aebbb8949d38bff19ba92d557c3f63affb68a5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ackermann_steering_controller/6.11.1-1"]
+commit = "cdf3efc94b13fda275cd7191664e60d5aa3db923"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ackermann_steering_controller/6.6.0-3"]
+commit = "6756a6b16131b633a8affe80df85226339a187e7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ackermann_steering_controller/6.7.0-1"]
+commit = "e5e6a58627504b2a801d3c78a537c3120403c481"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ackermann_steering_controller/6.8.0-1"]
+commit = "05fa2588b998a881ea31efa387089fbabbe53e24"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ackermann_steering_controller/6.9.0-1"]
+commit = "3c2fdb2ec92e72844afda0fd6a0669bbc2fcafba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/admittance_controller/6.10.0-1"]
+commit = "4f750c936cb20840dc7f5d2c28af0b3084a60127"
+seen = "2026-12-20"
+
+[tags."release/lyrical/admittance_controller/6.10.1-1"]
+commit = "66c7b39379f03294a70b776d644bd5174d33aaa0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/admittance_controller/6.11.0-1"]
+commit = "3e5fff2d3b32f6020fffb5eeb257e91706e73fe6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/admittance_controller/6.11.1-1"]
+commit = "35680b8d1b081fa95caaaacdd66819538f3599f6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/admittance_controller/6.6.0-3"]
+commit = "4530b829eb1c117c479df929a5fa1e4f64a300ea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/admittance_controller/6.7.0-1"]
+commit = "d329f68beb57194f446a76ba1c8cadac1bf72c3b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/admittance_controller/6.8.0-1"]
+commit = "ad96607e3f69df4870769013dd06b36f73f5e27d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/admittance_controller/6.9.0-1"]
+commit = "ed8cd07b80b697044f8c43fb3487e708dbe575a7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/battery_state_broadcaster/6.10.0-1"]
+commit = "a7dedb9314cf9e62f1fcd583a47713a31df2d5d8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/battery_state_broadcaster/6.10.1-1"]
+commit = "55ff73378d473c668789480f77ea1e26e594e05d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/battery_state_broadcaster/6.11.0-1"]
+commit = "c8369b3076100b0dbc2fa0cd14aa4a3e236c4a84"
+seen = "2026-12-20"
+
+[tags."release/lyrical/battery_state_broadcaster/6.11.1-1"]
+commit = "adb14226e1ceadcdce4b8236d771e1a8f50c7812"
+seen = "2026-12-20"
+
+[tags."release/lyrical/battery_state_broadcaster/6.9.0-1"]
+commit = "4ce85356096ea63fcc43fe0772f286ce4059a640"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bicycle_steering_controller/6.10.0-1"]
+commit = "a7da0dd1ab0d499f58457f91e40b8a238e46c4b8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bicycle_steering_controller/6.10.1-1"]
+commit = "7c85c486630ef1aae1fe0e9264359ee34b740d85"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bicycle_steering_controller/6.11.0-1"]
+commit = "9e7e0d23aa4d39bd356c3d5f55b6b420ac89a69a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bicycle_steering_controller/6.11.1-1"]
+commit = "380af6dd61fd647fa46b1db539395cc2eebaabf4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bicycle_steering_controller/6.6.0-3"]
+commit = "235cda2ffd78721f09ba76719dce672399aae0a3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bicycle_steering_controller/6.7.0-1"]
+commit = "b0543f7fe0a52b8ddc400b437603e99e8282167c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bicycle_steering_controller/6.8.0-1"]
+commit = "6a90a9a7aea088730aea1f2132bb38f624507df1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bicycle_steering_controller/6.9.0-1"]
+commit = "0f68db24348b513072df695a35c04892322312c3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cartesian_trajectory_controller/6.11.0-1"]
+commit = "3b15dbce2fdd93b5ae18e55ee31e68fc6e2d5bf7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cartesian_trajectory_controller/6.11.1-1"]
+commit = "89613c04ecd074a17d3b6d349dfa70db5922a383"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chained_filter_controller/6.10.0-1"]
+commit = "870af9282a055ad0a8a4c8f57643ca80da2fe162"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chained_filter_controller/6.10.1-1"]
+commit = "5eebfe01a5c3c7f15a76485d53c41e6613abffb0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chained_filter_controller/6.11.0-1"]
+commit = "8cab8ebb3eb43993d4138d9cd29ded29dfda8d7a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chained_filter_controller/6.11.1-1"]
+commit = "6c4d6aab9a1a4effe421792cea1fae2184f2d6e0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chained_filter_controller/6.6.0-3"]
+commit = "74d8e608b9ca2264243851391a90363253bdf903"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chained_filter_controller/6.7.0-1"]
+commit = "c0a4a43ffdfa623e48fff76eccd8374eaf4e484a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chained_filter_controller/6.8.0-1"]
+commit = "1d5112526f05d875024cc808c9e8a93d3802feca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chained_filter_controller/6.9.0-1"]
+commit = "df5a3dd8b403589c636e810517cf9bf6108bbac4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diff_drive_controller/6.10.0-1"]
+commit = "18671a91cf426222f42cd57bee6f4d14d41e0f9c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diff_drive_controller/6.10.1-1"]
+commit = "62487bc6d86b91c5c304d881e450bec2f6a8e49d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diff_drive_controller/6.11.0-1"]
+commit = "bdbc9efa72ef76b03a098900bd76e83f0daeeef7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diff_drive_controller/6.11.1-1"]
+commit = "dffd007ee4df9de773eed55ef2c73efdf714dcb2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diff_drive_controller/6.6.0-3"]
+commit = "9db4d6722a15bbd9bcf90cc7690860e6673100b2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diff_drive_controller/6.7.0-1"]
+commit = "badbf90dbb67a6ec0d1c3c5b540faf523ddb15df"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diff_drive_controller/6.8.0-1"]
+commit = "e6dcc0260a019cc75614b502d39d8b99fa3f2f60"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diff_drive_controller/6.9.0-1"]
+commit = "b3d20668516e1079a21162390dd872863be48772"
+seen = "2026-12-20"
+
+[tags."release/lyrical/effort_controllers/6.6.0-3"]
+commit = "1a2e946a254c673983384ca34e5d9560800398f2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/force_torque_sensor_broadcaster/6.10.0-1"]
+commit = "bb07e8851abce90bb7062fc60fc10d164120addd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/force_torque_sensor_broadcaster/6.10.1-1"]
+commit = "935a454a8399808a00d901cb5cfc206218f78d16"
+seen = "2026-12-20"
+
+[tags."release/lyrical/force_torque_sensor_broadcaster/6.11.0-1"]
+commit = "baf8a0c9b9749d791515e56164287db07cabae1b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/force_torque_sensor_broadcaster/6.11.1-1"]
+commit = "1d4f1c88e03c5f91bc063868c867af8fd772bd1a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/force_torque_sensor_broadcaster/6.6.0-3"]
+commit = "3d46dc9c2aba00306b79d4c538bc097029d2a18a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/force_torque_sensor_broadcaster/6.7.0-1"]
+commit = "b95ca55d395ed347bbdb0f090aea853683980b4d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/force_torque_sensor_broadcaster/6.8.0-1"]
+commit = "51321a3d198bcf19b78842bf4d7937172935ecf2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/force_torque_sensor_broadcaster/6.9.0-1"]
+commit = "2895c07dbe0e1da8d31a949ab358b41664057406"
+seen = "2026-12-20"
+
+[tags."release/lyrical/forward_command_controller/6.10.0-1"]
+commit = "3fbe4208e116934fce9e4883b6fc3d2d5b8770d6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/forward_command_controller/6.10.1-1"]
+commit = "f122fec75663eac2586f5ca989a667cd46073ea0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/forward_command_controller/6.11.0-1"]
+commit = "5df935bf6fbaf393e54071e8fc87d00f5d791110"
+seen = "2026-12-20"
+
+[tags."release/lyrical/forward_command_controller/6.11.1-1"]
+commit = "42ce1286f926599e230d640125121288835a246f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/forward_command_controller/6.6.0-3"]
+commit = "4d2e3b433330f36b8eee6018d46173d24278069b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/forward_command_controller/6.7.0-1"]
+commit = "7622919937e86c042417b4fa42195395fc061186"
+seen = "2026-12-20"
+
+[tags."release/lyrical/forward_command_controller/6.8.0-1"]
+commit = "df51fdcb05d1a2b2fab4d32da2153ef4d56470a8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/forward_command_controller/6.9.0-1"]
+commit = "b7283a8f1726ad7b8b79e325f9fc9660993f1fc4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpio_controllers/6.10.0-1"]
+commit = "5acb6b7bfb8bb39c84da0e55550d74177f673a24"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpio_controllers/6.10.1-1"]
+commit = "4845fa7a14022f97e06ee76be2dcb9a9873dea61"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpio_controllers/6.11.0-1"]
+commit = "69645aafaadb4abc4fd5dbbedd1116e63eaecbe8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpio_controllers/6.11.1-1"]
+commit = "ad053c7875223bf2d5e202dc2e201939c85095be"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpio_controllers/6.6.0-3"]
+commit = "453e420fa61745f421834a9c9ebd6ff784c1dcb9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpio_controllers/6.7.0-1"]
+commit = "800703681bb5b8ddbe479295f6f3b2e88b4276c4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpio_controllers/6.8.0-1"]
+commit = "04390ca4a5834f9386983da5e80585831d0a44e4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpio_controllers/6.9.0-1"]
+commit = "6028d10f1a1776b96da77283d28fc075bd13d641"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_sensor_broadcaster/6.10.0-1"]
+commit = "bdd2075c74bd0f4995d8091a51883c2822a57aa4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_sensor_broadcaster/6.10.1-1"]
+commit = "654f42c3fffa1757fe092721234eae1a6a8cb4b9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_sensor_broadcaster/6.11.0-1"]
+commit = "261da6d21d6acbb63a4b96a99818f6dfb5419df5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_sensor_broadcaster/6.11.1-1"]
+commit = "148135a3656040ccdef077f4801329b5cf27894b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_sensor_broadcaster/6.6.0-3"]
+commit = "0b8b6a56d88307c5dd1c33648b0d1c3e656ada79"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_sensor_broadcaster/6.7.0-1"]
+commit = "2c6d65663de5b8c4252d177c20d4a7ffe39b3356"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_sensor_broadcaster/6.8.0-1"]
+commit = "f39e92d6354e9ef4d06f23f5cc521a01ed267e46"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_sensor_broadcaster/6.9.0-1"]
+commit = "d05f748dff92621353b1e62d7966aa24357df526"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_sensor_broadcaster/6.10.0-1"]
+commit = "165cfae5b8750b4627e28cb814ac1fe21b24e0c5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_sensor_broadcaster/6.10.1-1"]
+commit = "c2bba2a17c5d21afb4a87599294fd4ee77f5fbff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_sensor_broadcaster/6.11.0-1"]
+commit = "977fcb988842f34ea6b5e02b020988f64034032e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_sensor_broadcaster/6.11.1-1"]
+commit = "9fe012a70c0af56c945b69774131b9ebf041f2df"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_sensor_broadcaster/6.6.0-3"]
+commit = "89455468dca406cd809a97eb17b2501be9d4f249"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_sensor_broadcaster/6.7.0-1"]
+commit = "cd50718d481fb49374e83e54f10295eea32c9eda"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_sensor_broadcaster/6.8.0-1"]
+commit = "3fdf89da65f81990fbfa2db9dda0ded44b0fb8a3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_sensor_broadcaster/6.9.0-1"]
+commit = "ebbc841433c73b0eaa9c774783076d4963d71a4e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_broadcaster/6.10.0-1"]
+commit = "e05730fcd470a3350290a9d8f99de60e284963b0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_broadcaster/6.10.1-1"]
+commit = "75ea107cfcaf4055adc5f889dca81329f354785f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_broadcaster/6.11.0-1"]
+commit = "eb09978a490bd61f856275873ec9b706743c2d2c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_broadcaster/6.11.1-1"]
+commit = "4c7cc1e5b243dc64fae631ca9e412b1229e9043f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_broadcaster/6.6.0-3"]
+commit = "bb070d921623772e058c17508cdaddc2964c3ccd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_broadcaster/6.7.0-1"]
+commit = "5ec06160baf596d44c1e43c07177a9b74a6e6508"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_broadcaster/6.8.0-1"]
+commit = "501458d6194406522b1854b69b3ccb16cb6e4c07"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_broadcaster/6.9.0-1"]
+commit = "8f9ca76093082dfd517fbc85e0ae2fdfcccd5505"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_trajectory_controller/6.10.0-1"]
+commit = "9aa2f5edc8ec81d362d4bb0be36dd2238cf59e69"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_trajectory_controller/6.10.1-1"]
+commit = "c75dc1e71743f7c3ec3fe06cb8260b6b43915ee2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_trajectory_controller/6.11.0-1"]
+commit = "653bb1cb34e444be5a3ba1a37a11271b9db3a099"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_trajectory_controller/6.11.1-1"]
+commit = "a2cbabbff73a3fa3e8335ade3acd2e80193beda3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_trajectory_controller/6.6.0-3"]
+commit = "5ac23776ce6ef67c671cd4a00c5d99e97227b148"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_trajectory_controller/6.7.0-1"]
+commit = "8eb722a87372cd8b3895ba63f51aa797ca48e3fe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_trajectory_controller/6.8.0-1"]
+commit = "caa8c1cbe3f096fff5ddc58e4a0b49d0d1981f3a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_trajectory_controller/6.9.0-1"]
+commit = "63df41f805999f6c3c3ff226468a35f19c40dd88"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_broadcaster/6.10.0-1"]
+commit = "66315ca1ddc8e9493e15be8a3188ba61cfd8a69c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_broadcaster/6.10.1-1"]
+commit = "acd5b98481d7c2a8f03645556376089581ac3513"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_broadcaster/6.11.0-1"]
+commit = "816097c77af370b3394184fe6ff478e3aa938038"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_broadcaster/6.11.1-1"]
+commit = "da6af79a1b7fb124daeaa5e463ecf0154b8be0fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_broadcaster/6.8.0-1"]
+commit = "3fe217de921afe864d78000a3302fdb5e2e734b6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/magnetometer_broadcaster/6.9.0-1"]
+commit = "e4d6b4037b78d450dc6bb9a887606420249bfd70"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mecanum_drive_controller/6.10.0-1"]
+commit = "2dfc4dd3a011f413ea60a3062ec4a3689c49811f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mecanum_drive_controller/6.10.1-1"]
+commit = "009145d3b5bc1a725fbc614119e7c23763b66838"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mecanum_drive_controller/6.11.0-1"]
+commit = "3f89124ca89bac3339553e2ad01f0bd11148614c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mecanum_drive_controller/6.11.1-1"]
+commit = "e4093d37bbbe56e0ea04d66e4fe464031436de11"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mecanum_drive_controller/6.6.0-3"]
+commit = "f020d459cda7db1517cdba86b7ab9cd5e3921ccc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mecanum_drive_controller/6.7.0-1"]
+commit = "23175fe33836aa15c4ef92c314a1cf6e5d8f880d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mecanum_drive_controller/6.8.0-1"]
+commit = "00b1df00f525c4a0f136a90a7ff0600384e5f25c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mecanum_drive_controller/6.9.0-1"]
+commit = "ec89685f4b4bd915ff7db0f0bbdea5a11bc5bdea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/motion_primitives_controllers/6.10.0-1"]
+commit = "5f500dd86afca9ddd034c4358a07113bc0c6f488"
+seen = "2026-12-20"
+
+[tags."release/lyrical/motion_primitives_controllers/6.10.1-1"]
+commit = "6d584e4d17419b54167d07adf4ad42022af78b0a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/motion_primitives_controllers/6.11.0-1"]
+commit = "105bd2e709e5e622ab3c9174517f3081b4958fd1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/motion_primitives_controllers/6.11.1-1"]
+commit = "c6be3e31e4a2ca09139eba68f388532f6f9fb74f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/motion_primitives_controllers/6.6.0-3"]
+commit = "328d42eb876bd62a183e40454ecf976e7385efe5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/motion_primitives_controllers/6.7.0-1"]
+commit = "423a9370e51ab852a0a76a2178d29fd93f156fec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/motion_primitives_controllers/6.8.0-1"]
+commit = "e2fc45c82779e7cda4682039e563db73d578ef2c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/motion_primitives_controllers/6.9.0-1"]
+commit = "5b8ff2a8e79b6da2cdfbea14906f74269069f449"
+seen = "2026-12-20"
+
+[tags."release/lyrical/omni_wheel_drive_controller/6.10.0-1"]
+commit = "ef026c4f450430a8848ae0542ebb02d146787e9f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/omni_wheel_drive_controller/6.10.1-1"]
+commit = "0972f383afd50fd8876f713061b862255dddd00d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/omni_wheel_drive_controller/6.11.0-1"]
+commit = "32278d98418439b6eb612c0d9c697967e125bae1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/omni_wheel_drive_controller/6.11.1-1"]
+commit = "e1a30a3d856a7957204b59389a60a96b8249b17e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/omni_wheel_drive_controller/6.6.0-3"]
+commit = "e87816d9c24ef5dc3bff501cf581040c58997a98"
+seen = "2026-12-20"
+
+[tags."release/lyrical/omni_wheel_drive_controller/6.7.0-1"]
+commit = "6ee29401d9499fd846c14231ca6f81c398444353"
+seen = "2026-12-20"
+
+[tags."release/lyrical/omni_wheel_drive_controller/6.8.0-1"]
+commit = "14fcd275c1b3dbc6bb2841d4a84f0e09b7ef3984"
+seen = "2026-12-20"
+
+[tags."release/lyrical/omni_wheel_drive_controller/6.9.0-1"]
+commit = "8d97376d49e6aaf8dc3ab2cc29fa1ef19ba84005"
+seen = "2026-12-20"
+
+[tags."release/lyrical/parallel_gripper_controller/6.10.0-1"]
+commit = "4a92a7ccf8f17de375b3bdb58340b833cac1b35c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/parallel_gripper_controller/6.10.1-1"]
+commit = "2c71e32cb05b408c182cd38d6a866a7364c0f1d0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/parallel_gripper_controller/6.11.0-1"]
+commit = "c97db573e431a2e66ee6f79a643330cbd0bef64a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/parallel_gripper_controller/6.11.1-1"]
+commit = "4603ce14106f6338f2a89954b26434585b180186"
+seen = "2026-12-20"
+
+[tags."release/lyrical/parallel_gripper_controller/6.6.0-3"]
+commit = "075ebcf52b596e52428612958c17a82f2352800a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/parallel_gripper_controller/6.7.0-1"]
+commit = "10485963dba55389195cc3a81fa47e3f24689a38"
+seen = "2026-12-20"
+
+[tags."release/lyrical/parallel_gripper_controller/6.8.0-1"]
+commit = "c76af7f48f3e791c224887942cb9ceeb1a389f86"
+seen = "2026-12-20"
+
+[tags."release/lyrical/parallel_gripper_controller/6.9.0-1"]
+commit = "d117a23945d1b906d7ee9868ca5ae6e50de814c5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pid_controller/6.10.0-1"]
+commit = "e1aea79ce59dc246ad5f0893e2b41b739ff5f780"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pid_controller/6.10.1-1"]
+commit = "511bb2e51cb18dfe4b5015d659a3887e7dd4b6fd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pid_controller/6.11.0-1"]
+commit = "9099f3f1a310af56cb6919f488e3e6b883e85536"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pid_controller/6.11.1-1"]
+commit = "ec0df16a612ab3bf00520c44de4b3eaa46bd9bfe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pid_controller/6.6.0-3"]
+commit = "a04422aa341e89a09e25cd25e29d136a7f324a26"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pid_controller/6.7.0-1"]
+commit = "86b4192d9cd064f5801fc8073d87f0b7379c75b9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pid_controller/6.8.0-1"]
+commit = "8291b01667694a4ef7970e79c9c53350258e29c5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pid_controller/6.9.0-1"]
+commit = "8cc241cba05092dbf7dfca818ee807ef21c062a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pose_broadcaster/6.10.0-1"]
+commit = "04ed1fbe455bb1d9ae0669297cea59a6053b5257"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pose_broadcaster/6.10.1-1"]
+commit = "859f431e7410dc90674a9e11336bab72fe6d80af"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pose_broadcaster/6.11.0-1"]
+commit = "68deb4d1a8aec53d39bff053186027d1481bd752"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pose_broadcaster/6.11.1-1"]
+commit = "7989cc4d6970d88fd418627aeee501b45a6e489e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pose_broadcaster/6.6.0-3"]
+commit = "7abb4b6e3990bdb9e70585c2c9f3f7a2eb586859"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pose_broadcaster/6.7.0-1"]
+commit = "7375f387e75f47ffa1fee56031b1ae922678df00"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pose_broadcaster/6.8.0-1"]
+commit = "fcf567625cf19ae1b3220cf193142df28f13a989"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pose_broadcaster/6.9.0-1"]
+commit = "96940e0824ca2200664bcf2971ad66ca02c961ad"
+seen = "2026-12-20"
+
+[tags."release/lyrical/position_controllers/6.6.0-3"]
+commit = "1f97e77433fec6da70afa0648b4d707eaa9580fc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/range_sensor_broadcaster/6.10.0-1"]
+commit = "f1d871d956c7d7fc1fdf77ac2ae2776762a2bee8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/range_sensor_broadcaster/6.10.1-1"]
+commit = "b9527ae0f10c0abfb9697061d4ff6cd5724f1a1c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/range_sensor_broadcaster/6.11.0-1"]
+commit = "7afa7467ed72d073740ec184416aa24713ff96ff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/range_sensor_broadcaster/6.11.1-1"]
+commit = "de7db6098ef446758eccd233cfe090713fd54e64"
+seen = "2026-12-20"
+
+[tags."release/lyrical/range_sensor_broadcaster/6.6.0-3"]
+commit = "475a8e5ddb4cc1acaadb469d1eb3da4ae924e6f1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/range_sensor_broadcaster/6.7.0-1"]
+commit = "7eca9c983854876c89f1ac83ea6fc22d5fe0da0c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/range_sensor_broadcaster/6.8.0-1"]
+commit = "81c5c63cf6d4921d12329926a8b2f92d00e26fb2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/range_sensor_broadcaster/6.9.0-1"]
+commit = "fb3646ab665f96286eb4b35f9b2fb0d392707af9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers/6.10.0-1"]
+commit = "dd9647d9f7ae731fd3993467d1fec6408f448f51"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers/6.10.1-1"]
+commit = "66072b9098d00669287554d6fa4ef2a8cb9e79d4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers/6.11.0-1"]
+commit = "016de2e543ed7f4e3ec326096d1e7829835ecc99"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers/6.11.1-1"]
+commit = "3091c76212bd115a77f86adacc86acde5f4c8180"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers/6.6.0-3"]
+commit = "df7493cdde92f34d13ce102d0ec4e11c6265903e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers/6.7.0-1"]
+commit = "9737dfb3adc437b2bd1838a330a879506d01a987"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers/6.8.0-1"]
+commit = "5666522c7b0ceff3add24edfb0f45a7283ad6877"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers/6.9.0-1"]
+commit = "3e7f911025f6a846ffd9c29e12b6051b5a51e5af"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers_test_nodes/6.10.0-1"]
+commit = "79fc13baaca743fb8ba2d38a629b4fbd93ca4092"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers_test_nodes/6.10.1-1"]
+commit = "977797f5c41373e16e1d7c64a6b95addc9e3d0b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers_test_nodes/6.11.0-1"]
+commit = "af85781a6224d543ed83153ba37cad2bfe6f0727"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers_test_nodes/6.11.1-1"]
+commit = "c6db7e76e17aa5772fdb522f8de363f052dfe5ff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers_test_nodes/6.6.0-3"]
+commit = "6d013c6787fd104d9fa00d7297d581c161c3495a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers_test_nodes/6.7.0-1"]
+commit = "a0baf3227fc68494535b3424b66afc2b34a22594"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers_test_nodes/6.8.0-1"]
+commit = "b012c9020c37f730ad1b6fbcd8b202840ec3a704"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_controllers_test_nodes/6.9.0-1"]
+commit = "0886de6edbeb3da11284f1f058bd3add49615880"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_joint_trajectory_controller/6.10.0-1"]
+commit = "822212658e4e1de4c76405439a4030c777a2ab82"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_joint_trajectory_controller/6.10.1-1"]
+commit = "80665db4ff29583f785aa54a5ae8114da304b546"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_joint_trajectory_controller/6.11.0-1"]
+commit = "650fd00a5a1c9f8b2f9333d7d49d0da64dc30fda"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_joint_trajectory_controller/6.11.1-1"]
+commit = "1388cd351e304d990cf1508a7f545bb7ded8e6ce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_joint_trajectory_controller/6.6.0-3"]
+commit = "30b2a88f7dc46969ce43ac1bcb693a7ba5f232be"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_joint_trajectory_controller/6.7.0-1"]
+commit = "bd1eccd5204a150e57095b1b299b146e99cb4315"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_joint_trajectory_controller/6.8.0-1"]
+commit = "62639df9960262aa1e000857159343e0336a4a6b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_joint_trajectory_controller/6.9.0-1"]
+commit = "438afaa87aa8c366de072bc61e01b08a88631e4b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/state_interfaces_broadcaster/6.10.0-1"]
+commit = "2077877c708e6eef9448c21d17b9754cf279d2a4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/state_interfaces_broadcaster/6.10.1-1"]
+commit = "c33c70635299fb3122d39d7d014ec0d8a6098ba5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/state_interfaces_broadcaster/6.11.0-1"]
+commit = "97b4b6dda0b56f789cbbb31ff239de013a6c0ce3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/state_interfaces_broadcaster/6.11.1-1"]
+commit = "17747024f8cbe0b9882018fc310b944ab0ad9649"
+seen = "2026-12-20"
+
+[tags."release/lyrical/state_interfaces_broadcaster/6.6.0-3"]
+commit = "1fe9844efefd66115991621e5610870900bf2e68"
+seen = "2026-12-20"
+
+[tags."release/lyrical/state_interfaces_broadcaster/6.7.0-1"]
+commit = "d880d2a8368324a93326ca5768ca3078ef21d79a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/state_interfaces_broadcaster/6.8.0-1"]
+commit = "b255760bcd982d8173fadb68e151fedd64903843"
+seen = "2026-12-20"
+
+[tags."release/lyrical/state_interfaces_broadcaster/6.9.0-1"]
+commit = "41cb5cf6445a5412fab759c6a135226321485f56"
+seen = "2026-12-20"
+
+[tags."release/lyrical/steering_controllers_library/6.10.0-1"]
+commit = "89be3952549351ef5a8767af4006b792e1d9465a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/steering_controllers_library/6.10.1-1"]
+commit = "081629e7bd934260e58d74b8706f6c28dda27e38"
+seen = "2026-12-20"
+
+[tags."release/lyrical/steering_controllers_library/6.11.0-1"]
+commit = "beb8036e9ae5f70aa01d5dd7f6554a7f2957e716"
+seen = "2026-12-20"
+
+[tags."release/lyrical/steering_controllers_library/6.11.1-1"]
+commit = "06d355cb0ec0c0f2852adf49925bec0b7b584d46"
+seen = "2026-12-20"
+
+[tags."release/lyrical/steering_controllers_library/6.6.0-3"]
+commit = "ff5aac89aa756a448bd9f6cc65e0562c8717c708"
+seen = "2026-12-20"
+
+[tags."release/lyrical/steering_controllers_library/6.7.0-1"]
+commit = "3c5ee59bbffe519c1a3965237f7e3387651f0975"
+seen = "2026-12-20"
+
+[tags."release/lyrical/steering_controllers_library/6.8.0-1"]
+commit = "e38208fc5d16df3ad6bf953b8f6a6131c3ba1159"
+seen = "2026-12-20"
+
+[tags."release/lyrical/steering_controllers_library/6.9.0-1"]
+commit = "c260323d8bf89d5bd4904351034b4e372d3ae476"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_controller/6.10.0-1"]
+commit = "4d6ed6662cd6d2d40b9b0ff35054fe3998295a97"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_controller/6.10.1-1"]
+commit = "00a26bd6b708b7c2d75633e37623bbf9e1b2517a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_controller/6.11.0-1"]
+commit = "cb3a3bad8fd7881dc0a408549c7854b1dd499d9f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_controller/6.11.1-1"]
+commit = "9795cb4b63b54151fbe48e8344135a8978e41c08"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_controller/6.6.0-3"]
+commit = "69bbcb1c91a47354ead053af9d70ae1251e9dbd3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_controller/6.7.0-1"]
+commit = "519d1980959aedb3006ef194eb4090befa451e26"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_controller/6.8.0-1"]
+commit = "28b0017f7e384bcc5267344c3ddb53ae23a70396"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_controller/6.9.0-1"]
+commit = "ec2c1d3b7f2e0825bacb7060c213a7e6d7707973"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_steering_controller/6.10.0-1"]
+commit = "2d87645118f90290ae34dca80171735bcc5e8df1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_steering_controller/6.10.1-1"]
+commit = "05bdd24f1e3bfbb43eb0af89c29bfebfed6d701c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_steering_controller/6.11.0-1"]
+commit = "db90684c6e5878f7873aeee668ea49a90c087809"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_steering_controller/6.11.1-1"]
+commit = "87e0453a3b10b1440a790ba20fedd1feb1b927f2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_steering_controller/6.6.0-3"]
+commit = "040103e6270eba8dffb77bed704adb23792d852c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_steering_controller/6.7.0-1"]
+commit = "fe86f5ad67a435222665a343d82f6d39a9e9b811"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_steering_controller/6.8.0-1"]
+commit = "86d2195d05b7624ed52e7fe543bae2fe2cfceadc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tricycle_steering_controller/6.9.0-1"]
+commit = "e24e18e5d451ccab6d065f06c2be8809ec868593"
+seen = "2026-12-20"
+
+[tags."release/lyrical/velocity_controllers/6.6.0-3"]
+commit = "7d6cd34a3bc38db2f8d9204102df8c2c972ba33d"
+seen = "2026-12-20"

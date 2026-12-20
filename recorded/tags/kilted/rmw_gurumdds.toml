@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/rmw_gurumdds-release.git"
+
+[tags."release/kilted/gurumdds_cmake_module/5.0.0-4"]
+commit = "a11ec82e46f8924e38c368ca55298302d7a3d7c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/gurumdds_cmake_module/6.0.1-1"]
+commit = "b5e263d0216194b978e419644f03e40e3615d09f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_gurumdds_cpp/5.0.0-4"]
+commit = "c687d7a77df70e5a26bea6183e9f39a762e07636"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_gurumdds_cpp/6.0.1-1"]
+commit = "e289bf0c472d34b1142864bc6d546203bece762a"
+seen = "2026-12-20"

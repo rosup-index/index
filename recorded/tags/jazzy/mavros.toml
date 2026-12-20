@@ -1,0 +1,261 @@
+url = "https://github.com/ros2-gbp/mavros-release.git"
+
+[tags."release/jazzy/libmavconn/2.10.0-1"]
+commit = "2648bc86e3572a46a0e30a6aaf34379a44afd04a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.10.1-1"]
+commit = "d59fe31d2a0d94c5c06df99b7fbad9dde911bf04"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.11.0-1"]
+commit = "3ad2098f7a51a38bd1d7a04807b3238755b767d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.12.0-1"]
+commit = "d11ae935638054e4d9b352e2f60f72f09960dad1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.13.0-1"]
+commit = "e9660236d9cd18b0b9f55d0293979ce269c14522"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.14.0-1"]
+commit = "9c117a36b3bf35a0ad72b4cfe3d11d910265c885"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.15.0-1"]
+commit = "6a7113d04828500dc3fdf5ed9dde8374ed3b407c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.15.1-1"]
+commit = "0801c06ae002bd0cf61bead937dab9341bf89f0e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.16.0-1"]
+commit = "4ddf4cc628862101c59bf9934efdf1c1c7ce42d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.17.0-1"]
+commit = "e22332ba4fef9752dc8bab88b00dd0544cb4a579"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.18.0-1"]
+commit = "def3ca489c5025fda46de10e4b9af5e44adeeeea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.6.0-3"]
+commit = "f7e35b35e4b10c57df230159ff5d430025eb5de1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.8.0-1"]
+commit = "1ad9db29a5ebe61ce571344e569fd3a92235953e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libmavconn/2.9.0-1"]
+commit = "0a5f7f8f0ecdff6c3d9258f528e04d057da8e947"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.10.0-1"]
+commit = "f1c47bf639a2f8a30a37a6e06ee4cadbad2a9dfc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.10.1-1"]
+commit = "1bf547cc6c13424a9ff8b4c0a6b222136910657b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.11.0-1"]
+commit = "30f308a46437b5e3f5728c4d5d6388ee36ea17b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.12.0-1"]
+commit = "4cae25e7761284766cf664629c40c9bf5c14e981"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.13.0-1"]
+commit = "bcb54e2f1c5e631769a308655cc8b4d08f663e4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.14.0-1"]
+commit = "4a79acaefdc70addbdd26f70c7bfc2d4dcaf77e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.15.0-1"]
+commit = "b579126636687ff2580a63f930313dfa8eed5b46"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.15.1-1"]
+commit = "5c679ca1c1564d67bfe46dfba0bdd89a9c936de7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.16.0-1"]
+commit = "819f96bc4224aee602b471f459e765f77690e66b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.17.0-1"]
+commit = "11a26f4c26967c8f505a130aff9c1fccc92855ef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.18.0-1"]
+commit = "9cd792626b176a5c129acc851f6e6d1e98d296d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.6.0-3"]
+commit = "f12b9421b8404a41fd8d9055337bf01b140ccf71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.8.0-1"]
+commit = "31d2090fed1e28a8a3d6eeb570bce12ea0bbf072"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros/2.9.0-1"]
+commit = "73a76427e11e7293dcdb86e8e2aaba391170c8ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_examples/2.13.0-1"]
+commit = "f4a75f0bbe386c166e2f1987f47e94df3cb034bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_examples/2.14.0-1"]
+commit = "6e4cd6268dc5e6c01eba1fa1c5bd4ffd3fe73b86"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_examples/2.15.0-1"]
+commit = "5ba135bc71f02aed8d9ca035f361c6a9545aafe0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_examples/2.15.1-1"]
+commit = "5965dd47a45d5e4f8b6db64630619c8ecac9c1a5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_examples/2.16.0-1"]
+commit = "12c4da5838c66b6b06af5f47af134c4ba5cc5ff2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_examples/2.17.0-1"]
+commit = "2e51e594c1183e87d35f18c7f75ce41d45b50922"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_examples/2.18.0-1"]
+commit = "d1aba51d4a8df23b7fd3270412fda7c0a1bb4e9e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.10.0-1"]
+commit = "0a2faa2712397846746ff1d4833d8795064d7f9d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.10.1-1"]
+commit = "24a015ab7f2931a4c2e4f35a9ff1124ad288b8e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.11.0-1"]
+commit = "f9ecda6121e29c9c2a746801066ba7d111a0eb2e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.12.0-1"]
+commit = "1fed3295c8af36215b76bc0d078e408fa745110a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.13.0-1"]
+commit = "52d66a57bff1e1fb907c994d1f6bb3a4e20b6dd3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.14.0-1"]
+commit = "0629ad2e304c8014ec32147a8f3c4b85a753c6a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.15.0-1"]
+commit = "addf5f24b8226e9cc0e37acdde3fb6f60e87d1df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.15.1-1"]
+commit = "3076d3d76c46e454e19b5b67940bd0fd9501ff4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.16.0-1"]
+commit = "a7d1765e9a44c81b69695d38424269e2a72aca44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.17.0-1"]
+commit = "6194c7e409915bb27daa27a9094eae53a535f7a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.18.0-1"]
+commit = "fff5946aa5f888589468d6122b3d689b152ab1e2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.6.0-3"]
+commit = "d733753bfca9e0bad0acf5f1f03049d1927bbfa4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.8.0-1"]
+commit = "50cca906c0e232e86bae6f6311a6e2e59c0c9c3a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_extras/2.9.0-1"]
+commit = "be5d8472bbcd64c5665f439eb37b0238eb7e5a70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.10.0-1"]
+commit = "f0e08901c4cdf7ad1c1ea9f61c69f4c02a55c147"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.10.1-1"]
+commit = "749f7efffa554fb70cde9a5ee35e27a95fbb1fa9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.11.0-1"]
+commit = "14fb2af62c992f7ab4e8e8ecc737a1ca499147e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.12.0-1"]
+commit = "c8a2f805342b0433de7b058a917b410933baa97c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.13.0-1"]
+commit = "18111cd488956b5e4771a9752c816b6091d00911"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.14.0-1"]
+commit = "9a44d4698dda92247c1d2bbca213aa95da78fe5b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.15.0-1"]
+commit = "a1ef01a783bda6be1c8bc0a9c690c3e3ecf6c81e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.15.1-1"]
+commit = "dfd8e76ef475e2224f9884beec0365460c3a987d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.16.0-1"]
+commit = "25a9efdb72e240b1f6c4e4847876eda22c2f9ba0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.17.0-1"]
+commit = "6a68aff8d65b708c98761eb8d15a0b7687b04806"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.18.0-1"]
+commit = "ef85f5c5e739260b39d829f18a3d87866fece183"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.6.0-3"]
+commit = "9edaa46d026d698643dbfbd7fc80db4447d78d62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.8.0-1"]
+commit = "a6a97a2e4aa44b927dc948f352e90d9ab2657c6e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_msgs/2.9.0-1"]
+commit = "3cc36a7da8c128a24e9e0f244eeb883235731aa0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mavros_px4_events/2.18.0-1"]
+commit = "843325f654bf81565a4c3f6f35771178266c9c5f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_mavros/2.18.0-1"]
+commit = "38282a1c4b806a5bb795b0757ce70230eed620ab"
+seen = "2026-12-20"

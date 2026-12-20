@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-p24m-6m44-jm58",
+  "modified": "2021-01-06T18:20:50Z",
+  "published": "2020-12-10T23:17:37Z",
+  "aliases": [
+    "CVE-2020-17002"
+  ],
+  "summary": "Azure SDK for C Security Feature Bypass Vulnerability",
+  "details": "TLS hostname validation fix for OpenSSL and WolfSSL. [CVE-2020-17002](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-17002)",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "azure_iot_sdk_c"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "LTS_02_2020_Ref02"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/Azure/azure-iot-sdk-c/security/advisories/GHSA-p24m-6m44-jm58"
+    }
+  ]
+}

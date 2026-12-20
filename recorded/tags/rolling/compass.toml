@@ -1,0 +1,201 @@
+url = "https://github.com/ros2-gbp/compass-release.git"
+
+[tags."release/rolling/compass_conversions/3.0.1-1"]
+commit = "4ff8ce144a658c16e3b2d999ce7f614d0ec829a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_conversions/3.0.2-1"]
+commit = "37306c643586166e66ca6e3bbf39b74ef0210e8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_conversions/3.0.2-2"]
+commit = "26efc986df2abd50eb09afffd22920798cbe4975"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_conversions/3.0.3-1"]
+commit = "46dbe0b80c2b591b7ca5f621856fddc735b3816f"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_conversions/3.0.4-1"]
+commit = "ecfe3ddde797a2c56228e35045bf8fbdf80d6b04"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_conversions/3.0.4-2"]
+commit = "6fb34309f767187102056d667efb338437366503"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_conversions/3.0.5-1"]
+commit = "dafb8477025ee023648efc1538d5719997220a4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_conversions/3.0.6-1"]
+commit = "25e42fd08a4e828431985b9d8627947d161c79fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_conversions/4.0.0-1"]
+commit = "b5ebaec3592149ff22e24e2705911492c326625e"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_conversions/4.0.1-1"]
+commit = "6577a6c933446f5e07d4ccbe6d928f40a00264c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_interfaces/3.0.1-1"]
+commit = "e94d9dcee53b624b91716e1ed0ffb92eb230b7ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_interfaces/3.0.2-1"]
+commit = "348ca63c8e32e91c5feffdfb0097835b813fb85f"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_interfaces/3.0.2-2"]
+commit = "61f5cc9090c3856addac9f309ce5d2d6cdd220b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_interfaces/3.0.3-1"]
+commit = "d03de0bbc4553f41a52c1c7a9e46b482efcb8080"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_interfaces/3.0.4-1"]
+commit = "b0f84a978764239c6e0bc193226110bfdee64cad"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_interfaces/3.0.4-2"]
+commit = "946cf026beba598671140373ed7d12437f0c41cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_interfaces/3.0.5-1"]
+commit = "dc5e20af50e3f576cfcc1c850701aea4ffa14437"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_interfaces/3.0.6-1"]
+commit = "2eb3091a326dec745ad8a50dc4c1d3ef43b1964d"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_interfaces/4.0.0-1"]
+commit = "a11a5301e28344a23de8fd0312f9de939944a5a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/compass_interfaces/4.0.1-1"]
+commit = "5f2ed0b3d1cd4740a1d1fddf1ea865cecca9c095"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetic_model/3.0.1-1"]
+commit = "c49191b9092ee7dd7788bef954e43c04843e526a"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetic_model/3.0.2-1"]
+commit = "312e5963c8f77fdbe60f41ce4e8347eb802d0d17"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetic_model/3.0.2-2"]
+commit = "232349c18451971766ec5a8af2a4cacd4e9a00a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetic_model/3.0.3-1"]
+commit = "b5b81992861684befe9db3485a8b740e335f16ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetic_model/3.0.4-1"]
+commit = "a7adad7a0b2b1a2311aeb85cf570a6d1a4045ece"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetic_model/3.0.4-2"]
+commit = "b7da662e6e76dc9bdec8faae434efcdf23336762"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetic_model/3.0.5-1"]
+commit = "9c74ebec22ac281127d6b7a54f9e77c9133729a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetic_model/3.0.6-1"]
+commit = "89405f790e9fb88381b872450e8bc181f923ba3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetic_model/4.0.0-1"]
+commit = "ab9d553878fe147cb8f7558fb8bbb02ba8e588c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetic_model/4.0.1-1"]
+commit = "ded0478cd2dd2402a9c1983631bc4426e0be567f"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_compass/3.0.1-1"]
+commit = "68584573c965d82952c01be8f5a08d889623035b"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_compass/3.0.2-1"]
+commit = "882cae5e94dd6c3a6ebc6b7a8a0d097fc10f2818"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_compass/3.0.2-2"]
+commit = "a408de3ee5198d86dbd8c3e7736a742a04588c1c"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_compass/3.0.3-1"]
+commit = "c34d6f00a5a204ae03f3a8889eddc78ccbfbb3e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_compass/3.0.4-1"]
+commit = "7b2810ff87a1248b979f4cd535241ca91c58836e"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_compass/3.0.4-2"]
+commit = "dae6fa495b258b1f365dcffbde5c10c33fd7a892"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_compass/3.0.5-1"]
+commit = "99a5692cc251ea4bc95442be6dea91895eb18cba"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_compass/3.0.6-1"]
+commit = "298aa7518076fb5519d436e7391d79fd29a20676"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_compass/4.0.0-1"]
+commit = "1f9e678cdefe17d57f50cae0f385e84e765af81e"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_compass/4.0.1-1"]
+commit = "c03d34fbe013b035ea203d1f7c09baa66fca03d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_pipeline/3.0.1-1"]
+commit = "3650a8f103443c4ea79be22d326408cc513b0a1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_pipeline/3.0.2-1"]
+commit = "ad0dfa0022a9ca48b02973d43fe4a88ae7dbf78a"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_pipeline/3.0.2-2"]
+commit = "3f71dfc4ee9535e5deffb4fc44a6ac928700367e"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_pipeline/3.0.3-1"]
+commit = "c3f1de123d747eacf2f83537d8a0046dc69e1dfd"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_pipeline/3.0.4-1"]
+commit = "5907d31f2bfc62f907c72901808e56624f62deed"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_pipeline/3.0.4-2"]
+commit = "88c5266ac7f13211d1ab30790f213e9d4c381e74"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_pipeline/3.0.5-1"]
+commit = "076b788bb08505cc15fb48c982139275d15ac669"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_pipeline/3.0.6-1"]
+commit = "d90fe410f7d0609f263bfb72471a5b0fe8064bda"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_pipeline/4.0.0-1"]
+commit = "1d350dd31194307abcf6e712ee6ee22e99792682"
+seen = "2026-12-20"
+
+[tags."release/rolling/magnetometer_pipeline/4.0.1-1"]
+commit = "09e8f70cadb21d055c6e1dc63f7c66888a9bc46e"
+seen = "2026-12-20"

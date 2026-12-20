@@ -1,0 +1,169 @@
+url = "https://github.com/EliteRobots/Elite_Robots_CS_ROS2_Driver-release.git"
+
+[tags."release/humble/elite_robots/1.0.0-1"]
+commit = "6f149cd8e98affacf6196bc5c9dff0b5cafe89aa"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots/1.0.0-2"]
+commit = "ead936fd6ea6a64fc48d052ea2d955f02ca837d7"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots/1.0.1-1"]
+commit = "9e992138ea10a8a852e81cc22b68461beccbe300"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots/1.0.2-1"]
+commit = "1e2a09e65ebb67be20deebafc298a0a2f824e1d0"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots/1.0.3-1"]
+commit = "2edabbdc9afcf4e1f27568c80133d13e11dd2b3a"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots/1.2.0-1"]
+commit = "144e5b6bfdaee996e171d61c899fd19e1014706f"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_calibration/1.0.0-1"]
+commit = "4b0583fc6315b02dc8cb6ba224a0139ad562698d"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_calibration/1.0.0-2"]
+commit = "133e027478023fc9daa5f9ce83cf7c781cdea062"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_calibration/1.0.1-1"]
+commit = "a9d46658a5ccc91a34d5c352e5764eb7c57548be"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_calibration/1.0.2-1"]
+commit = "ed83b60464a50e5f2f44dd34951c7ed69092c483"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_calibration/1.0.3-1"]
+commit = "98d4c7a58fed0363662fcd210877f0fe14994331"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_calibration/1.2.0-1"]
+commit = "342079d0eef036410369d0d3ac8cd72361774f6f"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_controllers/1.0.0-1"]
+commit = "69cad67fba57613e4d26908c01bcfbf18de18d71"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_controllers/1.0.0-2"]
+commit = "73961cfb71dec582d51fc498122d587f8fc4d2ce"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_controllers/1.0.1-1"]
+commit = "39fd32afd5657ed4d0c6271fdfbe637801591d33"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_controllers/1.0.2-1"]
+commit = "f2ec86a7f0b5edb453f961cde8faf4523f47b57f"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_controllers/1.0.3-1"]
+commit = "df4a8c1f80c72cf2945ed99c1889ec257bcc8ce7"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_controllers/1.2.0-1"]
+commit = "72afcf5f4a13be15eb3598696633b4e85ee89dbb"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_dashboard_msgs/1.0.0-1"]
+commit = "7f758b8cafcd446c75ee3d7cdcb05ff23f92a54c"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_dashboard_msgs/1.0.0-2"]
+commit = "24a1939fad0760fa4dae6fb2034f6c2d41ea6b85"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_dashboard_msgs/1.0.1-1"]
+commit = "a6d4d2bd0bda7578fe9499ae8f712abb22a43d7c"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_dashboard_msgs/1.0.2-1"]
+commit = "3dc1f895572020161bea3b6b4f001a3d53a28654"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_dashboard_msgs/1.0.3-1"]
+commit = "60e85479f3b44f5774db9be2926ad0a810e595b2"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_dashboard_msgs/1.2.0-1"]
+commit = "1f340d6d1cb153b030a2bb640135dcdc69a2c98e"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_driver/1.0.0-1"]
+commit = "1013bea11a8263d228330174fda585380efd6f14"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_driver/1.0.0-2"]
+commit = "02f5bfe3d9eb5d2c9fc4726371c10f89b139dbc8"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_driver/1.0.1-1"]
+commit = "b1dccb8885d69d2dfc6fcb375f7571a0541d08b8"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_driver/1.0.2-1"]
+commit = "e036092ace23bc083a753b3c244fdc2fb9ed2b6e"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_driver/1.0.3-1"]
+commit = "76b05495252a547436af995d4989fd9252c3ebde"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_driver/1.2.0-1"]
+commit = "0e2ff390ac4f5309f4516bb5ef0d2d075eef1083"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_moveit_config/1.0.0-1"]
+commit = "55051ae4d5f00216b9754cd83863996dcec5360f"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_moveit_config/1.0.0-2"]
+commit = "5b19a40365778976bc769655b813a00ea1d1c6fd"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_moveit_config/1.0.1-1"]
+commit = "27b68c62ec69a59e65ee5f6e2941cdc095b271b7"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_moveit_config/1.0.2-1"]
+commit = "864b7194db4c0c4f12b6eab0e34b836410fde1a8"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_moveit_config/1.0.3-1"]
+commit = "5b0c171bd82a161ac415b485b6be9670efaac0d2"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_moveit_config/1.2.0-1"]
+commit = "178db72dd43e68ffa1772cc48d24557b7b580a91"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_msgs/1.0.0-1"]
+commit = "3095a6762daedbbd06bc0a482f28d88072643f47"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_msgs/1.0.0-2"]
+commit = "a4acf0ab9aa34a314d00359a4e4c5f39e8a977b2"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_msgs/1.0.1-1"]
+commit = "1b7a92177f570f7bae98875500791667b88e7d0d"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_msgs/1.0.2-1"]
+commit = "1ef5c902909a6a8d1944c2ca1c15d463e3df1410"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_msgs/1.0.3-1"]
+commit = "f018fbf6f5d8574e1f39523963a3c0be0120820a"
+seen = "2026-12-20"
+
+[tags."release/humble/elite_robots_msgs/1.2.0-1"]
+commit = "e9a84e407b31101c02c679deaee37198c6a03992"
+seen = "2026-12-20"

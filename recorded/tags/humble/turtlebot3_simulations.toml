@@ -1,0 +1,57 @@
+url = "https://github.com/ros2-gbp/turtlebot3_simulations-release.git"
+
+[tags."release/humble/turtlebot3_fake_node/2.2.5-3"]
+commit = "6b1018fca4d2178cd3ffb49d6450ab6c7e457cd1"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_fake_node/2.3.0-1"]
+commit = "234ba7f95d1c4435cc5fe21826128710be2d6504"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_fake_node/2.3.4-1"]
+commit = "556a396761109dd7f25e5bb3b4ca03be2ac90da8"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_fake_node/2.3.8-1"]
+commit = "78ad49cf2fc1430cc5c512dca02dbd2ae72d80ab"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_gazebo/2.2.5-3"]
+commit = "7838e977b4b17ccf8c10966e660fc8df051bab52"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_gazebo/2.3.0-1"]
+commit = "05952ff420d3ac88236d88c643166a03995506c0"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_gazebo/2.3.4-1"]
+commit = "34b42ecb51f1f14840ea2ab856d0a342bae251c9"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_gazebo/2.3.8-1"]
+commit = "7e51a7d7b4c0ca14e40dda0b413fcc3e650ace3a"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_manipulation_gazebo/2.3.4-1"]
+commit = "1f0cae3baa9a10e73a496fb92e88761058c88df7"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_manipulation_gazebo/2.3.8-1"]
+commit = "4f7690204d3be351b46eecc448e5ae810a1bcfb9"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_simulations/2.2.5-3"]
+commit = "fd663dd2fbc9bf20a11ab1e95292d8bbbf940844"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_simulations/2.3.0-1"]
+commit = "6c574385231a87ab580dff586d430f1f4932d3c7"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_simulations/2.3.4-1"]
+commit = "4cd12f0dcb9b86c69b0baf8a79e0f21945f7d6de"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_simulations/2.3.8-1"]
+commit = "65222273a3471e8cceacee15144a8038391922e7"
+seen = "2026-12-20"

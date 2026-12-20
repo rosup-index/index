@@ -1,0 +1,97 @@
+url = "https://github.com/ros2-gbp/rmf_simulation-release.git"
+
+[tags."release/humble/rmf_building_sim_common/1.2.0-4"]
+commit = "03fdf707bab4957e29e093a11788b3926f955250"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_common/2.0.0-1"]
+commit = "cc80986d3b486b9f2602fd8f3974bbb53e594934"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_common/2.0.1-1"]
+commit = "051e02994dad96325faa710846b944a8463560b7"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_common/2.0.2-1"]
+commit = "496355830bb176b77099167ece52f1aab1c9dcc3"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_gazebo_plugins/1.2.0-4"]
+commit = "f4e3c1f34d687bd0c32523a503a1284b74d07e96"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_gz_classic_plugins/2.0.0-1"]
+commit = "e9428b43b663a497b23a98236425deda6ef96d81"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_gz_classic_plugins/2.0.1-1"]
+commit = "aad47921eb47551ce45b136acc97f0794529a2cb"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_gz_classic_plugins/2.0.2-1"]
+commit = "d10cf40cab0ab82c32e03fa3504403069c3e9148"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_gz_plugins/2.0.0-1"]
+commit = "3d42a5ea0490ecc15dd9079524922cb8ce9002ac"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_gz_plugins/2.0.1-1"]
+commit = "6f80daeaf8d9672663c3cde9b166d11dfacd8a5f"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_gz_plugins/2.0.2-1"]
+commit = "a3567ffe3630a1f367990359c8d0ff54be6b3383"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_building_sim_ignition_plugins/1.2.0-4"]
+commit = "b2040793d9a26db75156f3508d0edc6f22cf2258"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_common/1.2.0-4"]
+commit = "fe78174b9e90777b246a6ce41aa576937cfa1a95"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_common/2.0.0-1"]
+commit = "e2c1a75f63e1b5e7c4a6ecb25408beea78759579"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_common/2.0.1-1"]
+commit = "854eff73543b23fa7cf84e949fd62d23c56eb8b6"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_common/2.0.2-1"]
+commit = "65d8f2fd48c6bccb17b6b154f88517a9e44c5b19"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_gazebo_plugins/1.2.0-4"]
+commit = "b0452888055c3985e06ee91b2444f6688ef42ddb"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_gz_classic_plugins/2.0.0-1"]
+commit = "54a2f714c8542e40fb441e5d31dc75049e235a90"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_gz_classic_plugins/2.0.1-1"]
+commit = "f9c29406960a7a2492fca5c6e0e6d292f429c1d9"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_gz_classic_plugins/2.0.2-1"]
+commit = "19b7c05afa820414df40243e5b8cead405b78289"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_gz_plugins/2.0.0-1"]
+commit = "11fefaa05b3ed56a14161df6e4a26f59860fc896"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_gz_plugins/2.0.1-1"]
+commit = "0138fdf12ddb4cae92eac8cdb45fd455f66fe0c2"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_gz_plugins/2.0.2-1"]
+commit = "e64818e3838ac83105242014c2b30261b7479d88"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_robot_sim_ignition_plugins/1.2.0-4"]
+commit = "f13d3ce5afed0a6124199481a4746da0566a2ed1"
+seen = "2026-12-20"

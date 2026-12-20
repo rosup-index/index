@@ -1,0 +1,57 @@
+url = "https://github.com/ros2-gbp/rmf_ros2-release.git"
+
+[tags."release/lyrical/rmf_charging_schedule/2.12.0-3"]
+commit = "0b5f12ad333ebe37bbc9abf72a2211a3e955eb3b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_charging_schedule/2.13.0-1"]
+commit = "8a57669fdb35e89c9a968503400bf896a305f47f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_fleet_adapter/2.12.0-3"]
+commit = "880fce09d31de2dab265ae0be6c40a2d75ecd34f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_fleet_adapter/2.13.0-1"]
+commit = "b6b0fa76f2480726f9111572fd4626c92840645f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_fleet_adapter_python/2.12.0-3"]
+commit = "20972857227d9e9f716efc7c2e31cfb55d7659df"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_fleet_adapter_python/2.13.0-1"]
+commit = "f9b29ffae52d286d305eaec8433b9bde5b635f39"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_reservation_node/2.12.0-3"]
+commit = "8162dc5680996398d2504b28002178ef18abdc8c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_reservation_node/2.13.0-1"]
+commit = "9cac7411e86f805828a97ef0a1bb2055f1a69060"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_task_ros2/2.12.0-3"]
+commit = "30fb2911cfafb8a1b77fedbcb9f6ea968abb0bf7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_task_ros2/2.13.0-1"]
+commit = "b80bab6c3c8016db0f5f6ea43ce52fbe3bd69c94"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_traffic_ros2/2.12.0-3"]
+commit = "177ed9f6ee7692cbb8e8db6083abd586e3a7e5db"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_traffic_ros2/2.13.0-1"]
+commit = "86d631966270a0a43161a4b42b5c69302c780ced"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_websocket/2.12.0-3"]
+commit = "e283103b19e35a42cd65ff6fc5e6f657bb89370f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_websocket/2.13.0-1"]
+commit = "1b0c668ff0bbdaf098a138a15f3e2ae0f81d6679"
+seen = "2026-12-20"

@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/ros2_planning_system-release.git"
+
+[tags."release/humble/plansys2/4.0.0-1"]
+commit = "5f6e943794795a9ae312847947a8b301b58f5718"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_bringup/2.0.9-1"]
+commit = "9e65986120b5c7ec6ddc5095e8d005287bb89b3f"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_bringup/4.0.0-1"]
+commit = "f638122e27b7c41188697d04795bf7342d1c3688"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_bt_actions/2.0.9-1"]
+commit = "afca1ff03afef25d31bcdf113b5559f29f8b3ed4"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_bt_actions/4.0.0-1"]
+commit = "6118110b9b0d1cb3a586693e687ee09c50c6b582"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_core/2.0.9-1"]
+commit = "73b7917736941f7ee2e61c9511e33c6980b3ae3e"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_core/4.0.0-1"]
+commit = "b5f140e4c897f6f7c5332729354d675f92f5ae1a"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_domain_expert/2.0.9-1"]
+commit = "544bb45457b3ca06a0cfb4e088320f6f7e2dfa50"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_domain_expert/4.0.0-1"]
+commit = "65d8cd2d031f9bf0ad25be878bdd6add756e2ef4"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_executor/2.0.9-1"]
+commit = "8322361513958237c53de9196f40d36f8be74198"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_executor/4.0.0-1"]
+commit = "b487e78c26f65f1a75e6f9475be36c0ad142d2c7"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_kairos_plan_solver/4.0.0-1"]
+commit = "55062882fbf3506d0b250a73ab1740a35aada439"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_lifecycle_manager/2.0.9-1"]
+commit = "88aae5f03468c270e86ad374ba757ec6d1e7de19"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_lifecycle_manager/4.0.0-1"]
+commit = "b1568f0764628de18cfb5820582b8b0621759826"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_msgs/2.0.9-1"]
+commit = "80bc1aac9b81db21dd8ff1f7ed0c0dba51f84fc8"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_msgs/4.0.0-1"]
+commit = "6675721a1c79f91b2bc37300247c57a4e153c37d"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_pddl_parser/2.0.9-1"]
+commit = "e9d5dbb3a43f07dc0c8a3ee3bef897fd2af1e732"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_pddl_parser/4.0.0-1"]
+commit = "6238f4adfcd852df8eb985a3b79df8dc706135fc"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_planner/2.0.9-1"]
+commit = "e4dc0e3b25f8212be3dcf7cc52a0cb8979b9f898"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_planner/4.0.0-1"]
+commit = "9f0130c527ce847c2856548e87990abff59075ed"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_popf_plan_solver/2.0.9-1"]
+commit = "a8e83668182da5ae95fbbc18e23b55dbed161c21"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_popf_plan_solver/4.0.0-1"]
+commit = "26c57b6d40bcc4036a0ee4d496535559eeb8f785"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_problem_expert/2.0.9-1"]
+commit = "31c3b1bf0d46de5b7988a7a1de3df1586cebf813"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_problem_expert/4.0.0-1"]
+commit = "6ad2223069213e824bc4d06dac86366ae29c7f67"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_support_py/4.0.0-1"]
+commit = "c5714b1a25c1917018f81c3c7351784e62c270a1"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_terminal/2.0.9-1"]
+commit = "81382ac50fdef209c211c1e18fbb1d512d8a2217"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_terminal/4.0.0-1"]
+commit = "8970d18d82a7af32cac82c38548185db2fe8e817"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_tools/2.0.9-1"]
+commit = "e84baa3a33414e1fde86682dd1eff35b0809fd60"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_tools/4.0.0-1"]
+commit = "fa822c798a59a9538e0488d7c86862e07134941e"
+seen = "2026-12-20"
+
+[tags."release/humble/plansys2_tui_cli/4.0.0-1"]
+commit = "1f77d7d8567c2e35790ead3348c94c3933f68404"
+seen = "2026-12-20"

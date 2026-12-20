@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/rmw_connextdds-release.git"
+
+[tags."release/kilted/rmw_connextdds/1.1.0-2"]
+commit = "d5245e538e5115d16c12fb44be72b99b52fdda0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_connextdds/1.1.0-3"]
+commit = "261e6a188f489d918f8e316353a0d7c7160b0bc1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_connextdds/1.1.1-1"]
+commit = "3d1b1f302dba4ed4cef7e485e059c676190e0b19"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_connextdds/1.1.2-1"]
+commit = "231f1e52c47238cc8cea887a2135f8e7f989a0f2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_connextdds_common/1.1.0-2"]
+commit = "23071d3ca9529b533bcc094b8ef898a013c5e93c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_connextdds_common/1.1.0-3"]
+commit = "b5dd1b7ada9149c1a3e14c21ce4e41d2ae1f707d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_connextdds_common/1.1.1-1"]
+commit = "f3cb2f7dfeb25dcd253703efe78dfe95bc23a4da"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_connextdds_common/1.1.2-1"]
+commit = "5757b64599c3651f0332a8539247811c9f84a8ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/rti_connext_dds_cmake_module/1.1.0-2"]
+commit = "e247b13c1ef8c86221270db163d58e39a33c0429"
+seen = "2026-12-20"
+
+[tags."release/kilted/rti_connext_dds_cmake_module/1.1.0-3"]
+commit = "3947d1dfd9204f3217cbe4a7ff96ecc2cdb124f3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rti_connext_dds_cmake_module/1.1.1-1"]
+commit = "e087fb8e08e1fcb9d60f33be7a0f8dc0376fb9b6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rti_connext_dds_cmake_module/1.1.2-1"]
+commit = "76dff3fb6193475a421fd68891cb7490571651cf"
+seen = "2026-12-20"

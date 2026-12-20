@@ -1,0 +1,153 @@
+url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release.git"
+
+[tags."release/rolling/mrpt_libros_bridge/3.0.0-1"]
+commit = "bb9dca7b9cf6a84b5ca37b80e8697a4cead85400"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.0.1-1"]
+commit = "77f42c3be6d96c8d8acc427d4835e836d5db9985"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.0.2-1"]
+commit = "3c1cc61c225a2666cbe27271a56cef19f8cc1b84"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.1.0-1"]
+commit = "0baa77c3ca5a8484e097ae9d93111a6663fd0760"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.1.1-1"]
+commit = "32bb62175106fc7a88d4be734cca6679b8f46fb5"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.2.0-1"]
+commit = "28624b0bb13c60d2b1ab911fc5d3bfce614cfb54"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.3.0-1"]
+commit = "b7fabadf15db71e69decdfe09b134ce1e132a6a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.4.0-1"]
+commit = "3abe94280d05402eb2641f25d4567df3eee6f9ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.5.0-1"]
+commit = "68e70c0767ff1e3c043cbdde3421a8d72bbc38d5"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.5.1-1"]
+commit = "f8efd4d0ba0c4dc21324e1d832942062b1f406c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.5.2-1"]
+commit = "f2e2816c8f96699ab0000c077c597a4feff74dea"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.5.2-2"]
+commit = "00fc36a3caf2f717290fcc406e7313c8b36eef9a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/3.5.3-1"]
+commit = "79f207068def061c5e0f9709db42ea59db75b6cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/4.0.0-1"]
+commit = "79f5ca68984fb4c0656b6b4aaec3fa19c26cce40"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/4.0.1-1"]
+commit = "b7e8798694de16523752f2db803f8e1b112617c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/4.1.0-1"]
+commit = "131dbf082b42e011244376edca5a9d196244f1cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/4.2.0-1"]
+commit = "9da2209fffe5cf3c77f50fd8c1881fb20621a918"
+seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_libros_bridge/4.3.0-1"]
+commit = "42acfce8d1d27f066845490878025b769b466f45"
+seen = "2026-12-20"
+
+[tags."release/rolling/rawlog2rosbag/4.2.0-1"]
+commit = "e99b3c7c0caf56ac4bf467e54531bd831dceac4a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rawlog2rosbag/4.3.0-1"]
+commit = "2e6509ce7ca4a12ce795fea3122096dba7cba53c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.0.0-1"]
+commit = "68edc939d272fb89ad6c84ca15c43fe9ef85ca52"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.0.1-1"]
+commit = "ca6ed76974e965cb02d0e9389775318ec2719f14"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.0.2-1"]
+commit = "7981ea19923382a51228ff99671bf2d8f3c344c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.1.0-1"]
+commit = "b26a7723aa91bd4ff0ac94bf4262fc5c6c0cd5ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.1.1-1"]
+commit = "c7b2dba2ed154ec2baefa236e22ac84e06d6e354"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.2.0-1"]
+commit = "0832bdb09750623f8f794a8b791f12681e0ff70b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.3.0-1"]
+commit = "fee32e0809919f326cb995cae3a0c8f192e9e4db"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.4.0-1"]
+commit = "a009c3f47b5da7db7ef60025958f3fce8c5b2c62"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.5.0-1"]
+commit = "d0dc999ee5654473bdc7a44107d75f98f028209d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.5.1-1"]
+commit = "6ab76580ec9270faf5df43c0313592b42c87f148"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.5.2-1"]
+commit = "fd701e0d6df82d5a85ae35588aafb96adcf2b859"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.5.2-2"]
+commit = "ea652eabef94ec7bf1ac2bd1469fe91c342f1222"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/3.5.3-1"]
+commit = "356dc88329055d305d6615eb272b98ae6175c4d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/4.0.0-1"]
+commit = "fa7c760aa2c231dd8aa04a5953b69110690218e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/4.0.1-1"]
+commit = "bc6e86d335ad48700978cdf7289c21618745d10d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/4.1.0-1"]
+commit = "4342b09a98d57249177b599112725239b73e34c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/4.2.0-1"]
+commit = "e74243ccbe364e8a20f9502bfc1400d0ada40c61"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2rawlog/4.3.0-1"]
+commit = "7f849f63ce75af28a1d650c4aaa167c567128f14"
+seen = "2026-12-20"

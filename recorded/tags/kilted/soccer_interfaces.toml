@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/soccer_interfaces-release.git"
+
+[tags."release/kilted/soccer_geometry_msgs/1.0.0-2"]
+commit = "2fc3b09349ad4ad25e531f03d4363db5cb28c55d"
+seen = "2026-12-20"
+
+[tags."release/kilted/soccer_interfaces/1.0.0-2"]
+commit = "e5b0aa6149c37e467dbbfe89109799cd28ad7c0c"
+seen = "2026-12-20"
+
+[tags."release/kilted/soccer_model_msgs/1.0.0-2"]
+commit = "fa6308a5a20e814bb6f7cc4ab4047893ff409b2c"
+seen = "2026-12-20"
+
+[tags."release/kilted/soccer_vision_2d_msgs/1.0.0-2"]
+commit = "845603511d3412460b46b611eabfbf9369eae898"
+seen = "2026-12-20"
+
+[tags."release/kilted/soccer_vision_3d_msgs/1.0.0-2"]
+commit = "72dbc5539ebfa2e7aef9d93171b88b7141c54c1d"
+seen = "2026-12-20"
+
+[tags."release/kilted/soccer_vision_attribute_msgs/1.0.0-2"]
+commit = "0b2b72ade94ab035a9dd831a14c7ab6ec7213bd7"
+seen = "2026-12-20"

@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/geographic_info-release.git"
+
+[tags."release/kilted/geodesy/1.0.6-2"]
+commit = "fe6affa33042a50fa4b444c01de631508d558f51"
+seen = "2026-12-20"
+
+[tags."release/kilted/geographic_info/1.0.6-2"]
+commit = "d0075b252441fc235a046817f7fdfd7f2ac95cb0"
+seen = "2026-12-20"
+
+[tags."release/kilted/geographic_msgs/1.0.6-2"]
+commit = "8ec7cbe59e68d60b7f7f64798083a6b095f7ceaa"
+seen = "2026-12-20"

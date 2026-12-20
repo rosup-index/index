@@ -1,0 +1,293 @@
+url = "https://github.com/ros2-gbp/ign_ros2_control-release.git"
+
+[tags."release/rolling/gz_ros2_control/1.1.1-1"]
+commit = "c804a45f9c11f0340c0cb0b57f4918b4b72e70aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/1.1.2-1"]
+commit = "3189738bba079e1be9c0d2f4c61ba529ee4ef674"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/1.2.0-1"]
+commit = "b53b16365ab9ac198b40df3c5a94135e091c3c5f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/1.2.1-1"]
+commit = "f4e8a4103e8192ae8b04e1e18fc08f7d422a8548"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/1.2.2-1"]
+commit = "c99ca6edd205825330cfcf9ebeb9c380cfe789c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/1.3.0-1"]
+commit = "83a186ecc2cedf9155d2cc6cd1316e2a65506a82"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/1.3.1-1"]
+commit = "8e8957e977ffb9a4d9271a4f9e4d3bb814c5ea8e"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/2.0.0-1"]
+commit = "bd0c1af6a56837794c3e628dad2416b211582101"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/2.0.0-2"]
+commit = "07a90bfce1dc6e4c96375fef3ece6fb0693383d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/2.0.0-3"]
+commit = "140e4cedf806a19f9b6c6646a25284fc865c8d4a"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/2.0.1-1"]
+commit = "52db2258fa09fc434084667496c2fb55fd155db8"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/2.0.2-1"]
+commit = "4e14a592aa0422e4e3d3e829dc81f237606886ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/2.0.3-1"]
+commit = "5b52d62956547e532581fa6d120419b57d332468"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/2.0.5-1"]
+commit = "2fa05d06de29f2d251ecffce882dea05bf8e7f32"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/2.0.6-1"]
+commit = "ab092f82ddbca9048a96bbe7bb6d9673efa8e531"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/2.0.7-1"]
+commit = "2549010002238ef90f6451828bf1a337d1cbee14"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/2.0.8-1"]
+commit = "40461f98bc978e5d4c0f5f8ca5225d2c3bf188ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/3.0.0-1"]
+commit = "1fafc4791f8a6133d40e6ffa2542d52050d3c18c"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/3.0.1-1"]
+commit = "6bf3d9b25c95fcca47a2b678f9571910cfa91447"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/3.0.2-1"]
+commit = "089b14dc20c699dbe6f18ddfe69e857eb65cf170"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/3.0.3-1"]
+commit = "3ccfb667bef9e54e31ae974d34969f6b8db9cdab"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/3.0.4-1"]
+commit = "67b524c64555192bc44bba7f9ef68fb3fe280407"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/3.0.5-1"]
+commit = "f23f6f51e4ef104c42d4711b22c2a58065fc9491"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/3.0.6-1"]
+commit = "9668d86f32d92ba10df160909680565cae597732"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/3.0.7-1"]
+commit = "4193d2bf30309ad9b9907336f22adf896083865e"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/3.0.7-2"]
+commit = "bc6d0bc4f17ea46804100669cfe59861d0b297ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/4.0.0-1"]
+commit = "af02bcd215965f4bb6c35351a75b50274c75c7e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/4.0.1-1"]
+commit = "774e5f3f00fcfac5c6c247c05441e077060f995b"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control/4.0.2-1"]
+commit = "7bbf9b95283789240e7b1679c46318c924577814"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/1.1.1-1"]
+commit = "18a4b15868e14c596c945fcded455c52476fa7ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/1.1.2-1"]
+commit = "9374a91ce051ac41a0c469b899778d8769eeb926"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/1.2.0-1"]
+commit = "8f4c2b269ca1bfeda7235290b2982c00605a3b07"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/1.2.1-1"]
+commit = "2df5b411e68e25b8b7e910f0767559cbc1b6235b"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/1.2.2-1"]
+commit = "9fa59a59d9fb0133f6c09d1aef6da73e08404e05"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/1.3.0-1"]
+commit = "967c550b0cb1ede1be68ace7714c0e9b23986d21"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/1.3.1-1"]
+commit = "cacb93ee066408131335e396b8742abe7bceca87"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/2.0.0-1"]
+commit = "3452a02e054066c250182b4e8227853e86327580"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/2.0.0-2"]
+commit = "9bf0e810238c3c38457c5ecb715f58fe6a30e140"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/2.0.0-3"]
+commit = "3c9491a7c86d1b0ff993e864f58f6c690e34868e"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/2.0.1-1"]
+commit = "c571fcf46fbdca658c807be858ea229df5549f8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/2.0.2-1"]
+commit = "b921394778ba3b0e55e99b98dca02a6d83753cf0"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/2.0.3-1"]
+commit = "00ceb0387415e122c9216b4b3abd8c03026ec607"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/2.0.5-1"]
+commit = "27545ed9db1aa978aefaf4551735dfca59023986"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/2.0.6-1"]
+commit = "d37b8dccb10b26d04a037d80f549034245a18c50"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/2.0.7-1"]
+commit = "9a4dcb110bcefa8587784ca02c8404af1d5e033b"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/2.0.8-1"]
+commit = "3c33b83eaecbc04c1abc6cecc445aa5287eb9314"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/3.0.0-1"]
+commit = "afac188d056363f897eeab1dc94b6479a6f38914"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/3.0.1-1"]
+commit = "d64f14e2c083b056f66e6f94415fc0bc7dffe3d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/3.0.2-1"]
+commit = "7ed5b1d6b8e65df2097b17cf681bdb51bd1631fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/3.0.3-1"]
+commit = "ac9fee8f550d7c108832ff6cf9265456c402ccad"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/3.0.4-1"]
+commit = "84b22774f7821850c81b7cdb6e9554e9efe31d31"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/3.0.5-1"]
+commit = "472ae684c8658d17b748cc4d8ce1677d323bdefd"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/3.0.6-1"]
+commit = "543708ff90fbd920951c01cd77528d9f7cc275a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/3.0.7-1"]
+commit = "d1fa129c19a33b5608d12e439581857c2cb1425d"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/3.0.7-2"]
+commit = "8766fadfbf94d8f83c3dd001f1f55942d285888d"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/4.0.0-1"]
+commit = "e0e655157b09e6de7115d0939ee6814f80eb9b7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/4.0.1-1"]
+commit = "b93c62a5308a2fb28fa4aa693df98200ecaf8ac0"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_demos/4.0.2-1"]
+commit = "1a8c0f736de7e238019cb9f627f8d32e11963114"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_tests/1.1.1-1"]
+commit = "15cdc9c7c50005d3497953d44f2213e942743790"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_tests/1.1.2-1"]
+commit = "dfb5a13c76ba8391f92bb1c9510d4180ec92755d"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_tests/1.2.0-1"]
+commit = "94e3611647fb949c612c8e5439c42e50687842c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_tests/1.2.1-1"]
+commit = "da7b67e1f98d0821666ff582c07825404990b31e"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_tests/1.2.2-1"]
+commit = "51c4a1a3ae6c76a4d850ebd6c92f14c0dc98c673"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_tests/1.3.0-1"]
+commit = "2d9c4634fd4f54c288966c667c801c6b0c918529"
+seen = "2026-12-20"
+
+[tags."release/rolling/gz_ros2_control_tests/1.3.1-1"]
+commit = "5ec997a40a2f5b706ccc672383425ccdacd79c19"
+seen = "2026-12-20"
+
+[tags."release/rolling/ign_ros2_control/0.5.0-1"]
+commit = "405c02f745eb1702eecb05384c204298adbad144"
+seen = "2026-12-20"
+
+[tags."release/rolling/ign_ros2_control/0.6.0-1"]
+commit = "62e6661e4874f0e92f9b2de58cea46a667357dc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ign_ros2_control/0.6.1-1"]
+commit = "849014efad2029bdd254bc9fd7ed56e812d2e7ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/ign_ros2_control/0.6.1-2"]
+commit = "a27908becf77c3829a4553ecc35d30e35ee789b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ign_ros2_control_demos/0.5.0-1"]
+commit = "3ac38129188b26cd7f465deebceb3c8e5be29366"
+seen = "2026-12-20"
+
+[tags."release/rolling/ign_ros2_control_demos/0.6.0-1"]
+commit = "bf025cec108335e9918281b40757bb98f0ae7611"
+seen = "2026-12-20"
+
+[tags."release/rolling/ign_ros2_control_demos/0.6.1-1"]
+commit = "7c48f13d1dbb4e9430dcef0a3c203f7a9ebd3c2e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ign_ros2_control_demos/0.6.1-2"]
+commit = "41129102243652eb0660d5e25f8572213e852aa3"
+seen = "2026-12-20"

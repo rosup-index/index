@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/urdf-release.git"
+
+[tags."release/lyrical/urdf/2.13.2-3"]
+commit = "726a2b1e377d8125deaec2f6fbc3227b723df89c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/urdf_parser_plugin/2.13.2-3"]
+commit = "06f925cdc79ee005af6317f0b0998425d410ea06"
+seen = "2026-12-20"

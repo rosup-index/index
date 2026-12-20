@@ -1,0 +1,717 @@
+url = "https://github.com/ros2-gbp/rmw_connextdds-release.git"
+
+[tags."release/rolling/rmw_connextdds/0.10.0-1"]
+commit = "73b6283eff8091d98aac082878366f7fc36663af"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.11.0-1"]
+commit = "ff37c9060deacca8837a800349708d97a857fcb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.11.1-1"]
+commit = "8b88cd7a719cdb4d8be15b2af3301307f2612f06"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.12.0-1"]
+commit = "efbbc7bcfdb8309892f0afd3e03dc3b057bd88d3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.12.1-1"]
+commit = "a0a5d0945f709ea257a3dab3993843acdb518883"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.13.0-1"]
+commit = "7c80af0952304b79927782dea3ed924c6a58eb06"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.13.0-2"]
+commit = "ee16d854c8da069e3249093d4d52eefffe3b2df8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.14.0-1"]
+commit = "f986039f3294f9a65bf3000dea62fdb82273986c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.15.0-1"]
+commit = "c912c606370b1ff745c28d8cfdb2a42a3adb3923"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.15.1-1"]
+commit = "76265e26836c5062db5b81ff239635119d7ca283"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.16.0-1"]
+commit = "f55f8a1ed788b7feaf36f4858a29c41775182475"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.17.0-1"]
+commit = "92baf3c4625b9ae03399cd02ca2df16e862f965d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.18.0-1"]
+commit = "be9918e0bc378554207c5b6e83dc9eb05a5b3698"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.19.0-1"]
+commit = "7708860aaa74becbc75ef457d53f12258f2d24e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.2.1-1"]
+commit = "d5232d0be2d7c24ab041442f43d43e3b2043396c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.2.1-2"]
+commit = "f96d06f729ce9bf9586f9051b4233e0e6d456f0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.2.1-3"]
+commit = "f88c4c5500b0df8dfe8526bd3abd1fff47ba6f36"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.20.0-1"]
+commit = "84bc34f8ed41b6aa8e09766b4ae6e7225ee22054"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.20.0-2"]
+commit = "8249af71e3b14482816d63fb7778e66ddf194ef3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.20.1-1"]
+commit = "83a8f129420a7ad2b0db207a464b2fd4ecef6b86"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.21.0-1"]
+commit = "0010770f75159082ceac01bebd4202e3dcf6590f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.22.0-1"]
+commit = "068080751a88c932fa8d4970d44ed7b7a0b2ac5a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.23.0-1"]
+commit = "7d8e0c087c8af0206dd76856e770efc484be54e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.24.0-1"]
+commit = "c942a497e3df68478b5b817ddd53059b5d2a6d72"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.24.1-1"]
+commit = "0df16e1089d13ff22ef9d8048f3d81abbdf9ef84"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.24.2-1"]
+commit = "b514e05528db34aefeab94a06206909f0c35ba2d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.25.0-1"]
+commit = "6d4172e6d39adadedfedf3c871e91e76682ce856"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.25.1-1"]
+commit = "149e114e4da10695f28f59b76d4747dd781099e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.3.0-1"]
+commit = "4c658f0d21234bffb3300271d6f33293080a3f21"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.3.1-1"]
+commit = "5ee8f035ecc72bc36cc421cd0476899483e2ff24"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.3.1-2"]
+commit = "7f62ebeb419c1b4a17dfc76b501033b0869fb4a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.3.1-3"]
+commit = "409fa1dc6224f17979d282476ebd97d727e95ca3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.4.0-1"]
+commit = "4596ec11129320ccf34bb05dac7e54cec1245a43"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.5.0-1"]
+commit = "643618f1cec9571f182e3876c01c88c8990fc4c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.6.0-1"]
+commit = "4bdee6be815363b365d9e1b8a9161431655e5425"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.6.1-1"]
+commit = "fbe34936af984e3ce26bb41ee912a960936ed036"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.7.0-1"]
+commit = "528ab5ca1a1c511de4b05d818a8c780481822de6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.8.0-1"]
+commit = "62aff3e12ad07cbaf0f083d81a193fba108ce5bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.8.1-1"]
+commit = "a6b7ef86e3465bb253dfb78dd1f84717556d84a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.8.2-1"]
+commit = "dac81f2f4cfeacf69ac9227d8e29b56efe499b36"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.8.3-1"]
+commit = "a4909d15862e8548413e8c977b11dc8be4dbfd4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.8.3-2"]
+commit = "d4e680f2b7c99f6287ceb8c0902ad377767dbb0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/0.9.0-1"]
+commit = "040bf2469a9745e4a8545ed7864188d4b6736378"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.0.0-1"]
+commit = "90bd448f5c7db53f8efc227993e7f938473116c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.1.0-1"]
+commit = "8be8cff14217552c2381addd168d056ebb824572"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.2.0-1"]
+commit = "cbb1a70ae18e5f39304abc5571ecfec3e981124d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.2.0-2"]
+commit = "6ca33e7f0d3df715416dce3a08e179e2aa45488f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.2.1-1"]
+commit = "65c4438c4271d5a84393f1f9bfd528871a1b45ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.2.2-1"]
+commit = "ce80dc8625f5df172b9f041ef2c38979eb258586"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.2.3-1"]
+commit = "9140d2219d750abaa7757dfa1dd1f9b173b62a61"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.2.4-1"]
+commit = "2ce23910891ab75525b2a4314f5f0cd49b51d4d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.2.4-2"]
+commit = "671c4b5490f03fc2f4e53bb9d79cdbe0d35fa494"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.2.5-1"]
+commit = "2fae0457bfd77123aeb138aafbf8989114fc838b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.3.0-1"]
+commit = "5842d4ff74b22f72049b1b92ccbd994623219195"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.3.0-2"]
+commit = "45a3494fbfb785ca59280402a01526cbc85290e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.3.1-1"]
+commit = "be375304de4831be06fe21aaa6fcff96543877c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.3.2-1"]
+commit = "4597ca121a9f152eadf842627fd7f3bc70304068"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds/1.3.3-1"]
+commit = "1f257b8648afa4454b4bc057c570e2802f9b55c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.10.0-1"]
+commit = "6273d8ec57c3ba06e0d69c71ea54f8f77fbf2217"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.11.0-1"]
+commit = "0c50390b6dd381657723c9f706cd9d176ba2ab35"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.11.1-1"]
+commit = "8ddde5bf8ad0d96b975484ea561792fd4a385025"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.12.0-1"]
+commit = "0435cf8677845b85cb0b1fcee9553c8e7de0093e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.12.1-1"]
+commit = "d499bef3273705e080305d858e7c92b11ed3728c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.13.0-1"]
+commit = "19b429032d06810dd8616a0b5dfdc5e298516b71"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.13.0-2"]
+commit = "1430f1df7cfb6fb37d7cd73e97d94deab9e41d29"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.14.0-1"]
+commit = "81cb7c5c7db7190e5547ea018dce98158536ba4e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.15.0-1"]
+commit = "e9f8d91a2686bd5a555837475082f6dbe1a8906d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.15.1-1"]
+commit = "078a95ca8156353b9bd61df60a8e2d7f15b8a3bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.16.0-1"]
+commit = "bf2b6cc97b8342015d9c5695fa038e3ec0a1d1fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.17.0-1"]
+commit = "0e357fa352a6b2dc6a069fccab6f710d44e5083f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.18.0-1"]
+commit = "e5971af3c7984b55f8a18a599299bed2f3d02d72"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.19.0-1"]
+commit = "33bb6d746a5d2c2db41524248f1c05c9f1ed7865"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.2.1-1"]
+commit = "0f6063bdb8ec0f06c0d008c0b556229c6ed2e839"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.2.1-2"]
+commit = "8bd762e76bdb72f9596461045bcd2a75403bf426"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.2.1-3"]
+commit = "26a571b924c841efb4dfbc092c0182194124449a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.20.0-1"]
+commit = "67bae9af5fb01ad43c226fa2d7c955edc48fd64d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.20.0-2"]
+commit = "0bc2e74a791f459a9f755b5111e4ec50492746dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.20.1-1"]
+commit = "932fad2494e77b0d3508c0ece1df9219b6f58940"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.21.0-1"]
+commit = "4825929cef5a88d7da0ebade99c6e19f8246d0cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.22.0-1"]
+commit = "eb7ebb69a12729f3c5b2e7633ded899011cde51a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.23.0-1"]
+commit = "d943c4162376ed3d69d37d5902d5771f44b606c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.24.0-1"]
+commit = "73ef0674e7a25ccbe6165ec438189c1d6dbdf2df"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.24.1-1"]
+commit = "a197f5b4b5886b3a80bf697f0520d5ae0b0faa81"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.24.2-1"]
+commit = "042453f2d815140201e75ea0fa4f843eb3c1c193"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.25.0-1"]
+commit = "dcd463db742ed6296c2827be0c21f90044d60ce4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.25.1-1"]
+commit = "501e266308e035f24bc7a52a9856df85c42c648f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.3.0-1"]
+commit = "4095bb0390d6054aa56f9f2305348d21b9817810"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.3.1-1"]
+commit = "386cc9439180f04db181565a342d75d037a86c6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.3.1-2"]
+commit = "2ec98b93ca6b9d0150fd03a345c8a8cd5246c842"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.3.1-3"]
+commit = "1eec47d4c5c5bf47c6ef1fa214c09689a4b8795e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.4.0-1"]
+commit = "3f9716f575b0f532124093c2da65c2aba3581b65"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.5.0-1"]
+commit = "ca8aad8aa11593e3e2efa3c400f7c1e241204bae"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.6.0-1"]
+commit = "169fdcc36dab36aa65d232967fb7c433c6df63ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.6.1-1"]
+commit = "5d2c50907732c40e2fd6d1c51ea7e3e23cf052cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.7.0-1"]
+commit = "8309de9447e28d559cbe4e938b13ad25a2dfe556"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.8.0-1"]
+commit = "f61d4cc7136726b4264eaca710554dd772597338"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.8.1-1"]
+commit = "706c5b1dd613e97fd0dac5fc30def8ba1a96c692"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.8.2-1"]
+commit = "4816d6899fad8cd88dc0d79b35ed43ee0f0ccaf5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.8.3-1"]
+commit = "fb2d3900191b8cf36497000976a313326556d3cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.8.3-2"]
+commit = "4ff72d50b9d6475f3b0ee0671267770965929f4a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/0.9.0-1"]
+commit = "2bb962fe6bf39e801368a14fd5db03d0cfc2620a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.0.0-1"]
+commit = "dd495a8af4831501cf170335edd57b9a50e587b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.1.0-1"]
+commit = "0f2b514f62a7fde84e964a3253682e21e98a2c57"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.2.0-1"]
+commit = "1b20fed8c475a1fa51e572e2a3ab7d46fb6797cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.2.0-2"]
+commit = "d07b2d6214659a7ddfec8caf162c521d3e3e1a46"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.2.1-1"]
+commit = "fcfcec6a47138ea771017574f33608b084e6c100"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.2.2-1"]
+commit = "fbf5273b1b5266d4c9ce327b380362c5b18c85ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.2.3-1"]
+commit = "e298544d83666e376a5bd38e56517c2dd1287a3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.2.4-1"]
+commit = "3610b3d01db71c7bc95db537a1c81bd567389761"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.2.4-2"]
+commit = "4cb6de214ddf5afbd47b10c79537f081930bf2fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.2.5-1"]
+commit = "9a5314c079dc1deb29782d842a09aeacafa5cd1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.3.0-1"]
+commit = "26788169739779baa3a357fe192415804ad6fd4c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.3.0-2"]
+commit = "82177d5eae2249fa33a1623d3fb8c6d7f758d698"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.3.1-1"]
+commit = "a1372f3716cd43092655a450466f7d9a9aa69faa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.3.2-1"]
+commit = "8c09d52a4df24bc07d3f023f0b2a76daef9155d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextdds_common/1.3.3-1"]
+commit = "061af80244683490995d95b98cf4ef58a5860c74"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextddsmicro/0.2.1-1"]
+commit = "c332d4a53436d4f55f4fa69dc5849070639e84d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextddsmicro/0.2.1-2"]
+commit = "d5889c5a6ff175287c957e4378560cdb4fb56baf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextddsmicro/0.2.1-3"]
+commit = "9cf57c679e128642ef96740c8ca9e8e4c7925adf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextddsmicro/0.3.0-1"]
+commit = "94952c5dffdd54e13469fa8a854c6008f4481355"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_connextddsmicro/0.3.1-1"]
+commit = "e27fa5740b59326453c5578fd73374bcfcb12d1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.10.0-1"]
+commit = "cc457f731c03892d0ed78797c7371d0fe553e559"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.11.0-1"]
+commit = "026067ca1a9c33c491f0f010f8d0f75054b9040d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.11.1-1"]
+commit = "dfcb7ea0b0700aa84331f7ce0703f28ca226d06c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.12.0-1"]
+commit = "e3f1762ea12ef49a6e0bd3bcd0278ee777c31373"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.12.1-1"]
+commit = "b426f895f168595ba33cfe8cdb9a6dc937d2c52e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.13.0-1"]
+commit = "80129c84eefd3652da55cfcb2ef753dd5e54a350"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.13.0-2"]
+commit = "e03d94c3de1ae9ad02106c2a9b85f7200066531c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.14.0-1"]
+commit = "f3965394cf5c0156204e7269a484ced21c354396"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.15.0-1"]
+commit = "a594eb1d2c431d707cda93b7ee33bc245a7cf04f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.15.1-1"]
+commit = "fd3b0aedf1f69f0124f7cb120a75396fb93e05c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.16.0-1"]
+commit = "6ad68177ae9c472b7045b7a8802c46f89076643c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.17.0-1"]
+commit = "cdb30a7d6df669c0ae05b9cf05359cb590c0fe5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.18.0-1"]
+commit = "3481272aa38a6da49bf4f7b6fb0060a7a42244b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.19.0-1"]
+commit = "631f3e4004ee51a76895af3a973e96cf9212eabd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.2.1-1"]
+commit = "b6b3577bd0a1cdd4dbf7a1d572b275a58effd0df"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.2.1-2"]
+commit = "4fcebcdc3ac5a0bc66db4d6097756cc2f0287afc"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.2.1-3"]
+commit = "cae003cca6ada2725dcaf5347aededdc8838eeaa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.20.0-1"]
+commit = "b2ccd72eda56346cb07c2a8e92eee84a40abee39"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.20.0-2"]
+commit = "df10e1a84346d287e9fc1a3d3727df071f3c81ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.20.1-1"]
+commit = "88acd95d8371fa5b8afab94187cf629c4b6b7be8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.21.0-1"]
+commit = "7cff0f91cfb5fb8461bd32bd1760822a9cd6f554"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.22.0-1"]
+commit = "5bc12aa935670d85a0fe15e23af2dcff0a975fe8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.23.0-1"]
+commit = "f034165ae2316caf0cbc5446a3cb6a33a7cd3caf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.24.0-1"]
+commit = "6d9e71deeb4da1a8e209d7d260fb99c79c71a048"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.24.1-1"]
+commit = "2ef5476e929c1ce5f1f4b0f6ffab576fad18af4d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.24.2-1"]
+commit = "da51be6d797c26d608187498ccca6c3bc9f162cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.25.0-1"]
+commit = "1cb362c1852d8e11c8ca7dd3eaa37cbe5c3690e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.25.1-1"]
+commit = "9f3412a69884f39774368626f06d91034339eb66"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.3.0-1"]
+commit = "b56e5b4380e4ab6a5bf6b1890a94391d354f424c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.3.1-1"]
+commit = "db728666af6f245ad3317b4d690c4317a04227d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.3.1-2"]
+commit = "5fa643a6ab429e6b05b9de4ad9014f335b3d6433"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.3.1-3"]
+commit = "73db0aee76289b31acd3f1ccc7b67580755abad8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.4.0-1"]
+commit = "4bdb0825b47c7fb29f3b8838086dcb8fe5c62058"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.5.0-1"]
+commit = "a860b0a250d0f3e7cb606cdce6cecd2c04beb68a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.6.0-1"]
+commit = "131a269ef5ef3d6b6172614ebf02065c564a48a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.6.1-1"]
+commit = "4490a5f87075fec915fa7cc22e68c77d924e1535"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.7.0-1"]
+commit = "e938dcb56f16dc36ca0fe93a540724adf5b84e5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.8.0-1"]
+commit = "500eb81b45e42b1d9dae113beb90491b28e74d3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.8.1-1"]
+commit = "33457c7e97cacc55a9542ceb2632760bc1fc89f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.8.2-1"]
+commit = "54bb1091d85114ade04df9b9ef1072a5b7cf7845"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.8.3-1"]
+commit = "e6b9051b6b7762571205d014bcc1bda2b89ba218"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.8.3-2"]
+commit = "39aaa7658c63f6e4462b3f6f04963c21f5e5b83d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/0.9.0-1"]
+commit = "7c5e94e13ff4f2017bd6b222fe165e7bf419fd84"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.0.0-1"]
+commit = "41f61af6ae3257cd9b62e4e30bc193d9090991ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.1.0-1"]
+commit = "f05a9e2caccbfb9bedb84d2a487c73125560985f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.2.0-1"]
+commit = "1055599d2a8374bf4e89d33f8f5f49ab8b52e966"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.2.0-2"]
+commit = "b508c7dd5ed32db5f11f782be4c80323897778ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.2.1-1"]
+commit = "03453484c64087cdf4123805405c5e3b5fba6f4b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.2.2-1"]
+commit = "81e898f74ac497ebcf5adb22f0b2cb79cbea1d4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.2.3-1"]
+commit = "1553404444d78d390bb5e011a11217ec7ec7a366"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.2.4-1"]
+commit = "c9b85c5f6c6f3a489975f902c09f33486faa80ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.2.4-2"]
+commit = "e09e180c027675837928104700ccb908f8db034c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.2.5-1"]
+commit = "0160b270fdf3383b4dbbda0895a388f418bfa566"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.3.0-1"]
+commit = "046034a28f0c51f16666ddc981adaa555a329c23"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.3.0-2"]
+commit = "fa4a1bfd220f9214d55098cf965b9a3653b730aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.3.1-1"]
+commit = "765447e5de9d21bcd8af5afafa2b3d938a30a6fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.3.2-1"]
+commit = "f07add496c04d60211552b06dc61e47d492d3ba6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rti_connext_dds_cmake_module/1.3.3-1"]
+commit = "a28a6ded11cfb084a54e88894d2bcbecdaef76f3"
+seen = "2026-12-20"

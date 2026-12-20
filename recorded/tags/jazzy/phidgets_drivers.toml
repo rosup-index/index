@@ -1,0 +1,201 @@
+url = "https://github.com/ros2-gbp/phidgets_drivers-release.git"
+
+[tags."release/jazzy/libphidget22/2.3.3-2"]
+commit = "f325a1971b200ca0531ddcbdc51241c1e6a2d3e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libphidget22/2.3.4-1"]
+commit = "cc707e3c6fd2af783134d778eec2bba9a9c93c11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/libphidget22/2.4.0-1"]
+commit = "fa6ed2bbafecf88e9d1dafca2787947050cb8efb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_accelerometer/2.3.3-2"]
+commit = "3b7df33f24230edad5d18ca212e18311d743fc06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_accelerometer/2.3.4-1"]
+commit = "5d271646f706fee45dbb026696e30b943cda33b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_accelerometer/2.4.0-1"]
+commit = "cbb69adfd69914b9cba6a98ed627204d43ba81f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_analog_inputs/2.3.3-2"]
+commit = "77dbe128a6d1d7999efd1d539305932e6b91ec80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_analog_inputs/2.3.4-1"]
+commit = "791076a975dcf45b464a46797aafbbb1ac2bdb3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_analog_inputs/2.4.0-1"]
+commit = "82b329847ea91c298f817e52d966e0f24e876d04"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_analog_outputs/2.3.3-2"]
+commit = "f515b9e4933159442a9fc7e3004abd5b1896f1eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_analog_outputs/2.3.4-1"]
+commit = "3fefc0744ac5765a2f6ef81db29d7c9872a51ac9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_analog_outputs/2.4.0-1"]
+commit = "34250667f0fa864a62caee9e1be7fb744a6dd8d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_api/2.3.3-2"]
+commit = "d8b5d6ddafdaa270c0181fb2cb2ede7f133683b4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_api/2.3.4-1"]
+commit = "0b7bfc6bcfff0c554f1f3e3814b7e03f273fec86"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_api/2.4.0-1"]
+commit = "269d66b60d7b7a4ed429d2a5533437688a6b7ca8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_digital_inputs/2.3.3-2"]
+commit = "28b6e1c5cba7484cc3c576b6ea9baaa9fe9e7be5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_digital_inputs/2.3.4-1"]
+commit = "a4d878fd540bfea03f6538197025d35d8b19fb60"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_digital_inputs/2.4.0-1"]
+commit = "cb5d98dd442ac5274d96a728db81e2139ae87406"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_digital_outputs/2.3.3-2"]
+commit = "2ead02e0d424b0ae8a26ef0a84d165fdfc8825ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_digital_outputs/2.3.4-1"]
+commit = "e69564cdb93ff02e116833f6fc2f36a40492565a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_digital_outputs/2.4.0-1"]
+commit = "6b31fafb384965e45bfe7c6e49387f9b636653e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_drivers/2.3.3-2"]
+commit = "5d0d67f72fb6b3780e8f040dcb825140a3dc087e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_drivers/2.3.4-1"]
+commit = "ee7fbf3b18e6e5938dbad107474eba894679a97e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_drivers/2.4.0-1"]
+commit = "dfcad77fa4a570cf07481fb8b61724fd622081c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_gyroscope/2.3.3-2"]
+commit = "72021452c01dbeab059587f5315966915cd0d4af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_gyroscope/2.3.4-1"]
+commit = "b259a3dc2ea01639b46f8b8e74b54815ced5fc80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_gyroscope/2.4.0-1"]
+commit = "9a4d596800e207b5e8244979fb38fb97ad249c43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_high_speed_encoder/2.3.3-2"]
+commit = "a4e500c0e6d045bebe29ff6b1a27ca5159d4e5ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_high_speed_encoder/2.3.4-1"]
+commit = "50d7b575361d69c19490d1734e505ea080876d9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_high_speed_encoder/2.4.0-1"]
+commit = "3e24eb18a222bd7d34ff234e269187d7119d009b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_ik/2.3.3-2"]
+commit = "1494b1d4035ef6de251e503e91dd1b7b9b0907c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_ik/2.3.4-1"]
+commit = "7f369bee0ed5bf1bd3dce70b1daa692f8b028456"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_ik/2.4.0-1"]
+commit = "68b140da616f1f2e678a5986ef75ac98cb79d73b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_magnetometer/2.3.3-2"]
+commit = "c3be132b5cbcf62e2eabc71c39be8314811d9c9a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_magnetometer/2.3.4-1"]
+commit = "779e2fffe12f4457e89958ba40c43577c5070162"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_magnetometer/2.4.0-1"]
+commit = "907faebeae3c99d7e80c565c39f6ffa6a108b380"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_motors/2.3.3-2"]
+commit = "afcc4b0c5a39676cf7c78dd6670bbda44a16740f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_motors/2.3.4-1"]
+commit = "89c9abf901b81bd174dbc03cc248a211c24fad6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_motors/2.4.0-1"]
+commit = "903a581d81ef50185326dfea3a4854089e407aaf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_msgs/2.3.3-2"]
+commit = "5362a78082f7eee98478e8b0eeb8f85041be1202"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_msgs/2.3.4-1"]
+commit = "e7eb9d0f6c2411ef1abe10d8935f5c94af06aefd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_msgs/2.4.0-1"]
+commit = "bcfc72c414365f7030eb989bf061572bd9b4ba29"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_spatial/2.3.3-2"]
+commit = "089fa8bf3aade8c1a78df5c040bffa2c4ba35742"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_spatial/2.3.4-1"]
+commit = "ee28ec117bcf79556e96c9bce738adade267db02"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_spatial/2.4.0-1"]
+commit = "0a0a9e906a7a010ea8c299231dd12f9eb710457c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_stepper/2.3.4-1"]
+commit = "aba35f21c5eebd4d9e92de634197b29d927b5144"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_stepper/2.4.0-1"]
+commit = "4a23c543242f6d6107dfe4b2284a30ad2ff96353"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_temperature/2.3.3-2"]
+commit = "727c5532a02296d0807b6c498805a38de9d3af75"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_temperature/2.3.4-1"]
+commit = "ccaa88b712217280dbe595f645d40ff301cd919a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/phidgets_temperature/2.4.0-1"]
+commit = "8780a038e3295f64267336662ded58f649a42a5f"
+seen = "2026-12-20"

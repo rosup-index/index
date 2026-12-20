@@ -1,0 +1,45 @@
+url = "https://github.com/ros2-gbp/open_manipulator-release.git"
+
+[tags."release/lyrical/om_gravity_compensation_controller/4.1.2-3"]
+commit = "47bf241e10302c47278b370e6ee432a42b4fab30"
+seen = "2026-12-20"
+
+[tags."release/lyrical/om_joint_trajectory_command_broadcaster/4.1.2-3"]
+commit = "6271fe34871899fab692f7ea6934752cfab422e6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/om_spring_actuator_controller/4.1.2-3"]
+commit = "b7764e02289b875b8757db668bcaeec5809a2d3a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/open_manipulator/4.1.2-3"]
+commit = "831b1b26e276ab087f999500ddd4c2de2fd22144"
+seen = "2026-12-20"
+
+[tags."release/lyrical/open_manipulator_bringup/4.1.2-3"]
+commit = "340047fe6d570a6977e3e646a0b3150861763420"
+seen = "2026-12-20"
+
+[tags."release/lyrical/open_manipulator_collision/4.1.2-3"]
+commit = "00b8feda001ed38e03eb4d4c78f32912e67fab76"
+seen = "2026-12-20"
+
+[tags."release/lyrical/open_manipulator_description/4.1.2-3"]
+commit = "f8261a9fba964d0a3b693ffeae21ec495c832f96"
+seen = "2026-12-20"
+
+[tags."release/lyrical/open_manipulator_gui/4.1.2-3"]
+commit = "44c2113eb6fdd193e18538a36d2ef8ec4f6c5319"
+seen = "2026-12-20"
+
+[tags."release/lyrical/open_manipulator_moveit_config/4.1.2-3"]
+commit = "f24c5057b278abb9e22bf6a7950ac790c7d9c453"
+seen = "2026-12-20"
+
+[tags."release/lyrical/open_manipulator_playground/4.1.2-3"]
+commit = "02c6e924501a2356580d2d894dfab70624ab7e72"
+seen = "2026-12-20"
+
+[tags."release/lyrical/open_manipulator_teleop/4.1.2-3"]
+commit = "2366be8b290f2179388663fd109b137361160e94"
+seen = "2026-12-20"

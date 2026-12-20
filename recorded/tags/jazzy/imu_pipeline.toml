@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/imu_pipeline-release.git"
+
+[tags."release/jazzy/imu_pipeline/0.5.0-3"]
+commit = "97bb02692bfea574dd283391bd56ec611cd8fd70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_pipeline/0.5.2-1"]
+commit = "6700fc81c7827439e2bdb95c4b2b03861657d72b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_processors/0.5.0-3"]
+commit = "438faa657139abc7315d8d38d35b125c385e812c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_processors/0.5.2-1"]
+commit = "a18bf3f015a04d4c91cacdd95d7c275ddc26bca5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_transformer/0.5.0-3"]
+commit = "fa9d7c47c35a05548c3db37bfa58ba7d99d7ff61"
+seen = "2026-12-20"
+
+[tags."release/jazzy/imu_transformer/0.5.2-1"]
+commit = "a02a07d7325d1781aeca8839e221c4d84b312f92"
+seen = "2026-12-20"

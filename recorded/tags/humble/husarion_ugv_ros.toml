@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/husarion_ugv_ros-release.git"
+
+[tags."release/humble/husarion_ugv_description/2.2.2-1"]
+commit = "17bd001b54c6f43fc4a313e65c3d86ed6f6cdc40"
+seen = "2026-12-20"
+
+[tags."release/humble/husarion_ugv_msgs/2.2.2-1"]
+commit = "7a4d042d42ba94d3d69086fe46d76acdc37c4175"
+seen = "2026-12-20"

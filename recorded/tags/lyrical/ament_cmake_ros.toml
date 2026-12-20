@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/ament_cmake_ros-release.git"
+
+[tags."release/lyrical/ament_cmake_ros/0.15.7-3"]
+commit = "1e318ab23f0be4c45cb7721537b13b8d96a1767c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_ros/0.15.8-1"]
+commit = "bbb57b1d1d99c1bc52c6204b7e646289607152fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_ros_core/0.15.7-3"]
+commit = "c8660e3a868612b2b570469bd4778f1d2b61873b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_ros_core/0.15.8-1"]
+commit = "0b9978d44383d3f3b60e83e872c5041479409876"
+seen = "2026-12-20"
+
+[tags."release/lyrical/domain_coordinator/0.15.7-3"]
+commit = "bf9578ff08b42160b704eb7e1f2229e8e6cb72a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/domain_coordinator/0.15.8-1"]
+commit = "523e8d4b19cf3365cccf13bce80e264275a3a7ee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_test_fixture/0.15.7-3"]
+commit = "b0262727afe814bd3a0914ad648d24f04d90be08"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_test_fixture/0.15.8-1"]
+commit = "aae47e9915738629da83188f84adce4269eccddb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_test_fixture_implementation/0.15.7-3"]
+commit = "3eea0e409ffbeff61783ff41f9fcc2f664fd42d2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_test_fixture_implementation/0.15.8-1"]
+commit = "940647e4e74f8be0aeab24a1587278edb9bd0e5d"
+seen = "2026-12-20"

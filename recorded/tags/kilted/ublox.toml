@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/ublox-release.git"
+
+[tags."release/kilted/ublox/2.3.0-4"]
+commit = "744d8fe2facd1ea73dd2efe8d2702a12d7aad318"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_gps/2.3.0-4"]
+commit = "3eb82220aea833038d5482ac7b1a7c472e9e9a51"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_msgs/2.3.0-4"]
+commit = "f623f4df7dffde6e40f37fc8715c2d9f94d9adc1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ublox_serialization/2.3.0-4"]
+commit = "5653b1392693b4a5d9e1354b85fe3661402b2d5a"
+seen = "2026-12-20"

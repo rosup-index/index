@@ -1,0 +1,625 @@
+url = "https://github.com/ros2-gbp/yasmin-release.git"
+
+[tags."release/jazzy/yasmin/3.0.2-1"]
+commit = "0954cd6962a1fa3c8ed3b2924a533794649ecb11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/3.0.3-1"]
+commit = "9d194c10d2bfec8915a4013d5c60ee4b1dc3431b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/3.1.0-1"]
+commit = "c041d1733265fb84d57fb66dc6b785ad8da000b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/3.2.0-1"]
+commit = "023dfd77851771cc91513daba39d094221b25579"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/3.3.0-1"]
+commit = "bf126a9fb7872e81d3ab056fbf6c469bffa88b80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/3.4.0-1"]
+commit = "e8c84845fb59df3524726f4b46d4486ee7c32045"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/3.5.0-1"]
+commit = "b648df87ea7536594673bbb07f9474e6a49f04dc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/3.5.1-1"]
+commit = "529045fcf140ef2dacc0bfd7436ff722d06f9709"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/4.0.0-1"]
+commit = "e6f273a9a6f7d8326dabf9d0ae7ca616563c1659"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/4.0.1-1"]
+commit = "650a4d4d0a3176137b8d3eaf51cac52617b9e82f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/4.0.2-1"]
+commit = "67deb7bf450ab3d341257e21eda3345e7473eea7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/4.1.0-1"]
+commit = "eca21fd0f8f46d0ac8989d302da41ca29c634bb4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/4.2.1-2"]
+commit = "1e690c6fd6880e8dc27e94184ccefff9c9ce9755"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/4.2.2-1"]
+commit = "b1428930377728ccb4805deaa8a15cfa7b1fc4b0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/4.2.3-1"]
+commit = "6135d4c9c4277a9a78d9038ce9270d3b648094b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/4.2.4-1"]
+commit = "4dec3acd673b39e57bdd55a4685ad65fa3d21a18"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/5.0.0-2"]
+commit = "2a516d156e083efa4291854cba718afe2022bbae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/6.0.0-1"]
+commit = "2aa5d0e6fabd529c3fea42d06214b79c558348a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/6.1.0-1"]
+commit = "01570a8a97b88bba4d668060f533fa4b89ef25f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/6.1.1-1"]
+commit = "183895e89eb1ac1d7282d9e854ac668f994d3665"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/6.1.2-1"]
+commit = "834a32cf080e0ce61b5fe21afc09eec88c699872"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin/6.1.4-1"]
+commit = "6683195e55ade8894fb944c2b6ad68e3c2f5de96"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_cli/5.0.0-2"]
+commit = "95231a8de7b9300e46b2eba64bacc048cbbf8a5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_cli/6.0.0-1"]
+commit = "c61386a6a027e52786a78b2f7266e38af89ed1d6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_cli/6.1.0-1"]
+commit = "8bc85613f9cd64f82b62d1ca3b327912d5f76a7b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_cli/6.1.1-1"]
+commit = "11fed309b24a198cca1dc65b71448739c5916efd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_cli/6.1.2-1"]
+commit = "6db1440a065c399d8f45a513b282349b2b1d4826"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_cli/6.1.4-1"]
+commit = "4c1db8ed39ac18d015ed8b7625d70f918df1111d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/3.0.2-1"]
+commit = "47fbeaf88a51f664b9dc501f4d4d117ad1a8f7ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/3.0.3-1"]
+commit = "5a3f448b5da15b5b723b151d49f6d431e31e7e6e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/3.1.0-1"]
+commit = "7262c2c9a3510d3dd326714ae71597b0a3c1c16e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/3.2.0-1"]
+commit = "062e94928a16d386952d9dbef590427dcefc4611"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/3.3.0-1"]
+commit = "86df352dcf571f381704b630e99c0fa4cea55b76"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/3.4.0-1"]
+commit = "47e7385fb364e669808249f7174e5a98100af0da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/3.5.0-1"]
+commit = "82c3924a495d2584c34102fc291d0b218bedade3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/3.5.1-1"]
+commit = "7fab1c2540b444022994e28c3f2862164d6b5da1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/4.0.0-1"]
+commit = "45229461c7aca69e16aecada89729683e716e257"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/4.0.1-1"]
+commit = "8c1ea9697ff30f6dc41f94013ee4666a6ab679c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/4.0.2-1"]
+commit = "a926b95be5749484a6def346d2908102429dbc64"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/4.1.0-1"]
+commit = "a18bdaba1e6de218c5ff42006ea1735a36b3f4e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/4.2.1-2"]
+commit = "8f686c97efe9df67f51bea073f851aefa62e38af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/4.2.2-1"]
+commit = "d88fa05507aae4c01dbd50c68f6ef50c5f0fc232"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/4.2.3-1"]
+commit = "d8d43e0e647ff08300554aa7f3721d40667867de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/4.2.4-1"]
+commit = "1b8fad5469db49d2b6d8914bdd68719f72801363"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/5.0.0-2"]
+commit = "caaee60a87e35fa2560c7d9d75cf8e675c2a11e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/6.0.0-1"]
+commit = "c331beaf81b140265ee65c5f2193453b128b7e12"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/6.1.0-1"]
+commit = "3d176c781685f3ad830d0f3a463009fbec072af2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/6.1.1-1"]
+commit = "b741d32d040769802843bdecd09f9aa6f32738ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/6.1.2-1"]
+commit = "bff13fe098b77c6e096a8e12ab1fbf326e590d62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_demos/6.1.4-1"]
+commit = "fb1344db82440868a55485eb4f1f23ff605030f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/4.0.0-1"]
+commit = "b1016472625e18c8e5c69d04d5028088e7bc3531"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/4.0.1-1"]
+commit = "70d700cce62e49d0983efbae20acf2b2787a4c1d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/4.0.2-1"]
+commit = "be281dd1bd01ab5fa6689eb964be188e69245d77"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/4.1.0-1"]
+commit = "8e09b3d55624288968f5fd684be05096c888e61f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/4.2.1-2"]
+commit = "4ebc6d33224e093bcecbf3fd035f530521129931"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/4.2.2-1"]
+commit = "2742916b5264f29b0f3100fef56049275d3081d6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/4.2.3-1"]
+commit = "cb5b00f22a6c8c438ce61dd55177cbab566673ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/4.2.4-1"]
+commit = "c7c2e10e5397eb2833793e27d4e47057c7c24bc4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/5.0.0-2"]
+commit = "249ede26a14543dc538a5ea68539e193e1f07b27"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/6.0.0-1"]
+commit = "5976ee254dc5db315ea1775bd601f2a79ca9ea59"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/6.1.0-1"]
+commit = "3273b8d9dcfb793fdbf1a2b7d31053c1fc9d6df8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/6.1.1-1"]
+commit = "7a93d9068df425f1b0a8a0192360b5df25b0d4b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/6.1.2-1"]
+commit = "6ab5e4891e84270610ddc8d8ee470873b077e755"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_editor/6.1.4-1"]
+commit = "242c07ad79ecef0101c053fe5c66288c64ab9fb1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/4.0.0-1"]
+commit = "a8ab674e13a1beaf083d5d4571124a9ff0de483c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/4.0.1-1"]
+commit = "587942a09920c09f8b571da91cd3a5cf65edbe2e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/4.0.2-1"]
+commit = "8c5f7b8a94d07d3e5e7ceaa552618e119bf8475a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/4.1.0-1"]
+commit = "59960a1dc7aa77e5d9770685988e8f9450d4e55d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/4.2.1-2"]
+commit = "4ebe58c803fae3001d8cd2a12cb94814e360629f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/4.2.2-1"]
+commit = "fd79a248151e64762d2740015686b7e77817200f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/4.2.3-1"]
+commit = "f8ddc1f44e990536d1897f010a83a2ffc713113f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/4.2.4-1"]
+commit = "72c1b1a355e3583e6fca175cfd667bf7bffeff2f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/5.0.0-2"]
+commit = "a2c31a9a805acee1ea2c331e4e56b4fec6c10a5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/6.0.0-1"]
+commit = "12c34aa63aa2de71b02fe5eb6f17caeac2fedbc4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/6.1.0-1"]
+commit = "b05d73e89a00a806ff7b6fc0de69ee89281f2e34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/6.1.1-1"]
+commit = "8e9f93c775b7ff51752718c23b370041f82a6f1a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/6.1.2-1"]
+commit = "d3f2b940f9137a6c55664deb749d5cc1c4bf88b3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_factory/6.1.4-1"]
+commit = "7434e47a5627d0270a2562dd50184a94d128011f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/3.0.2-1"]
+commit = "81ec28664c1fdeac4cac73a56c89b59f9042f809"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/3.0.3-1"]
+commit = "f84e31ef1304312665661854407091b59749fc06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/3.1.0-1"]
+commit = "0719849bc7ddec9c93e4ba6834ae7033bfe2fbad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/3.2.0-1"]
+commit = "340c6e6cabb781e7c56962ec9321628729bf710c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/3.3.0-1"]
+commit = "60cd21d0cfe29c2e7976268cf2da05fbf1b7fe93"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/3.4.0-1"]
+commit = "a69cb920963455f423809431957953a27c96fa43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/3.5.0-1"]
+commit = "825f4e6ba50a9ecc0f6cb66d69e85dd74c945f20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/3.5.1-1"]
+commit = "8bd24e407747e706792a42d83e84bb60ad21105d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/4.0.0-1"]
+commit = "a97d2810c5218dc5fcb6a0c93824630bbb5521e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/4.0.1-1"]
+commit = "c042116e273038c1e008fa940fb6abe6f162a370"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/4.0.2-1"]
+commit = "64814597de261265a111b525c059b89a0550c1d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/4.1.0-1"]
+commit = "2d4f0b808fe566190ec9df7192ee0cb311a111fe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/4.2.1-2"]
+commit = "bf2bbd3bdf3f06df418411f103e7eee0539d9964"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/4.2.2-1"]
+commit = "9a457786134dab8443972ecdaa1f2688c33b558b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/4.2.3-1"]
+commit = "0726e85b505259057b8cb6437b96d55ae9e68efe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/4.2.4-1"]
+commit = "2e6d657efdce97c72193fa8387dc30cfce8010e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/5.0.0-2"]
+commit = "0727fffc01ce7485bb068d8113f4fef4cb02491c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/6.0.0-1"]
+commit = "ee863af803499f1e0f15a9ce519491513497ba1e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/6.1.0-1"]
+commit = "cec29e82e1a48024b76898b96cfacc5c20b8e00a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/6.1.1-1"]
+commit = "74a9a8b359be182d293132a9d05c04fda36daa65"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/6.1.2-1"]
+commit = "2209f8c7a962e4f1a5b57425461b1d5cc17966ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_msgs/6.1.4-1"]
+commit = "5849b42d9da72e0c0fbe7fc69fc00cd349c16db4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_pcl/5.0.0-2"]
+commit = "f0e6640029e31401ecc6ee85696e05fab51f07ed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_pcl/6.0.0-1"]
+commit = "70ce46f22b401e52edb973501f40d9d13fedd915"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_pcl/6.1.0-1"]
+commit = "7adbd482146a62b5d6719829459be72754f5fdb2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_pcl/6.1.1-1"]
+commit = "bd6b21f16658c3ae4d4eb76862dd9dc2956abaee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_pcl/6.1.2-1"]
+commit = "cadd5ff3fd612de98a4065bee53073c9e7ea9d43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_pcl/6.1.4-1"]
+commit = "9331b2484aadd4574a67354383d4236909c62714"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_plugins_manager/5.0.0-2"]
+commit = "0f9b2422c16e68a4c3f0acd67a73d5e350c5b600"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_plugins_manager/6.0.0-1"]
+commit = "ae09e34a0f7a99d9592aa1984d61829c5fcfb47a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_plugins_manager/6.1.0-1"]
+commit = "8930695d56e70fc332d800ddcd9e043a796f56b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_plugins_manager/6.1.1-1"]
+commit = "9ae8888e3dec6d0b6c40de6fae02a8ef7a779dc5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_plugins_manager/6.1.2-1"]
+commit = "c3c7d56d67702506ace57c5505b128de156bf3fe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_plugins_manager/6.1.4-1"]
+commit = "913e59f63052faa7ec0c36bfca9ca109edae97d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/3.0.2-1"]
+commit = "8712ac8f351330b18923d078e12b04ebf066900b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/3.0.3-1"]
+commit = "a5f753d4f3c3d9efe27a9f1a51fdffb9d0b98f39"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/3.1.0-1"]
+commit = "db1936d1c145fbc652a3d901345b53613329a4ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/3.2.0-1"]
+commit = "53dbb8d6fba61842d437d0b8537ad723808875f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/3.3.0-1"]
+commit = "c1bf1c87a1c7fb281b0af6d137a85ea303dedfac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/3.4.0-1"]
+commit = "5f6f128d8121caec02c7fe233bd2c82582517a4c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/3.5.0-1"]
+commit = "f37b01f0d0b74f487552445b96edd19fba30855a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/3.5.1-1"]
+commit = "483bff97ccc8c71d60733d7ef44dcacde290a20b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/4.0.0-1"]
+commit = "b3b6ed3658e77fa95d541d744965bc0ee3453ce6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/4.0.1-1"]
+commit = "93d45488a0d95976c35eb01f9fbb5d57f729d585"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/4.0.2-1"]
+commit = "f8e199ed6752ea4dc8afb0dad5f7de682eb31682"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/4.1.0-1"]
+commit = "8775307d8522c70ff3339a70a3991ef80d280f07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/4.2.1-2"]
+commit = "20c9e3d7a2cfebcb696dc32206da7d577ebe9255"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/4.2.2-1"]
+commit = "68c183b46238a536e28f9c22badc629e69e4d913"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/4.2.3-1"]
+commit = "345468950958ba8171890cb67c14931331218de6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/4.2.4-1"]
+commit = "29850371661b86585e0daea72eebd8bd61a6f87f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/5.0.0-2"]
+commit = "376d0d928b18df61f0f21fd7dd51bfa4346b4b74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/6.0.0-1"]
+commit = "94c91fc6bb4eebe5bd3ac9e607b78ddca1597b68"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/6.1.0-1"]
+commit = "322698c1a1e0eb960abe97a9e78f6ef44cd076e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/6.1.1-1"]
+commit = "b6d5755b0946b53c23e9556a17486f8b365ec692"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/6.1.2-1"]
+commit = "e0bd97281c4134ddd50cbc161163c957d9c73bf0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_ros/6.1.4-1"]
+commit = "d499a126e62650548f19711471c66659273bf618"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/3.0.2-1"]
+commit = "0b6c54a73fbc213e9b57d70821aa8d10d2ef85d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/3.0.3-1"]
+commit = "9bf4628d62ce72c01d1c5e7342911441d7364d3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/3.1.0-1"]
+commit = "34c2cb0f67133a980a764bc59964751567dbabb7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/3.2.0-1"]
+commit = "c53c6d4f50a1d461efdfbe5e59c9e3dc7c613163"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/3.3.0-1"]
+commit = "65cd265810432cd3f679c2c4a9ab2699c79ca659"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/3.4.0-1"]
+commit = "e69568143aa16fd3573295863df9bf00fefc8593"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/3.5.0-1"]
+commit = "e0fe0efe161812fae4dcd73cb974cec024a6cc71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/3.5.1-1"]
+commit = "845669653d219319821415407f035d462c7238d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/4.0.0-1"]
+commit = "944aada507fad689483ae47e8af4d2b1daa85504"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/4.0.1-1"]
+commit = "720fd933c3fd1ce299613836c7eba8721b2396b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/4.0.2-1"]
+commit = "b3eaa2e01917d3338e61552a9d35ecb5ce26247c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/4.1.0-1"]
+commit = "4a00ac7871eb680ad0928442807fd1064e0b4754"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/4.2.1-2"]
+commit = "eb0e6387ef435e385aa63e936de48fed8a1ae864"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/4.2.2-1"]
+commit = "4f77edd458296e5c09135994dfdacdc4e694bd8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/4.2.3-1"]
+commit = "52a99fd40a767e938b03400575aa763e43cbd20e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/4.2.4-1"]
+commit = "8d9d0ed380041cf2f64090ce150aafc4e1c04dcb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/5.0.0-2"]
+commit = "b71ec0277ca2057757968ae57b55b2e53a83d3bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/6.0.0-1"]
+commit = "d708b6b6fdc37271916f9851e5d396fa1274ff33"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/6.1.0-1"]
+commit = "f61650ebb21fcfc4495f6e2ca7aa4cea216419a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/6.1.1-1"]
+commit = "d15ea57c5e28c18f78b14282d7dbeba16b4a4062"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/6.1.2-1"]
+commit = "4c4d257c38f5d4ebe570a8c488368dc5c2d190c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/yasmin_viewer/6.1.4-1"]
+commit = "35f08d217d0da748ee7607abf386be7abab815a8"
+seen = "2026-12-20"

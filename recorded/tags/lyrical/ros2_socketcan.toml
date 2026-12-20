@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/ros2_socketcan-release.git"
+
+[tags."release/lyrical/ros2_socketcan/1.3.0-3"]
+commit = "8d9f89431e2d009e29178f2217b0c2bd29b50ec1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_socketcan/1.4.0-1"]
+commit = "e9485b4d18e3c8924fe67d6ad23b9f0041f916ea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_socketcan_msgs/1.3.0-3"]
+commit = "69689204c4a0205d5231f64d369727faffe1a62a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2_socketcan_msgs/1.4.0-1"]
+commit = "09a3e70c729244802a86acba04813b329cf5404a"
+seen = "2026-12-20"

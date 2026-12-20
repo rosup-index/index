@@ -1,0 +1,321 @@
+url = "https://github.com/ros2-gbp/demos-release.git"
+
+[tags."release/lyrical/action_tutorials_cpp/0.37.10-1"]
+commit = "c958bb0ea3c388624f9f19ef96aaf5d5cde23d4a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/action_tutorials_cpp/0.37.11-1"]
+commit = "9a5e22ea85f1ed87129438ec7f49c6bd3207b7ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/action_tutorials_cpp/0.37.8-3"]
+commit = "79946902bdf00f7f9f7aff1852976fa83d67e931"
+seen = "2026-12-20"
+
+[tags."release/lyrical/action_tutorials_cpp/0.37.9-1"]
+commit = "9a11c506355d0c4f79c0f3b5cdf21dfec007e439"
+seen = "2026-12-20"
+
+[tags."release/lyrical/action_tutorials_py/0.37.10-1"]
+commit = "af414b048477453259db3d523e775541dd8736a3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/action_tutorials_py/0.37.11-1"]
+commit = "b7d7feca188e271b31f5fb8227dee5ccba5fa705"
+seen = "2026-12-20"
+
+[tags."release/lyrical/action_tutorials_py/0.37.8-3"]
+commit = "50ec7034eddd3038e44e60eb71a125cbec9aba7e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/action_tutorials_py/0.37.9-1"]
+commit = "b1ac282290d91eca3961aa450efc74f718efdfce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/composition/0.37.10-1"]
+commit = "a8cc40cee9182f1da94d7976fa096aab11574a22"
+seen = "2026-12-20"
+
+[tags."release/lyrical/composition/0.37.11-1"]
+commit = "a0d5f0a8200f2b283aa018da8307ea84508e8c62"
+seen = "2026-12-20"
+
+[tags."release/lyrical/composition/0.37.8-3"]
+commit = "98ba473296518e4c611390effe833e93e403c83a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/composition/0.37.9-1"]
+commit = "b2f1a5fec7bce9a112898c8056ebb3d0db713a42"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_cpp/0.37.10-1"]
+commit = "ff9c3597ff4774782749c4409ecae061cbf51453"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_cpp/0.37.11-1"]
+commit = "5faa3ec32464fdb015aa39f4727db8ffae7a23e2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_cpp/0.37.8-3"]
+commit = "6e63431c6821b11988d4e2d65702322255ecb65f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_cpp/0.37.9-1"]
+commit = "6dc31aa74fcbe8201b16291ff12b608b3ba1788f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_cpp_native/0.37.10-1"]
+commit = "64eefeba6252e1d35d91a76fbb2e2e86bd65f2cf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_cpp_native/0.37.11-1"]
+commit = "8d6fa3a70739b2ac42b52b769c171bae41ace1d6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_cpp_native/0.37.8-3"]
+commit = "1eb6e3b6ba3026c9682239e600cff92ff62b7ff5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_cpp_native/0.37.9-1"]
+commit = "5c4a2b6060e94ad334bc1065bdea5b0936ae490e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_py/0.37.10-1"]
+commit = "776e7824f1b1d4b1b592cc3f223ca53d049116f4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_py/0.37.11-1"]
+commit = "bc9bc1c9b3a5d9f09f1b07394e6a2799972e19da"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_py/0.37.8-3"]
+commit = "30a0aaab9fdf0b88b5a34069bd4f19ff4f9f95b2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/demo_nodes_py/0.37.9-1"]
+commit = "30a49f24f40cc88176daef200e8a1729e67fd1d8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_map_server/0.37.10-1"]
+commit = "ca61e4bbab00b4bc317720c3e9aa0b49d2fa25a7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_map_server/0.37.11-1"]
+commit = "2c5a68dbb44961e0658dba49fe0b0d6298d45c96"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_map_server/0.37.8-3"]
+commit = "648fd1ba28c9f0573f6d3d98584d53c19e5fd2d1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_map_server/0.37.9-1"]
+commit = "8361d5fdd34d4c446c4089714380c979de603dc6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_robot_bringup/0.37.10-1"]
+commit = "80d6b3b91846591e3c8ff07557d609e6fcefa672"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_robot_bringup/0.37.11-1"]
+commit = "a724b39726cb4b5272927732429feb896e31d331"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_robot_bringup/0.37.8-3"]
+commit = "e71cbcf08c4d556f5ca5a170a1370d0c3f881a21"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_robot_bringup/0.37.9-1"]
+commit = "24a63a325c241f75132cfb5663da8b10354c8ba9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_sensors/0.37.10-1"]
+commit = "7b6d86dcede537baf39a8d6bd9371d8d25c0cc07"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_sensors/0.37.11-1"]
+commit = "daf5cabe7707e1f98f3167ea45b2b1624221c271"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_sensors/0.37.8-3"]
+commit = "78495cbebb63a890a3e361edb1dcec2e5b47b4b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dummy_sensors/0.37.9-1"]
+commit = "34c2fe7841aafe0ed33c2cc7793f4207fbc5fc13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_tools/0.37.10-1"]
+commit = "720ab0a656d6120387e068caa3cf3852341c81e0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_tools/0.37.11-1"]
+commit = "b08d9d2e2dfe7eea3ecb934c14005d60f35e0c65"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_tools/0.37.8-3"]
+commit = "9b139ee036701e4ada3c5abb93029d1f582b54c7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_tools/0.37.9-1"]
+commit = "a5736635b68c02ac702eb96902b7265d32d0c76c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/intra_process_demo/0.37.10-1"]
+commit = "5b155793415159a2a93c92c6116708b1b3f8319d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/intra_process_demo/0.37.11-1"]
+commit = "519efd183d5a9350d8782d60b29315fcb02cedac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/intra_process_demo/0.37.8-3"]
+commit = "507489fc7e5bb85e8eb84b88f05be5c503c20481"
+seen = "2026-12-20"
+
+[tags."release/lyrical/intra_process_demo/0.37.9-1"]
+commit = "c19e1143c564d969b41bbfa08995c493fd07440b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lifecycle/0.37.10-1"]
+commit = "185ebd3f4ab7d3f0689eb7021bea68d222243811"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lifecycle/0.37.11-1"]
+commit = "950b7b7ec55192f2335c32186cfa4473da8bda1c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lifecycle/0.37.8-3"]
+commit = "9ba0a66f82b4ab156fa128a2ca853e33b071bd49"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lifecycle/0.37.9-1"]
+commit = "f208eb1d9d8181ed39d625c09b2c2ed25abf2ed2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lifecycle_py/0.37.10-1"]
+commit = "fe4f89a19657528ed3536ea68ca320098ca6ec40"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lifecycle_py/0.37.11-1"]
+commit = "b3527fdce5310d32d9343849c882a952130bd600"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lifecycle_py/0.37.8-3"]
+commit = "4763b7e32195c5b462f4f3f683feb13c6971bc3f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lifecycle_py/0.37.9-1"]
+commit = "be6da4cbd5acfbfbe8dcfdb5637df4addd804c27"
+seen = "2026-12-20"
+
+[tags."release/lyrical/logging_demo/0.37.10-1"]
+commit = "0b3edf1eb84ea179667fd5df8d758acccf0afa01"
+seen = "2026-12-20"
+
+[tags."release/lyrical/logging_demo/0.37.11-1"]
+commit = "1b41c63bdccea48ddf337967f5209316925737f4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/logging_demo/0.37.8-3"]
+commit = "3c9190ca70cc7aaf54a073671ab73233e29307c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/logging_demo/0.37.9-1"]
+commit = "df9c57baba5a162ad447f3f6c51653239a519366"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pendulum_control/0.37.10-1"]
+commit = "90c9e500c5c4bf5a679098acfd9fa84d5ba04f0d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pendulum_control/0.37.11-1"]
+commit = "e097e84c0dc3b395cc5623f89b9584b811752e26"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pendulum_control/0.37.8-3"]
+commit = "9084881b84e09fc54cee8e7bccc154004cd8c549"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pendulum_control/0.37.9-1"]
+commit = "411fc01cd89ead01798294e5a958d8e4526f7df1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pendulum_msgs/0.37.10-1"]
+commit = "4ef11191b86e370eb2ee69279b6363f5fbeeda7e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pendulum_msgs/0.37.11-1"]
+commit = "1efb1776e49b527382469c58d1399bb2b26cda94"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pendulum_msgs/0.37.8-3"]
+commit = "c9f24f5923a16a9af214a54eb2f9fa05ee8994dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pendulum_msgs/0.37.9-1"]
+commit = "baa0d138137c4bd4d79ff41b4d053a723b6f5b62"
+seen = "2026-12-20"
+
+[tags."release/lyrical/quality_of_service_demo_cpp/0.37.10-1"]
+commit = "980436c047c562737e7c4b5910ba027e822fece7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/quality_of_service_demo_cpp/0.37.11-1"]
+commit = "26660ce771292ee86aecf2038e6cf1358f0fe44f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/quality_of_service_demo_cpp/0.37.8-3"]
+commit = "6b32568695b4b55c3b7709c6f7bb0f2eb9e1f0f7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/quality_of_service_demo_cpp/0.37.9-1"]
+commit = "2b94f3c533e39f2f90a2927643766ab69d6b4e65"
+seen = "2026-12-20"
+
+[tags."release/lyrical/quality_of_service_demo_py/0.37.10-1"]
+commit = "ee27143b2704db80287bc0738b3ae6d53fc2124f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/quality_of_service_demo_py/0.37.11-1"]
+commit = "b3795ccb9187fe4c160d2701a972d2dfce83f524"
+seen = "2026-12-20"
+
+[tags."release/lyrical/quality_of_service_demo_py/0.37.8-3"]
+commit = "3e771f7e5ab43e1b5abae5beb1dbcf6b9fe8b788"
+seen = "2026-12-20"
+
+[tags."release/lyrical/quality_of_service_demo_py/0.37.9-1"]
+commit = "db876a866ff4ccd509ff47613b8b6e7faa7b7443"
+seen = "2026-12-20"
+
+[tags."release/lyrical/topic_monitor/0.37.10-1"]
+commit = "bb880f3b5e0403e2a2eecef9751d2ad0d878343c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/topic_monitor/0.37.11-1"]
+commit = "3b9e0d486865b53961502bec00523508e1b2a6ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/topic_monitor/0.37.8-3"]
+commit = "b49baef1fc7609bf3e691afab044b641abf9ca5f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/topic_monitor/0.37.9-1"]
+commit = "5d7b8f50f04536d544eee620fa4432280c558959"
+seen = "2026-12-20"
+
+[tags."release/lyrical/topic_statistics_demo/0.37.10-1"]
+commit = "8148f62b9f10b3a4095719a7146c04a01f6bce02"
+seen = "2026-12-20"
+
+[tags."release/lyrical/topic_statistics_demo/0.37.11-1"]
+commit = "a3294f4ad81d752365c968f4f68b90f91d33dd50"
+seen = "2026-12-20"
+
+[tags."release/lyrical/topic_statistics_demo/0.37.8-3"]
+commit = "2ebd87af61c2a4ce2794cd1fa4df7178331aa5b0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/topic_statistics_demo/0.37.9-1"]
+commit = "e3c61848ee9cf4040b6e03f194267ed5b30b0a1e"
+seen = "2026-12-20"

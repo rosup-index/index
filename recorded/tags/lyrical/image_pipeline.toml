@@ -1,0 +1,145 @@
+url = "https://github.com/ros2-gbp/image_pipeline-release.git"
+
+[tags."release/lyrical/camera_calibration/7.1.3-3"]
+commit = "b0f0c18dc9cddf053198e76c80a033646e9b091e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_calibration/7.1.5-1"]
+commit = "c11e16ed3fc46db232ff89c7162c5d0c7708eb62"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_calibration/7.1.6-1"]
+commit = "205092e99e89f6ea7c1d0401f4a13b4bbc8babcd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/camera_calibration/7.1.7-1"]
+commit = "4586c534b30c3557a094f60fb7d9e93b35bd844c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depth_image_proc/7.1.3-3"]
+commit = "6c9148f3776e015ab84d6f7c79bed865f1fd4981"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depth_image_proc/7.1.5-1"]
+commit = "01e9b17743f0c26945c445911cdcb4707ec175c4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depth_image_proc/7.1.6-1"]
+commit = "3889f8969c3ec29bbb9b6b224579c33abff0a19b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depth_image_proc/7.1.7-1"]
+commit = "7ad1d1987439ba9ca6c0825e78f8ca6a9eb7d5e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_pipeline/7.1.3-3"]
+commit = "98f365a9e117e0f50ea53af60c3546d7e1ce0967"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_pipeline/7.1.5-1"]
+commit = "ba5fb64543baa4de6978967b00063a1c3bdbadec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_pipeline/7.1.6-1"]
+commit = "2c2119e6255ab08a64a4678f635a8d5e9e48c87e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_pipeline/7.1.7-1"]
+commit = "6ecf3a1d239c03412747763a75019d16b2a417ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_proc/7.1.3-3"]
+commit = "160d2729b7616949a224dd528fdb57d66b88b686"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_proc/7.1.5-1"]
+commit = "3fa09d07f64ee9f88ec163c289f42837d30ad766"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_proc/7.1.6-1"]
+commit = "eb27461d35aebaa91d5db655bba3c11aeb671a97"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_proc/7.1.7-1"]
+commit = "ed85e6fdb0354e17f6db4da16f5b4941a1615dcd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_publisher/7.1.3-3"]
+commit = "2a5f781fae0bed0e7ed1efc37e76725e3e782d13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_publisher/7.1.5-1"]
+commit = "2822e73e2180b4dd6f46b1fd2d0b62b2c721b331"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_publisher/7.1.6-1"]
+commit = "102180819ba7f129104d17529d7de2363cac35ba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_publisher/7.1.7-1"]
+commit = "b4fed31c7901e6b9f8fe48b91cf5a6b672401a82"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_rotate/7.1.3-3"]
+commit = "85fb5ebaa2bc3313dd0907d224cb88233a84d87f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_rotate/7.1.5-1"]
+commit = "d1f7ecf308502d5f21819f0084c46485a6128b07"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_rotate/7.1.6-1"]
+commit = "50453b73625e29cf7900fffdfc1aa6f8204753e9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_rotate/7.1.7-1"]
+commit = "42d51d54672a2908021a524ff301f2bb7712e666"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_view/7.1.3-3"]
+commit = "862abc8ad783d60bd23dac73626720de8d59ea7b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_view/7.1.5-1"]
+commit = "a2bf7be3864ba65f87882a5f8426faa4588c7d0f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_view/7.1.6-1"]
+commit = "7d5c2504da27ede7861744daa6002968f0c97633"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_view/7.1.7-1"]
+commit = "284ac692f8b8fe1be2b426092610808b7e67b81e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/stereo_image_proc/7.1.3-3"]
+commit = "79035155bbeab40adf412366f1f9f74f39159e2a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/stereo_image_proc/7.1.5-1"]
+commit = "a894b128eacc7d29b310acce2fde3bcf31c88eb8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/stereo_image_proc/7.1.6-1"]
+commit = "87c292b3f25f3842190e23046fb6f04808516959"
+seen = "2026-12-20"
+
+[tags."release/lyrical/stereo_image_proc/7.1.7-1"]
+commit = "2f1ac8ceb1eb391606f014c080c10e6ec6104cf2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_image_pipeline/7.1.3-3"]
+commit = "446398ed8bb6a2a9ae54187fd2c2ad9007aecc86"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_image_pipeline/7.1.5-1"]
+commit = "6f67f3f5fabaa811cfaf3cf321495f40bb8a94f4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_image_pipeline/7.1.6-1"]
+commit = "8f9d37dd2cc1e99d0ecd8e458cfcde1bc099c676"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_image_pipeline/7.1.7-1"]
+commit = "96f7555831d0f2b3a66870f2bd19212f3553396d"
+seen = "2026-12-20"

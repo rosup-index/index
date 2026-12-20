@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/transport_drivers-release.git"
+
+[tags."release/kilted/asio_cmake_module/1.2.0-4"]
+commit = "557f234ef538798e63657fdfe7a8528b68c08e18"
+seen = "2026-12-20"
+
+[tags."release/kilted/io_context/1.2.0-4"]
+commit = "29921d27b49306e5a69405a3caffb1fedc6d6418"
+seen = "2026-12-20"
+
+[tags."release/kilted/serial_driver/1.2.0-4"]
+commit = "608424201a138d7dec68ea9631bb8c5e6d960fc9"
+seen = "2026-12-20"
+
+[tags."release/kilted/udp_driver/1.2.0-4"]
+commit = "65bc5cfd3006f1176cec861654ad549f66a02896"
+seen = "2026-12-20"

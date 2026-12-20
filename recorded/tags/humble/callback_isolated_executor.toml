@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/callback_isolated_executor-release.git"
+
+[tags."release/humble/callback_isolated_executor/1.0.0-1"]
+commit = "784fbabd27dac29a067c050906bdc7402ddaf9f9"
+seen = "2026-12-20"
+
+[tags."release/humble/cie_config_msgs/1.0.0-1"]
+commit = "6ef5c7035db567ece22f5eeb04958cf923687642"
+seen = "2026-12-20"
+
+[tags."release/humble/cie_sample_application/1.0.0-1"]
+commit = "ea3a950b806ea05a93420ef3572c2f4954125844"
+seen = "2026-12-20"
+
+[tags."release/humble/cie_thread_configurator/1.0.0-1"]
+commit = "375f4c5acf539560c1b3d7ba16b41192999659ec"
+seen = "2026-12-20"

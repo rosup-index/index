@@ -1,0 +1,89 @@
+url = "https://github.com/ros2-gbp/lanelet2-release.git"
+
+[tags."release/jazzy/lanelet2/1.2.1-1"]
+commit = "35568a79dd5ce9e1e1d0aa22e4e06903d4a23915"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2/1.2.3-1"]
+commit = "3564143b921da32ae90109a644d67256b8901466"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_core/1.2.1-1"]
+commit = "5630708c5df854376fa1a16947d6172dc6468b1f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_core/1.2.3-1"]
+commit = "f5185021a5c7a0abbbe9d5a2b160765490cf3e6f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_examples/1.2.1-1"]
+commit = "e82ea17278cb8ee2b78d0a81a2b1e265f12f601c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_examples/1.2.3-1"]
+commit = "fac4070ae383638dd6498243b4a9fb4d094cd147"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_io/1.2.1-1"]
+commit = "3a62e4d061574a0d62757874c354ffaf6e3a4128"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_io/1.2.3-1"]
+commit = "e6890514d14b25e3d43b0d7ed9ea72d37511215e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_maps/1.2.1-1"]
+commit = "7704cae374e41e84d1549947a4c06afe5d55f061"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_maps/1.2.3-1"]
+commit = "04864d5115bad84fedaefef0a1531ae6a17293a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_matching/1.2.1-1"]
+commit = "e120080f9db30d7662445e1114d585757305a81f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_matching/1.2.3-1"]
+commit = "cb8f72c2cef5b35f1e22aa726d9b7158951cfc57"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_projection/1.2.1-1"]
+commit = "52590ef39bce10c356693a799124c8a09637168b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_projection/1.2.3-1"]
+commit = "225b1b9b3ec08513ec12e4288fb9beebeff9bf81"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_python/1.2.1-1"]
+commit = "4cfdc2c64a26f91af854d2bc8a035f2a2562e7eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_python/1.2.3-1"]
+commit = "04889ed4a15227734ad9913a9837af5aeeb15051"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_routing/1.2.1-1"]
+commit = "dbd7e7453edcca24e6a8face2b3b64f538039d84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_routing/1.2.3-1"]
+commit = "0da5226393222f0fed4c7fd707e2c020f2c7ce9e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_traffic_rules/1.2.1-1"]
+commit = "cab3d2d9315ab49c368620eae99f38e406d1463c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_traffic_rules/1.2.3-1"]
+commit = "6acf155c20e919aac1f0702c2b099cc5eea3b6da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_validation/1.2.1-1"]
+commit = "87bf0325bf0bae457a4dd104d10554118276f260"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lanelet2_validation/1.2.3-1"]
+commit = "fc05f72ccc55e7410506099c7dd150e04e88241e"
+seen = "2026-12-20"

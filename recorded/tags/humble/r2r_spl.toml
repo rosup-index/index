@@ -1,0 +1,57 @@
+url = "https://github.com/ros2-gbp/r2r_spl-release.git"
+
+[tags."release/humble/r2r_spl/2.1.0-1"]
+commit = "12ce7358216124da35c6b45b592bc0d58f578b60"
+seen = "2026-12-20"
+
+[tags."release/humble/r2r_spl_7/2.0.0-1"]
+commit = "fe195c3f16600ba08420a70138812a0e6291c0bd"
+seen = "2026-12-20"
+
+[tags."release/humble/r2r_spl_7/2.0.1-1"]
+commit = "fc993c8a678973688af81e930ef6e64d02f536b0"
+seen = "2026-12-20"
+
+[tags."release/humble/r2r_spl_7/2.1.0-1"]
+commit = "d0ddd7090299e091b34b628d908e306c39e64769"
+seen = "2026-12-20"
+
+[tags."release/humble/r2r_spl_8/2.1.0-1"]
+commit = "e12a8ebc320c23340a7f8b8e17def9cf9b741447"
+seen = "2026-12-20"
+
+[tags."release/humble/r2r_spl_test_interfaces/2.1.0-1"]
+commit = "72d177cde182a940e4b31715c410befb28716085"
+seen = "2026-12-20"
+
+[tags."release/humble/splsm_7/2.0.0-1"]
+commit = "f3f3612d0b01962550bb47bc7a58a69ca260fa2e"
+seen = "2026-12-20"
+
+[tags."release/humble/splsm_7/2.0.1-1"]
+commit = "786828cc15d86a3852e7d968a8d493d0452054f2"
+seen = "2026-12-20"
+
+[tags."release/humble/splsm_7/2.1.0-1"]
+commit = "416dd5df31b5b99c316a9b921719a89c41482240"
+seen = "2026-12-20"
+
+[tags."release/humble/splsm_7_conversion/2.0.0-1"]
+commit = "681c8105bdcf61f042284f20696ccc41ef15606c"
+seen = "2026-12-20"
+
+[tags."release/humble/splsm_7_conversion/2.0.1-1"]
+commit = "83de1531f3dc645284a7d43cc2b5620897f53205"
+seen = "2026-12-20"
+
+[tags."release/humble/splsm_7_conversion/2.1.0-1"]
+commit = "0b5b18c3cfff1fc55b0f2318a801f021207f5347"
+seen = "2026-12-20"
+
+[tags."release/humble/splsm_8/2.1.0-1"]
+commit = "fee7b4cd6ab28fed5b71bb4a46ad8420bcff534f"
+seen = "2026-12-20"
+
+[tags."release/humble/splsm_8_conversion/2.1.0-1"]
+commit = "8252a08492202fbb6582194bd7b7465435b052a9"
+seen = "2026-12-20"

@@ -1,0 +1,101 @@
+url = "https://github.com/ros2-gbp/ecl_core-release.git"
+
+[tags."release/jazzy/ecl_command_line/1.2.1-5"]
+commit = "f9f941661ee74e5aea6ea8015798ca4f7a7f6fbd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_concepts/1.2.1-5"]
+commit = "a0348c6d3a69b498f2e10dc009637ae7751e6329"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_containers/1.2.1-5"]
+commit = "b06753c443575d5f82ed4a98aa1933c674737437"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_converters/1.2.1-5"]
+commit = "2afba0633775bff93778d25664c02fdb1b7f82c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_core/1.2.1-5"]
+commit = "46da871000a3a83679269de8f8c116e49f5403a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_core_apps/1.2.1-5"]
+commit = "ba34ad25a3cf2830523653dfcf6428cc69b26adb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_devices/1.2.1-5"]
+commit = "1ad2716be394bc1c710c0983d14843e7c1edcc76"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_eigen/1.2.1-5"]
+commit = "208e5f42160f4e760287d44b5c5cd0ede3331972"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_exceptions/1.2.1-5"]
+commit = "be56e8dab26536c5577b5810ea4272f1a4542070"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_filesystem/1.2.1-5"]
+commit = "f05b4974145c3bf020724e07908c1d00e621c44c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_formatters/1.2.1-5"]
+commit = "33a563df933bc760b7baaafd8fd17f0b8267f278"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_geometry/1.2.1-5"]
+commit = "88fb603dc11bb212904342a75158fdbad487a916"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_ipc/1.2.1-5"]
+commit = "591c2d181016f5c4ea267c904d7da916fd09074a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_linear_algebra/1.2.1-5"]
+commit = "67190a8dea831f2c6b0ebf36d232d4bf5b9b58c0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_manipulators/1.2.1-5"]
+commit = "918c1d66427daaa5f9454b3fc53b1e5125c80a22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_math/1.2.1-5"]
+commit = "8c03abd2b51a5c4517c465743b82c07def3571a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_mobile_robot/1.2.1-5"]
+commit = "a9c1743d3485af826a0cfa4f960ec5af94841de6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_mpl/1.2.1-5"]
+commit = "dbcec2bc48eba197df4b3795e1fce8bb119b96ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_sigslots/1.2.1-5"]
+commit = "3538d06591cc853d4e0cdef4e822477bd8125aac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_statistics/1.2.1-5"]
+commit = "78080a935dfbc52cb865bfcf0c688bfcd3447b8f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_streams/1.2.1-5"]
+commit = "73bdd35f128030911ff03e6720e4a5178d89a226"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_threads/1.2.1-5"]
+commit = "9c8d0fd7fa1235ba4439c41fbfc2ec61bfb2d349"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_time/1.2.1-5"]
+commit = "737c5377306d2ab352553b7abac2e223d197c918"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_type_traits/1.2.1-5"]
+commit = "9344fa6b5e1d35e90a1cd7c040e3d153a8c90a47"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_utilities/1.2.1-5"]
+commit = "b5d6924f855d8ab70a7d59415fbed2d89ed6cd38"
+seen = "2026-12-20"

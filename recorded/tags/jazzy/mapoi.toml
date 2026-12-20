@@ -1,0 +1,25 @@
+url = "https://github.com/shimz-robotics/mapoi-release.git"
+
+[tags."release/jazzy/mapoi/0.6.0-1"]
+commit = "9c7c7faf72863e92136bb807380fc7138f95123c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapoi_interfaces/0.6.0-1"]
+commit = "863d67b3e7623f5f82caed4728849ca5a23e0f8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapoi_rviz_plugins/0.6.0-1"]
+commit = "c8b389ab025f2b1cebee34b49ea53a41cf5751f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapoi_server/0.6.0-1"]
+commit = "d9fbf47ecb2fca9db499dfac314ecaad18936645"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapoi_turtlebot3_example/0.6.0-1"]
+commit = "00beecd62c879926637eb0106848f027fe2a82df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapoi_webui/0.6.0-1"]
+commit = "1f3f9731d75fed8a38a576aa3d33447b5fe3bf4c"
+seen = "2026-12-20"

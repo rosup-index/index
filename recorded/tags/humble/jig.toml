@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/jig-release.git"
+
+[tags."release/humble/jig/0.0.2-1"]
+commit = "31fc99bdcfeda361864b8d32a774e2299d3c25cc"
+seen = "2026-12-20"
+
+[tags."release/humble/jig_cli/0.0.2-1"]
+commit = "4edc756a135220f00b744eb91ef99aee9d50f111"
+seen = "2026-12-20"
+
+[tags."release/humble/jig_example/0.0.2-1"]
+commit = "86a9547126163e64bd5e3ebf07835c73e8ffc38a"
+seen = "2026-12-20"

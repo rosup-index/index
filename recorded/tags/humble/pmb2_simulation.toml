@@ -1,0 +1,137 @@
+url = "https://github.com/ros2-gbp/pmb2_simulation-release.git"
+
+[tags."release/humble/pmb2_gazebo/4.0.0-1"]
+commit = "bb284569451e71c0aa4349466e08b7400251bff0"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.0.1-1"]
+commit = "63d04e47200bcf08dd1a451fb5a7f9cb19658c70"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.0.11-1"]
+commit = "7171e4ac424e414edf89f1ff348c86e4dfe85298"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.0.14-1"]
+commit = "6e676f2f41f71f6b36a15c03ed128d398b596d5a"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.0.16-1"]
+commit = "889f46d82cfb4a4fbb661a8dda931c6304a0b61c"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.0.2-1"]
+commit = "df451a243c87892cf48e951b0dcc71787426095b"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.0.3-1"]
+commit = "289382476b0d785a1cc21a04ab0d9af9125e0c79"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.0.4-1"]
+commit = "4a740d47ad1375fecdf2308dbd984a50a215d0e0"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.0.6-1"]
+commit = "798099f207f8fc5e622cc728d7dc552b54105d88"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.1.0-1"]
+commit = "a45b99ba901e442b808d5148762fcdfcf0cdfe67"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.11.1-1"]
+commit = "7c9fa4de22eb282aa17512e5e7ea7343f44a8d74"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.12.1-1"]
+commit = "700a57b8cbe569d0187912238b7539aba37c08af"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.14.0-1"]
+commit = "58de9102fe0fa95adb76b9c604046d34983c03dc"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.3.0-1"]
+commit = "23f250388a81b52a512ca234f28db81dcd7a933d"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.7.0-1"]
+commit = "b3ed169fc9bc71d452130cf49d8d7076b1acc3df"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.8.0-1"]
+commit = "13c497ee5e0b1990ff6f0b4c5c17d1a9df9c775c"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_gazebo/4.9.1-1"]
+commit = "49e2a862ca4c72e9efba11a65e0ca0942f1fabf8"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.0.0-1"]
+commit = "187a223fffe3f599e57fdc5846c5a7787880a302"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.0.1-1"]
+commit = "088ebf9eca3561c20015facd9febc5a016d6908c"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.0.11-1"]
+commit = "889456895c8d3ba4c28e2422b07f5eb7665b635c"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.0.14-1"]
+commit = "8ebd801d3f8e4ddf2b065d83bdbdc8167c73cf68"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.0.16-1"]
+commit = "0c0f99cb716ad14261bca792f18e59406d6c3f40"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.0.2-1"]
+commit = "c231d7b36e5703b11582f0bd8218f500f03ec67d"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.0.3-1"]
+commit = "1e4176105015ea16d48ee7f579cf8fa171ee8b87"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.0.4-1"]
+commit = "c5aa22088b4eebbd611ae84a6d333d4b148f0a4f"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.0.6-1"]
+commit = "547aa2be73d1a0d650ad5222201a459b591a6bcd"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.1.0-1"]
+commit = "1105e41bc4c4a170856a1e482c73befec9ccbcdd"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.11.1-1"]
+commit = "7b56538202dad3febdf2c1930b9f3c95e205449f"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.12.1-1"]
+commit = "259d2006d393c290294ff40998ec9a35b321b56c"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.14.0-1"]
+commit = "21fa85987661d5a6256d0919a015013f17865ef1"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.3.0-1"]
+commit = "1a5b7bbf7c5b788d669ebd0e3e4b14f2a7d6d3cd"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.7.0-1"]
+commit = "961bd39e51bbadd31d1c125bed987a87e2246319"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.8.0-1"]
+commit = "b7f5314f01ec95352d1a8410b325cc3741075d1b"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_simulation/4.9.1-1"]
+commit = "93537b14c6e21916eff6aec1855205ea97ccf852"
+seen = "2026-12-20"

@@ -1,0 +1,289 @@
+url = "https://github.com/ros2-gbp/marti_messages-release.git"
+
+[tags."release/humble/marti_can_msgs/1.3.0-3"]
+commit = "c35b53d0802eec6017d73b95a07cf23aba04a0d9"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_can_msgs/1.4.0-1"]
+commit = "cf1aa8fe445440b7900c02bcd305526390911fc5"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_can_msgs/1.4.0-2"]
+commit = "fba31b1d67ada152d2acfb638f2166873f0fe8bd"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_can_msgs/1.4.1-1"]
+commit = "62baa3f8eddecf434fd8fa716b5cddd38e32a200"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_can_msgs/1.4.1-2"]
+commit = "858b88a7e7ae445b3b2cfc5d5bda27c617468951"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_can_msgs/1.5.2-1"]
+commit = "ccd42da0edad047d8f402173f262f27146d0b4e9"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_can_msgs/1.6.0-1"]
+commit = "a3490f4672835f804811397c62eb44510d099eef"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_can_msgs/1.6.1-1"]
+commit = "7b06ce5c350571ddc685e8707a2061913c0596c6"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_common_msgs/1.3.0-3"]
+commit = "e0d55f3f322c4a422ba0f81640814a017c658fba"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_common_msgs/1.4.0-1"]
+commit = "1a35b525ac60f7e5387639d4c3e5285ee29bfcbb"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_common_msgs/1.4.0-2"]
+commit = "ac7451a86d892b3db7282bfad6491cdac3450408"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_common_msgs/1.4.1-1"]
+commit = "3d920735dea2a1bdab928355e3d0a30db75c043e"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_common_msgs/1.4.1-2"]
+commit = "f17ca7353219afcdeb6fbd84eb1549bd3e8eeec5"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_common_msgs/1.5.2-1"]
+commit = "c83e0645fe6f2186e751c1f4008c94d27a540530"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_common_msgs/1.6.0-1"]
+commit = "30052f31a2c3748d97a6e39c978229cf32194967"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_common_msgs/1.6.1-1"]
+commit = "1cdfbb71170cc0f501909824a6995fea69470b34"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_dbw_msgs/1.3.0-3"]
+commit = "0f466d4271431876c791811298d17a757341d171"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_dbw_msgs/1.4.0-1"]
+commit = "cee7393eff5735e7fd8f5c6e39f60109aa037ec0"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_dbw_msgs/1.4.0-2"]
+commit = "5d7c4d833bc6eb4ba90341191eb27493bc049676"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_dbw_msgs/1.4.1-1"]
+commit = "7824d8a622ddaa7784d680711ddca8a46171bd43"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_dbw_msgs/1.4.1-2"]
+commit = "24101e4b9cf1ba4dc849aa424bee2fc5dd61e424"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_dbw_msgs/1.5.2-1"]
+commit = "e964bb9896fc3058f05b76d0e30ad20ac8c622a6"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_dbw_msgs/1.6.0-1"]
+commit = "1a0b6098befd0ba10f9beef10e29f46cbfb8113e"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_dbw_msgs/1.6.1-1"]
+commit = "f876067b14a77cb7a448b4dbf92a0b1288338557"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_introspection_msgs/1.3.0-3"]
+commit = "7ca84d13561911871bb43b044d12e9264d83dd3b"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_introspection_msgs/1.4.0-1"]
+commit = "fb9c1fd28989d3e49a0b74a260331e648677bf56"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_introspection_msgs/1.4.0-2"]
+commit = "1441ab9781f889e3d8a98ea90d06a733dce8f8c2"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_introspection_msgs/1.4.1-1"]
+commit = "b162f1eeb39d72b50b4df5810517ac3f60fcc76b"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_introspection_msgs/1.4.1-2"]
+commit = "c79419e905fcaf87d9e3494b97ac8c1dea459987"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_introspection_msgs/1.5.2-1"]
+commit = "0550017cb7cc974eca93b2684873949607c064e5"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_introspection_msgs/1.6.0-1"]
+commit = "f1ac69dae80a7481aa68ed6c6a3e571c9d27d964"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_introspection_msgs/1.6.1-1"]
+commit = "9482ed0043075f81157b6d04746feae679973b43"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_nav_msgs/1.3.0-3"]
+commit = "d49395e37c4b0ce424359acb1129aec69aa06adf"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_nav_msgs/1.4.0-1"]
+commit = "ac16746f9563aabb14bda9a26b33bf2533fa3bd9"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_nav_msgs/1.4.0-2"]
+commit = "7d456bb4f9aaa48b8d6dfb1f8a1c76a91360eeef"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_nav_msgs/1.4.1-1"]
+commit = "70f681a1a77937d82c8f38ed3d63651c16ab0c13"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_nav_msgs/1.4.1-2"]
+commit = "2d2e8b9af3bf1c0dcc49d20ee1d426a019f9c36f"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_nav_msgs/1.5.2-1"]
+commit = "00740e734d600c3c5ed179ae60a7f288a79c2c06"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_nav_msgs/1.6.0-1"]
+commit = "5f4505c3a119366d31cc5d829937983e157c6ac1"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_nav_msgs/1.6.1-1"]
+commit = "3ccc52d3e316a7f982b2598eba0e1403a2c85004"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_perception_msgs/1.3.0-3"]
+commit = "581432dbe371c91f469331e3bca8efe37bd1ef89"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_perception_msgs/1.4.0-1"]
+commit = "e0f598994048b30a357328164740356a38e4a71b"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_perception_msgs/1.4.0-2"]
+commit = "73a71ccf9c24f52fa6c79fdb0fe02d827bb1a7b1"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_perception_msgs/1.4.1-1"]
+commit = "5ddb50fe1362369110f24b390455d77438b25d8c"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_perception_msgs/1.4.1-2"]
+commit = "75251d6acce7f19fd11c790dd4bbe0f7b3030c8e"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_perception_msgs/1.5.2-1"]
+commit = "f05d8906d79c71423b22a69b36209f20187661ae"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_perception_msgs/1.6.0-1"]
+commit = "4ba23166ef3cbea34da96b4888a987ebbb4a8799"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_perception_msgs/1.6.1-1"]
+commit = "fee9462eb77e5dde6da7aa642094833160420b0c"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_sensor_msgs/1.3.0-3"]
+commit = "b2d1fe86f7457f4496333d499282f76fe04f46c6"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_sensor_msgs/1.4.0-1"]
+commit = "e52b03c8df6397dcd36fd2d225859680e16fb855"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_sensor_msgs/1.4.0-2"]
+commit = "08b2e10200da904a5f46335cfe1e72d7f65d772c"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_sensor_msgs/1.4.1-1"]
+commit = "250edd89df0fd2d58ea9037bb19ff2db0d5535cf"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_sensor_msgs/1.4.1-2"]
+commit = "b51fede468abc5b8ec844d79cd637cafb91902df"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_sensor_msgs/1.5.2-1"]
+commit = "12e02a8590f416417874fd390833242f30a4a743"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_sensor_msgs/1.6.0-1"]
+commit = "49e6f3cb395a82d332a4f48638b3567b1d1ed0cf"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_sensor_msgs/1.6.1-1"]
+commit = "164d927f0e62389822225db4b091d37a20190ff8"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_status_msgs/1.3.0-3"]
+commit = "ab54c387de14dc4c8c6988d2eeece2ca37e95fb1"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_status_msgs/1.4.0-1"]
+commit = "c079c9814e696f21b4f0b55efaa9db253f34bbe7"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_status_msgs/1.4.0-2"]
+commit = "4b7ca0a408ace10948202ff6f31de8e216beace6"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_status_msgs/1.4.1-1"]
+commit = "cf6e000105e3618c2465b42cca2b5235c8548bda"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_status_msgs/1.4.1-2"]
+commit = "7e046b8fea07bbd3a32a1f46460310f150f6962d"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_status_msgs/1.5.2-1"]
+commit = "3dd8ed6514af924aef8c4ea2009c1df530f6c627"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_status_msgs/1.6.0-1"]
+commit = "197d9f198cc66409f572e99c43920f2478907e60"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_status_msgs/1.6.1-1"]
+commit = "9337b22d583ccd77ee917cb282d59062d0999125"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_visualization_msgs/1.3.0-3"]
+commit = "b791a6268731f518b451eebec204dd1c5f108f81"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_visualization_msgs/1.4.0-1"]
+commit = "4e361d3c436ddc9c06526fe4a307a594c47a685a"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_visualization_msgs/1.4.0-2"]
+commit = "312c8be0a6b780b6bcd4562224998c866b69a293"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_visualization_msgs/1.4.1-1"]
+commit = "4ed853c0ab8c01a688fb38c93b552d0a89db356c"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_visualization_msgs/1.4.1-2"]
+commit = "5900db64ac51003fc9ff8f1e1f0752ca0d637107"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_visualization_msgs/1.5.2-1"]
+commit = "1405b0c6534e80a0f5f23d5a25d5cc3cf906b6d6"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_visualization_msgs/1.6.0-1"]
+commit = "a3b4265f81b21c2984d59187358a2224a9faabfd"
+seen = "2026-12-20"
+
+[tags."release/humble/marti_visualization_msgs/1.6.1-1"]
+commit = "e901f407da64553880bd99bc539e0f78c5ec5930"
+seen = "2026-12-20"

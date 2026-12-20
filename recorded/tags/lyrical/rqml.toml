@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/rqml-release.git"
+
+[tags."release/lyrical/rqml/3.26.42-3"]
+commit = "b442e149a17b7d03409441d87ed5958cd8fc0d6f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqml_core/3.26.42-3"]
+commit = "38b0c802e6e57a4869b65906d5274511408dab9b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqml_default_plugins/3.26.42-3"]
+commit = "826d0b3350d142d8edaa1fd6237b7c9994185f6f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqml_plugin_example/3.26.42-3"]
+commit = "d06bb6adf0f1be954a0323d8d83391e3d3370912"
+seen = "2026-12-20"

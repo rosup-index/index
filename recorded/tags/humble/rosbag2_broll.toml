@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/rosbag2_broll-release.git"
+
+[tags."release/humble/broll/0.1.0-1"]
+commit = "07274724a91c0b80c852e9348acb0e2b0f261d8c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2_storage_broll/0.1.0-1"]
+commit = "a6622695f5f7e94d3a574f0f67b9a69bc216494b"
+seen = "2026-12-20"

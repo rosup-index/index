@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/fmi_adapter-release.git"
+
+[tags."release/kilted/fmi_adapter/2.1.2-3"]
+commit = "cdff069a3211f9a9f05dbb403b4bb659156eed0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/fmi_adapter_examples/2.1.2-3"]
+commit = "5154bb0e7e24ef79daeb2d6ae6dd861becb5129a"
+seen = "2026-12-20"

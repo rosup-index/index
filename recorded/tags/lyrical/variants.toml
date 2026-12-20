@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/variants-release.git"
+
+[tags."release/lyrical/desktop/0.13.0-3"]
+commit = "e7dc1d4bfb33a5d66dd4a7b3a7d2bdc40793110e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/desktop_full/0.13.0-3"]
+commit = "6b05c75867e87e46428d42437f2daff31f90c9b2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/perception/0.13.0-3"]
+commit = "fe055379fe9d97c05dc6ab7f7b050262773e31c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_base/0.13.0-3"]
+commit = "dd466d907a91b7a7d22cb99a5d3d66d95695d15e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_core/0.13.0-3"]
+commit = "69e46ec3a53d536a8a773319b34defc9e8393bb8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/simulation/0.13.0-3"]
+commit = "8bcd1f0344f9d3e8dc50fab1016efafd6bb36827"
+seen = "2026-12-20"

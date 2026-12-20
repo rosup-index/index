@@ -1,0 +1,253 @@
+url = "https://github.com/ros2-gbp/agnocast-release.git"
+
+[tags."release/humble/agnocast/2.3.2-1"]
+commit = "5ec1e01df5bdc80fd7bce014cac7a1e46c63f247"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast/2.3.3-1"]
+commit = "a0f02981466a57863658ee8078d6513146db260d"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast/2.3.4-1"]
+commit = "8f5337edebfbb2d2ed85eef75c5b355bdf045cd5"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_config_msgs/2.3.1-1"]
+commit = "ed8274d2a2b4eea1db8942392e65042574bf8e0f"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_config_msgs/2.3.1-2"]
+commit = "40e9a75abfbc28e14e814dd306b1fa45f7f5f7b1"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_config_msgs/2.3.1-3"]
+commit = "4e8ca42b3d0d459e4a187bc8c1720854b41e8d21"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_config_msgs/2.3.2-1"]
+commit = "6441ffa061a03e6edf202773632f0883f1af6682"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_config_msgs/2.3.3-1"]
+commit = "a09e2d89cf61fab3c293ab08466efa03f524e4c6"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_config_msgs/2.3.4-1"]
+commit = "63be4403042a648eb7febe5f03271519d1e732f2"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_thread_configurator/2.3.1-1"]
+commit = "a56fb7e189c4d1d7e438e27020a43544d4e8a951"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_thread_configurator/2.3.1-2"]
+commit = "0b9331b1ac5d698392b7c3104cc342e34f6357a9"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_thread_configurator/2.3.1-3"]
+commit = "7899d71cc2f6c61ba4c79af70c8a806cf3f1631f"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_thread_configurator/2.3.2-1"]
+commit = "29775a937a344f8fdf3c7b03a4927a814f2e01d0"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_thread_configurator/2.3.3-1"]
+commit = "360706666d9db45a27ceec29ed2a9133f50c61c9"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_cie_thread_configurator/2.3.4-1"]
+commit = "73d9f70f21a510ed6a416e75e5c6f4ba6c6e990f"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_components/2.3.1-1"]
+commit = "28d8380f35c1e985993294a4f9e7dda17111d425"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_components/2.3.1-2"]
+commit = "470e1277cba48a71bc1113a4f0da789d95e12620"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_components/2.3.1-3"]
+commit = "3259f3c779ee4c37401308b1d245dc9160b80e1c"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_components/2.3.2-1"]
+commit = "ea8a433b06bc8438489a8ed7a910959f961d1274"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_components/2.3.3-1"]
+commit = "46574ba8e3a3df5297513352404b838e6b234510"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_components/2.3.4-1"]
+commit = "df05ec8dbd11ff0d11def1f3f2b36d298afe5f8d"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_e2e_test/2.1.2-1"]
+commit = "777508807482662f9f243791b46128fb1456d7cd"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_e2e_test/2.3.1-1"]
+commit = "f133ef3566456768f5b53b8410d38ce35446a11b"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_e2e_test/2.3.1-2"]
+commit = "0710bdc1439bf354c34207b75921a39e46271d32"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_e2e_test/2.3.1-3"]
+commit = "85fa7ed1b9401c60a63c1309e0517f3309188540"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_e2e_test/2.3.2-1"]
+commit = "c4e9e190fdbd05c6932ebfdf672bf2b8d93c023f"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_e2e_test/2.3.3-1"]
+commit = "8b414ef181ec2a3bdc0fc2ef8d746fcaa0f98081"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_e2e_test/2.3.4-1"]
+commit = "d5e7541855b4f7619e4e46b17e2977227c5126f3"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_ioctl_wrapper/2.1.2-1"]
+commit = "4db639a0afe80f8daee31a771d110d5d1de7abd1"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_ioctl_wrapper/2.3.1-1"]
+commit = "04684e7ede6cd4ec63908da987630bd14bda5823"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_ioctl_wrapper/2.3.1-2"]
+commit = "13552ad91d376f162ac417891ec53d9c74e40f70"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_ioctl_wrapper/2.3.1-3"]
+commit = "8eb270b53a924b805d25ee261e44e81917d9562b"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_ioctl_wrapper/2.3.2-1"]
+commit = "98da0a8a19495683f81bc3808177b704e0a0282a"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_ioctl_wrapper/2.3.3-1"]
+commit = "026acd0e93d39c493e86a3a33b37184d44e3c1ef"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_ioctl_wrapper/2.3.4-1"]
+commit = "9b210bef9d1a69ddec7638bf638d1959b10fc453"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_application/2.1.2-1"]
+commit = "cb6a71ae11e41fb2b3ebcb3552ca7c4f3fff47d6"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_application/2.3.1-1"]
+commit = "8ca7362b20e20b35a9a4102f323c3dc74d84a256"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_application/2.3.1-2"]
+commit = "726efc27ab94c3203f4f35e78ddb0561313780d6"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_application/2.3.1-3"]
+commit = "e9460ed2ac2a8506f3df6076b08fea7f9b5c4eaa"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_application/2.3.2-1"]
+commit = "3762c594041f2c5a6b4df4e4e1bb1b7ff442facb"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_application/2.3.3-1"]
+commit = "f222dfb5ce33aa7fd84b3fc848a8a11043ef5f38"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_application/2.3.4-1"]
+commit = "ca65b340511af317eec4b58be56e0db5b40cdef6"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_interfaces/2.1.2-1"]
+commit = "f9b0d155184b186f10ad61c80e382a1c935d829a"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_interfaces/2.3.1-1"]
+commit = "cb1d6ccad9f49bb6a2bd6fea43ee1666b0d4030c"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_interfaces/2.3.1-2"]
+commit = "99f0c7ebebfe7e208281c9a715abb0cf0b767c59"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_interfaces/2.3.1-3"]
+commit = "974e48bf9e10000c310b1a9b5084a927004fbd5c"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_interfaces/2.3.2-1"]
+commit = "510c9105d4826219f3553aad45df538cb8bb71aa"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_interfaces/2.3.3-1"]
+commit = "96fa56f9d9f3acf575f33e7af3cabd30cf219d5e"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocast_sample_interfaces/2.3.4-1"]
+commit = "8f3d84f958ffae664ad453d4d78f25cf560401b5"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocastlib/2.1.2-1"]
+commit = "7ba3475d856fdee4e25cde0092493e813d451339"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocastlib/2.3.1-1"]
+commit = "0dc68a16355f23983f41dfe8fd6d013d617aff12"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocastlib/2.3.1-2"]
+commit = "f85ff2af76ae1a1e3d2cc3e8e385eca0cc187bdc"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocastlib/2.3.1-3"]
+commit = "c06fe65efbe37e32b11396ab01194756d317c58a"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocastlib/2.3.2-1"]
+commit = "19ebea246de2bb4a2b63b7bcba745f58c5a4a476"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocastlib/2.3.3-1"]
+commit = "c372b021b17da93cbfe4e81531889dd8abcd5aad"
+seen = "2026-12-20"
+
+[tags."release/humble/agnocastlib/2.3.4-1"]
+commit = "7f5f1ec1002b234e214ad7055d2f97f5aad2b603"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2agnocast/2.1.2-1"]
+commit = "aae6648c3b6b93721034759399e1a60be97d27d5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2agnocast/2.3.1-1"]
+commit = "f89fd0aff288093f97a185b7d58e116809075be9"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2agnocast/2.3.1-2"]
+commit = "66c0ad27de060a1567765a98a8802994077b10c0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2agnocast/2.3.1-3"]
+commit = "384db18274edb672ca1a4d4d523ddbce05ff6b17"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2agnocast/2.3.2-1"]
+commit = "2009f5c8d60e3780a395c7e16709a1f3cdb841dd"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2agnocast/2.3.3-1"]
+commit = "9572d174d2c6c7901224851e6501946654a490c8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2agnocast/2.3.4-1"]
+commit = "4b22bbcc975d91a5bf2bf32c07a7ea034ca8ab07"
+seen = "2026-12-20"

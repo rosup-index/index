@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/image_common-release.git"
+
+[tags."release/kilted/camera_calibration_parsers/6.1.0-2"]
+commit = "629198009c77f9f32bd2ae63462172cd3772be60"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_calibration_parsers/6.1.1-1"]
+commit = "12dcf3d2f2a0a2b8dd6e4ae3a54573296b686ed8"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_calibration_parsers/6.1.2-1"]
+commit = "81f94e90a4c96149a0056a79f0c3a684bf8cc51d"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_calibration_parsers/6.1.3-1"]
+commit = "e4d93f1d718a42a6ff30d2c22095ed463b0449d8"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_calibration_parsers/6.1.4-1"]
+commit = "cf8f92856e21e8905b2c68bc3be537577be27fc9"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_info_manager/6.1.0-2"]
+commit = "48988ce5edd19c9c769d7a6b795daf76fcc42ef2"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_info_manager/6.1.1-1"]
+commit = "49bd41c22c9ac32753a267ca94e19b3cdaeaec81"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_info_manager/6.1.2-1"]
+commit = "6505c97e74cbe6ee71088669d276d3dc1c6d9ee0"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_info_manager/6.1.3-1"]
+commit = "0843d4347453457228236cc3512ea7ce5040aaad"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_info_manager/6.1.4-1"]
+commit = "f27e4eb015cbf6bf34710dc7f07d8d5ff4ea2019"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_info_manager_py/6.1.0-2"]
+commit = "fdf0969b4d650f359ab8443a2b542c441c459a13"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_info_manager_py/6.1.1-1"]
+commit = "ec6cc23dceb2ec0f2c6c38f293d591f1469dd23d"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_info_manager_py/6.1.2-1"]
+commit = "724b94b06d8394f0efe1471a980bbedeebe39b42"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_info_manager_py/6.1.3-1"]
+commit = "8ea7da5799315dc6f7a24170389f9fc961586824"
+seen = "2026-12-20"
+
+[tags."release/kilted/camera_info_manager_py/6.1.4-1"]
+commit = "0950150a2ba90382d895835514edeaabc0b49e1e"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_common/6.1.0-2"]
+commit = "b4a8aafa00741fbb143cf0d77c79b62509a6445a"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_common/6.1.1-1"]
+commit = "813bb95d682c1717d8d34805a708f67056d2dcd9"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_common/6.1.2-1"]
+commit = "c45c1517a24ba5f8dcf62283d20bfab80ec153f0"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_common/6.1.3-1"]
+commit = "7e273f4cddbc0c094721f81be759ae3d42208b58"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_common/6.1.4-1"]
+commit = "c75ecd3fccd19d16e69ee661c409f147d85ec4ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport/6.1.0-2"]
+commit = "d56dbd1b5c6be2e7498792e4a93561a9eafe304f"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport/6.1.1-1"]
+commit = "6d77392f64732245d657a87f35d95128bc726fde"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport/6.1.2-1"]
+commit = "ae3b761d7921038523448ea095d45b244548d89d"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport/6.1.3-1"]
+commit = "aba3dbfcbc8aa59b005d1c2ed11d25f186d07c0c"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport/6.1.4-1"]
+commit = "d40cda15be4cf9cefcf1829de73d2969e3349f99"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_py/6.1.0-2"]
+commit = "f74525c352e51398bd05b7e2c1e49284534dc26e"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_py/6.1.1-1"]
+commit = "34122de9829ae445a803d01bdc01ed8fd99e5d1a"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_py/6.1.2-1"]
+commit = "abff6ce66819527c89b8d0a4aae4d6ac1d39099e"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_py/6.1.3-1"]
+commit = "a6b1a31f6e63b3149903b09e8bf1c1f6391ce11d"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_transport_py/6.1.4-1"]
+commit = "3a3820f1baabe0ca46771f40fca8b94c589b812c"
+seen = "2026-12-20"

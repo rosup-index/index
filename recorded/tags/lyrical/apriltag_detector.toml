@@ -1,0 +1,21 @@
+url = "https://github.com/ros2-gbp/apriltag_detector-release.git"
+
+[tags."release/lyrical/apriltag_detector/3.0.4-3"]
+commit = "5ca0f0b3125414e2b44c06df5f17f40e64c17ec8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/apriltag_detector_mit/3.0.4-3"]
+commit = "aece4046cdc54f91c1d335279a5ab9251c3ff4de"
+seen = "2026-12-20"
+
+[tags."release/lyrical/apriltag_detector_umich/3.0.4-3"]
+commit = "3e1e2d8726b6044db49eed2e781cff0e2b0ea24e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/apriltag_draw/3.0.4-3"]
+commit = "8b56a382619c1b08f67843344a6cf59bdf5976a4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/apriltag_tools/3.0.4-3"]
+commit = "c1e670dc87db77ba8af05aff42d275e616e48fb1"
+seen = "2026-12-20"

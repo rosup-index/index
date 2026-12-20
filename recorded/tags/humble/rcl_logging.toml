@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/rcl_logging-release.git"
+
+[tags."release/humble/rcl_logging_interface/2.3.0-2"]
+commit = "b10413aa7ccd56dc47ac8f8504860ddcb0dc5a66"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_logging_interface/2.3.1-1"]
+commit = "0a993aadebdf589566ddac5e146b8270d7383e39"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_logging_interface/2.3.2-1"]
+commit = "a2c24d74fa483906a328dee48ffb8bfadc79ba70"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_logging_noop/2.3.0-2"]
+commit = "d5b8d2819be3a36c9983342e1490561c73c2a2ff"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_logging_noop/2.3.1-1"]
+commit = "8fc4653759f7c6c2b5d0cb0e5ab6346ce4bf6a13"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_logging_noop/2.3.2-1"]
+commit = "49ff1d60e9f0037f2406f8072f8d70b66dbed91f"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_logging_spdlog/2.3.0-2"]
+commit = "94331206de51f273253d26f78ea39cc0c27e3f75"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_logging_spdlog/2.3.1-1"]
+commit = "de9bb38d1f12fbcdbd476ad54a86449bb29d2e5f"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_logging_spdlog/2.3.2-1"]
+commit = "a4bc7367d0e0aef1da3bfc7966e2be5420b54d78"
+seen = "2026-12-20"

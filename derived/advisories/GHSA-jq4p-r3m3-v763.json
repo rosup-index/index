@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-jq4p-r3m3-v763",
+  "modified": "2026-11-25T08:12:24Z",
+  "published": "2026-11-25T08:12:24Z",
+  "summary": "Out-of-bounds read in the WebSocket handshake parser on 32-bit platforms",
+  "details": "Notes: Only 32-bit builds are affected, for example Windows x86 (Win32) builds and Linux armhf or i386 builds such as\n32-bit Raspberry Pi OS. 64-bit builds are not affected. The Debian/Ubuntu packages `robotraconteur` and\n`python3-robotraconteur` for 32-bit architectures are built from the same source and are affected.\n\n## Severity\n\n**High, CVSS 3.1 7.5** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H`\n\n- AV:N / PR:N: WebSocket upgrade requests are accepted on the Robot Raconteur TCP port and parsed before any\n  service session, TLS or authentication.\n- A:H: the parser reads far past its buffer, which in practice crashes the process.\n- No data is returned to the peer, so no confidentiality impact was found.\n\n## Weaknesses\n\n- CWE-125: Out-of-bounds Read\n- CWE-681: Incorrect Conversion between Numeric Types\n\n## Description\n\nDuring the WebSocket handshake, Robot Raconteur reads the HTTP request (or, in a client, the HTTP response) into an\n8 KiB buffer and looks for the empty line that ends the header. The search result, a `size_t`, was stored in a\n64-bit signed integer and compared with `-1` to detect \"not found\". On 64-bit platforms the \"not found\" value\nconverts to `-1`, but on 32-bit platforms it converts to 4294967295. A read that did not yet contain the end of the\nheader was therefore taken as a complete header ending about 4 GiB into the buffer, and the line parser read far\npast the end of the buffer.\n\nWho can trigger it: any peer that can open a TCP connection to a Robot Raconteur TCP transport on a 32-bit build,\nby sending a WebSocket upgrade request whose first segment does not contain the end of the header. A malicious\nserver, or an on-path attacker on an unencrypted `rr+ws` connection, can do the same to a 32-bit client.\n\n## Workarounds\n\n- Restrict network access to Robot Raconteur ports (by default TCP 48653) to trusted hosts.\n- Use 64-bit builds.\n- Requiring TLS or user authentication does not prevent the issue, because the handshake is parsed before\n  authentication.\n\n## Fix\n\nThe search result is kept as `size_t` and compared with `npos`. Fixed in 1.3.0 by\n[`115e66c65f`](https://github.com/robotraconteur/robotraconteur/commit/115e66c65f64e2bb4c27fe7503ec0de225f069e0) \"websocket_stream: compare HTTP header search results with npos\".\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.3"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.3"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.3"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.3"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.3"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-jq4p-r3m3-v763"
+    }
+  ]
+}

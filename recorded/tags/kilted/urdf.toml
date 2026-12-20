@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/urdf-release.git"
+
+[tags."release/kilted/urdf/2.12.2-2"]
+commit = "22b9fb7f7a79d094b4341b26e6fac64e6b7e7ef6"
+seen = "2026-12-20"
+
+[tags."release/kilted/urdf/2.12.3-1"]
+commit = "9e3ae7503a81bb9350e8bc1d763d8ec0e73444ea"
+seen = "2026-12-20"
+
+[tags."release/kilted/urdf_parser_plugin/2.12.2-2"]
+commit = "87fa0e06a160f7fb73410675457338bbeb8b9bd8"
+seen = "2026-12-20"
+
+[tags."release/kilted/urdf_parser_plugin/2.12.3-1"]
+commit = "c921a1119485eb8b725ef321ae04cd9fd27573bd"
+seen = "2026-12-20"

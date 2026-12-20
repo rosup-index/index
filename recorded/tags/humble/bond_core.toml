@@ -1,0 +1,117 @@
+url = "https://github.com/ros2-gbp/bond_core-release.git"
+
+[tags."release/humble/bond/3.0.2-2"]
+commit = "6403980e2a779fdeec1d3397ab65ff1e2730c59a"
+seen = "2026-12-20"
+
+[tags."release/humble/bond/3.0.2-3"]
+commit = "737763f459640e20bc0519f346c7ba7931e98938"
+seen = "2026-12-20"
+
+[tags."release/humble/bond/4.1.1-1"]
+commit = "63412bb21f38f8d27d3387b789f988c1ce9b3eae"
+seen = "2026-12-20"
+
+[tags."release/humble/bond/4.1.2-1"]
+commit = "ebfa62e07b5ee9f61b710db185370cc7bff03707"
+seen = "2026-12-20"
+
+[tags."release/humble/bond/4.1.3-1"]
+commit = "bfef8e183cf34e9df32e567e75e0cc62ed8631ee"
+seen = "2026-12-20"
+
+[tags."release/humble/bond/4.1.4-1"]
+commit = "95f6ac02ef1a84d0267e9fdeea325964e9397e57"
+seen = "2026-12-20"
+
+[tags."release/humble/bond_core/3.0.2-2"]
+commit = "e5449cac803c73e2c5a08f05b681b9f3bb874b3e"
+seen = "2026-12-20"
+
+[tags."release/humble/bond_core/3.0.2-3"]
+commit = "dbc98e24eeda8b1c2c59fd91c4018892778e1ec2"
+seen = "2026-12-20"
+
+[tags."release/humble/bond_core/4.1.1-1"]
+commit = "cb4b0843c7264fefbf4f8db5bccc969f09418ed9"
+seen = "2026-12-20"
+
+[tags."release/humble/bond_core/4.1.2-1"]
+commit = "055aec86f08ec163e0cc541a1d60b9d64b488faf"
+seen = "2026-12-20"
+
+[tags."release/humble/bond_core/4.1.3-1"]
+commit = "4389c6eff57371311e4d6dad1be12d5f5eb2754c"
+seen = "2026-12-20"
+
+[tags."release/humble/bond_core/4.1.4-1"]
+commit = "3d518641a3bd1ffa7ca4f7d5b18fc6ae813f06c2"
+seen = "2026-12-20"
+
+[tags."release/humble/bondcpp/3.0.2-2"]
+commit = "b7eb16cbc254ab84e6a3cd095e0dd07f300a2ca6"
+seen = "2026-12-20"
+
+[tags."release/humble/bondcpp/3.0.2-3"]
+commit = "8e4b4113fbaffdb919ad17b828b46c5af2c46ba8"
+seen = "2026-12-20"
+
+[tags."release/humble/bondcpp/4.1.1-1"]
+commit = "f197bb90fabb97e9ec3413d986869b6d0803dc44"
+seen = "2026-12-20"
+
+[tags."release/humble/bondcpp/4.1.2-1"]
+commit = "8092ad6897593f03f1ac49e5bb86d95487ac0ed5"
+seen = "2026-12-20"
+
+[tags."release/humble/bondcpp/4.1.3-1"]
+commit = "b7b3d0430ca0cde05e8f05e92fbac9f6f2dd000b"
+seen = "2026-12-20"
+
+[tags."release/humble/bondcpp/4.1.4-1"]
+commit = "a0d5b8aff268b727a8fc4a719f4718475c0bf434"
+seen = "2026-12-20"
+
+[tags."release/humble/bondpy/4.1.1-1"]
+commit = "a3bd686088b67a22cdaf7e0bfe5276608885667a"
+seen = "2026-12-20"
+
+[tags."release/humble/bondpy/4.1.2-1"]
+commit = "4d531243522516fc154a59c195cb8663f489357c"
+seen = "2026-12-20"
+
+[tags."release/humble/bondpy/4.1.3-1"]
+commit = "f1f86d2928a736d9c6a4999b95f82b6ee3817548"
+seen = "2026-12-20"
+
+[tags."release/humble/bondpy/4.1.4-1"]
+commit = "96cab083b5dd1a3dba609ef3aa50395c291b21d5"
+seen = "2026-12-20"
+
+[tags."release/humble/smclib/3.0.2-2"]
+commit = "d27734df0c897e795da039814e35a1a9a7483232"
+seen = "2026-12-20"
+
+[tags."release/humble/smclib/3.0.2-3"]
+commit = "b4d41c88014e733446a0b6244159d984a2457835"
+seen = "2026-12-20"
+
+[tags."release/humble/smclib/4.1.1-1"]
+commit = "25539859595a59997e6a1e7a8fcfbaa882bb9c49"
+seen = "2026-12-20"
+
+[tags."release/humble/smclib/4.1.2-1"]
+commit = "52b5e4ba53ff795e5e38121df47bbcdeaab8710c"
+seen = "2026-12-20"
+
+[tags."release/humble/smclib/4.1.3-1"]
+commit = "36f540e39d51e1524c570d2e6348489e69b2e4f9"
+seen = "2026-12-20"
+
+[tags."release/humble/smclib/4.1.4-1"]
+commit = "0ece48e09e70b51f63ae2346bd4fc7bf92c376b8"
+seen = "2026-12-20"
+
+[tags."release/humble/test_bond/3.0.2-2"]
+commit = "3a2071192369ca9f2edd288d2c3d0f2af6e3b808"
+seen = "2026-12-20"

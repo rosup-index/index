@@ -1,0 +1,89 @@
+url = "https://github.com/ros2-gbp/scenario_execution-release.git"
+
+[tags."release/humble/scenario_coverage/1.2.0-1"]
+commit = "756c2df951f4dbb698c1a34359737d87bc469b96"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution/1.2.0-1"]
+commit = "9eaacf04d479a58b40866d561aba54a24a5b7377"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution/1.2.0-2"]
+commit = "9a7a96b043aa6e2f78115ea22c5280b02ff22372"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_control/1.2.0-1"]
+commit = "baa3f15bc1915d08da24ed12a1cab63cb4196428"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_control/1.2.0-2"]
+commit = "7c7778dfb8eeb0782207fdd1bed4e6c930665cc1"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_coverage/1.2.0-2"]
+commit = "8b4c6d1894222d196284e700d83c2ddfeeb448a7"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_gazebo/1.2.0-1"]
+commit = "1a94dab70e3657e74f1efe6c0f922ed3b79f6cda"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_gazebo/1.2.0-2"]
+commit = "13f57e351fa6c91464265a5adf7862216479195a"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_interfaces/1.2.0-1"]
+commit = "e0c8f093bb1e516ec5c8330d15138693f625ab87"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_interfaces/1.2.0-2"]
+commit = "f563bfc45906453ee62c482fd786cd6fc46529c2"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_nav2/1.2.0-1"]
+commit = "d670b1b98c153d41ac89a5ffb87c0cb10ef76cb0"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_nav2/1.2.0-2"]
+commit = "ec43f58556ff8f986d586a71f603faa662884994"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_os/1.2.0-1"]
+commit = "7ccd6e4959857ba5015ff84b2f300d52f44be460"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_os/1.2.0-2"]
+commit = "34ed64db93a0345bd1295e1fbb0a025a099d3161"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_py_trees_ros/1.2.0-1"]
+commit = "eafd1d805c38ce869a23626175f918589afbcfc0"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_py_trees_ros/1.2.0-2"]
+commit = "07652a827fdc7b784c8f37ffd215cd533830975a"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_ros/1.2.0-1"]
+commit = "b4721daefd7e9175ec35cf0d838ee2350c362239"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_ros/1.2.0-2"]
+commit = "bde3cc436dfc818b32e7e47337af862a871f1ba8"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_rviz/1.2.0-1"]
+commit = "fcdcccf2405e505d2f44178171c247fc58b71a47"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_rviz/1.2.0-2"]
+commit = "6e0896199e046f9ccff0017f9636403d0138b1e5"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_x11/1.2.0-1"]
+commit = "9f9790779688b126ee75fa9e0a711c3e81e8db4b"
+seen = "2026-12-20"
+
+[tags."release/humble/scenario_execution_x11/1.2.0-2"]
+commit = "a1fe8c520f4e9e3e0ccc1c5c8f896ec6f47986c0"
+seen = "2026-12-20"

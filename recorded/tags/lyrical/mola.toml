@@ -1,0 +1,973 @@
+url = "https://github.com/ros2-gbp/mola-release.git"
+
+[tags."release/lyrical/kitti_metrics_eval/2.7.0-3"]
+commit = "c545582bbf56072487f59dca2e3b9b54bbbd7fe8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/2.7.0-3"]
+commit = "dac08ad6e6d51217e20d5be6fde61f5eb7c0f9e6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/2.9.0-1"]
+commit = "dd296094f9a5f6b8bb03499f6d881e10ed7440e2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.0.0-1"]
+commit = "782ced9c67bd6dd8a664dfb4b538cd8f059e6e79"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.1.0-1"]
+commit = "86e2b2b4731c99692a6efb56a8af57d8383f05a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.2.0-1"]
+commit = "8abb32d81401a8bc24b9b369173638fe2f38ffa1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.2.1-1"]
+commit = "ca7f721fe07e8f432ff7178210e6ed7ce5ea6c66"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.3.0-1"]
+commit = "5c686af847da640c06334b9f8a2330bdf951ea8d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.3.1-1"]
+commit = "8e7da9e54b7b4ef3dcb1fe92e8b5b9798e540b5e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.3.2-1"]
+commit = "dd6c8a42d297083d5eb2b2d93294d2214142f628"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.4.0-1"]
+commit = "1948c4face71049b57fa0e204cab3a40b746a735"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.5.0-1"]
+commit = "28a25d621a3412c38143d65d2c55c26d52c33d61"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.6.0-1"]
+commit = "606971d64a9f0ae4cb0d99a106a9c07371ad3c06"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.7.0-1"]
+commit = "a7f3d94ea6c23194e01b2dbb3d98db94066d636d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola/3.8.0-1"]
+commit = "40cc4b191b45c912447259065c8982f749d3cf3d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/2.7.0-3"]
+commit = "4888714fd3d354378b8e88855e88d7111b8c5680"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/2.9.0-1"]
+commit = "62cc24aa1bed7b891d13e3596360f7cda00b54ad"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.0.0-1"]
+commit = "7e194e021098698a0f4bdb1a51a2b98e1acfbd91"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.1.0-1"]
+commit = "caafd71c2d168c5b172ab07b6989ebe7fd7e232e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.2.0-1"]
+commit = "6888eceb5aa204b191a78c2efcaf8792b17b6a7f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.2.1-1"]
+commit = "dc358cd4281d08806ba97f04af9ac5ee03f5b536"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.3.0-1"]
+commit = "271edd8bb7792fb41b13f6f9706983ca46b60bec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.3.1-1"]
+commit = "1800cf2b64730b49ba1b14e6f2c50e934a2af42b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.3.2-1"]
+commit = "f186dc49835e62f95e3e5200b845e45cb7ea1d79"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.4.0-1"]
+commit = "fc85533bcada8f5d5ace0de0cdf9ae13d969cdc8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.5.0-1"]
+commit = "375cf5bae619fd4bf5bc8de5a2180ee3a1e596f0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.6.0-1"]
+commit = "11a1526729d00c92671fa0dac4c3aa8532dd0878"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.7.0-1"]
+commit = "4e96cd918b27843957bbd2d73e78d504a9ac6d8e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_bridge_ros2/3.8.0-1"]
+commit = "5a2d4541b9fd4ccc32e1613cdf10621e6afc830a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/2.7.0-3"]
+commit = "b6a0f924b4d8498c7d875eba85614de1bb7ddf77"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/2.9.0-1"]
+commit = "31f8389cd62d3e2997f931d6b29dcb7afd0c4527"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.0.0-1"]
+commit = "b64f8c37ab14a838f777c20db9490ca8a0ea995b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.1.0-1"]
+commit = "10c01764138c991e6bfdb865f77ebf70c4d856ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.2.0-1"]
+commit = "d5dd14823a5f8217c4210e31d949117a6153005e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.2.1-1"]
+commit = "4c66fa6002588748f235f14603592b607134adc3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.3.0-1"]
+commit = "1caf0b159d0ad900b6f691cc61e280a97f13ffc9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.3.1-1"]
+commit = "41131ace4f65c3e7e46a267cb4de2fe7ff17d70d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.3.2-1"]
+commit = "ff283f57e61620d35d6e346a4401e0473c2ccec0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.4.0-1"]
+commit = "1ea2e63c873236546b85a5277c22a3dc1f332c52"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.5.0-1"]
+commit = "54ec805fa718e2a480147fd655525f68c6830332"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.6.0-1"]
+commit = "3e65e67a65ad718fc37e2ed063a612611f76740f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.7.0-1"]
+commit = "24d1e4ac49624f7795a783a7c1062aaf6206f133"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_demos/3.8.0-1"]
+commit = "b93d1fffcd5be1c22d7831be14093c57fc1ff94c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_euroc_dataset/2.7.0-3"]
+commit = "281e3278f1b9ee1650cd371f52b8d00471a4f930"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_kitti360_dataset/2.7.0-3"]
+commit = "5cc133d544b8642c46413bc1eb27f158b42e6a54"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_kitti_dataset/2.7.0-3"]
+commit = "e99fe1511867a293219b86bad58947146218000a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/2.7.0-3"]
+commit = "87e8785f75609b6103d794b84bac0f3888bb55cc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/2.9.0-1"]
+commit = "c2edc17bfa662b0d4183403c0f6c041dfd498474"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.0.0-1"]
+commit = "3906d0dc8b84d49d4fe9048486824dc11ebbd2a0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.1.0-1"]
+commit = "209a01a1cc1fb1881ac1e2d29d1de4911990e78e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.2.0-1"]
+commit = "44a76382c8f00b1c63f1f714622175fd015534dc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.2.1-1"]
+commit = "158dfe36a072c4b4a769d8499fcfe34f2233afdd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.3.0-1"]
+commit = "c23a157cbd5de121c451bba54e1cf7810da95df2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.3.1-1"]
+commit = "85bedace79475375e0a7d5c7ae68af7e29bd403e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.3.2-1"]
+commit = "614e72a6078938712afdb931c2545adb4ecd8449"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.4.0-1"]
+commit = "87a375fa72d180c83a379a3173e926d52747220f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.5.0-1"]
+commit = "d758d0bd37fc301189cfd8110b1bc67c2dfedf59"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.6.0-1"]
+commit = "383b74ebb88ddbc5be19b62265d7a3d755f4ec68"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.7.0-1"]
+commit = "1776edcd05b41478b122ed0628f2df90e84abe8d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_lidar_bin_dataset/3.8.0-1"]
+commit = "213754bfdc53d43d032bdfb0fcfbb691379608a1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_mulran_dataset/2.7.0-3"]
+commit = "7854cd57102a834656ecfa70fd8058c9e6f592a5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_paris_luco_dataset/2.7.0-3"]
+commit = "8d5b8238cf85eb616e33765b98663b9aecf1bcb2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/2.7.0-3"]
+commit = "adf002938208987c69c6ede299c26426afb2a92f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/2.9.0-1"]
+commit = "ebd98ad99ac8430494589aca71a1bd811515b94a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.0.0-1"]
+commit = "bf519b5514eea156af42867519f2edf09d56396d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.1.0-1"]
+commit = "14798fbf066f0cd468758bf13be90a500e6f897a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.2.0-1"]
+commit = "8bc281cdc6d1a8943ba7e6169383fd428870b9ad"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.2.1-1"]
+commit = "b6563170df690a65b1cbb51b8bf6ee3a0cba6896"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.3.0-1"]
+commit = "397e5cbd962b28899790ece82a19b37290feefe1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.3.1-1"]
+commit = "586dc5ea90219da244b167e8ec84ed46d7f4e832"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.3.2-1"]
+commit = "e1a326fa1648587601fb7b1df173abd1723fe48c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.4.0-1"]
+commit = "cf935cc2d175e2c5ca5ab614d27b91b0ce27484f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.5.0-1"]
+commit = "fdffcdb5460a5e2daa5f0160e9f99b570beda90f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.6.0-1"]
+commit = "a749c7237e3f20d706c06a605dbcf747f3ae9e0d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.7.0-1"]
+commit = "e54ccef234fb50b7c2376a11106b37bcfa24c402"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rawlog/3.8.0-1"]
+commit = "fa0901c782559efa7babdbf8d42538d0707e4839"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/2.7.0-3"]
+commit = "ce3b3152132c6754ae678fd00687d64c2b54a753"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/2.9.0-1"]
+commit = "4911977b6840cd20fca25235bf9bf14155b915c8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.0.0-1"]
+commit = "ce217f6af9c3ae86df51650e9560559ada8edec7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.1.0-1"]
+commit = "1a0275808215cdea5fe4e0edec957f2d3ad0d657"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.2.0-1"]
+commit = "7b578fa9b2a948aeab6f50f9f8f3957a42c59636"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.2.1-1"]
+commit = "c784c43921a4982ddf9e5008f76efe10c03a5d74"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.3.0-1"]
+commit = "deed5027398e0bcd2fec39aefd038619e3e06a53"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.3.1-1"]
+commit = "e31ecabe775f7726063b536f097fc7bae28d29fd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.3.2-1"]
+commit = "47e5b6a2de5f8ffdca90acdafcd2d33db58c5efe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.4.0-1"]
+commit = "0746207bf25d8fee0830aa99327ece5fd578b52f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.5.0-1"]
+commit = "3af44427ca56a0b75e36acd05ff0d5977ffd3e6b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.6.0-1"]
+commit = "b6ca22f4090609778ea587d94b841b409fa31c2a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.7.0-1"]
+commit = "c243dc8d4e05af238568ec741f9a40cb2ffd0f35"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_rosbag2/3.8.0-1"]
+commit = "6170d8e2dc32a9e36e936018375bcd56523f0759"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/2.7.0-3"]
+commit = "0bc276f9de41ad1f88a0f5c5ddddf97af9b8ca38"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/2.9.0-1"]
+commit = "508e5659f5a5f32f5bb4ba6cd515308d3f973652"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.0.0-1"]
+commit = "0525a757dd044fd81684382c9b2ab93914f416eb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.1.0-1"]
+commit = "aea99ba59238eb15464b1ed82f74072981414ae1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.2.0-1"]
+commit = "8586ee3888b8720e8e0d4cfaed2cb888a20e9c4a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.2.1-1"]
+commit = "09840ed455c7c34f2e97f9e2aa7ea417eced93a8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.3.0-1"]
+commit = "008afe800eec1b4922286d7a4f8588d3b41bdc8f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.3.1-1"]
+commit = "17d2701559ecce3e3b215beb9f40782f73212548"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.3.2-1"]
+commit = "61629ca167ced0e52b2d49c674e4d9d3d8c40507"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.4.0-1"]
+commit = "b3a4c2977fc597b64831c1763c4e831627e6b204"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.5.0-1"]
+commit = "e7b86ecc47af8cefcbe9f18d361ad60cfc4729ff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.6.0-1"]
+commit = "246423d74534e50efa2bddd652b2e2d664fde039"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.7.0-1"]
+commit = "a5fd3f581d4db283645385bdfe2df312a9d511ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_input_video/3.8.0-1"]
+commit = "634424859da5660c6860983f153b94087e40fc07"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/2.7.0-3"]
+commit = "6bdb1b0f49b1cac36bd1336281ad9709cf55eb0f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/2.9.0-1"]
+commit = "231b6bb69ae2700c21ad5be23ce42a10e20afdb1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.0.0-1"]
+commit = "6ef3c21f22250141a73cbeac641a69bf0f728349"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.1.0-1"]
+commit = "da418fa0d4c185e5b202c34f1a2aad490c856dce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.2.0-1"]
+commit = "168af536587e08a10bbdd0c64a3b9ca172b8f1ae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.2.1-1"]
+commit = "3b67dd92ab8c9ea7bcda03b008dbf96ef5d4eed8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.3.0-1"]
+commit = "80eba50e71fc22cc7c1114fa9e9779c4de0a6acf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.3.1-1"]
+commit = "a2705d0a7e38c7d4ac634b259773fe87e4ed75cf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.3.2-1"]
+commit = "3e5a51d4c9e99db75aaa51595640924e6a1032de"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.4.0-1"]
+commit = "8c70aad6f4749aa177711ddbf3c2b2cc46b0a586"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.5.0-1"]
+commit = "7a21bce774e8cf432fddb4f3f5ee311d89638b22"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.6.0-1"]
+commit = "2c1af9a5eb6bd30c86ca4754fdcac8f961323bf3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.7.0-1"]
+commit = "ace1a4a952240016186f2671499e5bb283a8d440"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_kernel/3.8.0-1"]
+commit = "c2d3f2402abd564ca2319914f8512ab0c81ac543"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/2.7.0-3"]
+commit = "22bfcbf026aeef82dfa11b92b390793c6bca8c0c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/2.9.0-1"]
+commit = "0a541e8b29d1f1275485a0a3ee0c3b91ffb63549"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.0.0-1"]
+commit = "c1dcda694cb743255f6e2021f0d217adebb8ccb4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.1.0-1"]
+commit = "cc231cfd27b219fb6979ec6ed3d9c31d06eb1739"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.2.0-1"]
+commit = "59df4b3d17037b032ab7cfacb0ba731ef2117a1a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.2.1-1"]
+commit = "95c6eb7a5534380aa2513eb7ea93acf992f9fd57"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.3.0-1"]
+commit = "b0c0c66ccfe8c48940a18dc36af522ede414e7b4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.3.1-1"]
+commit = "2888b5485f96ceb35a5554119150b9303eec70cf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.3.2-1"]
+commit = "79bb08ab321f6d8f5ea1f086cc653cb379566994"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.4.0-1"]
+commit = "421da03f9ab5e865c9f35a146444c859f6af3891"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.5.0-1"]
+commit = "550c5c5e8d238a96ade29b09e0cdd2f4f9f809a9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.6.0-1"]
+commit = "22710023449dbf6d302b8f1e937562b8f8d698de"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.7.0-1"]
+commit = "34bdb28ee40404349a91ea32fd03f5555bd823ee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_launcher/3.8.0-1"]
+commit = "4800000af64bff989cd089016f4df8b33c1c8af4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/2.7.0-3"]
+commit = "eb93b79224a322dcfaa0d2dc440a7300081c10df"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/2.9.0-1"]
+commit = "520fd32941598de742cac570d79e6b64ebef4c16"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.0.0-1"]
+commit = "7f4ec6c5b048dd37c0907df3c2149b34139e5f0e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.1.0-1"]
+commit = "953ae435d71ba121c8070079ab0020d567900e3e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.2.0-1"]
+commit = "24d5f06d63ee25bf3f92cf2985d7e834cdaaea10"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.2.1-1"]
+commit = "4fa7e7a572db665a874490ed81262c22687b27ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.3.0-1"]
+commit = "880955405102014140d8026ce59de74a50e0e23a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.3.1-1"]
+commit = "eee3b47a4be7f42ad64d91827ab2ce686412a1f1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.3.2-1"]
+commit = "454a52593515ece6174a6690d30f7155f8d5c66b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.4.0-1"]
+commit = "5fcc7ec9f9a16b1556c7994dff227ec5335b44cb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.5.0-1"]
+commit = "128ddfeb6a23b3a974bc34c95dad9827a0b7f938"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.6.0-1"]
+commit = "7d8d7898fc5a00596c16d31b667f12ae79bf2755"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.7.0-1"]
+commit = "ed5d3cb4e26bc60cee1d5a1f4f62092f1f6bed02"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_metric_maps/3.8.0-1"]
+commit = "8a58e9390acc05db08630ae48dc8dcd26267345a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/2.7.0-3"]
+commit = "56a932345d1f4942055a1fe6e1ed18eb77543b0c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/2.9.0-1"]
+commit = "4b1e44cd8a0e11f2628f74958f86172b00e7a45f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.0.0-1"]
+commit = "1814702d6b9c6573b0d6013faba06ccdbb92cce8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.1.0-1"]
+commit = "7d4cbaf2fdc9cebf840dd23f23dcc07db9263ea1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.2.0-1"]
+commit = "65fb6507ee140badc91f111e866ca88dffd30e1f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.2.1-1"]
+commit = "ef80d2de02835d269914a7cdb56aa0274da41c70"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.3.0-1"]
+commit = "c3985423f57d82543d6892ca6d861a0124e7ce20"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.3.1-1"]
+commit = "79e7dc06da7686e39109dbfbd5ff9568a5aa88e0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.3.2-1"]
+commit = "e186ad39e9cb7e2c3bec754209cd533a67e5f31a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.4.0-1"]
+commit = "947e12be67348f302fbe5e7a4605297ff404dca0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.5.0-1"]
+commit = "5b1f429b1ca3c34b68b4be0af30fa0362e59b7c6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.6.0-1"]
+commit = "a07db6b8da8b7ef5cd5a329dad9bb3193be86229"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.7.0-1"]
+commit = "27aa12bb00aabc24c92ab8148d8c9af987205580"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_msgs/3.8.0-1"]
+commit = "a97e563f74ad2b898cdc4c5ce5df0b214204fec5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/2.7.0-3"]
+commit = "cc3f288f160f6b1a0feaf56734bd5a2cad84a479"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/2.9.0-1"]
+commit = "c20016018201f096cea5cc80a215eff615585549"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.0.0-1"]
+commit = "4129419e9e45d047813e88c1908e4d3ddd4ba48a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.1.0-1"]
+commit = "c714cadaac8c5b5adeac3c84b3ebe8865b667d71"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.2.0-1"]
+commit = "23326329ecba16a4eb8e4932491c28e0127d8e01"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.2.1-1"]
+commit = "0cb7074ee70b0a48847ed03019856ad6e2238fea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.3.0-1"]
+commit = "e60a52c8c92b98b55c87a5cc80c6ec745120318c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.3.1-1"]
+commit = "20a5cd3a1252656b2fd4533ca9117a85ee5daeaa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.3.2-1"]
+commit = "e3a531f873f8ed4e28aeba1464d0d52072fc8532"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.4.0-1"]
+commit = "fa98ba946c7c3ae5c7b8ee1783d73d3905f935c6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.5.0-1"]
+commit = "5246cae2d8fba63665888e51fc252cb17a493795"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.6.0-1"]
+commit = "d3e911e8635fbd060198f1b28fae98c02b377ee6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.7.0-1"]
+commit = "62b9de9b109bcd43171a45a9d207e42051dc1982"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_pose_list/3.8.0-1"]
+commit = "da8f3f8afddb623d20d0b2e2533f34dcb2d81bbc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/2.7.0-3"]
+commit = "e5f5b105c3be83bd5ae60bfaca4d638b8a7e1503"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/2.9.0-1"]
+commit = "7bb113da2351e782a6a93c6a2b2b1f686f3115a8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.0.0-1"]
+commit = "44966a83992b55710825cdcab5259047de15d900"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.1.0-1"]
+commit = "92b4255ca2535b349aeeee508b78a34ffe494a40"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.2.0-1"]
+commit = "83910c449eab544a7bddb487f23ca60cc85032f7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.2.1-1"]
+commit = "8016ab3bb5317b0be2611f26653458d397dcf61b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.3.0-1"]
+commit = "10179f3ba19ed4614a14282aa07427760a66d8a6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.3.1-1"]
+commit = "a9620fab75b12f15116781f84ba834792a211c23"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.3.2-1"]
+commit = "e4c8dc376885d45d3339f0b2561198c9b4a7523a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.4.0-1"]
+commit = "4838198b0c68e3c0c333334007f864f56d86f404"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.5.0-1"]
+commit = "980ee6b2704a876e363039115b45188ca5328d83"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.6.0-1"]
+commit = "786dc6ea3543ee2538d2f14d2932735fd020602d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.7.0-1"]
+commit = "40de983c8400f37593c965a2d73f905c6a5d9639"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_relocalization/3.8.0-1"]
+commit = "459a4c49ad1f892164f74010fec625f9531c87b3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/2.7.0-3"]
+commit = "6594c3fb4388c2cc095d724a9d81a0c1a7a5a25f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/2.9.0-1"]
+commit = "95e8ba82a28aa798ddbf96bbe745f0d3ec89e6e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.0.0-1"]
+commit = "d25088cb14caeaad9c68cd3b40541cf8b3c0fdc4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.1.0-1"]
+commit = "d7f62fc685fe73b9f19a9b91ba7fa03325150632"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.2.0-1"]
+commit = "0bc1b4c934ff8dc2d7c2f9ba7daec46318268def"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.2.1-1"]
+commit = "9a7d04d30321708bf2d44b3d9055b3d790337301"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.3.0-1"]
+commit = "40e2dd71132363c0cee39a90e217f0548467c697"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.3.1-1"]
+commit = "64466ee5ee2432a644d04e16f50826708f2d9f8a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.3.2-1"]
+commit = "8c934ce303899330b9dff10c74d04be1880a0a83"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.4.0-1"]
+commit = "28bdb16f1184af2a6d5bce84994f2e6d40c169ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.5.0-1"]
+commit = "c4217037362ed78c210b5132395bd8dd643697e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.6.0-1"]
+commit = "36150a41cc843b415b71aae89eff808db3b4ea0b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.7.0-1"]
+commit = "30992aff135ea7a9591269b7d038d248b3a71305"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_traj_tools/3.8.0-1"]
+commit = "cc787d29847df6ebb14adb2180e7221910001d75"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/2.7.0-3"]
+commit = "61846b28fd72d404fdbe8bae9bfa493677c3e5b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/2.9.0-1"]
+commit = "b0a533521dc985df0160e08fdef37fa17c9ac3ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.0.0-1"]
+commit = "c4171f7ca952621915c2f7f69666fc490c788cbf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.1.0-1"]
+commit = "bc8f7b251463eed38a9e66c49a1e1cc009838b43"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.2.0-1"]
+commit = "dfafb14f7a30e956309d965adf6d754ddf2e2741"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.2.1-1"]
+commit = "a648bedb32c2a87085ea111bc4f2c1e25e6bb945"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.3.0-1"]
+commit = "755ae037b23a16d7583eb9d2932a1e3c6e5c5940"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.3.1-1"]
+commit = "91927c0c4f09c9671627df414430646fe88925b8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.3.2-1"]
+commit = "307f44a4aec2119ec79894e5d8fea8a8dfe50084"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.4.0-1"]
+commit = "f114a8a3382cf86036a3e346fbca8e2857d683c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.5.0-1"]
+commit = "4920f428e60450914b119a5833a7c6c095ab1a49"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.6.0-1"]
+commit = "7c75b4e6dde02d0060bb403ec6a7fa87c3838139"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.7.0-1"]
+commit = "ec90ce8f297135baff6138ac7aba14dc57f27e4f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz/3.8.0-1"]
+commit = "d2c2e707a72191f2f5d988c447303b702e734c1d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/2.9.0-1"]
+commit = "95be57c3295f6ec1b1a4048a2f2d986d110c30a0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.0.0-1"]
+commit = "62696c011a7ce804fd88ec89719f5e89598932c6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.1.0-1"]
+commit = "75b724f4e650a114eea731ac6a245a3fbe5577ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.2.0-1"]
+commit = "aadc6c6578f0939de09a070a51e654f05adbf7ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.2.1-1"]
+commit = "5a066737e789b0a188f2b190fe0cb28fcc24769c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.3.0-1"]
+commit = "07ec9d598530ba8af232bbebaf6e5fc56c012ef5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.3.1-1"]
+commit = "64c2e0f2cf791f54bd40e9231b62fff384bb3dc2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.3.2-1"]
+commit = "23541276a3af02b4e0fdfecc3ade30b68ec1b7a5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.4.0-1"]
+commit = "76dfe1033f876f33d3010949c58b1e5ea8fbf418"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.5.0-1"]
+commit = "533a1eaa9526adf25fcfde9374f9ffdf8eedad7f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.6.0-1"]
+commit = "01477f206e1e98585729956b1b423d3392547134"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.7.0-1"]
+commit = "95502e6ef0b92977e343cb2bcb1b695d7215891a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_viz_imgui/3.8.0-1"]
+commit = "478d4bea71f9680d59d8ea003ebcd508225536ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/2.7.0-3"]
+commit = "55b53ee70c9cd1758d57429ab0c7bcee8af9cdc6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/2.9.0-1"]
+commit = "bc94d78aefdcd361f8bc8e80b736472025ee177c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.0.0-1"]
+commit = "45fd55d3a95f1f2f595e9a50f97c5d938097cb83"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.1.0-1"]
+commit = "133212afa45290f17b83e84369ebc0aa15b482bd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.2.0-1"]
+commit = "69d761f15c2cff108752be98b0a346580f612eda"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.2.1-1"]
+commit = "3a4f1b0a5cc03740271a43655e8c8228a16dfdae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.3.0-1"]
+commit = "0b7b3979dc9c179ae4c2cace71d1e47e6cc33d04"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.3.1-1"]
+commit = "8bcd0ed97905aa2ed2542f93434018772f2886b1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.3.2-1"]
+commit = "a2c2666af9598a5d23c20888f662a1d41184fbeb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.4.0-1"]
+commit = "f3b7c99615c24bff4e84070666efde8fa495e630"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.5.0-1"]
+commit = "fc22793ca57ccccbf198ae75aabee360fa63fd29"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.6.0-1"]
+commit = "29ef5be23994bbf3a328efddebb212d7e8b917a4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.7.0-1"]
+commit = "df9ffc0b0bb6fa5a1cb249be453bf00e6a33964e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mola_yaml/3.8.0-1"]
+commit = "6063285b6cfa7933da0aacc56c47b090c4086962"
+seen = "2026-12-20"

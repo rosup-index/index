@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-48rm-6vg7-256j",
+  "modified": "2026-11-25T08:11:06Z",
+  "published": "2026-11-25T08:11:06Z",
+  "summary": "Stack exhaustion from deeply nested message elements",
+  "details": "Notes: The Debian/Ubuntu packages `robotraconteur` and `python3-robotraconteur` are built from the same source and are\naffected. Recursive message reading without a depth limit was confirmed in every release tag checked, back to v0.9.0\n(2019).\n\n## Severity\n\n**High, CVSS 3.1 7.5** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H`\n\n- AV:N / PR:N: a message from an unauthenticated peer may be up to 512 KiB, enough for about 52,000 nesting levels.\n  On a service without user authentication every connected client may send messages up to 12 MiB (over a million\n  levels).\n- A:H: the receiving process can crash from stack overflow.\n- AC:L is used although the crash depth depends on the thread stack size and the code path: it was reproduced\n  with the synchronous reader on an 8 MiB stack at the pre-authentication size limit, and devices with small thread\n  stacks (for example embedded Linux systems) fail at much smaller depths.\n\n## Weaknesses\n\n- CWE-674: Uncontrolled Recursion\n\n## Description\n\nRobot Raconteur message elements can contain lists of further elements (structures, maps, lists, multi-dimensional\narrays and so on). The core library did not limit how deeply these lists may be nested in a received message.\nSeveral stages process nested elements recursively, one stack frame or more per level: the synchronous message\nreaders, the string table pass, unpacking into application types, and releasing the message. Each nesting level costs\nonly about 10 bytes on the wire in message format version 4.\n\nA peer could therefore send a small message that makes the receiving thread run out of stack, which terminates the\nprocess. On a desktop system with an 8 MiB stack this was reproduced with the synchronous reader (used when\n`SetDisableAsyncMessageIO(true)` is set) at the 512 KiB pre-authentication message size. With the default\nasynchronous reader the remaining recursive stages were not shown to crash at that size on an 8 MiB stack, but deeper\nmessages (allowed after a session is open) and smaller stacks were not ruled out.\n\nWho can trigger it: any peer that can connect to a Robot Raconteur transport; larger messages need an open session,\nwhich services without authentication grant to anyone. A malicious service can send the same messages to a client.\n\n## Workarounds\n\n- Restrict network access to Robot Raconteur ports to trusted hosts with a firewall.\n- Require user authentication on services, which limits unauthenticated peers to 512 KiB messages. This reduces the\n  reachable depth but does not remove the issue.\n- Keep the default asynchronous message reader (do not call `SetDisableAsyncMessageIO(true)`) and use thread stacks of\n  normal size. This reduces but does not remove the risk.\n\n## Fix\n\n1.3.0 rejects messages whose elements are nested more than 512 levels deep, with a protocol error, in all\nmessage readers (synchronous and asynchronous, message format versions 2 and 4). Messages that pass the reader can no\nlonger reach the later recursive stages with an unbounded depth. 512 levels need about 125 KiB of stack in the worst\ncase measured.\n\nFix commits:\n\n- [`2cad97fcf3`](https://github.com/robotraconteur/robotraconteur/commit/2cad97fcf3e51b5f177fc2c58732f1975f95efb3) \"Limit message element nesting depth to 512 when reading messages\"\n- [`7d08133086`](https://github.com/robotraconteur/robotraconteur/commit/7d08133086d6b69dea447b450be0ac64a8d1aa20) \"Test: SerializeNested without a lambda (C++98)\" (test only)\n\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-48rm-6vg7-256j"
+    }
+  ]
+}

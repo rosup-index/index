@@ -1,0 +1,181 @@
+url = "https://github.com/ros2-gbp/create3_sim-release.git"
+
+[tags."release/jazzy/irobot_create_common_bringup/3.0.0-1"]
+commit = "8d746194dadfa1d0a577ace3f6e895501c6a3b60"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_common_bringup/3.0.2-1"]
+commit = "de02501d04f6bac9df153b07940b9752b1543a17"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_common_bringup/3.0.2-2"]
+commit = "bd99fd9c0355badce636104cfd147f706cfbd38c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_common_bringup/3.0.3-1"]
+commit = "cc03d117229682e10564c6d14632a3b52d500609"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_common_bringup/3.0.4-1"]
+commit = "c169debe322c1a2990f9c4381f62f8f60aa09a49"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_control/3.0.0-1"]
+commit = "8bcc311fb0d66884e1d4841aadca8a283b752ec5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_control/3.0.2-1"]
+commit = "7351a12d12bc9ba8d03b2e9d661290f3368a735c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_control/3.0.2-2"]
+commit = "20487f911a4a5f4f72f4f504d5688d9a306fcddf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_control/3.0.3-1"]
+commit = "0e0f1270c26c56b884ac0781a234a0a0583a277e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_control/3.0.4-1"]
+commit = "d28a594294502afeabcb18897efa1fa7a7657093"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_description/3.0.0-1"]
+commit = "843f86403094e0291657a3fd82a39f1d19d3b1c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_description/3.0.2-1"]
+commit = "8871d00e86ca5d2c9b11752c38e55577292a24cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_description/3.0.2-2"]
+commit = "d24073d394dadc74a6d2903aaf0dd329326da16f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_description/3.0.3-1"]
+commit = "d98c61478276c8eb42fef67d79d0d2d0e6b0935d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_description/3.0.4-1"]
+commit = "55dfe0688de4b965a4692355096c51952fc453f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_bringup/3.0.0-1"]
+commit = "a0aa8687d04242f6db1d3cb4a7d02a189c4ee8c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_bringup/3.0.2-1"]
+commit = "818302b9be7cd039a8e9cda224f2a0ca69baac44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_bringup/3.0.2-2"]
+commit = "95d7acda183f66171e3a24bb75c395026f5a6630"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_bringup/3.0.3-1"]
+commit = "7f358bd89dc345d57cbadeec7e250a4a06df8e55"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_bringup/3.0.4-1"]
+commit = "ca60bbe4b595e2272221d078541b4b02a0a79574"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_plugins/3.0.0-1"]
+commit = "89b4ff7027517fed42d3192ff9bb2c6711b33bc2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_plugins/3.0.2-1"]
+commit = "20cda941820fb7671cecbfd0cf16226d5e31fd30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_plugins/3.0.2-2"]
+commit = "7c8996dfb742fd0c0abca43f5a3676b6e9b8482d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_plugins/3.0.3-1"]
+commit = "f9bbd3646b138106e0ab2cae623fe87d6e35a22c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_plugins/3.0.4-1"]
+commit = "dfc61660e72eed57425e326450ad75d04be9b696"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_sim/3.0.0-1"]
+commit = "129c4c1fe64512abfaff9735256f2c7ff94a1e84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_sim/3.0.2-1"]
+commit = "ae7bb11890538d4ed2fadae698ea590e64982765"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_sim/3.0.2-2"]
+commit = "bd9d6fef40229100cecbc73ed254edb7fc74dc8b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_sim/3.0.3-1"]
+commit = "18ca00151a53ffd3dc0cf9e3fddc70557afefa3a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_sim/3.0.4-1"]
+commit = "fc5a8310ab8b4198515a405823322ca513bff7a5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_toolbox/3.0.0-1"]
+commit = "632c00270ac5956639d386857b7bf2442eb02683"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_toolbox/3.0.2-1"]
+commit = "95e831aba3f6e8081d8bc1ec377a46cd3987173f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_toolbox/3.0.2-2"]
+commit = "ada75bad2e41122c32af63843c74f5826fdf816b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_toolbox/3.0.3-1"]
+commit = "742b305c8ac52b18d7abb3d7337e137752b78524"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_gz_toolbox/3.0.4-1"]
+commit = "b324bdab0659ed27178ce3a1a681dc8ea2231cd6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_nodes/3.0.0-1"]
+commit = "84e5a0c1109d683ef4d6b12c2da0fb22032a9377"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_nodes/3.0.2-1"]
+commit = "0eefa527ce235d392cb861b3b4ef9e553cae5b71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_nodes/3.0.2-2"]
+commit = "9820518e7ad3fd36c67bcd9d217eda7813d62421"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_nodes/3.0.3-1"]
+commit = "b68f51ec2a30cdb293823addaec64ac65338dbf2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_nodes/3.0.4-1"]
+commit = "6b737a1e5b034ce2ff0c4112e9ec0ee26f93c9f3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_toolbox/3.0.0-1"]
+commit = "baafdfc4cdd32821728d7daba44035a16d76bc57"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_toolbox/3.0.2-1"]
+commit = "6c6a7e85bd7ac3a29aee7afc37e132457d268a39"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_toolbox/3.0.2-2"]
+commit = "7c9283a95e70e97fe434f2738523500d3bfde64a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_toolbox/3.0.3-1"]
+commit = "39a23e493fb885afb10248f8abf23cc90e3916b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/irobot_create_toolbox/3.0.4-1"]
+commit = "c16db4ef31eab56d12d68812ac41a6c399f6f40e"
+seen = "2026-12-20"

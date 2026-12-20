@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/ros2_ouster_drivers-release.git"
+
+[tags."release/humble/ouster_msgs/0.3.0-3"]
+commit = "47faf2c61a73025128b56f11239a8cbb1975d54d"
+seen = "2026-12-20"
+
+[tags."release/humble/ouster_msgs/0.4.1-1"]
+commit = "2c56d0caf21d3256a68e86e01661caf243c7d4ae"
+seen = "2026-12-20"
+
+[tags."release/humble/ouster_msgs/0.4.2-1"]
+commit = "b4867f80a0733b47665af4b5f0d84b5e0102c6a0"
+seen = "2026-12-20"
+
+[tags."release/humble/ouster_msgs/0.4.3-1"]
+commit = "521b7a33787c282c8b59d2722b8510a366021419"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_ouster/0.3.0-3"]
+commit = "473564eeee8fc539f7a7fd140df13d5336ab4971"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_ouster/0.4.1-1"]
+commit = "6b3e3f31432f3826854f159bb52464ad255c4bd0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_ouster/0.4.2-1"]
+commit = "fa7e98715ba9bcd16f3e2d9c7755b37cb9e4a820"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_ouster/0.4.3-1"]
+commit = "013c97cd80754a7defc79795457047c5d49ba16d"
+seen = "2026-12-20"

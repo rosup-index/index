@@ -1,0 +1,337 @@
+url = "https://github.com/ros2-gbp/ament_cmake-release.git"
+
+[tags."release/lyrical/ament_cmake/2.8.10-1"]
+commit = "5e4b919ca4aedb540c25960a86a64e69b17bb761"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake/2.8.7-3"]
+commit = "d6ff494b81402d6362cf7c1f935299d6e9049e58"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake/2.8.8-1"]
+commit = "31ef1e2b1bef34e57268dfc3aa2d1a458f9426df"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake/2.8.9-1"]
+commit = "50f6527b3e9b3840fc8de91f2793f84abdddce40"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_auto/2.8.10-1"]
+commit = "70881868cec42a556f802eddf682cbf7d9decfe7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_auto/2.8.7-3"]
+commit = "337e6aa4ee7ec05a2045d8b3d6022acccfc67e50"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_auto/2.8.8-1"]
+commit = "27c6e965e742fdbaf37b95eb3a6f40b54a7bc205"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_auto/2.8.9-1"]
+commit = "ccc9a0e5c0ef01009872a843b748f32151d2b2f2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_core/2.8.10-1"]
+commit = "10230441945d95299fc2ba111c830ec550d36212"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_core/2.8.7-3"]
+commit = "3783a87bad407304edf79852b90cfac70bfdcc13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_core/2.8.8-1"]
+commit = "2a49a1ea4d63b64f25f50b48d7a17cd8a1cda576"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_core/2.8.9-1"]
+commit = "65ccaf04ad553b873cc56e39dfeb78547685adff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_definitions/2.8.10-1"]
+commit = "281b5acd7121f1f8c7f2ec7899344f978046c74a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_definitions/2.8.7-3"]
+commit = "9194e318b49e2d512c60fe27dd53cf8198a13be9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_definitions/2.8.8-1"]
+commit = "da884866e5c7f5dc64a1668d9802a7bc71caa60c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_definitions/2.8.9-1"]
+commit = "33ef84616384605bf6a46501dbf242c70f5e4bcd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_dependencies/2.8.10-1"]
+commit = "f19c120b36de55e520bf6f8f57fdd8e53221f2f2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_dependencies/2.8.7-3"]
+commit = "0b47f907c5b7ab519438ef3ef17745d48889a570"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_dependencies/2.8.8-1"]
+commit = "1b4aa18fa9a92e780a7788fdc3487f2070693f7e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_dependencies/2.8.9-1"]
+commit = "ee46d7fae52674a1ea444ff8d305c32d1b76e637"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_include_directories/2.8.10-1"]
+commit = "8066fe34b983d61c1e540f2e45b6d0bf1f9afa51"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_include_directories/2.8.7-3"]
+commit = "05a057daa62e9c3836a4bc0fa58a87a2f4c4b258"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_include_directories/2.8.8-1"]
+commit = "d5f343040e861a04a92b85661aadffb285208638"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_include_directories/2.8.9-1"]
+commit = "4ba3da7a1aae0acd62a283b658ce348756114956"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_libraries/2.8.10-1"]
+commit = "d61bfce3b0a504407eba984e35e7a70f46127b6b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_libraries/2.8.7-3"]
+commit = "00131a00623ad3d23bf4fedf9781cf8959f202a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_libraries/2.8.8-1"]
+commit = "942f33ac5e73aff0d1cfa369284f3ca4b1b8cb52"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_libraries/2.8.9-1"]
+commit = "57d42cd1f2bb1ad8ddfe68b9a349fb605032c128"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_link_flags/2.8.10-1"]
+commit = "14128b5548354f4cea14603c526c6b59f5ede8ab"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_link_flags/2.8.7-3"]
+commit = "fcdb0965407f9b4f822baf6a0597bbcd8ca732e1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_link_flags/2.8.8-1"]
+commit = "0da8bdd7a87483a399ecf6eb684758a89abc0e83"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_link_flags/2.8.9-1"]
+commit = "979b9f42eb9086ae4af100d962eb14999c896d54"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_targets/2.8.10-1"]
+commit = "2e035fe92edc3f502b975b1a1efceb8678d0337d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_targets/2.8.7-3"]
+commit = "0c9e1c1743596d64a55455d0a37906c4d041692b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_targets/2.8.8-1"]
+commit = "52303a3e0a01ebd8cb0c7f1f3eda880ed8d36183"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_export_targets/2.8.9-1"]
+commit = "7c17941e9797365ee2a42b52ab4e535f58fa3510"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gen_version_h/2.8.10-1"]
+commit = "75605c4b9b7e8cd559c769d29ba3adaf356b7292"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gen_version_h/2.8.7-3"]
+commit = "3c1ae268b6a7557381b9f3b99b7dedb5a4c31b87"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gen_version_h/2.8.8-1"]
+commit = "c7533c64c66c21056c8b436ecfccd89cb2282351"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gen_version_h/2.8.9-1"]
+commit = "7a1c5253e7ddfe3d81cc33b2eaa476ceea9bf8e0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gmock/2.8.10-1"]
+commit = "abe9361ac543cd731b480f9530713d1410fd3109"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gmock/2.8.7-3"]
+commit = "1691730afdaf97a71266c1aeaa7f6615006cba6a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gmock/2.8.8-1"]
+commit = "05648bb55d1a0b252ee83e143b6c5be6543095b6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gmock/2.8.9-1"]
+commit = "dd23dca0ed0156c2b676b7f281975f4ce1c9a2f4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_google_benchmark/2.8.10-1"]
+commit = "18e79e1adb445cac30673842f2eed00f55752cee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_google_benchmark/2.8.7-3"]
+commit = "970df64f53a3b68c8acbbfbcd2b266a379c8a1e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_google_benchmark/2.8.8-1"]
+commit = "1297dd31ea97c1be9d0e1519627f4148cf3fd418"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_google_benchmark/2.8.9-1"]
+commit = "90bde8fd083e6b36b9f6d47a38c7264e935b3c59"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gtest/2.8.10-1"]
+commit = "fa32467838952a5155bb32e894cbb695dfbdba2b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gtest/2.8.7-3"]
+commit = "64d35625dc54bb0fd6683f6683676ccde4916065"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gtest/2.8.8-1"]
+commit = "0b6a991756a24abe215786b7b713da38648466b4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_gtest/2.8.9-1"]
+commit = "50e176a5132b6a6f4a1ea7b79befc81b42f07480"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_include_directories/2.8.10-1"]
+commit = "79e9b1e012fd96473096edc2921328c5ce66a238"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_include_directories/2.8.7-3"]
+commit = "ab7e6a7e4ac373ae6c5155ade84b2dfa5c47de35"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_include_directories/2.8.8-1"]
+commit = "92b157656a061ce6b86ba689b73e7fbb0b5838c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_include_directories/2.8.9-1"]
+commit = "ec30f1858ef49b30fb6d758c869dbe7e81b6831c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_libraries/2.8.10-1"]
+commit = "69f1bf686973fadf8f786cfb856feb54f386e509"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_libraries/2.8.7-3"]
+commit = "9f3f09963bc31bdecc92544d3378bc698f049278"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_libraries/2.8.8-1"]
+commit = "0451591ecdb9c9705c23a64b3d09dabd88cb3d13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_libraries/2.8.9-1"]
+commit = "427fd44b6d1aff49a9d2c606769eee54c0882481"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pytest/2.8.10-1"]
+commit = "0332652772001fc7dc5496c807d2fba9944ab0c4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pytest/2.8.7-3"]
+commit = "c7ef41a606ec7da651214697d9362b77971245d0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pytest/2.8.8-1"]
+commit = "8234a02612fef9080be831c749838e47404a6c86"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_pytest/2.8.9-1"]
+commit = "474c9e6d8faca2db5e72fd82c7f922afc7e0ebb5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_python/2.8.10-1"]
+commit = "3dbb1aaf64b9592ca8b73599274900259681f003"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_python/2.8.7-3"]
+commit = "c104645cfb6438f42862de7a57e8311a99c3e62c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_python/2.8.8-1"]
+commit = "10cc0c46da755f2ba1a5c1685d2196616eb62905"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_python/2.8.9-1"]
+commit = "576007ef51df4564512a149766c510af1d8a8959"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_target_dependencies/2.8.10-1"]
+commit = "8519124cbd010418e1b1f22cc890c5301f3c973b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_target_dependencies/2.8.7-3"]
+commit = "6463de7138ddc9091c92a4cad181bd1551a9390a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_target_dependencies/2.8.8-1"]
+commit = "d0dc75165e9289409603937dad9681b8b4b61d39"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_target_dependencies/2.8.9-1"]
+commit = "8609c015137a2a3f2c028a36ce29decffe106fdb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_test/2.8.10-1"]
+commit = "082c09efa4a64e7e705810502ce0bf4543d4f9d5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_test/2.8.7-3"]
+commit = "ae58f8ce0dbd505a3acaf13edcc04aa48edae9a8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_test/2.8.8-1"]
+commit = "74a7b271a73e03a62e2ab3996c5be203c44c90b3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_test/2.8.9-1"]
+commit = "bc882d7f2d19e15a130f9ac025ddbf0e31138661"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_vendor_package/2.8.10-1"]
+commit = "24f49443e30fe5e66db985df4259aed874e9666e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_vendor_package/2.8.7-3"]
+commit = "b19af6f472de0fb7ad4663f4ac97bfa183c88409"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_vendor_package/2.8.8-1"]
+commit = "919067aef334b86b09c90f35820fc9a35f05804b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_vendor_package/2.8.9-1"]
+commit = "6e704948d94e1a959387071c01daf74e9a1b9dae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_version/2.8.10-1"]
+commit = "6bf5121eb3c395f3e34e9c92335646e85fb8303b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_version/2.8.7-3"]
+commit = "b93485c0d788f3866443e234a3325c1f48ccecfc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_version/2.8.8-1"]
+commit = "a59a11c9c9de7c44939f097eb93af9ffd4112b09"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_cmake_version/2.8.9-1"]
+commit = "9c967416571177b5987fc79193b5a3ee1d977486"
+seen = "2026-12-20"

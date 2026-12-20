@@ -1,0 +1,369 @@
+url = "https://github.com/ros2-gbp/mola_state_estimation-release.git"
+
+[tags."release/kilted/mola_georeferencing/2.0.0-1"]
+commit = "e935ff684c577c029481172ae6f99a0f6ea0db58"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/2.1.0-1"]
+commit = "00b14b821b1d4ef9b5bf7684c5c5e374e76c2e20"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/2.2.0-1"]
+commit = "9d99cdcde6b1a7a55468766de7272b063cdacf20"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/2.3.0-1"]
+commit = "5c028ee7def045c74059b1e7d931b5bbe8a54953"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/2.4.1-1"]
+commit = "4fdfa30604e0f08d95311edd8a699b2861aefac4"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/2.4.2-1"]
+commit = "d27592df7ece1e77cf913847d4df7244916afc0a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/3.0.0-1"]
+commit = "566b76750b480695bd6d6340667cf11e99999504"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/3.0.1-1"]
+commit = "451c9e872f1f18526cebda53c90eeb0a8debeb5e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/3.0.2-1"]
+commit = "09d796bb831b14fa7ee1bdf9c4dfe623c4ccb42f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/3.0.3-1"]
+commit = "5864c1929362ca092347c16dd664ebea3c66a145"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/3.0.4-1"]
+commit = "426a7d348cf32f158b3451a108cc2bb5722652a9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/3.1.0-1"]
+commit = "e96287bb5659822fe9f9f1f69325db85508efa4d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/3.2.0-1"]
+commit = "63c8d43381729eb5bd6fa8ac5fd24087a57d331e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_georeferencing/3.3.0-1"]
+commit = "c6af37dbe87a19c70b8d3faa7aa52c8b85cc05e3"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/2.0.0-1"]
+commit = "91dd58b19df52d7e0f43ed7a063be8e542337045"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/2.1.0-1"]
+commit = "6bfb6233444084b61c0611c83272c1eb99e2f5cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/2.2.0-1"]
+commit = "75304f2a31dac77ff4f4ea845bb26fc3d224f979"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/2.3.0-1"]
+commit = "0a774555826f941376e6b0386eb3ad49b33b6976"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/2.4.1-1"]
+commit = "e54ff00cb6ed03938d30ee4b5480e89da78b80bd"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/2.4.2-1"]
+commit = "3cade3cb5c5fed4c807db4e2ce728714ab07d65f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/3.0.0-1"]
+commit = "f8b61c33634b40839dce8d5730b30cd32a80d3bf"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/3.0.1-1"]
+commit = "836e5315287e894283518fd8b7fb305fd8cea512"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/3.0.2-1"]
+commit = "6bad706b939774a98a0bcbf6600890d040371766"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/3.0.3-1"]
+commit = "eeaa17994d43c41afe4bffaed0cadabc08e89e18"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/3.0.4-1"]
+commit = "6c53412fb14fc1ddbac8b169e8ce5de874d4c110"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/3.1.0-1"]
+commit = "21fb9944198699d845d1fd1106346bac0ee8f533"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/3.2.0-1"]
+commit = "8fd56444ebe17fea8a0fe23291813d29858cd4bd"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_gtsam_factors/3.3.0-1"]
+commit = "74de66ab2040f232e34fe0a21c1cb9aeef544200"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_imu_preintegration/1.10.0-1"]
+commit = "694e111541ca8b7ab1c535b4cd233ac71517b92e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_imu_preintegration/1.8.0-2"]
+commit = "fcafe276b5792356e58bf45b3d59b7f1762dbaa3"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_imu_preintegration/1.8.1-1"]
+commit = "a3761381d84015ffadf877ff404ab387a135f02d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_imu_preintegration/1.9.0-1"]
+commit = "a8272a86b3bc37d5a952404458606767b469c057"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/1.10.0-1"]
+commit = "511a836ba9848c66d91d28f8f30bd10602d7fa0f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/1.11.0-1"]
+commit = "f4c6ada01fa10b2f2a88e2b0e05bac915caefe1a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/1.11.1-1"]
+commit = "0491e953e2a6e8298b570fd4097b7e96156f0d43"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/1.8.0-2"]
+commit = "c885fbe1c3717305488ed4f76ca878c28e0fe296"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/1.8.1-1"]
+commit = "833ccfca65ad22b5b5fb32c7a953f073ed439fdf"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/1.9.0-1"]
+commit = "b9f164ca23c19072a3793cd195b5cf3bc9bd5cd1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/2.0.0-1"]
+commit = "71a29c702e624e7d9fef6c67f1efc565d53c37e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/2.1.0-1"]
+commit = "00e0c815f4e8edcb2d9f61c984bc5607d022a391"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/2.2.0-1"]
+commit = "fb4cc3b4ecd7e530831f81cf90bcc9bd54e594a1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/2.3.0-1"]
+commit = "191ad0d4a74fe88d395ca77f0d0672804d96f5bf"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/2.4.1-1"]
+commit = "b9e71fbdd60d93167d180d054dc4a63817640785"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/2.4.2-1"]
+commit = "fcb3f36c3539db054871b5f878da52e7cf2de2fd"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/3.0.0-1"]
+commit = "60cddb41ccfa368925620883dd389f7f8d6316e6"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/3.0.1-1"]
+commit = "20a8d105e326c19e7b96519f6941b345d25e5e0b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/3.0.2-1"]
+commit = "b467320881f35384ce44a3a13d99ed5af3339cab"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/3.0.3-1"]
+commit = "7b8a1db0e220db2d9018dc3d533bd02de16aed97"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/3.0.4-1"]
+commit = "5da4b974711ea005e0df1eac075faae772ea76e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/3.1.0-1"]
+commit = "40adbedca8f7f9cd3457f5eeee4c9832069050b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/3.2.0-1"]
+commit = "443f0f29a45f852b676fde331377ffca01f90971"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation/3.3.0-1"]
+commit = "4e83cd02ea8d0a2694812aba7917bccba9fa878f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/1.10.0-1"]
+commit = "75efa8c31de4a40e14ea702ea569a1d72207d1a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/1.11.0-1"]
+commit = "818a3b1ae92b758c49941ef6cbffc25c4c0962f4"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/1.11.1-1"]
+commit = "b80ce6eacdbfbffb6423f5938b0ab1c22ddf8699"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/1.8.0-2"]
+commit = "104c62aa5957c10e2a5a4f61bf42e757ba6db59b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/1.8.1-1"]
+commit = "d4d3dda17778758e1fe93c5d00e557f2bb1cd1c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/1.9.0-1"]
+commit = "96b41fba3a3db5f8933e20b62d8cfcbade0969d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/2.0.0-1"]
+commit = "9e53b3c95ac20acd67d6ab906b6497a43b6bdfb7"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/2.1.0-1"]
+commit = "64a31255172eedee4749ba387790a53608338ea9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/2.2.0-1"]
+commit = "8cf5c16bab003d8fcdd4a34f90e3bb7d48e0792f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/2.3.0-1"]
+commit = "0d8df19a6eccca33c5eb47b39a030540fabdb942"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/2.4.1-1"]
+commit = "b7834ce4c707457ca2a4664f6aa02b8fd52523b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/2.4.2-1"]
+commit = "1344779e3240b677873ea0dc4c570344aab74e32"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/3.0.0-1"]
+commit = "a3bfdf88f4ea71a6babd23b5d95d53e114212e3a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/3.0.1-1"]
+commit = "451c5ee6cc22b8e98861b13a6ce336a286ff24d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/3.0.2-1"]
+commit = "9d077576457b08448232c5fab6a29d9b3647cec6"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/3.0.3-1"]
+commit = "b47068ced7e7cf5f9c95b91021c7265e3540fb2f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/3.0.4-1"]
+commit = "259cad53f2db3752dd6fcb5c790b96276285ee78"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/3.1.0-1"]
+commit = "6ebb799ce5faf59ef1aeae021ec558f9349af43e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/3.2.0-1"]
+commit = "30044bf5f21ef2775215eb260c150929e3a7b555"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_simple/3.3.0-1"]
+commit = "be352a2b5df81f5a987fe733112fa6a8c9fbb1e6"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/1.10.0-1"]
+commit = "71f93034785e27a3be775c92c357d920c1822da8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/1.11.0-1"]
+commit = "bf6c7a223721646ae348c97024f649c437483202"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/1.11.1-1"]
+commit = "fc3ae8b1b872d5860fbfca01033716393e9602cf"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/1.8.0-2"]
+commit = "c3cefe24e59c991f07d328ca458dc9e82f4de41e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/1.8.1-1"]
+commit = "ee7597ab522026b2113d868bd42b8e67e80ba2a6"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/1.9.0-1"]
+commit = "709a81306e7f9e2ffee384be8efb36d51be4d7b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/2.0.0-1"]
+commit = "30668602466883de9d56c7d92dfcecda76ba1757"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/2.1.0-1"]
+commit = "a5ad3085d7cff524b0adadaf4bad164fb752f932"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/2.2.0-1"]
+commit = "09fedf9b23e09cb10cd3a1b38049a35272acf318"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/2.3.0-1"]
+commit = "25250e36925e2cf9d5eec70b80eaf805e6fc8f4f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/2.4.1-1"]
+commit = "f247a355c8a90281621ee005302b74bb2c5825be"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/2.4.2-1"]
+commit = "1964bf9d25183a79227280ddca3b194e150a7fce"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/3.0.0-1"]
+commit = "9a3393ca2c3f71b8618dcb6e5b856cd0e48def90"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/3.0.1-1"]
+commit = "9084fd7a51755a2a035d1f9ba309238bf5bccd6a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/3.0.2-1"]
+commit = "f38b0b4cc19da66b920c0d671245ae13c3589664"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/3.0.3-1"]
+commit = "c4ce01e9f9ebc4b463c856193f043bebb224d5eb"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/3.0.4-1"]
+commit = "ae9aa22156a7d92308c61ee966cd8fdf3b561e0a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/3.1.0-1"]
+commit = "2180993f53289960ae41ecebfad1dc343ddb7a50"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/3.2.0-1"]
+commit = "6c3df787abb7c858929825997b6d4d2189844eba"
+seen = "2026-12-20"
+
+[tags."release/kilted/mola_state_estimation_smoother/3.3.0-1"]
+commit = "8c38069ef47f64b3d4071fb1224f57538f4883e3"
+seen = "2026-12-20"

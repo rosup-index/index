@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/octomap-release.git"
+
+[tags."release/jazzy/dynamic_edt_3d/1.10.0-4"]
+commit = "0915c4cff28e454f7fe2ac3338d5550f466cbcfb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/octomap/1.10.0-4"]
+commit = "895657943d1ba59b781d1c1da097dab12568b016"
+seen = "2026-12-20"
+
+[tags."release/jazzy/octovis/1.10.0-4"]
+commit = "5e9de4466ea20bce487a9d3a30a5294567904faa"
+seen = "2026-12-20"

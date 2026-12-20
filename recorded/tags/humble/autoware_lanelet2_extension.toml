@@ -1,0 +1,129 @@
+url = "https://github.com/ros2-gbp/autoware_lanelet2_extension-release.git"
+
+[tags."release/humble/autoware_lanelet2_extension/0.10.0-1"]
+commit = "02c053dd78a72e43085de0506229e4a379bfdd0d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/0.4.0-1"]
+commit = "3cc5e86c31a5ae7b8442a014a48774b4eba1d379"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/0.5.0-1"]
+commit = "6451fc622d6dd357784c6b5a04a1658c634b1e08"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/0.6.0-1"]
+commit = "a49b6ea779d375ce5620b5e7092205c79e9a83cc"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/0.6.2-1"]
+commit = "7df4a51e2ccdc4e65f0684463c1bb608855c01d7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/0.6.3-1"]
+commit = "5cef64573bd2ca76a5baa9603bbbdfdbe2d0797d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/0.7.0-1"]
+commit = "55a77e3168fe87d064e396e7cda983d126522607"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/0.7.1-1"]
+commit = "62d0854f2740073590ab56ee687d17ed684ecc13"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/0.7.2-1"]
+commit = "edf29d1dce8da13549e1bf546e9229266e2f040f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/0.8.0-1"]
+commit = "4c035a60870881a4eb05f58f8eaf83e5b190632f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/1.0.0-1"]
+commit = "392981a0dd65f029015cfdace8b264fec26305a2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/1.1.0-1"]
+commit = "d624f7bb974b646bcb5ca1d9b24bd56698cc64b0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/1.1.0-2"]
+commit = "37724fbd2bfbe8958ede7d47b9f75bf63772c5d4"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/1.1.0-3"]
+commit = "2baebcae17ed8609e1cfc6142d190ef6bd8b86e4"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/1.2.0-1"]
+commit = "4cdc141cc9c4c06c1b42e407661398e182034301"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension/1.3.0-1"]
+commit = "fff7030acb51284b8aeff81477c513cfb477e719"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/0.10.0-1"]
+commit = "9650b2d2939c67f26b303f546e8d6377ea793c1c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/0.4.0-1"]
+commit = "995e889fc3946a79cf5b68f9ef0fb67786ada0e0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/0.5.0-1"]
+commit = "35436510cca83e69a8d4bc3e5852d5cb82b9ac80"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/0.6.0-1"]
+commit = "aca1e22bd95fc39a377df9be85143b76c4381473"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/0.6.2-1"]
+commit = "2691c2069642d6ec0e73ab574d7aca588bb7d135"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/0.6.3-1"]
+commit = "7095e165460e97886a2d900f787fa22f06d4a6e7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/0.7.0-1"]
+commit = "96c13b2fcfda822103e7786e12612a18500f2427"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/0.7.1-1"]
+commit = "6832752bbe1609d716d88c1888aca0daec2f505f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/0.7.2-1"]
+commit = "7c85dc1c878b8f803d9eddd30640c3e744b2d943"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/0.8.0-1"]
+commit = "8b2969528bb839caef291d3673f343c86e5072c0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/1.0.0-1"]
+commit = "c15a5941a3f9a8077d66ef004c90df2b5f17fbca"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/1.1.0-1"]
+commit = "70a097d97e68e8279a0b87bb5583f49f7bdcc049"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/1.1.0-2"]
+commit = "5e5568642c06ba6bf299fd7ff4091f3bfd6101f5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/1.1.0-3"]
+commit = "39ae46ae6f3ed6dc4c6428693b3bc9f0e5473e09"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/1.2.0-1"]
+commit = "9162b3c3088de90eecbb65a400f6a357e93a13be"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_extension_python/1.3.0-1"]
+commit = "ed94cb82047f4420f57515d20a25ed198d94a907"
+seen = "2026-12-20"

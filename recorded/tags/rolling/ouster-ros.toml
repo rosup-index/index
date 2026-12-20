@@ -1,0 +1,89 @@
+url = "https://github.com/ros2-gbp/ouster-ros-release.git"
+
+[tags."release/rolling/ouster_msgs/0.10.4-1"]
+commit = "abbaae5d235ddaf3183fece3927de6c724f76404"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.10.4-1"]
+commit = "a3c457bb1244598d8f81fb4c3fae9188d9ea441a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.11.1-1"]
+commit = "4a4f921bf9aac4be1df1a0b2862f82f26d6e2aeb"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.11.1-2"]
+commit = "af1be95d73697afe3e92fb1179e3c488a22a197e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.11.1-3"]
+commit = "d1f76694630a338fe9513eaf83acc022b1892b0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.11.1-4"]
+commit = "2c36b26941ef6ac4aa75a6a06a68304ed1fdec5f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.11.1-5"]
+commit = "4c1bb0e902c3051d32a63320ce79cc5a55109263"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.13.15-1"]
+commit = "184893ef5dc008dd9930cf084e4a8ecc040841de"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.14.1-1"]
+commit = "6f39c693dd723e6c18766de4e769f3a10f7f79da"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.14.2-1"]
+commit = "4596d4e6a51cf2d8ac4c4084ae4d2a74e5267e8e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.14.2-2"]
+commit = "791a8715fee70b86a9d3687110763caef2641fc9"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_ros/0.15.1-1"]
+commit = "0ade88e8f522e8f1f5c22a7baef16cf785c3e7f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_sensor_msgs/0.11.1-1"]
+commit = "9e0136d9e41b3421e7ce17b21b6c59b1b48f7919"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_sensor_msgs/0.11.1-2"]
+commit = "b1cc1e40d6b1d24f0b436ca9e6b007e75100d3b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_sensor_msgs/0.11.1-3"]
+commit = "b203760d68d58561b4f2403e7c5c5b40b882cdd6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_sensor_msgs/0.11.1-4"]
+commit = "3f433dfa9c942b4a5a44a6ab903ebb3e1a30e9c7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_sensor_msgs/0.11.1-5"]
+commit = "94d5338c7cae844e9bcf539f6ed45d550331ba35"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_sensor_msgs/0.13.15-1"]
+commit = "1616a6814035608792548961db33e96b38d0e2d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_sensor_msgs/0.14.1-1"]
+commit = "57ac3fb7e0d2eaa57ff9e21efca6e1fce7f9c0c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_sensor_msgs/0.14.2-1"]
+commit = "75385e637c258adc305b60bb4bf463b82ee3dfbd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_sensor_msgs/0.14.2-2"]
+commit = "c4ccba4d6c9024a11c59aa4a1bedb3019297445d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ouster_sensor_msgs/0.15.1-1"]
+commit = "216de7530aab0a64fb69ab5bc8d006a714df40db"
+seen = "2026-12-20"

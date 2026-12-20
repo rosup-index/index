@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/velodyne-release.git"
+
+[tags."release/jazzy/velodyne/2.3.0-4"]
+commit = "94c7ffc762f021d72b7295602f86f988b7e10160"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne/2.5.0-1"]
+commit = "3b191bc124c22a336901dcc0d5edf3c13988bbcb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne/2.5.1-1"]
+commit = "017a13143e7f432d1a7d9cb73cd05d29bdc01201"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_driver/2.3.0-4"]
+commit = "273cef3d0cf5364e2fd8995a89d9339892219530"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_driver/2.5.0-1"]
+commit = "2ff0d641539934ebafaf78b016f1af5eba15b9f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_driver/2.5.1-1"]
+commit = "570ffafab28038efe1779f6a7ecf33312c4586b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_laserscan/2.3.0-4"]
+commit = "45af76c98be872e120796c9000e764a74205521d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_laserscan/2.5.0-1"]
+commit = "04f1dc1662b5848a314a423dd445d79fa934d3c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_laserscan/2.5.1-1"]
+commit = "7e1bc2d54a3612ae27f46cff0dc825d86b91d606"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_msgs/2.3.0-4"]
+commit = "42dfd152f78b4edca4ed94c689332373b25a75b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_msgs/2.5.0-1"]
+commit = "6b3d0130fc54ad57b3e2f7ad37c033436f0eee44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_msgs/2.5.1-1"]
+commit = "ef6471bd871d07facea9caa683a7876c060995ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_pointcloud/2.3.0-4"]
+commit = "35739a33f8f260a755e03a4dfb6e170fca09b01e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_pointcloud/2.5.0-1"]
+commit = "f8695770c17916270e74238535f2776e1ce651cf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_pointcloud/2.5.1-1"]
+commit = "4867227f45065717df88d027e252553550f79edd"
+seen = "2026-12-20"

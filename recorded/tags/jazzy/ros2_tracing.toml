@@ -1,0 +1,225 @@
+url = "https://github.com/ros2-gbp/ros2_tracing-release.git"
+
+[tags."release/jazzy/lttngpy/8.2.0-2"]
+commit = "7e494c39a6cecc954ebc6afc76714bbdda5a498b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lttngpy/8.2.1-1"]
+commit = "1d2a357d75de1e5d115ceb0b5e3d17d18b8f123f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lttngpy/8.2.2-1"]
+commit = "3df74a6dda3e0f58deee6918f6c31d1d756d1218"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lttngpy/8.2.3-1"]
+commit = "350381d655ecde0be89d286e19dc5db848c9d631"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lttngpy/8.2.4-1"]
+commit = "aa6a57116be6f0d155e1655ee683526ebaf9ca1b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lttngpy/8.2.5-1"]
+commit = "22a2930d83e7d49a57f9693fd45db28de8acb9f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lttngpy/8.2.6-1"]
+commit = "90fef426cb19d4c930c1e9a036368cb8f301a0a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lttngpy/8.2.7-1"]
+commit = "bdb2db2af658b9d658b9a8f06edcd83a033ad33b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2trace/8.2.0-2"]
+commit = "71f6561b8a96a24a87eb9067a846d5150d2fd6d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2trace/8.2.1-1"]
+commit = "5223ad9d5972e59c64ea5936c068533628510dcb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2trace/8.2.2-1"]
+commit = "07fbf87983b1e02cc5f138768cd4a6d2456a6c5b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2trace/8.2.3-1"]
+commit = "7638c3d1af8f931575eeb5a9ecc9c0b26a3e2f7a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2trace/8.2.4-1"]
+commit = "e3b955f2ac937718b6ce2a17e0de33d3808bc812"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2trace/8.2.5-1"]
+commit = "6a93d848d3e6ed6955349a35b27d587fe1112c5f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2trace/8.2.6-1"]
+commit = "3018eca1fe60902a02628eb33d51f360b9ecdbe6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros2trace/8.2.7-1"]
+commit = "1af1b181fe394b586e7f624a69d31f5d747a74f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools/8.2.0-2"]
+commit = "dc8508ccbe026b4ebc07deb9a4d1230a13363d9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools/8.2.1-1"]
+commit = "104e6fff7d00e77fa44ee75ce1a7f2539825a57f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools/8.2.2-1"]
+commit = "fdd540cbf8e465c0258cb732e3e121c5fd5f9a3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools/8.2.3-1"]
+commit = "234d9e13144e9685376dc013fda9840026bd9f21"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools/8.2.4-1"]
+commit = "ae823c8663189f528384be394e4d2c9e293dd569"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools/8.2.5-1"]
+commit = "28c287b838792b686de5b27dd86b0963b91791ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools/8.2.6-1"]
+commit = "7a5d85e51b1cb0525a955dbf685edfb807fb1e52"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools/8.2.7-1"]
+commit = "f8db86d09826e920e5a11366cfaad547d59e7513"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_launch/8.2.0-2"]
+commit = "3b191c7896779428f3c98f0a237282c63071a6a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_launch/8.2.1-1"]
+commit = "7ebe7c6a5fc83d4247c47f5ee6889d1512725f53"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_launch/8.2.2-1"]
+commit = "107987b687166c110ffb91c1d817b85a4cae9a43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_launch/8.2.3-1"]
+commit = "5e9c857e4d86a6c3350ae7b3fae68fe233617e0b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_launch/8.2.4-1"]
+commit = "73ef6bb9e778233f56e2eb5a2a2945a8ce3c6cd2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_launch/8.2.5-1"]
+commit = "9023a488d0da660711e98d9a50f36194eded1440"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_launch/8.2.6-1"]
+commit = "64e7ba805aed1e4ae1215634170cdf799f19a06a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_launch/8.2.7-1"]
+commit = "38dee48644a55d117d0c5497a92e1b5f303f8e9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_read/8.2.0-2"]
+commit = "d40ef5f94f6ff867623eb5bc5136b7483c9f6426"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_read/8.2.1-1"]
+commit = "d2400eeb280651f83520b2bc51ff80ab431cee28"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_read/8.2.2-1"]
+commit = "48cb7678e728dc7598fb59557128ca80d06753c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_read/8.2.3-1"]
+commit = "aa453282217370e4aba7cd6d219c54e878143ac1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_read/8.2.4-1"]
+commit = "e22dc40570793abd5992cd2f3541e15a331b9100"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_read/8.2.5-1"]
+commit = "37bb4bf42f89e6bc5b4a69b51824e08e6af1aa87"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_read/8.2.6-1"]
+commit = "c38d866fbc39ccbf60515fa619f30a24f9d6ff63"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_read/8.2.7-1"]
+commit = "d3ee0c631d3f85e0ebf0a493d3e963b5b51454a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_test/8.2.0-2"]
+commit = "f89de209ff50cbda3edcf4fc40cdcad6771fef79"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_test/8.2.1-1"]
+commit = "7c218f661d8fdf1bb99003c64d3935a0083b6baf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_test/8.2.2-1"]
+commit = "6fb2389546fe86bfaa694e6afcbce145daf4d077"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_test/8.2.3-1"]
+commit = "f5465329cfc966eb72aba7c3698e7516b3806134"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_test/8.2.4-1"]
+commit = "ad169f40b905567b345b96feda93af921f1bc775"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_test/8.2.5-1"]
+commit = "0a14046705de9fc65daa282c7d0a76a1a21b4bff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_test/8.2.6-1"]
+commit = "e62b568dddd4664f6625bec53c1512a3e4e5f77b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_test/8.2.7-1"]
+commit = "f52e126d5e1232bfe3a8b98cb2c7267399ab9ab7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_trace/8.2.0-2"]
+commit = "c8bc0bc15a39838d50808b9f6d7c41d0d58825fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_trace/8.2.1-1"]
+commit = "0b4fed251fb0f36011894f0c1579760c0c06aac4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_trace/8.2.2-1"]
+commit = "89c3d3d5186f550d827edaadfc2be33eb0a04d07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_trace/8.2.3-1"]
+commit = "88f89722d627ff7a9990d4a8298317a8049fa28d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_trace/8.2.4-1"]
+commit = "8a6da05b4ba5c4ea39da167a1fdd9d4ad946fd07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_trace/8.2.5-1"]
+commit = "8797bc56c0c0e4065d652503616a09b99058886a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_trace/8.2.6-1"]
+commit = "a59a9998dadd56dc00131d8cb6570bff7de6e0fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tracetools_trace/8.2.7-1"]
+commit = "56db7236a5c710236ee84a1857a2acb434de0c44"
+seen = "2026-12-20"

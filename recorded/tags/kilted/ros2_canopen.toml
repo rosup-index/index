@@ -1,0 +1,261 @@
+url = "https://github.com/ros2-gbp/ros2_canopen-release.git"
+
+[tags."release/kilted/canopen/0.3.0-2"]
+commit = "a0f73c51dd12a1094d3453b2cb39fbc119e53053"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen/0.3.1-1"]
+commit = "1736f12739ca7cd8bc09d7d9a5a05a0be1babad7"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen/0.3.2-1"]
+commit = "cc47ae00c4abc6e8cc5e66852f3818b024a17d42"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen/0.3.3-1"]
+commit = "dac1b784d0294bef45b823ded783427d13f70eb4"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen/0.3.4-1"]
+commit = "8530c357c58247fe2fa8c2533375afc2792717c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_402_driver/0.3.0-2"]
+commit = "0d365bd1565c5cdffda0dd40a41c4c45edfd2536"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_402_driver/0.3.1-1"]
+commit = "664b5df04b9f89021f5684711ae55fb4454f873b"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_402_driver/0.3.2-1"]
+commit = "ec7d68a90045a486faabcde2b689e62a3570a944"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_402_driver/0.3.3-1"]
+commit = "2587af0aab1d8d22bafdc5b4106c23427e33062b"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_402_driver/0.3.4-1"]
+commit = "45f2c846bb78dd56559b4925300b44a93185c74d"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_base_driver/0.3.0-2"]
+commit = "76a50c2c68c117774cd30a4cb781d4ae9cabc3e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_base_driver/0.3.1-1"]
+commit = "f4f738a2ad8b628af6041e70b13ceb7afd98989b"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_base_driver/0.3.2-1"]
+commit = "7a5498f87a8b1d0e809cb34124b454b9c098a78a"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_base_driver/0.3.3-1"]
+commit = "b1dbb6c2fe65d459a9cab6df8e57bc5f8d991f5b"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_base_driver/0.3.4-1"]
+commit = "e39e380f93a93319bb1194c7d386ba812df266cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_core/0.3.0-2"]
+commit = "49cfe0b5bfc5a24983d974584145b8bcea12fe6e"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_core/0.3.1-1"]
+commit = "b05cebd34f57c826569e7557552be0d55e63f9a3"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_core/0.3.2-1"]
+commit = "06e5106468b028dadb8847f7865f121962b8adef"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_core/0.3.3-1"]
+commit = "f940657257850be81aca18376665be10f8a6a894"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_core/0.3.4-1"]
+commit = "bb97c95f09d0b49490aca141ae5e10616bac1ee3"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_fake_slaves/0.3.0-2"]
+commit = "c7419584c542c4d2d5705de683071280068384dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_fake_slaves/0.3.1-1"]
+commit = "c6a5c1334580de4fcc398c055e0cbd61044bc740"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_fake_slaves/0.3.2-1"]
+commit = "764af17ec1a9b4ca7c2435b0c28e8ea6743aef46"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_fake_slaves/0.3.3-1"]
+commit = "839872d46526fcf525740f92317805947de06cb2"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_fake_slaves/0.3.4-1"]
+commit = "cf24db8f73dbbb04847c7ea01f2f8585bbfc900d"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_interfaces/0.3.0-2"]
+commit = "fb97ce5531f7d0221283417d959a7235027734ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_interfaces/0.3.1-1"]
+commit = "7df2ef44fa1b8c10c462610bb0ac41584b6332d8"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_interfaces/0.3.2-1"]
+commit = "f3fd5da39963e0113aef1fb96e6735d9f411974b"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_interfaces/0.3.3-1"]
+commit = "fb5d3b6ec243c23d7dee873f094890dd640cce61"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_interfaces/0.3.4-1"]
+commit = "573404a395d2b4f50826e4f600cfe61ae142b591"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_master_driver/0.3.0-2"]
+commit = "931dcdd0f025116711924dabf45fe0e6d78a599b"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_master_driver/0.3.1-1"]
+commit = "5b77b2ad4022e1c6d2ca10ca24712b97e066582a"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_master_driver/0.3.2-1"]
+commit = "cf748b80b2e0ae2c7014d392548bdc3b88083963"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_master_driver/0.3.3-1"]
+commit = "382aad03a06fef8305b64654263e0268610270df"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_master_driver/0.3.4-1"]
+commit = "3d344e0d661c32e56f6c767c63d5c15d8fd15147"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_proxy_driver/0.3.0-2"]
+commit = "ec451e601e556b8a37428265d633a8d5591889d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_proxy_driver/0.3.1-1"]
+commit = "c50fed8e40b51ed0dc098cecf35640e193db8053"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_proxy_driver/0.3.2-1"]
+commit = "5606ff43f211c717822ffaf6477ea928ddba10f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_proxy_driver/0.3.3-1"]
+commit = "89f701a0817714c307f6819eef711c80e3fe0a02"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_proxy_driver/0.3.4-1"]
+commit = "9545e3d6296b6459582f739ba238a4c1796686d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_ros2_control/0.3.0-2"]
+commit = "7b1a3df152d5c31be22caadfeebfc6ced566ff93"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_ros2_control/0.3.1-1"]
+commit = "26cc2ff2461e15e7ea52667db92994dd1943ef52"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_ros2_control/0.3.2-1"]
+commit = "620f54465a4fb6f041bf63535bb1fe94a250a835"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_ros2_control/0.3.3-1"]
+commit = "7f18c143eaa63a9046f0038c34d68f79724d72c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_ros2_control/0.3.4-1"]
+commit = "d1fc39dd4f985fa1c478af564694b449c9f36a73"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_ros2_controllers/0.3.0-2"]
+commit = "94e3d867b94be305747ca883fdaf9c0cdbf989b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_ros2_controllers/0.3.1-1"]
+commit = "f3a9427b7ac2a5cb6e3387fc2620781d0ec09877"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_ros2_controllers/0.3.2-1"]
+commit = "22d80e64b4a8e67991610e93ec77865c7815bf08"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_ros2_controllers/0.3.3-1"]
+commit = "fe4b598eaf8abcf28aaa9a097236cc6340b07e83"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_ros2_controllers/0.3.4-1"]
+commit = "87609bedc2b61c312fdc6fae313d638333a7078c"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_tests/0.3.0-2"]
+commit = "72d6e471e0888f766514fe4d943914becda265bb"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_tests/0.3.1-1"]
+commit = "b1c685655ced57a507d10d27ebebc318364c17f6"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_tests/0.3.2-1"]
+commit = "52783dba77997561df3a275a1544009385159485"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_tests/0.3.3-1"]
+commit = "5d90f481f1de1333e41055abc9c5853ccddcd5ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_tests/0.3.4-1"]
+commit = "e686aadce01c60bcbdc1d2e2472327b999cf6d1f"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_utils/0.3.0-2"]
+commit = "e328589fbabdc5f6e618a0617523893eaa1570d1"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_utils/0.3.1-1"]
+commit = "7ccbd462750a2d5db30da68810df38f094e20ffa"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_utils/0.3.2-1"]
+commit = "a8b7b7c393c4a403425f3c2be6580b35d526a233"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_utils/0.3.3-1"]
+commit = "1108b262dbf4d50c9d723b5760fd781b73198ab7"
+seen = "2026-12-20"
+
+[tags."release/kilted/canopen_utils/0.3.4-1"]
+commit = "fa5346c5792cd540928ab944ba1e8e485825e90d"
+seen = "2026-12-20"
+
+[tags."release/kilted/lely_core_libraries/0.3.0-2"]
+commit = "cebddebeaebb775a194a528b06d862fbb8549e44"
+seen = "2026-12-20"
+
+[tags."release/kilted/lely_core_libraries/0.3.1-1"]
+commit = "ef08acdb081318c3668fd0deba675c1e0c997999"
+seen = "2026-12-20"
+
+[tags."release/kilted/lely_core_libraries/0.3.2-1"]
+commit = "e91b68121433742d2f91d310b9dad12d53252720"
+seen = "2026-12-20"
+
+[tags."release/kilted/lely_core_libraries/0.3.3-1"]
+commit = "176cf91c44a6a8d27f234d08b74f35f662871c4b"
+seen = "2026-12-20"
+
+[tags."release/kilted/lely_core_libraries/0.3.4-1"]
+commit = "31f7a8e7f5a55b8899f521a4b05da58bbe4c2511"
+seen = "2026-12-20"

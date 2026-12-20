@@ -1,0 +1,157 @@
+url = "https://github.com/ros2-gbp/rosidlcpp-release.git"
+
+[tags."release/jazzy/rosidlcpp/0.3.0-1"]
+commit = "a99b968cede21b632e4c34082dce6f956811c078"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp/0.4.0-1"]
+commit = "6d2efcc4d0284a27c2ec983daa0eaaf18cb73b88"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp/0.5.0-1"]
+commit = "6804c0956f42d52adc5781b333b214a0daba9db0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_c/0.3.0-1"]
+commit = "01be0e51106a2a99fc6ae39ad7dc9d63aa00d355"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_c/0.4.0-1"]
+commit = "1b70a34efbda292e8400ab6b06c1cf9a8c9fab45"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_c/0.5.0-1"]
+commit = "65155e65037b365e169ea17657cb1d0da67fc2f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_core/0.3.0-1"]
+commit = "27bc07e67579f751c15d651b2cdc39f4a5deba2b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_core/0.4.0-1"]
+commit = "f107629a804acca71ef0cadbf9a3eecb7e95e665"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_core/0.5.0-1"]
+commit = "15b88b0059bc44963774c833e46424fd17a8a723"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_cpp/0.3.0-1"]
+commit = "37bc52c0c2dd64562e38ce5ed104d6f5b526a388"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_cpp/0.4.0-1"]
+commit = "4871371cb17d6a0ea45a7921f7a1cf4fd7331f9d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_cpp/0.5.0-1"]
+commit = "5de9161aa3adf3becd5160699422861cde10edc0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_py/0.3.0-1"]
+commit = "510646d549f7dd826d25977b2d22792744a3ca2c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_py/0.4.0-1"]
+commit = "8199c53578d3ae52033de04bf59c32609d41556b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_py/0.5.0-1"]
+commit = "547dfdb9d666e2a4ae67e775eb23391a40ca5481"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_type_description/0.3.0-1"]
+commit = "eadb419839815d925a1f5bd8dd2f1ba5c81892d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_type_description/0.4.0-1"]
+commit = "5aad92f596d9e34aa05a1b9ec163a159544bf440"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_generator_type_description/0.5.0-1"]
+commit = "105ce304d5ac9e91315bb11b89f4a19b90fb32f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_parser/0.3.0-1"]
+commit = "3ad686e6c4bc8be20a2710c41d6e3766d1dd5d71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_parser/0.4.0-1"]
+commit = "de18a8ec1f8c0591e7d048ed8baca4742d7bd688"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_parser/0.5.0-1"]
+commit = "afe747c030342d728d0fe1bdbf7e0652e54a69ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_c/0.3.0-1"]
+commit = "1976fef81e629d71756ea7cfa44e306f8d82eabd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_c/0.4.0-1"]
+commit = "0503db98850850735ff38c05defe1a0a07cd17b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_c/0.5.0-1"]
+commit = "1212182fc06bc32365225fd23e29426f8df39b90"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_cpp/0.3.0-1"]
+commit = "2a452ad65b377ddbe25ff62c0db1d616a30736ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_cpp/0.4.0-1"]
+commit = "9dacfe10f0633bf48cbe13f0b47f515b2f738c1d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_cpp/0.5.0-1"]
+commit = "a2e7fa904be621011851bf2ea3b3e7c2314649e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_fastrtps_c/0.3.0-1"]
+commit = "5930c94b849e8e34e106f46dd33a50b1e69f42e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_fastrtps_c/0.4.0-1"]
+commit = "3a1e2d92d05ee765ecb672eec28ae20ef4302f44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_fastrtps_c/0.5.0-1"]
+commit = "dd08eb7b236ae9148e35b99e5831ff9debfe3a07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_fastrtps_cpp/0.3.0-1"]
+commit = "cca1ef6d423738f85bdeb1553818a20b740f8722"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_fastrtps_cpp/0.4.0-1"]
+commit = "245d615c4eccf0d42fa43663dab2009b0716a7b3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_fastrtps_cpp/0.5.0-1"]
+commit = "be4de03a63602a6d36e9769919ba2f915400ef6b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_introspection_c/0.3.0-1"]
+commit = "83ca39dbb4bb566b94dc1ac1bf45b4e5ede0e30f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_introspection_c/0.4.0-1"]
+commit = "f0f02583efb476cc175da9e0691be028b49b135c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_introspection_c/0.5.0-1"]
+commit = "407de3508a11a67093d4238c6257369ad62fcd48"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_introspection_cpp/0.3.0-1"]
+commit = "6af9ab420c06a0905ecea5aa699d7df8f43747d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_introspection_cpp/0.4.0-1"]
+commit = "aaaa3e9a582ac06acfdfbc94b0e877db4914b8e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidlcpp_typesupport_introspection_cpp/0.5.0-1"]
+commit = "61aa3f6b3ba19ca9bce396662702e3b8253805e1"
+seen = "2026-12-20"

@@ -1,0 +1,21 @@
+url = "https://github.com/ros2-gbp/vision_msgs-release.git"
+
+[tags."release/humble/vision_msgs/4.0.0-2"]
+commit = "b6e06b9d0af97a6143bae998d8e600cb8b0ffc01"
+seen = "2026-12-20"
+
+[tags."release/humble/vision_msgs/4.1.0-1"]
+commit = "ea37fab7c0e3654369ee01fe2041965e2d381db1"
+seen = "2026-12-20"
+
+[tags."release/humble/vision_msgs/4.1.1-1"]
+commit = "7c547ad0fa843f64ed115a745756be52a7a002e7"
+seen = "2026-12-20"
+
+[tags."release/humble/vision_msgs_rviz_plugins/4.1.0-1"]
+commit = "63b78787d381cbc4eeee14ad8e2634a5c634ca01"
+seen = "2026-12-20"
+
+[tags."release/humble/vision_msgs_rviz_plugins/4.1.1-1"]
+commit = "d31c2cb04ab0f046ffe7bb8f63586f4ac3936420"
+seen = "2026-12-20"

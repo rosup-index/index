@@ -1,0 +1,169 @@
+url = "https://github.com/ros2-gbp/turtlebot3_applications-release.git"
+
+[tags."release/humble/turtlebot3_applications/1.3.0-1"]
+commit = "c5f469828537d3554bb0ac82d5c4602b5a11e876"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_applications/1.3.0-2"]
+commit = "0b61c354e58c6d8d0c38b0c02bef43c0efe10fc5"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_applications/1.3.0-3"]
+commit = "c70cfbf02a3e32427759f156137705cd81f3439a"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_applications/1.3.1-1"]
+commit = "f4ac0cd3a2b4d1339cf381d69b3c6692a4dd729c"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_applications/1.3.2-1"]
+commit = "446a93e7ff84643e43d2e4f0ceeb4ccec79b8f0d"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_applications/1.3.3-2"]
+commit = "6ac1ddb7bcede3e0ef3158a570f53b206345e9e5"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_aruco_tracker/1.3.0-1"]
+commit = "dc7eb72a44db406505dfbe9158fd4e8fc3306f72"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_aruco_tracker/1.3.0-2"]
+commit = "454d185d3f41cfbe6fc0074a1bf307156e05d4fd"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_aruco_tracker/1.3.0-3"]
+commit = "4a5b27e454bba152cc9e820a052762f658e6fbb5"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_aruco_tracker/1.3.1-1"]
+commit = "e5cb185446c1d8f5a858d1b31fecd3bd220db476"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_aruco_tracker/1.3.2-1"]
+commit = "2247043308cfe73cfb4801d9f757ea7dc3576d35"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_aruco_tracker/1.3.3-2"]
+commit = "e61f5a8c56822eca170829baae1f144869f60880"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking/1.3.0-1"]
+commit = "c8fbda4ee22c06feac0b06158b630003faf89264"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking/1.3.0-2"]
+commit = "1f9eb3c539f61226a4e8bb6ae135a59ee4a955d8"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking/1.3.0-3"]
+commit = "182136f11594c3617ecc054ca09f08416fb1bbeb"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking/1.3.1-1"]
+commit = "3c22de755600f0456fb971d5b01739007f90da33"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking/1.3.2-1"]
+commit = "3559e86ad2cd2758bab44440d92e7d9fd1938453"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking/1.3.3-2"]
+commit = "ed1259d6bdadfd40bdd5c68923887ce93909c4d5"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking_vision/1.3.0-1"]
+commit = "b43de219073b3d15e7cbe67a70f590ffddc68505"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking_vision/1.3.0-2"]
+commit = "29d5a027aabe9332255a555d87492bb7d2c6a5f0"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking_vision/1.3.0-3"]
+commit = "b9c94448f11fd8c08eb807cc2e69d57a5c1100d1"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking_vision/1.3.1-1"]
+commit = "5717ba841730efe98663f0031c1ffaa78433804e"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking_vision/1.3.2-1"]
+commit = "0d4e78bdb5adfeb3a15a0949b16641e7953307b8"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_automatic_parking_vision/1.3.3-2"]
+commit = "083139a6d72d05ae258a00511ab98033a534c6e0"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_follower/1.3.0-1"]
+commit = "e6c0613c368107d9328636fc5375e49dfb837cf8"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_follower/1.3.0-2"]
+commit = "f14a5827730cd5c27f42c4ad3834dcc541b6610f"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_follower/1.3.0-3"]
+commit = "67db5611e17e2bf0c7ee26dd8d29b12c12a7453a"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_follower/1.3.1-1"]
+commit = "d40d39016273e725c1f694b6e9874c08440ef5d6"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_follower/1.3.2-1"]
+commit = "33cb07f2dd71cdfe0835aaf5978776c5852cc0f4"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_follower/1.3.3-2"]
+commit = "23a13b056a973080816dea76f3967660458a5daf"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_panorama/1.3.0-1"]
+commit = "86c6d14812cb3e9241cbd80ae2a41840961ec73e"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_panorama/1.3.0-2"]
+commit = "aa9128f0c10dff9860090409dd4b272e0431f9db"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_panorama/1.3.0-3"]
+commit = "5f8e5f9ff4191e01434ce54f0e64dadb7c0771ed"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_panorama/1.3.1-1"]
+commit = "50a9588ce3f0dab492c43e1cae87f4a23b677d59"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_panorama/1.3.2-1"]
+commit = "59ac4cccb21205d7bb68da01ece38b7933aadeb9"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_panorama/1.3.3-2"]
+commit = "b7994b5861a054775e6e81c12b4d2ccdc8b13c37"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_yolo_object_detection/1.3.0-1"]
+commit = "2bff5b7bb3d8920c3be6347f24eeef9eab7cd134"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_yolo_object_detection/1.3.0-2"]
+commit = "814c92dc604d57002a60a78344bf2f95fa1dcb79"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_yolo_object_detection/1.3.0-3"]
+commit = "ff069df5b855d457fb0d6eb222f89d4f6f3be5c8"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_yolo_object_detection/1.3.1-1"]
+commit = "92fca1ffcd39bd8ada21e5633e228b39088bc78f"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_yolo_object_detection/1.3.2-1"]
+commit = "042f69a42a2b1305233ccdc53b0d9bfb90bfe750"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_yolo_object_detection/1.3.3-2"]
+commit = "10417ceb84ed2bc3d5cc9f42773fba8377243364"
+seen = "2026-12-20"

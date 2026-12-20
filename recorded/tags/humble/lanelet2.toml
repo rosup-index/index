@@ -1,0 +1,173 @@
+url = "https://github.com/ros2-gbp/lanelet2-release.git"
+
+[tags."release/humble/lanelet2/1.1.1-4"]
+commit = "2f8bfe19531f3a95b058ae1b789519b58a50d947"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2/1.2.1-1"]
+commit = "4426687bf1f20c7ab5c2a91d9effbeee818c5e6d"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2/1.2.2-1"]
+commit = "688ccbc9335f296e2fa54eb79d6ceb345545061a"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2/1.2.3-1"]
+commit = "1129eddce931b1eface7ad27b44b4ea7720ec72b"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_core/1.1.1-4"]
+commit = "ad1a24bed1813e9001aaf04d34342b27ff6a42d8"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_core/1.2.1-1"]
+commit = "fa0a71cd74e5c6effcbe85435d5ba7a1d4d30f62"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_core/1.2.2-1"]
+commit = "dbee51e8747cd86275ebbef4d0124764504ede63"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_core/1.2.3-1"]
+commit = "abe8919d8125b7c75649ea2eb282dc6a7155bae2"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_examples/1.1.1-4"]
+commit = "4eda7e243e852ef30b9809fbd7b6bbfd7ccbb4e5"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_examples/1.2.1-1"]
+commit = "f9dd2b00ece1ce368e4c1d6578d2605065767b7f"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_examples/1.2.2-1"]
+commit = "ec160c3dcacd4f09db490f8f93f35141b8706465"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_examples/1.2.3-1"]
+commit = "7a2a1b804dfc250c8f309e24ffd256d23de3839f"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_io/1.1.1-4"]
+commit = "f37e4f9cc99eeb13b3f618a01a39e329407c955f"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_io/1.2.1-1"]
+commit = "de7f12b70cae273f3d8103fe9ea94fc386bb4268"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_io/1.2.2-1"]
+commit = "56ff68557d04244332d991c9740462b6d0d6ead1"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_io/1.2.3-1"]
+commit = "193e12caad18682fcf8cf39a2d1cd59c6ce78502"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_maps/1.1.1-4"]
+commit = "fbe1895ca0d179d07aab23a98ecacc1248a47be2"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_maps/1.2.1-1"]
+commit = "a8e21efb90eccba170052cce25f4d1eb2533e8fb"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_maps/1.2.2-1"]
+commit = "74c912f66f0eb86aedc04fa9f1e16028a85d29a4"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_maps/1.2.3-1"]
+commit = "8665d87186172754f1561afa4bf4c07d931f25bf"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_matching/1.2.1-1"]
+commit = "62577cb318ed5cf4d0fbb42fc3694dcd12211545"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_matching/1.2.2-1"]
+commit = "cac11c84d97ef6f24993046a8605c789e90a4017"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_matching/1.2.3-1"]
+commit = "888d5cbd6f10a7bdadf330ce4fadbe09dfe7d242"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_projection/1.1.1-4"]
+commit = "2332b8bf210d89f470964acf5e83ebe1d0d53eb0"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_projection/1.2.1-1"]
+commit = "cd666d5a741d770fa6d630244a47fc0faed6387d"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_projection/1.2.2-1"]
+commit = "386b8eaba02fac1c4d5ae657312d1c0be687632c"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_projection/1.2.3-1"]
+commit = "33dd121b3b41675620855379056474c0c7e582b1"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_python/1.1.1-4"]
+commit = "89f3543b41fac42dd88d8c33b47a618cc5016b28"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_python/1.2.1-1"]
+commit = "42c00b4def012e062f4c6cc81a328e220924c9e2"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_python/1.2.2-1"]
+commit = "b1ac9df7ceaa6bf83346058c12aec84757fc730b"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_python/1.2.3-1"]
+commit = "baa7346eb299b81b0a4e2c9fcea431d3077262e3"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_routing/1.1.1-4"]
+commit = "b0840379c4d02ae6bb2bdbcc835bef9060af3777"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_routing/1.2.1-1"]
+commit = "5c4a0e2d2a6c0d1fbb56722274c38fb35b0069ca"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_routing/1.2.2-1"]
+commit = "e0b01db44511ccaaee694d3d1d28239ebdbe218c"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_routing/1.2.3-1"]
+commit = "2e672f799ec73bb813d22db9893548dbaa4dcc0a"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_traffic_rules/1.1.1-4"]
+commit = "b93855fc265750b2f52e95ee82231fc73ce58bab"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_traffic_rules/1.2.1-1"]
+commit = "cf00f4c349e98bebec44b5d2b4da31337bb65260"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_traffic_rules/1.2.2-1"]
+commit = "964aa91011128fe8ead09a1f351b623d6a439868"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_traffic_rules/1.2.3-1"]
+commit = "eda9281a7611936eb010681e45228eea04392049"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_validation/1.1.1-4"]
+commit = "8e7958e9d703359e8b1886003f544fe2c11ef648"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_validation/1.2.1-1"]
+commit = "9eac5eed0957c8e50a9bcc178c2a9f779daf314f"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_validation/1.2.2-1"]
+commit = "d7945e61fb21a017f25a1d9bb26ae46aad56201b"
+seen = "2026-12-20"
+
+[tags."release/humble/lanelet2_validation/1.2.3-1"]
+commit = "ebbf078cae9481d31930c127700d11e4f61015df"
+seen = "2026-12-20"

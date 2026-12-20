@@ -1,0 +1,45 @@
+url = "https://github.com/ros2-gbp/cascade_lifecycle-release.git"
+
+[tags."release/kilted/cascade_lifecycle_msgs/2.0.0-2"]
+commit = "1a5179b8b466f64ad37319d28b7740e7e944c2d1"
+seen = "2026-12-20"
+
+[tags."release/kilted/cascade_lifecycle_msgs/2.0.2-1"]
+commit = "b6656fd5021df0726155d1d46a5b8cd7f2b069af"
+seen = "2026-12-20"
+
+[tags."release/kilted/cascade_lifecycle_msgs/2.0.4-1"]
+commit = "8651670396c7027fa3b460da4e69b23b1af201e3"
+seen = "2026-12-20"
+
+[tags."release/kilted/cascade_lifecycle_msgs/2.0.7-1"]
+commit = "e14b8937611058f16efc34799b42c1fac2f3603b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_cascade_lifecycle/2.0.0-2"]
+commit = "edc293c9d100a59871087d214e45c3d84e954a42"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_cascade_lifecycle/2.0.2-1"]
+commit = "55edbbc33e3cc37d98bb56e04eb64d532e62fcd5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_cascade_lifecycle/2.0.4-1"]
+commit = "4354ce700ab91dde3bcfd866b3f01b9912109ff6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_cascade_lifecycle/2.0.7-1"]
+commit = "73eb57bca3f79bec54ad845b33e02fd55f4c202f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclpy_cascade_lifecycle/2.0.2-1"]
+commit = "201eb45b59fbc9e0afa8d8dcaa9140342755d81f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclpy_cascade_lifecycle/2.0.4-1"]
+commit = "a8020a1e8536fdedfc04a6290a829faf5f7f622d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclpy_cascade_lifecycle/2.0.7-1"]
+commit = "c51ce604dd983e7dd3dd1ec2dc192ebabf59af35"
+seen = "2026-12-20"

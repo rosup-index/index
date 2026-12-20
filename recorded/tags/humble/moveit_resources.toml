@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/moveit_resources-release.git"
+
+[tags."release/humble/moveit_resources/2.0.3-3"]
+commit = "78da443e04c9bd6738bd1c7ba6be19dcab712b1b"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources/2.0.4-1"]
+commit = "46bf39ee1511574aa575ec42bd8ec2fdd2d89b33"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources/2.0.5-1"]
+commit = "fdcd7951854fe2daa5e79c05559a48aa87d380dc"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources/2.0.6-1"]
+commit = "e1ec8e79d6aec6556f305ce7935edad10dd49d7f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources/2.0.7-1"]
+commit = "216ad03b6e42931ebca2b7ae5061ffe618ca07d7"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_fanuc_description/2.0.3-3"]
+commit = "fad454e45a57671718c296429163f8c71c26fd7e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_fanuc_description/2.0.4-1"]
+commit = "db0eb5573d0a6af9df6662e65ba0e669304acdd8"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_fanuc_description/2.0.5-1"]
+commit = "bc8dca9a8b828899c748a8b11126578454d5df40"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_fanuc_description/2.0.6-1"]
+commit = "a205eeac8eb51a4ef61b8a0ffce0c0a9e0eb4644"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_fanuc_description/2.0.7-1"]
+commit = "33324bf21d6e088aa17f1d11c25c6a3caf277e78"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_fanuc_moveit_config/2.0.3-3"]
+commit = "75870e6d3202cb918d4112eb575fd377b2801c93"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_fanuc_moveit_config/2.0.4-1"]
+commit = "021923a707566ff085320c36a412532ad1e73093"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_fanuc_moveit_config/2.0.5-1"]
+commit = "3375dcfe33e966b0de284474eb5fae235ba0bdef"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_fanuc_moveit_config/2.0.6-1"]
+commit = "836ad72e43e86f8f8126024de1a7b84dc5f1d846"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_fanuc_moveit_config/2.0.7-1"]
+commit = "edf77cd9002406349d8846c7fa5f4147c6e2a190"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_panda_description/2.0.3-3"]
+commit = "0b638c30e36b7c32468824facf90abf63844988a"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_panda_description/2.0.4-1"]
+commit = "e7ab01c7764f30ec63b4208a01783b24e024a52e"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_panda_description/2.0.5-1"]
+commit = "4bfa5b4604fb9e954541aac77fc432b0983b0206"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_panda_description/2.0.6-1"]
+commit = "d379b4d063c5fd334931dc752a4b695a482ac25f"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_panda_description/2.0.7-1"]
+commit = "ec0faa09e332c84e87268ad8f7b8b3550a764185"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_panda_moveit_config/2.0.3-3"]
+commit = "30487130ead3214af51492501cefeb995883b206"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_panda_moveit_config/2.0.4-1"]
+commit = "24fa5b3411f20b856a10427187ccc21b5660c612"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_panda_moveit_config/2.0.5-1"]
+commit = "5a468c5c1e561577d6329c1b326036d9beb19ece"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_panda_moveit_config/2.0.6-1"]
+commit = "8d8e33e3e2e8113344b4a61008691b359edcb9be"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_panda_moveit_config/2.0.7-1"]
+commit = "3bc141c0d39d612641171314588ed34dc48c8871"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_pr2_description/2.0.3-3"]
+commit = "7e40fc1affe087e72044f2a79b4660c29cf028c3"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_pr2_description/2.0.4-1"]
+commit = "d4af64030cafde1c0542d4f6b96cd60ea60a0dbe"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_pr2_description/2.0.5-1"]
+commit = "a45fb16fd63ea0fab4d13ed7136008e8db742a08"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_pr2_description/2.0.6-1"]
+commit = "31bc0c6ab7083156e0d03412f17428fc1a0c39a0"
+seen = "2026-12-20"
+
+[tags."release/humble/moveit_resources_pr2_description/2.0.7-1"]
+commit = "e034f0a246a5d44d4e95aa482dd6a818a02764bb"
+seen = "2026-12-20"

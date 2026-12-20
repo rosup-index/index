@@ -1,0 +1,361 @@
+url = "https://github.com/ros2-gbp/bond_core-release.git"
+
+[tags."release/rolling/bond/2.0.0-1"]
+commit = "01848a6f2f2c743d0a81315c2572de097f5ee5b3"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/3.0.0-1"]
+commit = "073afbc90455703ce7fd691dbdb558c3f8c459cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/3.0.1-1"]
+commit = "c7fd17fc24336ed52c1ea2eca1dae197cc212987"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/3.0.1-2"]
+commit = "2ef5bd5c9f5abd1da45f3aaac9d55c20668a7ae2"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/3.0.1-3"]
+commit = "dcb6f0f0ada71a049ec34eaadc46eab90d74b575"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/3.0.1-4"]
+commit = "2665d533a77367f7591ea3ea1552607d065260a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/3.0.2-1"]
+commit = "f5d2f8c85b8a6973084d48110b76d0508760ab88"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.0.0-1"]
+commit = "d1d541b2c707ceb744fce1ba55f81ba4827a76b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.0.0-2"]
+commit = "2ae8a8dafd8af5a2f487efc601050f9a174d74b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.0.0-3"]
+commit = "5d09013bbbed91d57083a5d0989860c2cb77c6f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.0.0-4"]
+commit = "433bc6e79aab4be76d853f99d5655aab389099e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.1.0-1"]
+commit = "82d969fd8e47936b242a110a50c59f27eeadc253"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.1.1-1"]
+commit = "b516ece8a2e88f257d93779b98c4282f711d772c"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.1.2-1"]
+commit = "0a3dcb6e7595eedd0637eb1be7d8b829bdf87c97"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.1.3-1"]
+commit = "dda0674813bee610d1cfe3e7033d745fe5da2d18"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.4.0-1"]
+commit = "da87bcb933d5aafafc343c36b4dedc5fa45a272c"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.4.0-2"]
+commit = "31279f33f3262cce72f696d18f61d7c478e297cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond/4.4.1-1"]
+commit = "570430954c7a763d2c3108f9ab6bd44fd075ac7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/2.0.0-1"]
+commit = "7a900f967b143391f0a288d49e272c2d923b0d27"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/3.0.0-1"]
+commit = "016b027282a28ba903cca17f4ee9234422f07b39"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/3.0.1-1"]
+commit = "05875805ecbd8c7742e29f212472393c258db1ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/3.0.1-2"]
+commit = "99bfc3cfe987253f2a086fb0d50bce2b82d3a179"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/3.0.1-3"]
+commit = "30b2da7830d1a3d39110bd95760fdfed17676550"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/3.0.1-4"]
+commit = "8a1ec1bdce3d54522624261eb77cdb2d2433cd98"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/3.0.2-1"]
+commit = "9164d94c7933fde9abc21b0ef4c710acd015fc6a"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.0.0-1"]
+commit = "8fd9b75106e8723ad9ed0f81787f31e7d6afde34"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.0.0-2"]
+commit = "60ba6aa469b15fdf0936e11ee5c29ed1a4fd306b"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.0.0-3"]
+commit = "8c38a96686b203e72be32aca33feb4f414d0fdbf"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.0.0-4"]
+commit = "7004b482507c08db0c782d3f1e343dbf63bcb097"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.1.0-1"]
+commit = "c5aaff2d2ac84729162ae00c19b3283953fbc789"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.1.1-1"]
+commit = "5f9790bab15da527dcf0513647c424113fa4de78"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.1.2-1"]
+commit = "f60c882d0e530582172d81bafc996baa6daf57ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.1.3-1"]
+commit = "d64ccf617db3040efe5ee0af15ab9e7efa602aa8"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.4.0-1"]
+commit = "af9a70c34d86fd0db48edf2bdbe40ab1e34fb3ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.4.0-2"]
+commit = "cd7c9c4cf77058151744b49a20961f62cd0b07f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/bond_core/4.4.1-1"]
+commit = "bc85d26603267ffe402b1d852ad10858757e54d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/2.0.0-1"]
+commit = "47e483106bbcec29521f3543024948cf8ce4fea4"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/3.0.0-1"]
+commit = "04d06cfeb3408ba9a19a6e6e3293069135168bcd"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/3.0.1-1"]
+commit = "87c765d710eabb4b33f64874e159c295362b204e"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/3.0.1-2"]
+commit = "290a0656f6be5b86ecc7e505ceaddaaf98ac0d2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/3.0.1-3"]
+commit = "d67b6547f10e68214e2fca6df722e8b737b1a70a"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/3.0.1-4"]
+commit = "2b71e4cf732d75b885678c5132a17f80d809be90"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/3.0.2-1"]
+commit = "4e37d317debaff36ddd46aa28cd2e48e2739bfdc"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.0.0-1"]
+commit = "0aee8ae661c94e89a702afb462558a942242e7f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.0.0-2"]
+commit = "a2c6bb0b022fec1c95cba43590781e4983bdc0b3"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.0.0-3"]
+commit = "ede085fec722fed21adcb8fc314447cb3bd440b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.0.0-4"]
+commit = "b671863bdcdd3f525ee42c3d5de5920bb6a06252"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.1.0-1"]
+commit = "d205351d049e87b939b61b2b68efc622d544b5b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.1.1-1"]
+commit = "97bba654bb44939aa17a78ae8c9fe2aeb883df04"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.1.2-1"]
+commit = "a8a28151af03e862c27fc7a53217db212291d22f"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.1.3-1"]
+commit = "ec30afe8b6404cb6c55d93027eb1b8775f713031"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.4.0-1"]
+commit = "b216b2854031ba03d04a4940ea88652d86f28286"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.4.0-2"]
+commit = "6bbc74be04c09a1720da97962c6a564b431944c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondcpp/4.4.1-1"]
+commit = "347f7b8328593a700b50093b93b34c854eada2c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondpy/4.1.0-1"]
+commit = "8cbc01c7083721aaf19d618eb095bb247d0f3467"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondpy/4.1.1-1"]
+commit = "39e50207fa9bb2691bdbd32446c9356adbb115bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondpy/4.1.2-1"]
+commit = "0122d0085c2cc9b682bb0e0879d581052208985e"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondpy/4.1.3-1"]
+commit = "d634fce3db852b25ed7b2f8e86501cc8c1f8e24e"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondpy/4.4.0-1"]
+commit = "c2c1d18d88422e4223b6d9793aeebc1639a77c4a"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondpy/4.4.0-2"]
+commit = "d92a7b9ad1b50493a0183bc243630abdab5ca1c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/bondpy/4.4.1-1"]
+commit = "f82353de57b33614d5ddd01713148ec9f23dc3bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/2.0.0-1"]
+commit = "88bc10e3674cbbd796b6a0c0f355a8ceba611a26"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/3.0.0-1"]
+commit = "368a2a70a0907715092082c3e0c6c7bdb64b40f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/3.0.1-1"]
+commit = "ec10773c117de43b6bf7cf10765381810337e575"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/3.0.1-2"]
+commit = "2a667cf12f0c4ad208cc055c34a04ed7427956bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/3.0.1-3"]
+commit = "258bd366daf8d288588c9808fbc8598a81c8340c"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/3.0.1-4"]
+commit = "4ac11e76b1b16c903ae6b228e8b232c1a40fbbca"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/3.0.2-1"]
+commit = "e535dd6ae5fb1c86598b981ed7d2b3e50b2f86da"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.0.0-1"]
+commit = "655436c23480a8ab49dd7ea085390b25893df38f"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.0.0-2"]
+commit = "441b3d212a6382551d48851c3244fea8662ba977"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.0.0-3"]
+commit = "e7224c259e0bc09a4a9fac09a119318e379ea3e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.0.0-4"]
+commit = "dbb9e2e3ad55e1abfaa232307912a27853a40a27"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.1.0-1"]
+commit = "8623a74afcd34db200176962b2d57582002da0f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.1.1-1"]
+commit = "de30ddba022ee6e79a5d91cd88a81b75842c952c"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.1.2-1"]
+commit = "189efde78ca131e3ab4de5b93f7a0338e1ebef7a"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.1.3-1"]
+commit = "d05a06ae907e6dbd978ab60af992c6a44c4837cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.4.0-1"]
+commit = "f025b7a0596de96be0bafb9b121e0273bccc6b92"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.4.0-2"]
+commit = "44a7bbd08ba358fb10aea2bfe2836263d0d49baf"
+seen = "2026-12-20"
+
+[tags."release/rolling/smclib/4.4.1-1"]
+commit = "0fb93f5cf9def9476726905f612890c8ac9f5a1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/2.0.0-1"]
+commit = "76696fc21f04203bf47a21fe40bfeec672adc78c"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/3.0.0-1"]
+commit = "f2ae722b78865b6d374d4144d0c3ee825e3d534f"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/3.0.1-1"]
+commit = "bbd5b6d9eca9c0c91e35041bf0c2672f52cef0a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/3.0.1-2"]
+commit = "9483a3b7b2fad00e91f0c2bb15d0b92e86e9112d"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/3.0.1-3"]
+commit = "20df3f93d385c4b9d1f02841e8fb0c140a5465b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/3.0.1-4"]
+commit = "61d58ea131a39e278a841a28a87ebb6878cce36b"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/3.0.2-1"]
+commit = "0571ced1d459af3bd12bc0e1c734db25108c84b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/4.0.0-1"]
+commit = "a2bd3def0c316b7c2cc3a07e7575cca120eac66b"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/4.0.0-2"]
+commit = "fa716688c4910166cd6db2cf4d9362ec7f65aaf0"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/4.0.0-3"]
+commit = "1eb509e1cfbf615191e34c9128f2c2a7b5fca355"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_bond/4.0.0-4"]
+commit = "692cbfdb1d01299a26458cddc132298e55018fe8"
+seen = "2026-12-20"

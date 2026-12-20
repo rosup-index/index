@@ -1,0 +1,345 @@
+url = "https://github.com/ros2-gbp/autoware_utils-release.git"
+
+[tags."release/jazzy/autoware_utils/1.0.0-1"]
+commit = "4d582d3100af60a9be279e0a93bf70672ba9ab70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils/1.12.0-1"]
+commit = "a37c118e296ee16727536585b945977e94e4efd9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils/1.4.0-1"]
+commit = "20bac8e269b19a21caaf67a747dae13db7927faf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils/1.4.1-1"]
+commit = "808ebb9ec0632532cd83e3d7ed54c352107ae02f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils/1.4.2-1"]
+commit = "39ce189d9e577c624092c468da4b571dfb99b655"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils/1.4.2-2"]
+commit = "2b6e72849f5f0ed24360546d25a672a29eb9ed35"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils/1.7.2-1"]
+commit = "b071f0eae8a094d48bc9d922ff971b98130184d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils/1.9.0-1"]
+commit = "a1b4e68de5100c1cc553833977aef41e835e2568"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_debug/1.12.0-1"]
+commit = "661f03b2017dab02f5ecde34e6729c4b7e943a2e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_debug/1.4.0-1"]
+commit = "9f3380fa9fd807d788976a9034472f9eeb06ff03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_debug/1.4.1-1"]
+commit = "f12494f2602f80bbe89824172bbb7318a9f11b36"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_debug/1.4.2-1"]
+commit = "8b574be9afaec35d3592a89405b4cbce3c1d2893"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_debug/1.4.2-2"]
+commit = "de7c8e9786037b24d892c40fe423eda94bd42ef5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_debug/1.7.2-1"]
+commit = "f4a50ff9293244cbd8da2c9459a188ddf8febf40"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_debug/1.9.0-1"]
+commit = "623f296dfb8d6e81c3668fb04d3800aaf57c265c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_diagnostics/1.12.0-1"]
+commit = "f5bced841e4a0853e317e8c64964f5d1f9a8dbc1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_diagnostics/1.4.0-1"]
+commit = "440c2885a5b2ecb50b14cedc996ced272f8d54c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_diagnostics/1.4.1-1"]
+commit = "1e3b4585cb161b276ee191dd74b14895a525173b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_diagnostics/1.4.2-1"]
+commit = "ee6e0dda0ca4096c3021953626de542b7337df44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_diagnostics/1.4.2-2"]
+commit = "708ea9fa51f3c22e0187d521f1ba50464e22e9ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_diagnostics/1.7.2-1"]
+commit = "8e2d347bc8a9e328a73d9c7377a60ed0ade08c4c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_diagnostics/1.9.0-1"]
+commit = "88dedc0b5980073457477d1461b8aee33de730d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_geometry/1.12.0-1"]
+commit = "5781b8a9a3d483d8415305a54ded5964b6758e4d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_geometry/1.4.0-1"]
+commit = "402212918bf3a2b62e07ffb91742907941ff0b4b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_geometry/1.4.1-1"]
+commit = "9a69a7637bbbd25fa529c8a48a64fb46a00b8620"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_geometry/1.4.2-1"]
+commit = "074315b383aab42aec8c507c186a36d3d41f1b77"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_geometry/1.4.2-2"]
+commit = "c7ba2267f6a43f3c395b205cb39985098c04a2a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_geometry/1.7.2-1"]
+commit = "5b8fa57577d0152a85d910fd5806114b91e767ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_geometry/1.9.0-1"]
+commit = "6856ae1ff9280146948d1b0c72605ab110e830a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_launch/1.12.0-1"]
+commit = "e782fc31bccd7e829106033d5db6468216049d02"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_logging/1.12.0-1"]
+commit = "c05cd8833f5b80972f7c30b27251e28dc6aada6c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_logging/1.4.0-1"]
+commit = "5620a8ceb2b8417e260bb555ed74a90808e40ec7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_logging/1.4.1-1"]
+commit = "0c58f7c55347c59fbc72fb0d1e9f17d51724d131"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_logging/1.4.2-1"]
+commit = "4063ceed073dddc133da7c47d92809fe0ab0dce5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_logging/1.4.2-2"]
+commit = "1fdc637af7c37f19e4215d5957c2b963b9566cb1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_logging/1.7.2-1"]
+commit = "553b991047bd9397132fa7efdef3f0c96032a92f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_logging/1.9.0-1"]
+commit = "84e1df8d4ed13a642d513245b741dcb5f44a4d42"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_math/1.12.0-1"]
+commit = "53390369ccef817163952ac0835656b874a79ee5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_math/1.4.0-1"]
+commit = "707bb9e522d5f2849555b7fab0780f129bd79d4f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_math/1.4.1-1"]
+commit = "ccdb295228c724a04486c371738fd0f4ae7d6e76"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_math/1.4.2-1"]
+commit = "ac2dd4481722f260616f6e5c0136fe4518b4b17d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_math/1.4.2-2"]
+commit = "7c99f7d286664c4576f1e7d51f5b09447322bf7c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_math/1.7.2-1"]
+commit = "f52d3fca43514f14104c0ecfcc7c0e0c3254ff3c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_math/1.9.0-1"]
+commit = "9460f7f199525fc1cdb182ac5077529e05cdfe8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_pcl/1.12.0-1"]
+commit = "1a4cdad8ef9ca5a9f32cc669127e3a5d5d284e97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_pcl/1.4.0-1"]
+commit = "d3bc7c85cada0df5a279eca363ad62e07af94df5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_pcl/1.4.1-1"]
+commit = "a50babd3bf14cd288436962cc3b882fa3bb6a02a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_pcl/1.4.2-1"]
+commit = "9a4488d146330c30a1a5fd6d7368abb10667a2d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_pcl/1.4.2-2"]
+commit = "ffc83c5dc1d2121582b23f5a63e14277f2d6cd7a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_pcl/1.7.2-1"]
+commit = "486bcce544d92455e6fee05d886389e52c8b733b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_pcl/1.9.0-1"]
+commit = "fdc3acc8fd9aa7c019413677d7fc318975323450"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_rclcpp/1.12.0-1"]
+commit = "a782092f05567a0e3b87243aaaec3b58a31960d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_rclcpp/1.4.0-1"]
+commit = "73ca43910928361621e1c4bbf2f727de64968191"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_rclcpp/1.4.1-1"]
+commit = "5c14d0b2d1629eef895e8c327c210f58effd359e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_rclcpp/1.4.2-1"]
+commit = "5a253ac9fc04391e860960d882129d464eb2e6c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_rclcpp/1.4.2-2"]
+commit = "c76452a003fbd5a4b8c6f28adf7d28416df4407f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_rclcpp/1.7.2-1"]
+commit = "e0d112b2f899f663cf25222b2f95ca0e100dde7f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_rclcpp/1.9.0-1"]
+commit = "82c4a2e07811350c238c0a67c372a32989ced97a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_system/1.12.0-1"]
+commit = "1e60fb52a752b1092cfda78bc399c3f083488603"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_system/1.4.0-1"]
+commit = "72ed99255a6943d1aac12645f0d9e7a1e3ad584d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_system/1.4.1-1"]
+commit = "4dd20da969cd54144fe3c2923aaf6b73f8ebc7f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_system/1.4.2-1"]
+commit = "20e914b7458ce7ea9ccc4048934d5a12ed144053"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_system/1.4.2-2"]
+commit = "49488f0344ae5fb83ddb178aa8154293f90a8973"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_system/1.7.2-1"]
+commit = "09a0cb3ee15cc686907f2ce32a8424614f8f78b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_system/1.9.0-1"]
+commit = "95473f789b2925c64a19d33ba4c45cfb56a1ba5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_tf/1.12.0-1"]
+commit = "1a7f5aa1f811ec9dadb83afd0360943dbba02266"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_tf/1.4.0-1"]
+commit = "89120ca2ad6a33754ea1e08f3f8da99e4f9b0d01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_tf/1.4.1-1"]
+commit = "39b7f066b1fef2b0aa63bc19017ca65028e74dc3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_tf/1.4.2-1"]
+commit = "24a36e80bc62b8e791ab88c5b6e371c87562e93d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_tf/1.4.2-2"]
+commit = "18b35eae3a621b18dab8d27096a7d51af5a66ae6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_tf/1.7.2-1"]
+commit = "68b3d4579577f390e9fb1d6b37868c9f5acf4e32"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_tf/1.9.0-1"]
+commit = "90a53c7d94b6cb7755444f3c338ef5af92ea525f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_uuid/1.12.0-1"]
+commit = "7f4e32cb002b237b99234a0287361303a2bfebbd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_uuid/1.4.0-1"]
+commit = "63e98b5185b82e05b3b31f47e689025d86eef20f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_uuid/1.4.1-1"]
+commit = "cedee40704a1f7c13b9bc9e23e3da6c50cdffeca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_uuid/1.4.2-1"]
+commit = "75b940422c06be31c6b5eceb977339d9e29f33ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_uuid/1.4.2-2"]
+commit = "35df5101078d8fc74694226b128aa9097d853a96"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_uuid/1.7.2-1"]
+commit = "f17e9a1fe45b7f703c7106ff380a7f4cd66c90fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_uuid/1.9.0-1"]
+commit = "6a1f4cb53ef2d5b7fac3f00cb4f87fb0aa522954"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_visualization/1.12.0-1"]
+commit = "56a085c4646f411af73ce6f10e76720467d82d95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_visualization/1.4.0-1"]
+commit = "8825e11af9d41c619fd8e8c5a7a30fb2bb2aa016"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_visualization/1.4.1-1"]
+commit = "3b164a2cc5cc2af36ad56bd77159b9718e3d0002"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_visualization/1.4.2-1"]
+commit = "3056f2412172ac02dca9f844e81fac8069ec06c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_visualization/1.4.2-2"]
+commit = "9aa53d1b5f806da76f9937cc7c45b38f81059ba6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_visualization/1.7.2-1"]
+commit = "58885649f006cd9f8ea6d595b7ed2e5f1e392d43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_utils_visualization/1.9.0-1"]
+commit = "e7062daa182a4feeb8d89c4684fdfdcc6ce7790c"
+seen = "2026-12-20"

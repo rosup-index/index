@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-8v2r-442p-mf5w",
+  "modified": "2026-11-25T08:10:54Z",
+  "published": "2026-11-25T08:10:54Z",
+  "summary": "Unbounded allocation from `memory` member request size (`MaxTransferSize` not enforced by services)",
+  "details": "Notes: The Debian/Ubuntu packages `robotraconteur` and `python3-robotraconteur` are built from the same source and are\naffected. The affected code was confirmed in every release tag checked, back to v0.9.0 (2019).\n\n## Severity\n\n**High, CVSS 3.1 7.5** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H`\n\n- PR:N: a service without user authentication accepts a client session from any peer that can connect. For a service\n  that requires authentication the score is 6.5 (`PR:L`).\n- A:H: one request can make the service try to allocate tens of gigabytes, exhausting memory or terminating the\n  process.\n- The service must expose a `memory` member. That is a property of the target, so AC is L.\n\n## Weaknesses\n\n- CWE-789: Memory Allocation with Excessive Size Value\n- CWE-770: Allocation of Resources Without Limits or Throttling\n\n## Description\n\nFor `memory` member read requests, the service allocated the result buffer from the element count in the request\nbefore anything else was checked. The node's `MaxTransferSize` setting was only reported to clients and enforced by\nthe client library, which splits large transfers into blocks; the service did not enforce it. A client sending one\nread request with a very large count made the service allocate count times the element size, for example 32 GB for a\n`double` array, or up to about 64 GB for multi-dimensional memories of 16-byte elements.\n\nWho can trigger it: any client that can open a session to a service object with a `memory` member, in any language\nbinding that uses the core library's request handling (including Python).\n\n## Workarounds\n\n- Do not expose services with `memory` members to untrusted networks; restrict access with a firewall.\n- Require user authentication on the service. This limits who can attack but does not fix the bug.\n\n## Fix\n\n1.3.0 rejects 1-D memory read and write requests and multi-dimensional read requests, on the service, whose size\nexceeds the node's `MaxTransferSize`, before allocating. The client library already splits transfers to this size, so normal clients are not affected.\n\nFix commit:\n\n- [`4a6f967b1d`](https://github.com/robotraconteur/robotraconteur/commit/4a6f967b1d7bab9e697da4fdf2968d1e3ebe1a22) \"Enforce MaxTransferSize on memory requests in the service\"\n\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-8v2r-442p-mf5w"
+    }
+  ]
+}

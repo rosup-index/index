@@ -1,0 +1,341 @@
+url = "https://github.com/ros2-gbp/kuka_robot_descriptions-release.git"
+
+[tags."release/humble/kuka_agilus_support/0.9.0-2"]
+commit = "07c39122e15199bd14fa8dd32759e957a7ad3376"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_agilus_support/0.9.0-3"]
+commit = "9e6a40efafa9c582aac39bcf74fd9e8944085bd4"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_agilus_support/1.0.0-1"]
+commit = "67896865756b6b59e670cbe4955f32b1731896d7"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_agilus_support/1.1.0-1"]
+commit = "eda4477953ea76d41f1f902086c95ab1c8df137a"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_agilus_support/1.1.1-1"]
+commit = "b1a1e963d8d003395c9fc3b2d49e37dbf89d4aa1"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_agilus_support/1.1.2-1"]
+commit = "01d1d20bd390868c5dd937f06119f02ee99714f0"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_cybertech_support/0.9.0-2"]
+commit = "ec82015f08acbece269f189d42b2a3f08a6337f0"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_cybertech_support/0.9.0-3"]
+commit = "ccab945825e94905a03580b8335b61cfd801df5f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_cybertech_support/1.0.0-1"]
+commit = "92fb677a241ca2c3d5343a8299e2b9aaf568fd34"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_cybertech_support/1.1.0-1"]
+commit = "7fc6a5aeb15ddb85f463555c8381ea0fe5088719"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_cybertech_support/1.1.1-1"]
+commit = "d4472ad9d4ae12212deb17202f0e811c7db19f5f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_cybertech_support/1.1.2-1"]
+commit = "9afc09481869bff1c2e2ec3c166e07388ccb99a5"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_fortec_support/0.9.0-2"]
+commit = "6f3e594858a81ea67ab956f6cad40416456d6671"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_fortec_support/0.9.0-3"]
+commit = "96585b17140a4816e4e411f14260a90d496e4075"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_fortec_support/1.0.0-1"]
+commit = "a1cf5b87d18e0a918739142eabe37dc40c231388"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_fortec_support/1.1.0-1"]
+commit = "44124c9051a0a57371e675e970c43ee1cbcfb085"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_fortec_support/1.1.1-1"]
+commit = "07976df8bb26a1b9489a795fd0bb1517df49dcbb"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_fortec_support/1.1.2-1"]
+commit = "e37427b0f584c0743cea75dbfe35462052ed11e0"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_gazebo/1.0.0-1"]
+commit = "c41d46c7aac017461281f95f0848f93134149acb"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_gazebo/1.1.0-1"]
+commit = "10fe6e6d7888e300ac5005a913a057c87b4160b2"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_gazebo/1.1.1-1"]
+commit = "14ae11d7ffdd37c63818e32d5c817e1efa91cdf5"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_gazebo/1.1.2-1"]
+commit = "30b7c4a44791d2209640dae4b721f6f37988ea0c"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iontec_support/0.9.0-2"]
+commit = "f49c0e33fb51efc21b037da2ff05a21186924fdb"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iontec_support/0.9.0-3"]
+commit = "dfc8b1f2825d04d4dd44bcc0a9f1823f9876890d"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iontec_support/1.0.0-1"]
+commit = "2adf37dfee908fbed6efb5339a3caf251e18a59e"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iontec_support/1.1.0-1"]
+commit = "aaf3a2993e105ffbab1d2bdfc663b9d535db2256"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iontec_support/1.1.1-1"]
+commit = "1b3c78e4dac0b17b01955271108afe3e67bab30f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iontec_support/1.1.2-1"]
+commit = "f166854931d412ec378e6f1605155687be570095"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kl_support/1.1.0-1"]
+commit = "3de55b17e2c8b268992c3baf5ae4fe274c90f77a"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kl_support/1.1.1-1"]
+commit = "f4ce3b82b4a9ecccf5e7e9ad69df4cbdadf5ad54"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kl_support/1.1.2-1"]
+commit = "32358be8e0ca3eac3c1ee84d2643873e64b55137"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kr_moveit_config/0.9.0-2"]
+commit = "35bfda89982f95243cf7c9827f1dc6771844ff8e"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kr_moveit_config/0.9.0-3"]
+commit = "c24b22ab06e510bf9079d764bf7a1cf46f6221d9"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kr_moveit_config/1.0.0-1"]
+commit = "10e22994cd30a84ada61241443ecbcd575c23f27"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kr_moveit_config/1.1.0-1"]
+commit = "3c0f8628e77117a0b7aa438fe093fb2bcf3c9f8e"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kr_moveit_config/1.1.1-1"]
+commit = "a5afda0d6cd47036d9353bf2cd269bc3deb1677d"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kr_moveit_config/1.1.2-1"]
+commit = "7cbe0bbadc0f9f01a192247d9da165c53ea0d8e8"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_moveit_config/0.9.0-2"]
+commit = "63292ad66c434f9249ea3ab7f31d623cbcd3c2da"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_moveit_config/0.9.0-3"]
+commit = "d2dda7ace9b67b498f5cb830876baefd4885d148"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_moveit_config/1.0.0-1"]
+commit = "d10265b0b457861920036f07cd3adbc27dd06b3f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_moveit_config/1.1.0-1"]
+commit = "55871a8c2248121ddc5f1ab1522f028ed124d55c"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_moveit_config/1.1.1-1"]
+commit = "cacae235cff7498534131d1d221f03f34ad5e81d"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_moveit_config/1.1.2-1"]
+commit = "60b10bb9cea946c4d33e630efac53972a1fde1d1"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_support/0.9.0-2"]
+commit = "bf7cbf841a949c2dcc065ce94dc7cfc4d445d790"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_support/0.9.0-3"]
+commit = "4a694272b3924b5ef51a620ebef1fe2cfa79471d"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_support/1.0.0-1"]
+commit = "a07780582b2a19f9175166fa3771b9dabf626247"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_support/1.1.0-1"]
+commit = "e2f2edd502d37e662c7a5e0651bf5d5df6f3d808"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_support/1.1.1-1"]
+commit = "152dbb559a1d7418512f9d57b4917c5e7700401a"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iisy_support/1.1.2-1"]
+commit = "5cde9756c7b10b9c44754c495096409e8615811f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_moveit_config/0.9.0-2"]
+commit = "e902259c4dac1d752d2c8ab4e55be5503dacfb26"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_moveit_config/0.9.0-3"]
+commit = "1f9fb1d700a8fa46722095d3eacfac2130434170"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_moveit_config/1.0.0-1"]
+commit = "1ab09feb3d6f792f3c3b2b2041570d65a35e9e03"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_moveit_config/1.1.0-1"]
+commit = "c4072ea0c29383d319a7b931d362f701aefcf6f5"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_moveit_config/1.1.1-1"]
+commit = "8a3172c27bf365a26ee99eca0cce19f5bc337231"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_moveit_config/1.1.2-1"]
+commit = "1b882cf66727fe94a202339815bb80ad5f58f461"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_support/0.9.0-2"]
+commit = "39665534d20f4117a0427b97521271a1957dc149"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_support/0.9.0-3"]
+commit = "a75c4fca46b0a1b419f0354ed4ef67374637028e"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_support/1.0.0-1"]
+commit = "08e8577334c04bea613da924248a9b031a95c16c"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_support/1.1.0-1"]
+commit = "534b11d8522815adfa37a8a484bade18ec9da5a5"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_support/1.1.1-1"]
+commit = "25434eedecfd7965b8f527d149c6907d88ed7fee"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_lbr_iiwa_support/1.1.2-1"]
+commit = "f29def990f81df824fb3d7b8f314e280c0d3268f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_mock_hardware_interface/0.9.0-2"]
+commit = "ba6d65de74094e2cf73a8633a6e4ff1b69872bb8"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_mock_hardware_interface/0.9.0-3"]
+commit = "70cd737afc391b60e64f76c1703076d601dd3e02"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_mock_hardware_interface/1.0.0-1"]
+commit = "c8bce56f074950b385c2ab5994f3498bcdf3a83a"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_mock_hardware_interface/1.1.0-1"]
+commit = "6456e37168c76849b6033c0b7a9f01c0e70dbb35"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_mock_hardware_interface/1.1.1-1"]
+commit = "724530e5229cb26356eb86f8e5a4b522a4461cef"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_mock_hardware_interface/1.1.2-1"]
+commit = "1a8d04ee3fe4552148384ee0d48949366a035643"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_quantec_support/0.9.0-2"]
+commit = "ca5badc114dc6dbc96d0425b286298d9844cecea"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_quantec_support/0.9.0-3"]
+commit = "4815e0272d2373c3bf710d6dfb005b9359119e82"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_quantec_support/1.0.0-1"]
+commit = "f00500b166358d732b821f12e04b15fbf55f5509"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_quantec_support/1.1.0-1"]
+commit = "b379f365d5f719f48aac7dd6a0e7439f3ef91561"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_quantec_support/1.1.1-1"]
+commit = "23be8ab96a5a1cf6dc24b7d9183cc74f3c29b815"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_quantec_support/1.1.2-1"]
+commit = "33bb014ecdddbfd6a995ea844f306c1de9f7c719"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_resources/0.9.0-2"]
+commit = "86214956f6f15b57dd04f5f69127e5b75324b597"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_resources/0.9.0-3"]
+commit = "5c38589d176bfff85c525f6a7a9b70ccdc65d21b"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_resources/1.0.0-1"]
+commit = "8e5ae5e4f30a3bd0b4e2f2a58be244712d522183"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_resources/1.1.0-1"]
+commit = "3f7bbc9e8b1b73b38996997b2285b9fe9f766e42"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_resources/1.1.1-1"]
+commit = "35a894d337831a845b0bd97ec87e04503ea1907a"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_resources/1.1.2-1"]
+commit = "388427371f4ae7ceab4e8cd3b32704acd8328b00"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_robot_descriptions/0.9.0-2"]
+commit = "4af412e8499c324a4bac83e7cd17c530d626361a"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_robot_descriptions/0.9.0-3"]
+commit = "24d60cf77c657afc16978f69e7959910fbc168e7"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_robot_descriptions/1.0.0-1"]
+commit = "5d2395166bc728729989bdcb31db14d03bc0a81a"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_robot_descriptions/1.1.0-1"]
+commit = "ba29b7d30615320135b25c069a39c5c39d602b76"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_robot_descriptions/1.1.1-1"]
+commit = "30d9c105e24ed7da93243e2f6005202984a9780c"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_robot_descriptions/1.1.2-1"]
+commit = "f171c32dc7591f8e713aa4ca00977dee3c40f0d9"
+seen = "2026-12-20"

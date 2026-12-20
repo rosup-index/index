@@ -1,0 +1,309 @@
+url = "https://github.com/ros2-gbp/ros2_medkit-release.git"
+
+[tags."release/humble/ros2_medkit_action_status_bridge/0.6.0-1"]
+commit = "f177dd2ea4b4cf93711db588fea38b6b87e4ac70"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_action_status_bridge/0.7.1-1"]
+commit = "84707ff75bd7754a769e72864681ffcd16f6b628"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_action_status_bridge/0.7.2-1"]
+commit = "d5a12ea69ff8704b0b94ae8b011afc77e2a89254"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_beacon_common/0.4.0-1"]
+commit = "ef4f51136a308231b41ea1030c0fadd4c19159aa"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_beacon_common/0.5.0-2"]
+commit = "89242f3639a91e2afac504403c142d72356adc86"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_beacon_common/0.6.0-1"]
+commit = "b573d9e518fa7d3af5c74b36efa98f59806deb5d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_beacon_common/0.7.1-1"]
+commit = "cb56e17aeba4c0e745447a92d9bb33f37f1d9ebd"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_beacon_common/0.7.2-1"]
+commit = "fd84a68205300f3955975c986a483221affbd372"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_cmake/0.4.0-1"]
+commit = "d8f154b5b35dc205d073a4d9e81aac6c45b8483e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_cmake/0.5.0-2"]
+commit = "60f815580b847c043fdc3941a0a913f60d5f884b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_cmake/0.6.0-1"]
+commit = "8ddb656793d9cd4d778f24a0b770162ad0caedd2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_cmake/0.7.1-1"]
+commit = "124310a00bfe05ac46c4da03584eed0396fc660e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_cmake/0.7.2-1"]
+commit = "577f22958bd1b28d78df68165486eaf450c6a885"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_diagnostic_bridge/0.4.0-1"]
+commit = "8525b417ddce773e949fc1134909225823ab6255"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_diagnostic_bridge/0.5.0-2"]
+commit = "ae65e4c4903d5ac3fcf5b6efdc93d7b1c1d8c56b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_diagnostic_bridge/0.6.0-1"]
+commit = "659b04a590c0383b480ae5e748249ce02342ac2c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_diagnostic_bridge/0.7.1-1"]
+commit = "4b29c77aa4b2aae178228ff488477afd4d8e89c2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_diagnostic_bridge/0.7.2-1"]
+commit = "cbb7db7e775f1c8a5988cbfa6dd4ebee3772470e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_detection/0.7.1-1"]
+commit = "71e5546150d0fa7d10ed223ca9be3418770a2e3b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_detection/0.7.2-1"]
+commit = "eaa496ba13aa8844a8b77fa21054ed1d7b63836f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_manager/0.4.0-1"]
+commit = "46578de5b157837991aed811e82135733d27ecee"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_manager/0.5.0-2"]
+commit = "8f6f01a08b0ca991236a188d9a55f90459311027"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_manager/0.6.0-1"]
+commit = "30c2f80253eb4ccd851ac9fd51c5863d2e86a7aa"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_manager/0.7.1-1"]
+commit = "bc8f91f0cb999254e4e7d649ebcf00582d19ede2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_manager/0.7.2-1"]
+commit = "8a7a6f4531afc414b2159a40eafd2a603dffda27"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_reporter/0.4.0-1"]
+commit = "21bb3e63e6f86b4d6f404b1fa1508c77148be7d1"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_reporter/0.5.0-2"]
+commit = "ca21022feb07a5e35fb8f5e1832bd511038189f9"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_reporter/0.6.0-1"]
+commit = "4378badc14b9ac8328e6705c952b0f6b24a317d0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_reporter/0.7.1-1"]
+commit = "616113fc1c14a7fe320b2cfc39fc8b46c83ab911"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_fault_reporter/0.7.2-1"]
+commit = "4e8c74905eb92ddcbd82cff68bf488745ec015b2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_gateway/0.4.0-1"]
+commit = "8f89ab5513b87f6cf0aaf406106e9437a6b2f3db"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_gateway/0.5.0-2"]
+commit = "9a2ac57515abbb3241e062aa4bef06712201074b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_gateway/0.6.0-1"]
+commit = "220edd181b6fc2e14b800f765e74bdae7e1ff9e5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_gateway/0.7.1-1"]
+commit = "86b8842e0e002bd0fd44513f882537c0485dec85"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_gateway/0.7.2-1"]
+commit = "a5129574b1c9ac401cb65bb74e339927833dafce"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_graph_provider/0.4.0-1"]
+commit = "56f0e0927f201ff707ca2e4a041d5371b5902a59"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_graph_provider/0.5.0-2"]
+commit = "bff6e9875b4ec34c2a8fc9d2f9139939daf2dfaf"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_graph_provider/0.6.0-1"]
+commit = "2bc27f22c17db6ec0205821351b105af6a6cf674"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_graph_provider/0.7.1-1"]
+commit = "0899593ac74a80174d88dfc830ee2f025e5c26dd"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_graph_provider/0.7.2-1"]
+commit = "0d8e5a281a87ade9cb4d461e5d8be3de79bf2846"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_integration_tests/0.4.0-1"]
+commit = "aa2b674bf409d6d8b4a675360af1117d265de95e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_integration_tests/0.5.0-2"]
+commit = "772fb4132d0814b6b6c5bbae5490c8610b07eaf6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_integration_tests/0.6.0-1"]
+commit = "d7b5a920f9dfbf42ddb77982f771768f5e96b7ce"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_integration_tests/0.7.1-1"]
+commit = "09aaf58016dfc9e827720f24e01d9ce24962a0f3"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_integration_tests/0.7.2-1"]
+commit = "4362d627e828ad8dc682f58cb35933c6a63ad6ee"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_linux_introspection/0.4.0-1"]
+commit = "79d76f07f402a8dbcdfaf74760a73dc8ccfc2394"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_linux_introspection/0.5.0-2"]
+commit = "700c623db90f7ddbf0ee4f061fe38c97e1bc4241"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_linux_introspection/0.6.0-1"]
+commit = "e8dfaaf78e262670133b9319013f5a78d21d76b1"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_linux_introspection/0.7.1-1"]
+commit = "861ca63964d024faca3f3c4b276b01527fe30a10"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_linux_introspection/0.7.2-1"]
+commit = "5fb782ac0db78150692c9d04f20be2c19dfbab22"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_log_bridge/0.6.0-1"]
+commit = "70ce6a37ff1fb0fc0283ddf86bed4bfdc3ab51f5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_log_bridge/0.7.1-1"]
+commit = "aae0915e82296048b1bde91e5e32e67f052dba65"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_log_bridge/0.7.2-1"]
+commit = "b9a16a78a7ed1e18949163274dcf135f2d087f13"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_msgs/0.4.0-1"]
+commit = "d1ee9658836c28191ceaae7e61cc846f5a72456b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_msgs/0.5.0-2"]
+commit = "0c9df1050dfa48c9e5de0c64dcfabf6fd2c57cdd"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_msgs/0.6.0-1"]
+commit = "88c64d6582c4cce42ac1d3ff2e086567d0a5643f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_msgs/0.7.1-1"]
+commit = "75d75a3b9906a2ebaa27747c2d26bb7b260f6cd0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_msgs/0.7.2-1"]
+commit = "a853da17e180df9207f15e32b41bab3663d46b9a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_param_beacon/0.4.0-1"]
+commit = "020dd897a3038e99fca7a0f1ede84702cea7148b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_param_beacon/0.5.0-2"]
+commit = "35cf09f5ba2f13c0a9a1c6f095851aa7f63493ae"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_param_beacon/0.6.0-1"]
+commit = "ff86e4b9cf2a28f84a70e5acc079cdbbe044ab11"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_param_beacon/0.7.1-1"]
+commit = "03626f8d9e35ef291763167febd4c2ce3bf615e5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_param_beacon/0.7.2-1"]
+commit = "758568be0e8341658a506bc5651cbd9afe969e7c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_serialization/0.4.0-1"]
+commit = "d0eb1de95001313b8e53497ce0e337db08bf8f97"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_serialization/0.5.0-2"]
+commit = "58e5fef764df7663421e64387eaafa67e20387ad"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_serialization/0.6.0-1"]
+commit = "41554989d367fed42b99671db738263160170d5a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_serialization/0.7.1-1"]
+commit = "85eea9c97552b43f5fb87b1e5739388c14967258"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_serialization/0.7.2-1"]
+commit = "46905a4c63f357bdae24a623dc8cf3a75db69cad"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_sovd_service_interface/0.5.0-2"]
+commit = "f06d48efc3c5e0f56bf4da89280372037d904c45"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_sovd_service_interface/0.6.0-1"]
+commit = "0626901bd0b71c5a2a2b538efe6d53931a846257"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_sovd_service_interface/0.7.1-1"]
+commit = "9a362eb13667d54d3d52eaf99bb1755067a05f24"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_sovd_service_interface/0.7.2-1"]
+commit = "5498e8c1768ca612670b3600368a5e753a8098d9"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_topic_beacon/0.4.0-1"]
+commit = "f674ad368b402fae13c3bcebc5712fff3f7dccd7"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_topic_beacon/0.5.0-2"]
+commit = "9913418543a233ce1a8a822b903ef8fafb32eecf"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_topic_beacon/0.6.0-1"]
+commit = "65ec76ec65cfe1e24cb4f1ec32366efe8f6cfa9f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_topic_beacon/0.7.1-1"]
+commit = "88fee8c6e019c6b06e9af93cf6863464309407e9"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2_medkit_topic_beacon/0.7.2-1"]
+commit = "aacb2b35d1ab7c4e6704cc4fe9050d99c17dcf7b"
+seen = "2026-12-20"

@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/raspimouse2-release.git"
+
+[tags."release/rolling/raspimouse/2.0.0-1"]
+commit = "2670fae5937f36191605b500cb24a826a546b976"
+seen = "2026-12-20"
+
+[tags."release/rolling/raspimouse/2.0.0-2"]
+commit = "7cdddf88da1f21ab95db8c3cafe37495a8b9164b"
+seen = "2026-12-20"
+
+[tags."release/rolling/raspimouse_msgs/2.0.0-1"]
+commit = "2bf549b248de167777829a4f470660e309d91e37"
+seen = "2026-12-20"
+
+[tags."release/rolling/raspimouse_msgs/2.0.0-2"]
+commit = "9a78a123e1177fe27441abf56070f3af2b9f62f4"
+seen = "2026-12-20"

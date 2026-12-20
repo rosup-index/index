@@ -1,0 +1,29 @@
+url = "https://github.com/ros2-gbp/lidar_situational_graphs-release.git"
+
+[tags."release/humble/lidar_situational_graphs/0.0.1-1"]
+commit = "b7da22da983d63c8e44c371c56c5a3fa0a7a639c"
+seen = "2026-12-20"
+
+[tags."release/humble/lidar_situational_graphs/0.0.1-2"]
+commit = "d8f00159932a58183b450001b9dcde2413c8b026"
+seen = "2026-12-20"
+
+[tags."release/humble/situational_graphs_datasets/0.0.1-1"]
+commit = "a8ece9e7a1d51fbf3dff1f8d7be2d13abfbd780b"
+seen = "2026-12-20"
+
+[tags."release/humble/situational_graphs_msgs/0.0.1-1"]
+commit = "690780d838c9538f3cc1c77a00f4b2c036a71f2d"
+seen = "2026-12-20"
+
+[tags."release/humble/situational_graphs_reasoning/0.0.1-1"]
+commit = "447130f5405aee3b0b8e9b12a43caa530f26358a"
+seen = "2026-12-20"
+
+[tags."release/humble/situational_graphs_reasoning_msgs/0.0.1-1"]
+commit = "321b0172ab2346ff815404ab0cd30c861b5409dd"
+seen = "2026-12-20"
+
+[tags."release/humble/situational_graphs_wrapper/0.0.1-1"]
+commit = "5d5c2dc553f71a03a609116e0f88766c6330edc0"
+seen = "2026-12-20"

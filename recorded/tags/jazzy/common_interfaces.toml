@@ -1,0 +1,261 @@
+url = "https://github.com/ros2-gbp/common_interfaces-release.git"
+
+[tags."release/jazzy/actionlib_msgs/5.3.4-2"]
+commit = "404041ac591986e82547a6ba36835bb82a580811"
+seen = "2026-12-20"
+
+[tags."release/jazzy/actionlib_msgs/5.3.5-1"]
+commit = "e5ca8552eb6cf8f1a9006a91eba15929fb78e5c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/actionlib_msgs/5.3.6-1"]
+commit = "8fa563b15937bb0fa75bf8559c5f7ecb6f74b6ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/actionlib_msgs/5.3.7-1"]
+commit = "d76ead3e0ef46588ed5baacacd604973cea57cab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/actionlib_msgs/5.3.8-1"]
+commit = "1b1683d0e8d629e3614c51d89a0013d9ded77eef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/common_interfaces/5.3.4-2"]
+commit = "7818423935cdef8242faa7cc75d23a2fccefaf86"
+seen = "2026-12-20"
+
+[tags."release/jazzy/common_interfaces/5.3.5-1"]
+commit = "d3cd7bc2ac70c1f793bb486b8890a3e705d51955"
+seen = "2026-12-20"
+
+[tags."release/jazzy/common_interfaces/5.3.6-1"]
+commit = "14ba90e5d2391794059d89645f64c9d9c3c96fcb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/common_interfaces/5.3.7-1"]
+commit = "4d071fe45a68f39cb92c485267a5e923e67f1ace"
+seen = "2026-12-20"
+
+[tags."release/jazzy/common_interfaces/5.3.8-1"]
+commit = "c04d3de0751fa86855be2d12d3b9a77aa851d8d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_msgs/5.3.4-2"]
+commit = "6fe54b465a7d6a03620fa8f311aaef5eb3db7114"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_msgs/5.3.5-1"]
+commit = "2acf941fd8d1ca0aa5e22de6dbaee01208471ecb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_msgs/5.3.6-1"]
+commit = "48600840471e1275f27e09748a9e64d3bbee79aa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_msgs/5.3.7-1"]
+commit = "459e7a9ba439916436e4a91d98bd45978c5d95ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/diagnostic_msgs/5.3.8-1"]
+commit = "7ca1c4633d27ebdfc1147509ba68b6c84aae93b0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/geometry_msgs/5.3.4-2"]
+commit = "cd3f421d0e08b80fc66943cea5cf7f34655755fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/geometry_msgs/5.3.5-1"]
+commit = "9b595e5a5c793cc02c430a4fcc8c4cda4eef3725"
+seen = "2026-12-20"
+
+[tags."release/jazzy/geometry_msgs/5.3.6-1"]
+commit = "272a3b5dad1a8a2efe7ece441366ce2660d35efa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/geometry_msgs/5.3.7-1"]
+commit = "121bafd5118cd600a69dff7881710320cfef004b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/geometry_msgs/5.3.8-1"]
+commit = "8b3b563c0fad26f9110ee0f1acaa053cbd810ccb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nav_msgs/5.3.4-2"]
+commit = "0b11bb2781dd9fd4de74593757cffd32de3cff38"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nav_msgs/5.3.5-1"]
+commit = "296c753ed61df7932e9ddc07b399d9eb2f29fd7b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nav_msgs/5.3.6-1"]
+commit = "cd5e2129cb3d6594ac4e0a683aaedc1c18e89209"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nav_msgs/5.3.7-1"]
+commit = "9d9ddd5de716cd17c5d844ad6e57fabdcebfc6a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nav_msgs/5.3.8-1"]
+commit = "55b913ecebd249dd44f8e5695e54059f3d26a0e2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sensor_msgs/5.3.4-2"]
+commit = "8cc14a42d82bf7860454ba2925f1c3e27c112f87"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sensor_msgs/5.3.5-1"]
+commit = "25593c7bb356cae9badacb11b6598a0b1b639901"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sensor_msgs/5.3.6-1"]
+commit = "a6ad730e6c7141747f12465f342114ee4f23e8cb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sensor_msgs/5.3.7-1"]
+commit = "be5d6d4c5d988c67c5532990ae87c9c247b7ce12"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sensor_msgs/5.3.8-1"]
+commit = "367da3689ad04b40bc8ff1965814b5d13d092b73"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sensor_msgs_py/5.3.4-2"]
+commit = "2417865a06bf5f99765ac8931fdc115be898718d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sensor_msgs_py/5.3.5-1"]
+commit = "6c3323e5153a1c9c6dd9f54bdbbb039fde31873a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sensor_msgs_py/5.3.6-1"]
+commit = "b34ef510a50c640802b68adfe25ee78167c8ca20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sensor_msgs_py/5.3.7-1"]
+commit = "293efc1128e44d2be5b291a26af56ce8466c7769"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sensor_msgs_py/5.3.8-1"]
+commit = "55647911885c9f7b87e5cffbd657bf5567127738"
+seen = "2026-12-20"
+
+[tags."release/jazzy/shape_msgs/5.3.4-2"]
+commit = "33404afba1f91353ab653e3d0ac0c90f13a77f52"
+seen = "2026-12-20"
+
+[tags."release/jazzy/shape_msgs/5.3.5-1"]
+commit = "79f7106056e38493dc72b9ab32567657a1b2bead"
+seen = "2026-12-20"
+
+[tags."release/jazzy/shape_msgs/5.3.6-1"]
+commit = "48c757b450ef18fa36318feb23d61a7b4fa980a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/shape_msgs/5.3.7-1"]
+commit = "1d392952d5487cfe3dce0676e1e35dab59b791c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/shape_msgs/5.3.8-1"]
+commit = "df4a2d07600737a47baabcebd0a7e6903bded6a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/std_msgs/5.3.4-2"]
+commit = "4ee71c9cd482732b443a6d8c117c9e12678cab94"
+seen = "2026-12-20"
+
+[tags."release/jazzy/std_msgs/5.3.5-1"]
+commit = "15bc7a0227f9937e286719154fdba18501cb7b11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/std_msgs/5.3.6-1"]
+commit = "f1e8fec052959edebce20f82138c4a0caafd57fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/std_msgs/5.3.7-1"]
+commit = "483673ca4834b13b6787bc07f61781e9460cf8c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/std_msgs/5.3.8-1"]
+commit = "c493447b7e8901756f230ddca18f6da28751e2e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/std_srvs/5.3.4-2"]
+commit = "b2db641a2e3cbd84b5c7e2809218b104ad49c218"
+seen = "2026-12-20"
+
+[tags."release/jazzy/std_srvs/5.3.5-1"]
+commit = "8fc86bed667466d9fc6f8d56c36be60bcc6f59f2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/std_srvs/5.3.6-1"]
+commit = "7f20445273f1b5870b7ec7f1f6ef5dc384e1ebc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/std_srvs/5.3.7-1"]
+commit = "1980c03051fae48adeda5b61ea94bdb9ca51fce3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/std_srvs/5.3.8-1"]
+commit = "acca04e6210ed22880b1e2a2cbcd25b6f7c62410"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_msgs/5.3.4-2"]
+commit = "bfb512acd50f68db21846d7a658daa4f1fb598f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_msgs/5.3.5-1"]
+commit = "ac381a89e37baac54f65169fb5eadfb197b5788f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_msgs/5.3.6-1"]
+commit = "10de156a278862ab974affa599e93fbb19bd5ef4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_msgs/5.3.7-1"]
+commit = "ba2a644bd7e5b54e54264c5ec38682c960b63f38"
+seen = "2026-12-20"
+
+[tags."release/jazzy/stereo_msgs/5.3.8-1"]
+commit = "5e8e16c462940a9dcccbeca832459295ad24d49a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/trajectory_msgs/5.3.4-2"]
+commit = "e71f02f066f4393af772e6227244356e59792978"
+seen = "2026-12-20"
+
+[tags."release/jazzy/trajectory_msgs/5.3.5-1"]
+commit = "c19aea6c1d72c99aa397289cfcd19213576948ea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/trajectory_msgs/5.3.6-1"]
+commit = "320c41bc17c51287b1b82313bedb775633258daa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/trajectory_msgs/5.3.7-1"]
+commit = "b83bf738efa408dd081a2253cd2a54cf9d8d5a20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/trajectory_msgs/5.3.8-1"]
+commit = "7a5623aef4d9a23371a4b86975e2cf19d4e0dcc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/visualization_msgs/5.3.4-2"]
+commit = "33d10005c015a93b7226ceb9ef7c9af83fcf195a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/visualization_msgs/5.3.5-1"]
+commit = "129eac1285a1f1df2afb99ef6e130968fa7f287c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/visualization_msgs/5.3.6-1"]
+commit = "a4d16a3cc296118bfed3ba39218e9dea35265823"
+seen = "2026-12-20"
+
+[tags."release/jazzy/visualization_msgs/5.3.7-1"]
+commit = "d6649b1dee1dc9f048a84818d4e1892605f3b101"
+seen = "2026-12-20"
+
+[tags."release/jazzy/visualization_msgs/5.3.8-1"]
+commit = "232f2065c4f325eebe848e6bdd350d0f9843517e"
+seen = "2026-12-20"

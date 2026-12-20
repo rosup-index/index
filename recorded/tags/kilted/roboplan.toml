@@ -1,0 +1,237 @@
+url = "https://github.com/ros2-gbp/roboplan-release.git"
+
+[tags."release/kilted/roboplan/0.4.0-1"]
+commit = "03363e2b2e62a3e384d6ddc6dd23b55f5e6d1339"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan/0.5.0-1"]
+commit = "f5cf11ae21491fe4f1a168323871f3bff6ebc96f"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan/0.5.1-1"]
+commit = "2438825caa09737726decdd55619a730a55dbfa4"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan/0.6.0-1"]
+commit = "500834c8669632875015b02832ecf33a8e2f1a13"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan/0.6.1-1"]
+commit = "02c4376b216414f5d74549686399668688e2ab7c"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan/0.7.0-1"]
+commit = "1394ba3175575912c44e5d726b8eeb2d5b4ccafd"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan/0.8.0-1"]
+commit = "98eb1c4a2ce2a5aca9f14eb8841e45af4e3b5c74"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_cartesian_planning/0.5.0-1"]
+commit = "2700b288a07dee451b9522d528fcc099b2fc0242"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_cartesian_planning/0.5.1-1"]
+commit = "0aa3d34fe212eb6455f69c44843135b0ed182085"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_cartesian_planning/0.6.0-1"]
+commit = "1914b56910be5aeb8ac3d204cfafba0546a6ff86"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_cartesian_planning/0.6.1-1"]
+commit = "79f42713eff1822d07c82360cdb35b93141e6a84"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_cartesian_planning/0.7.0-1"]
+commit = "09392f092b15c52c709ed2b739f0a4cbeeead890"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_cartesian_planning/0.8.0-1"]
+commit = "eeb62b93a66085189975785a3a6add9f23e7cf0f"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_common/0.7.0-1"]
+commit = "730ac7c511e8f2919d471d20a04a177a43004a88"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_common/0.8.0-1"]
+commit = "575ab784dc0a7920abe6979b8f0bc0736c32c0a6"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_core/0.7.0-1"]
+commit = "931f70ade9ac731421c4701fc6e47ee5daf88175"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_core/0.8.0-1"]
+commit = "8f9bfc8b503c7327d194088426035dde85efe28a"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_example_models/0.4.0-1"]
+commit = "f4f08f371666050d60b9332fe97fd1f23db1d2c2"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_example_models/0.5.0-1"]
+commit = "952a2fc3af2c8f8b30d7ea48d8c7edd13bb62902"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_example_models/0.5.1-1"]
+commit = "278c48674e5ba35499a67a7f61f038dbc4a2bd5c"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_example_models/0.6.0-1"]
+commit = "4d20308f30f942eea7fc7d5a1cf7ded6eb855575"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_example_models/0.6.1-1"]
+commit = "bcdc228e7e7b8cb503b57a944ab80b02e75bdfc7"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_example_models/0.7.0-1"]
+commit = "17464201151ba8409873d07d6cbdbf22e62488a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_example_models/0.8.0-1"]
+commit = "c255ac87fc0db449bb272a6ca26cd8cd96a5fcd3"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_examples/0.4.0-1"]
+commit = "762ff3eecdf3a7ab3cec95fa023c477cb8cfe727"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_examples/0.5.0-1"]
+commit = "300adb2948c6779de17686a71966354ed1904475"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_examples/0.5.1-1"]
+commit = "6cd54ffdd55ef201cd8140df9ede320cfb808c40"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_examples/0.6.0-1"]
+commit = "a9deb39f93e729634ca39ddf436bb7b5f00c968a"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_examples/0.6.1-1"]
+commit = "462050b5a6ada977e9c8b00008b91cdbb540078c"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_examples/0.7.0-1"]
+commit = "ab7bc1bd00e3adc5da851d38b1106837807e017b"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_examples/0.8.0-1"]
+commit = "b29656807f32b260ae5060d6dd522e795abf91ff"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_oink/0.4.0-1"]
+commit = "5eb35cd80a977784ed9b1dc902f524835e6eb1bc"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_oink/0.5.0-1"]
+commit = "f21985fd608df5cebf6cd43dca118efe7eda8d53"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_oink/0.5.1-1"]
+commit = "1c6b47bd0ed7640cc65f5556ec562662d2760160"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_oink/0.6.0-1"]
+commit = "eb80c0c79d89414e88243b92b6ffd12b79466a89"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_oink/0.6.1-1"]
+commit = "b459f808b47567846316b6ce3b27306d8bcef272"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_oink/0.7.0-1"]
+commit = "9603e73bfadb9ac76319c4375b26e5a359490898"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_oink/0.8.0-1"]
+commit = "25cb930d3f4676924193e149fa30944ef8a17afb"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_rrt/0.4.0-1"]
+commit = "294ee18dca547adb4bd285f36b81e05d7c589c6f"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_rrt/0.5.0-1"]
+commit = "9c40eefe9f6c7519a0fad30a8e408e5294d2a506"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_rrt/0.5.1-1"]
+commit = "9e7091616d3344a78988a37e3ddae1ed48f524c8"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_rrt/0.6.0-1"]
+commit = "4be5e32c35dedde14109c7dd21fcce82518de674"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_rrt/0.6.1-1"]
+commit = "eb42ce7177ff6fbdc5a9de9d46ea19a5c45d7d6c"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_rrt/0.7.0-1"]
+commit = "f7d9d17bb4ffed0fc15bf58ad26d905f58607d81"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_rrt/0.8.0-1"]
+commit = "fb7314cf3c7fb4a4b046908a9129365f6c0ec3f6"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_simple_ik/0.4.0-1"]
+commit = "dfdff760b655f7db54e1d6a923f60359294f917b"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_simple_ik/0.5.0-1"]
+commit = "750fdc5c29d517d863494cb600a6df328ddd827d"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_simple_ik/0.5.1-1"]
+commit = "47acada284f5df9441befbb590a88026d812854e"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_simple_ik/0.6.0-1"]
+commit = "45768af2029b3375b3f8c65f6b0b484c4b1eb2e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_simple_ik/0.6.1-1"]
+commit = "b2bc93c201fd89a579b85a13b4322c302824f8c3"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_simple_ik/0.7.0-1"]
+commit = "5e671066f64e3fa5b7bc4cfc667796a6787222ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_simple_ik/0.8.0-1"]
+commit = "cf4a4435a54930aab36f917480306f5b083a1ed3"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_toppra/0.4.0-1"]
+commit = "3d77907a7f123ee60d8bf68d16f6f477256c7530"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_toppra/0.5.0-1"]
+commit = "2067b1324833072c238272d6915691653e6076f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_toppra/0.5.1-1"]
+commit = "2a47e5307dd7962d056f82dc9585ba5ebc9b204b"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_toppra/0.6.0-1"]
+commit = "39cbfa7c3056e8ebae82b8704c00044109cab06b"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_toppra/0.6.1-1"]
+commit = "4dd8af59793c297f3e93a0f5fe28888f336d16fd"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_toppra/0.7.0-1"]
+commit = "dd57baee123577c996afda1825a3f5ab4d27eb3e"
+seen = "2026-12-20"
+
+[tags."release/kilted/roboplan_toppra/0.8.0-1"]
+commit = "bc1b1d9f5095f2bf1de0c1088adae184d7d4c698"
+seen = "2026-12-20"

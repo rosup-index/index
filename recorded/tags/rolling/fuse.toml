@@ -1,0 +1,729 @@
+url = "https://github.com/ros2-gbp/fuse-release.git"
+
+[tags."release/rolling/fuse/1.0.1-1"]
+commit = "6e27f75a472caa556c79fbd20d8c1ee05fb98459"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.0.1-2"]
+commit = "f86a8f7731d0063188b3128d53c4d3e3b7b1dfc3"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.0.1-3"]
+commit = "76ec2113479ae8ac5acff6f09c66c8ad6393a262"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.1.0-1"]
+commit = "735ebfbdcc88b9869ebff55b0675b0ba581f1fc6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.2.0-1"]
+commit = "57fbf54cded896a2bfd424b9d4e17b51825eb505"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.2.1-1"]
+commit = "d251c6eb221ff1b1b7e9c1189bce2e8d40cbfaba"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.2.2-1"]
+commit = "c443e28473eeaa16c594c5f9e47f79d57f143543"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.2.3-1"]
+commit = "767f61ab54c73e641c537fd1bd63ca2453637263"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.3.0-1"]
+commit = "ad7a86b06f11c75625109eabc18d9ccb480e2a1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.3.1-1"]
+commit = "1c06532f3e472816cae7e561aa56c60afc2e283f"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.3.1-2"]
+commit = "822f00efdbc1dbba302f92ccc7e8d55d6162bb09"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.3.2-1"]
+commit = "6ad125685529f70f5389d115e22f5b25d77d5ddd"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.3.3-1"]
+commit = "289ba00b14ea0c14835f3b85e2ff3538bf90d091"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse/1.3.4-1"]
+commit = "428c763c94e98751b1d37e9180058c8051ad7c56"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.0.1-1"]
+commit = "67f703051bdfc05f9aa27f9dabc74ba08a345dd4"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.0.1-2"]
+commit = "423f7064d02633c9c040ec5cedb8ec917f16ae4c"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.0.1-3"]
+commit = "00c452170bd007b221506e30b4eb2dc0b3e17467"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.1.0-1"]
+commit = "89026beb5d57478d62317b487455b03b145734c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.2.0-1"]
+commit = "d8f46ad8c87f7a535538f49a50b3c409e7c60ef8"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.2.1-1"]
+commit = "29aa0e5c4fe2bd6fe6a62821bba6bb542295df92"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.2.2-1"]
+commit = "6f1372711b0e2b8ee92c2ff0e77bac0902f4f1cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.2.3-1"]
+commit = "78184b99689ab7a785ccd964b8b3167ce44e4125"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.3.0-1"]
+commit = "26bcfa3e5646f971096d916a23a7eaaac9a08abe"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.3.1-1"]
+commit = "84974d47db46f979110c451fe33f1e0c7c87a4ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.3.1-2"]
+commit = "3dab23d343ce654c81b764a8931bd741d09511f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.3.2-1"]
+commit = "98a3ad6a2b7006fbc7c46e4125dfdd233adac4b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.3.3-1"]
+commit = "e8f545b224359dfcc87ed03f1289c9ab4549e741"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_constraints/1.3.4-1"]
+commit = "b46a8a0180c5eb88816eccf3d7bb2105334e647e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.0.1-1"]
+commit = "dae41897fec2b42b7a5b92292f0e9c4901a67e1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.0.1-2"]
+commit = "72c084b2a41e049744a796e5f75f36a971baaa6e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.0.1-3"]
+commit = "a89bf4bca85a5a966919adce8383ec8424f8b32a"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.1.0-1"]
+commit = "ff164ed8e29c8f089126d349d195a87224e42604"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.2.0-1"]
+commit = "0f67cd8e47c66382aca8e9217b558f2815f43186"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.2.1-1"]
+commit = "d3181024c8be26a36664947dcc39d99b5af61a6e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.2.2-1"]
+commit = "3c9b9aae34d2542c600467fb6218a7e1acdee8de"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.2.3-1"]
+commit = "48c97c77cca78bd21593f5bf2dbd8a90b7032d19"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.3.0-1"]
+commit = "27f97f119192205b0be68d01915cb84fa8accc85"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.3.1-1"]
+commit = "f5785b6b7b8c1b4331aa1133a01374165ddf95bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.3.1-2"]
+commit = "3b118ab40a9618bd75dfb8770662bd2dc174f5de"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.3.2-1"]
+commit = "7be07b492fc9c402a3bc75c8f8cc5a17b9b9ec41"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.3.3-1"]
+commit = "d0ded6753e97d7e3e431ee654939922ddf9c1166"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_core/1.3.4-1"]
+commit = "63247a80b8406a13522550fcf095d82c37bdb3c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.0.1-1"]
+commit = "685e3acca41a796724239155956c8cd2c19ba624"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.0.1-2"]
+commit = "34ed2be37d78c97759ddb03481796af031932a37"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.0.1-3"]
+commit = "3c338e5dc971f572b6ea7f448b3e4bc57b580a42"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.1.0-1"]
+commit = "fc9e26b732fb5dde1b2665e96c4265aff150724d"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.2.0-1"]
+commit = "511a9976d86f43dd34069a80a7c2af0639732feb"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.2.1-1"]
+commit = "c658e987d2a36cf49176b6ffe7ba24ef3995dcfd"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.2.2-1"]
+commit = "e99ece3b479ece78afc8b26bcf54c50c19fdfb17"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.2.3-1"]
+commit = "c9f34c83e6ac7ebd3716e32be67044611f8d0d8a"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.3.0-1"]
+commit = "cc8ddfa5c720ae2458a9f37190cb0aff112f7a1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.3.1-1"]
+commit = "5e33c44e680e60eb7045e297cbde89b4b7c61fcc"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.3.1-2"]
+commit = "d40ebfbd4f4db0d7d89a2f8995c66f069747d5ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.3.2-1"]
+commit = "be763373121a8b11859c8e3bd3019fe52a21a793"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.3.3-1"]
+commit = "431f08e0c7feda9aff67aa480ed0071ca068c4a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_doc/1.3.4-1"]
+commit = "f956f95f399b676bcf6fb69d9f34ff2553735194"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.0.1-1"]
+commit = "0c7657575eb4ba71ffaac3ae61a5837f01641fa8"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.0.1-2"]
+commit = "b51b8fd8c7588a6b3bc6ac57e4d79f74eccfcb50"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.0.1-3"]
+commit = "8d181664e47ca51f1b8ad73ed88f4476dc47d284"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.1.0-1"]
+commit = "2f54b0298b8d1b4e16dc7823cd252c7b9e6ad096"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.2.0-1"]
+commit = "1bad4f6b8670723bee18504d853167998a03dd88"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.2.1-1"]
+commit = "f25e0c77ca4aed1f08bed1053c0f08ba9eb03867"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.2.2-1"]
+commit = "c0b93741280de84411152ba9b6ba3677acc9c910"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.2.3-1"]
+commit = "1d9a24cd6fb1312bf48918416c0a08992e41b450"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.3.0-1"]
+commit = "c0eeb099b3a7a50c995e5ce31d25713792aee4ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.3.1-1"]
+commit = "42ad4c8402f34c67398ca04e61220539489badd0"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.3.1-2"]
+commit = "d21e6119643cc2c079b0bfd7c1886d6d6b5c989d"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.3.2-1"]
+commit = "2c040d5a7a9040f0dffeab0d2119751ffa2e24a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.3.3-1"]
+commit = "c6fd53ba4771987017587c17c0391327e2b86220"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_graphs/1.3.4-1"]
+commit = "455a3abfc2f07953462e0eb6753e27f91b981d26"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.0.1-1"]
+commit = "134182ac91e0f4dc998b5fa259beaf8727070405"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.0.1-2"]
+commit = "aa3c6eb67046406a1e246fa1c6ca83179d3c2d14"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.0.1-3"]
+commit = "0c4c52fc8f18fbb466e4fad0a6459ae27bc646f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.1.0-1"]
+commit = "62b3abfbf90275d296447abcd3d8144553dd6818"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.2.0-1"]
+commit = "370a1067045c01ebb2b3bc7c6c4cde3d05583b3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.2.1-1"]
+commit = "7b05d6a1ccd5499886f3496e98369afc3681b637"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.2.2-1"]
+commit = "bc704f38c12fffeb00ba8ba2db0588dd8bfeef65"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.2.3-1"]
+commit = "95495b4f2fc293c872ae8a4c0212004cfcbad830"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.3.0-1"]
+commit = "705d334d54a01dcb1081e8197d7c6f8916a1e736"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.3.1-1"]
+commit = "9db5019f11b3e9cee44d7a476e0a760e2bb3624b"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.3.1-2"]
+commit = "3f51ede44913676a4ff6d2e660a251478f06d190"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.3.2-1"]
+commit = "fa9b63e5cdaf25b4804563f0f0f727f35958d34d"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.3.3-1"]
+commit = "b327fc95489fc284d4192d801104602374bf2c21"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_loss/1.3.4-1"]
+commit = "7b19b53387c33a3904bde7fa6ec7490af8e7d9f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.0.1-1"]
+commit = "9673bc3162f199ae25dd252a5d6b53e1290bb619"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.0.1-2"]
+commit = "7dbee46e105a2720c937c1827ee11d4c704a09b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.0.1-3"]
+commit = "f073eb57ab0099bca44acba44bfa7e2b0bf5fc40"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.1.0-1"]
+commit = "cfa23b869f15599c1c3304d6f91489ba20549418"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.2.0-1"]
+commit = "2c4318f61fc08bbf016e90b265b97ab22dd556ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.2.1-1"]
+commit = "3618a5cdd9d36599d308209067b94698f9b5b25b"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.2.2-1"]
+commit = "8beb3b1ac117584e317b71ccfc217237de267b13"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.2.3-1"]
+commit = "03cc02be8b1dab99c30fd6806eaf37cb2b4248e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.3.0-1"]
+commit = "4891b600ff6517c69e4423bb7b1b984ea5f5843f"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.3.1-1"]
+commit = "d4fcbff4648138ad5b30d55972bf6bc1cca346bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.3.1-2"]
+commit = "36b20af7d11505f5790b568e06aa7998c9bc324d"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.3.2-1"]
+commit = "e8488bb1bc35cdc181442a6e1c69221df7c506d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.3.3-1"]
+commit = "89c25495862b8739b06b4baa337f9b64f84a9238"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_models/1.3.4-1"]
+commit = "00cc8751c895531a8cb39fa5e1843cbac6d69cb5"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.0.1-1"]
+commit = "a8277b2bcc5da9a2f69b3a611e6d717259177fa0"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.0.1-2"]
+commit = "7af89c4efdbd0e173e18926257b6413368398e79"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.0.1-3"]
+commit = "d3cf104f7dd6e9729299e7ef284ad523ce60bd73"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.1.0-1"]
+commit = "9d911f9e9e1ca8255529adeb032ab7e039369666"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.2.0-1"]
+commit = "e9a1f4fb66c892b9cd3c11d16bc3e596a35819fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.2.1-1"]
+commit = "dfb1a85e9e5edf52c099aed99eef080dbb5d25d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.2.2-1"]
+commit = "4e0cd67752ea36f7ad8c36ff5af5fe714ad1b4a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.2.3-1"]
+commit = "42992ba6f503734868126707b43d8389429e49a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.3.0-1"]
+commit = "244b0c250887a93582d172d2e043c8d1ac45fb4c"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.3.1-1"]
+commit = "420f9738db5d9a11511d410eaf70763a5c4b3700"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.3.1-2"]
+commit = "b48c008adae6687833b4a7261b40a3a540958129"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.3.2-1"]
+commit = "30a8427f0c18485e78d1826d3644ffae5543a829"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.3.3-1"]
+commit = "301332b8bf8ceca3b07d2ec032deb6fabf285574"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_msgs/1.3.4-1"]
+commit = "e6b0fcbda358583919994c7414f733d831dedede"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.0.1-1"]
+commit = "db02dc858703b46f1b5c7d289d7d621b6f648518"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.0.1-2"]
+commit = "5bfccc5160debc764dea440e776489869d259804"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.0.1-3"]
+commit = "b17fcedc1a42d6191b8988f16fef387975a30d7d"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.1.0-1"]
+commit = "0d4a2f0caf75a11cf0ff04b7154d0b4f12bf3f2b"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.2.0-1"]
+commit = "2932c74fac749c78d0038e34e1d11ffa5567c00a"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.2.1-1"]
+commit = "ef854833a4ef2cec6e1c7135fc872a3ecf0756fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.2.2-1"]
+commit = "384a88bd6f810fe128981fea48e178b39162adc6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.2.3-1"]
+commit = "ab54ce92f0c5c82dcc10d9d24b42fa23cc39bcd6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.3.0-1"]
+commit = "9d9faae93d3262bb908106f014587f5898b5dcbc"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.3.1-1"]
+commit = "e5fabe81966676b544543f880975e6e7836cb2c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.3.1-2"]
+commit = "81ef4e9321e31787883c10a64eb601ae96af1ef4"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.3.2-1"]
+commit = "eb9fa70ad60a63d007f5f881b413065c60925093"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.3.3-1"]
+commit = "1650aaee38361331e7e52b2f079ded935f2f5560"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_optimizers/1.3.4-1"]
+commit = "3bfe6aa8bea471dd51c844af8352f5bc8f8f402c"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.0.1-1"]
+commit = "e803c6b59853dabbc48ce537b8e783d76cc170d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.0.1-2"]
+commit = "3cc21e0789dcf4531b288fb8ee5365ea3db45769"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.0.1-3"]
+commit = "6869fe2383bfa2a84af70324854b20280d53a53e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.1.0-1"]
+commit = "f0148280b9fc85815104e06fa5f010bd65940e30"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.2.0-1"]
+commit = "72c85daaf5a92cba2d0bd3b77c39de6de349100a"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.2.1-1"]
+commit = "8a90a768d315b7d3d002994c4cb9f4edc34ab147"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.2.2-1"]
+commit = "01eef1a21e6dd181b80f659b23f4eb5ba1070ba7"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.2.3-1"]
+commit = "beb192eabbd8c5d9071f91f2a0ffbccc1ef0d45e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.3.0-1"]
+commit = "24d7ea83892d0d51ecdf9b74a80ec47095e2766d"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.3.1-1"]
+commit = "8cdbfe367283549e53c4532efee7b76a3328ad1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.3.1-2"]
+commit = "d4e86514b45ae8c0082864644e783acc02e3678f"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.3.2-1"]
+commit = "ac7ba1ec1409be2abedcbfee1bf0d9382796748b"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.3.3-1"]
+commit = "795cb2b665147646128873d1f608be6c9187ff6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_publishers/1.3.4-1"]
+commit = "358bb95f9f70cbaa3e45e2b12ba9c91b0b1d4148"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.0.1-1"]
+commit = "c37f5c738ace102257ab14f49c77e95f06c358ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.0.1-2"]
+commit = "20237f1e53954a6860bc15910d9dab479895ecde"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.0.1-3"]
+commit = "d47983f229d38c235c1f74d75c825687dc283ff0"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.1.0-1"]
+commit = "b0448346475a03391a36e19a1038ba599bafc510"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.2.0-1"]
+commit = "b798d1797331227af144494496db6d2e4f9ae77e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.2.1-1"]
+commit = "c842277611c37e6233a2bd06da8f8660677f0bb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.2.2-1"]
+commit = "ca7195d9070c367d8b71d40381a9add9b6ac2225"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.2.3-1"]
+commit = "911c4b668eca3c4b3b6a7707ddcbc64625dadc71"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.3.0-1"]
+commit = "992d963eb738950a268871bb8cfad5ab3620b8b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.3.1-1"]
+commit = "a81f62ad0e24d9d536ec04f9945f50b2e7be20ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.3.1-2"]
+commit = "f5b5ce73e1b5e04fb9d4527ac5b4a4c18613b863"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.3.2-1"]
+commit = "76ef1e1580e4bb9f5a0fa6ec844ad45ec73249fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.3.3-1"]
+commit = "e4a06ef51471a26e8fc30413f9e53275ea4370b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_tutorials/1.3.4-1"]
+commit = "0c83492747d240a7f5a4ad02509b83f230770ce0"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.0.1-1"]
+commit = "324c92613b2f01d4bb410ce0a8d6deed7feb7231"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.0.1-2"]
+commit = "0bc6e306d9f910998a1d9bd4ba55b4db1408a8f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.0.1-3"]
+commit = "67e33e77471969ebed44501129889ab1416e1ae2"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.1.0-1"]
+commit = "694332ea4c9252defade0985fbfa2b64acf11a49"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.2.0-1"]
+commit = "fdcbf8fbc5299d008c477f6209dba3327209a348"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.2.1-1"]
+commit = "48a49587f40a6fb0307fcd58a5db8f5cfff5e4ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.2.2-1"]
+commit = "1b2ee380bc4f55a3fa218acb138cbca678a10c0f"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.2.3-1"]
+commit = "bb8ed8630f30eebaf52b98064752c5427c3fe580"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.3.0-1"]
+commit = "b460dd67c3791d4154f0f83a97f429fdc7600918"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.3.1-1"]
+commit = "0d60c82943342bd40c164419c9c04acd9e6c43f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.3.1-2"]
+commit = "98d998a8636eb89d316f222ddc433c742c57f4bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.3.2-1"]
+commit = "488ee95e4c0bcfb0369f5a5df04b220b09553a0e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.3.3-1"]
+commit = "66b9853f59ede3eda5caa76e39eadd7972fa0bdb"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_variables/1.3.4-1"]
+commit = "6e92aea23a843a3ea6a09c26479bc4d9188b87cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.0.1-1"]
+commit = "f9a383ea5d404e2406efa5c9e1e618f6fc8ddee7"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.0.1-2"]
+commit = "dbdc087730378905401730a4dcf3e0d83271f3ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.0.1-3"]
+commit = "8dd59859c2d64ff340d2821d032965858234e81d"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.1.0-1"]
+commit = "5ccbc9bdbd034b65fb23b668979e5acea1b0ba23"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.2.0-1"]
+commit = "fcdcaa2a5fe9c82d74a3c69eeaaa3fbb5d07ffa2"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.2.1-1"]
+commit = "4bdb61089c768561c2fb473dc4ff5329e28f361a"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.2.2-1"]
+commit = "14dce5959e456f65b05340f3a14e58730048336b"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.2.3-1"]
+commit = "5ba25167087bac7df034d91e78f8285ea3632bef"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.3.0-1"]
+commit = "3cc824c4aee51143f0519fb29ed6dea0a3a7c8db"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.3.1-1"]
+commit = "673fc39c63ad2363ee853731a2ee12f029d3ff1c"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.3.1-2"]
+commit = "e664e260b6a73faab980d2af216ff344006dcfbb"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.3.2-1"]
+commit = "b074a84fdaf062d1fe29a7143a378d7c1a07a069"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.3.3-1"]
+commit = "8269f9c56322f8e09946eab88c8448a6af3763bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/fuse_viz/1.3.4-1"]
+commit = "53a1a247dc9cd5f2af51c51e6d6e278e86a8a6da"
+seen = "2026-12-20"

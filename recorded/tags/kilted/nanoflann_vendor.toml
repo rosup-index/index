@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/nanoflann-release.git"
+
+[tags."release/kilted/nanoflann/1.10.1-1"]
+commit = "b34f6623111de666bd8fba8b83088d17e5ee20e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/nanoflann/1.11.0-1"]
+commit = "2e5f063a111c74affae605c5c729a62564bcfb05"
+seen = "2026-12-20"
+
+[tags."release/kilted/nanoflann/1.12.0-1"]
+commit = "22305d342c0338b8a5d43b2f4eed27c237818efc"
+seen = "2026-12-20"
+
+[tags."release/kilted/nanoflann_vendor/1.12.1-1"]
+commit = "2cfe326686cd1d58b804d842cf31e86cb000add9"
+seen = "2026-12-20"
+
+[tags."release/kilted/nanoflann_vendor/1.14.0-1"]
+commit = "1ba672348346add72ac9e1db67c28ce8688b1414"
+seen = "2026-12-20"
+
+[tags."release/kilted/nanoflann_vendor/2.0.0-1"]
+commit = "6ef7046f0c9c215eb8dd109e38fddaa2d46c81f7"
+seen = "2026-12-20"
+
+[tags."release/kilted/nanoflann_vendor/2.0.1-1"]
+commit = "c00fa4087fffe3df9f7aa7995e1d10fbd516a759"
+seen = "2026-12-20"
+
+[tags."release/kilted/nanoflann_vendor/2.0.2-1"]
+commit = "87107cbdca127ff6dcd591b56cafee729b76fc05"
+seen = "2026-12-20"

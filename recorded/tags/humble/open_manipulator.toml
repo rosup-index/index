@@ -1,0 +1,197 @@
+url = "https://github.com/ros2-gbp/open_manipulator-release.git"
+
+[tags."release/humble/open_manipulator/3.0.1-1"]
+commit = "28915665f3ebe3022f85c2cbb989eeed8d34746f"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator/3.0.1-2"]
+commit = "8cc091cbbd1c44e2d5df14f417ec95cbaf2cbee2"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator/3.0.2-1"]
+commit = "11e5d1a841c74e0c254a409c329b8edf240cb18c"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator/3.0.3-1"]
+commit = "409bdba065298afd7a7572d971b894d63ab5f470"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator/3.0.4-1"]
+commit = "821902234f8976ba82ac8993e520e4b8c0860b91"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator/3.0.4-2"]
+commit = "ef10824f8d90bc6cb85b1e991dab97d95cd5593a"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator/3.0.4-3"]
+commit = "bf7440fb73b1c7ca44187394ce7aadb17fc07a19"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_bringup/3.0.1-1"]
+commit = "c06d680bef3e8606b49cb3fbdaf4793528512891"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_bringup/3.0.1-2"]
+commit = "3a2b6988baf5787c6683076bc3b4fa1820275126"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_bringup/3.0.2-1"]
+commit = "4940a0cece539241859d3b1ac6dfa72626b16b6f"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_bringup/3.0.3-1"]
+commit = "3dc6a2e1840677ed22d130ccca96d06db0890115"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_bringup/3.0.4-1"]
+commit = "21e6d9ffee5c96b7992b0ad82f3b505cf78cf46f"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_bringup/3.0.4-2"]
+commit = "b98a53870793b11ad8cc3fc04e6c8980d941602e"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_bringup/3.0.4-3"]
+commit = "d3f7c7b5308241c044d6b3917becbbeb2704363f"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_description/3.0.1-1"]
+commit = "6a702d1eb9334a40d9e176ca7e43b0b7b1d2cf18"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_description/3.0.1-2"]
+commit = "4eecd690bae8fa38f9ee772a001a8a111b4b534d"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_description/3.0.2-1"]
+commit = "5b5762a0b194088b48dd89467eaecfcbd3fd68a2"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_description/3.0.3-1"]
+commit = "73f2d864c69877fba30822877d595d0027beaa94"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_description/3.0.4-1"]
+commit = "0bebe0992b662b2c3fe17ca24bfc96d50d5c3938"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_description/3.0.4-2"]
+commit = "c7b1425d37b9e769471e8b6e89ecce9ddeb69f56"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_description/3.0.4-3"]
+commit = "ec6b124162aaa2c0afd6659cdf7c9fafcb85be57"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_gui/3.0.1-1"]
+commit = "f9c0db9e184dd90b60334874c3192fa4fedea303"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_gui/3.0.1-2"]
+commit = "784c5f4d106b5d8593a460a4ade05ecf4bc59eea"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_gui/3.0.2-1"]
+commit = "3d75e14941e2de908ae9aed2fc25bbe15eda6198"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_gui/3.0.3-1"]
+commit = "4443872e64b54cee8a6c375ca6ae657cdc424555"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_gui/3.0.4-1"]
+commit = "0f7f0b6e9b481d05c9bae95a094e8d3f08b2ffb4"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_gui/3.0.4-2"]
+commit = "07b2d647141d5bac3d7e529dc9a259f3e3e58594"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_gui/3.0.4-3"]
+commit = "df4b25ef95c12a4f1d55d2a121ae2b7ca799773d"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_moveit_config/3.0.1-1"]
+commit = "82ccecf1f99d0790f36431a5d9f6e55b29432c14"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_moveit_config/3.0.1-2"]
+commit = "7c13ea324af756b5dc7a373682dcd344f667d121"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_moveit_config/3.0.2-1"]
+commit = "49c45fd946f0f715d4e7e5ea1cffaba645dd23e7"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_moveit_config/3.0.3-1"]
+commit = "72edfd451e8567222a7471efcc750af2ed22059a"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_moveit_config/3.0.4-1"]
+commit = "a4109d2a651dcda324acbc6d2a533c0292f4fab0"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_moveit_config/3.0.4-2"]
+commit = "6e32ac4eced88ebe9068e45ec72b9805704e338d"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_moveit_config/3.0.4-3"]
+commit = "7b614bc543c06d910b8b92dd5e3ea3978d5e98f3"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_playground/3.0.1-1"]
+commit = "645259786296e9b1b526fc3bcba0f790125c8da8"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_playground/3.0.1-2"]
+commit = "d0542d88ac336124f0876af1d39eca6332dcd528"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_playground/3.0.2-1"]
+commit = "51f249712cb474738dcc9982a0c69cc87f55b114"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_playground/3.0.3-1"]
+commit = "e0291d4425a238ede6b5ebd8e330dd595bdf7f02"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_playground/3.0.4-1"]
+commit = "51bbab0b90b5dd1e5a5ce687d3f9d1e33d73ae4f"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_playground/3.0.4-2"]
+commit = "14fb23eac181631e8fed3999f4deb8e33cb12cf4"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_playground/3.0.4-3"]
+commit = "37e9ad417979fa14c7917dc99a3d77b62a6a3555"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_teleop/3.0.1-1"]
+commit = "4d91e04cf6796a7e0766fbdea0a43ff2b57f505d"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_teleop/3.0.1-2"]
+commit = "b0772c4a684c52555f26073c87fd496816755967"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_teleop/3.0.2-1"]
+commit = "df9fdf1eba192f3d837020ce17afaacea9c32e13"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_teleop/3.0.3-1"]
+commit = "cab97e9ec30cefe5179e5e69237f5ade9346bdb7"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_teleop/3.0.4-1"]
+commit = "81614c64949d97cd0201e0102aca38b2cc94d8a0"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_teleop/3.0.4-2"]
+commit = "96b12d3c362b57efbf78dce53cdb1153e931ce32"
+seen = "2026-12-20"
+
+[tags."release/humble/open_manipulator_x_teleop/3.0.4-3"]
+commit = "39576da8f792c3dbc2c3f9051847a76a693e6ce6"
+seen = "2026-12-20"

@@ -1,0 +1,1105 @@
+url = "https://github.com/ros2-gbp/navigation2-release.git"
+
+[tags."release/lyrical/costmap_queue/1.5.0-1"]
+commit = "d1cb3c41d6f088e4c504bc95be8ea85702645677"
+seen = "2026-12-20"
+
+[tags."release/lyrical/costmap_queue/1.5.1-1"]
+commit = "39b7d6d2aaeca5ff553047ed635f3b4edce1445f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/costmap_queue/1.5.2-1"]
+commit = "6fdebaf369736f786ace0ad46d9846342b236758"
+seen = "2026-12-20"
+
+[tags."release/lyrical/costmap_queue/1.5.2-2"]
+commit = "a316ef8b866b6a19127a0083b8a0006c5ee2a131"
+seen = "2026-12-20"
+
+[tags."release/lyrical/costmap_queue/1.5.3-1"]
+commit = "ada5d2c139a2b253b3904b1fa24654de0427132a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/costmap_queue/1.5.4-1"]
+commit = "10473104251e6653f85c025201fc50c2a23c35b0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_core/1.5.0-1"]
+commit = "8a06dd516422d36f4475c84fd85a531a4a3512cd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_core/1.5.1-1"]
+commit = "593ecfbecad0f914c5b6fce10d78f68f5def66f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_core/1.5.2-1"]
+commit = "5b7c4cf44feb2b0663703090e8232eac49265ba6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_core/1.5.2-2"]
+commit = "8d852f23c75d0db3566c1084e04b41118635b4cf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_core/1.5.3-1"]
+commit = "6d4bf78004a4d57075c631be71b4a56ba19a49f5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_core/1.5.4-1"]
+commit = "2a82c670d80ecd794725dd6e16d5a11685d0d99f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_critics/1.5.0-1"]
+commit = "9f138c2465dee9e80af40944f12a1456d6333ef6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_critics/1.5.1-1"]
+commit = "56cbba3609332accd772ebdf4a86e3031c27c607"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_critics/1.5.2-1"]
+commit = "f0f05746e2a4304a6993c89101e31de1c7c6bce5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_critics/1.5.2-2"]
+commit = "f824bc800e3fc25de1f14805c894f41f3df17a09"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_critics/1.5.3-1"]
+commit = "a1831e7dfebb08344b2b270b5b4b7a624fb7b3fc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_critics/1.5.4-1"]
+commit = "2088a1c0e9419cae239f02b2bf7550137b81485f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_msgs/1.5.0-1"]
+commit = "331d47d5f32c6e4951ab200e066da3c56ec7c583"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_msgs/1.5.1-1"]
+commit = "0b3261cc9286b16ab8a6d405429f0a94a6beb5d7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_msgs/1.5.2-1"]
+commit = "e460d8fcf064a6959402131b4d8738911a9cb935"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_msgs/1.5.2-2"]
+commit = "afea0000c10ba1c9ee328bca62991b85df7bf8c5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_msgs/1.5.3-1"]
+commit = "5506d388e9a3587094a6b014bc6ac552e7d5d293"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_msgs/1.5.4-1"]
+commit = "ec9896675c4d3fbe8074c8ceea2e9d94d262a492"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_plugins/1.5.0-1"]
+commit = "526e69996bb0ed399a56c9b29be58bde28fb2e5c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_plugins/1.5.1-1"]
+commit = "5dbb91b3f108bb6358865a528afc39cce940398e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_plugins/1.5.2-1"]
+commit = "04465bb658a0aa1b7aa2f7e41edc401ac35db1f9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_plugins/1.5.2-2"]
+commit = "9d762a927f0630c76a257db5afe553032b21521d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_plugins/1.5.3-1"]
+commit = "b37825df1fb024c9f70b68ab429cd40155eb17dc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dwb_plugins/1.5.4-1"]
+commit = "abf0624f2a22a60b5e1fdccb87f29b58142378aa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_amcl/1.5.0-1"]
+commit = "41840a65b3618b75137ceb6db7efff6fead1a65b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_amcl/1.5.1-1"]
+commit = "c707f6f4811340cba6023bf240625a131fbce1ab"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_amcl/1.5.2-1"]
+commit = "84a3a6c7d9a8e5724d8a0113cf5bf75c0b34cd54"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_amcl/1.5.2-2"]
+commit = "dec1d12d86b1f48e8590dc547ae07e6733f3d297"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_amcl/1.5.3-1"]
+commit = "7385426ad9237c38c2558762fd2008fdb8d23dbb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_amcl/1.5.4-1"]
+commit = "7041fa5b003500cd2954fdcde8a6304eb342bbf0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behavior_tree/1.5.0-1"]
+commit = "1a0d9aec5760c715267f77dac743a8f8d0912a84"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behavior_tree/1.5.1-1"]
+commit = "419ab597f10e426b42a18937cd8c05b2f5822458"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behavior_tree/1.5.2-1"]
+commit = "2669d5c6ccbd92508d81bd264baf1ad8f6b153c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behavior_tree/1.5.2-2"]
+commit = "d4fafb7b52fae0bdde928c74f248c3cdf5534353"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behavior_tree/1.5.3-1"]
+commit = "703030d2a992001515c780a34785bfabe06a7407"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behavior_tree/1.5.4-1"]
+commit = "c254b0bb2d32921adb56e6b6c1688f9d2bf1eb83"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behaviors/1.5.0-1"]
+commit = "3810817fd9f7e1140c0e259574bc18bff65a1ab5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behaviors/1.5.1-1"]
+commit = "1831f52bfda09ca648423c92ab81c3134e0e6070"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behaviors/1.5.2-1"]
+commit = "033ee78d55f5ad45a3fa10024c78b7ca8340d799"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behaviors/1.5.2-2"]
+commit = "5726b5889cfd2aa73a0dd4f73f8acd961debc398"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behaviors/1.5.3-1"]
+commit = "15118daba535d70d6e3a168e6f09a7fe8f71672d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_behaviors/1.5.4-1"]
+commit = "a246aa9d29f7be4624bab9997c696bddf162e38e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bringup/1.5.0-1"]
+commit = "12265d8854a5cef9ee8cdfff38f5b16272a7bf2e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bringup/1.5.1-1"]
+commit = "95acab8ed5423add7b63e18a5aa15f6f6df1b812"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bringup/1.5.2-1"]
+commit = "0bad1a538f987957c129cfa35de759cfb698ce39"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bringup/1.5.2-2"]
+commit = "89da7aa2c97774541a8ca261fe76fbc59c857a0c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bringup/1.5.3-1"]
+commit = "73ddb6dfc4675c265ff8f0a09a4bb6aeb84bbb93"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bringup/1.5.4-1"]
+commit = "f81c2c9dbe867f5b8d9719f01eb2117ec859a095"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bt_navigator/1.5.0-1"]
+commit = "11f5d0c914f1b225bec19f5f74faf684c3a090e9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bt_navigator/1.5.1-1"]
+commit = "1ff29525c632336bf008c199fdf45de6e95010fd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bt_navigator/1.5.2-1"]
+commit = "65796e2ddff200457149a4905543e45e45c71018"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bt_navigator/1.5.2-2"]
+commit = "d56a708aa11a0bf4922fa1b5ee248c4a69695f94"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bt_navigator/1.5.3-1"]
+commit = "ad344e3766ccf2ec50100d7521f266814f13258f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_bt_navigator/1.5.4-1"]
+commit = "1ca9c6af16c96dfa269e8d7a1eca6f449ec74608"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_collision_monitor/1.5.0-1"]
+commit = "832e6d7b5e52bdb02b6ec01a34f410882d0161f0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_collision_monitor/1.5.1-1"]
+commit = "996a5b204c4b7fecbaba2bd4221981806bdb4fdf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_collision_monitor/1.5.2-1"]
+commit = "93bd4041cb2a7dd48cd9c41ecd63bff232244036"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_collision_monitor/1.5.2-2"]
+commit = "95bd8b0cc13d267b35136d726dbd983f7c99a849"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_collision_monitor/1.5.3-1"]
+commit = "abd98e5f45715f3501987e226cfe6df9acd0d607"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_collision_monitor/1.5.4-1"]
+commit = "3f75beb95b4c9dc2209ba9f7e25ceaa05adfb768"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_common/1.5.0-1"]
+commit = "0dc4104a7b88bbeb54c0a3a6647985117dc69ba7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_common/1.5.1-1"]
+commit = "fd351886e97104c4d0513bb62bf0ec66cea675a8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_common/1.5.2-1"]
+commit = "68d9525dd10b1c115c1f97f0c93a1fd7a9aaab78"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_common/1.5.2-2"]
+commit = "65819109732f9803c08a0c147087622fb96d5383"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_common/1.5.3-1"]
+commit = "415fa5c2d34e2f24c516c46290cbc669f84dcaf6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_common/1.5.4-1"]
+commit = "bb9451cda79eaa38fa5cbfc99a44217cf76a3772"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_constrained_smoother/1.5.0-1"]
+commit = "76ed754144c9a25edf92f5e1adfc594ebe64a0a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_constrained_smoother/1.5.1-1"]
+commit = "cf07611a7ebed533adf9ad2a8207ababa55302d6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_constrained_smoother/1.5.2-1"]
+commit = "0eeb0383b01a1f13e85b3d3af254434a1661835e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_constrained_smoother/1.5.2-2"]
+commit = "d75c56575c93dcff625a93d2ce525381786588ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_constrained_smoother/1.5.3-1"]
+commit = "e39b7047449490b326531981efed24643cfc221c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_constrained_smoother/1.5.4-1"]
+commit = "c5f448c1c8c59520c8b19b26a849779ed8dc4988"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_controller/1.5.0-1"]
+commit = "d9a1a09edd6a0861683b8970bc7f73cb302ec893"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_controller/1.5.1-1"]
+commit = "6efa8e058c2242ee79fd0c6d3876462e4bf72f08"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_controller/1.5.2-1"]
+commit = "475b4587204f287af24f210ae8e1793fbd5780a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_controller/1.5.2-2"]
+commit = "548e150cd919487fbebc54101a7be0ba0145a892"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_controller/1.5.3-1"]
+commit = "7373d404c8d68622bbd18e7147a8fc75680ab399"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_controller/1.5.4-1"]
+commit = "2514ad96e1e3b218290d2dbf5812f7810727ff7a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_core/1.5.0-1"]
+commit = "2f68428c2d5d604f6f4bb7ccfc236beea2acfb92"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_core/1.5.1-1"]
+commit = "1d354ce32da944d016df4db867390eefce28bc0e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_core/1.5.2-1"]
+commit = "aea0cd553c1442e06b5631b9a1f114beda1e7df7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_core/1.5.2-2"]
+commit = "60d4026340c6380bcf067b9cc65eed5cee6517f1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_core/1.5.3-1"]
+commit = "75ad65686488f095a8325a99e5938dd4f2709043"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_core/1.5.4-1"]
+commit = "eb11a475e183bffa2805ff2534556b9b28371784"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_costmap_2d/1.5.0-1"]
+commit = "6bb6617db108f189c7101ab24ca31ecd728d31c1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_costmap_2d/1.5.1-1"]
+commit = "fb8b84c1c320a6e47b68423199d439fc6e2aa421"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_costmap_2d/1.5.2-1"]
+commit = "ef3d45d09f796b115cf4c19d8eae4db1c1385c71"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_costmap_2d/1.5.2-2"]
+commit = "e6d9947fd301d180420420ea8475d3b725ffee27"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_costmap_2d/1.5.3-1"]
+commit = "baff74b28c174af56198d89640ec480b6ab4b2dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_costmap_2d/1.5.4-1"]
+commit = "1d156421901b77acf543ed720b392f25fd2c4178"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_dwb_controller/1.5.0-1"]
+commit = "8991b86c6e0eebeda0a6bed7f6245b950f1ac8f6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_dwb_controller/1.5.1-1"]
+commit = "cb497a4a7bff47814a4009d558dc366c9ccbd2a0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_dwb_controller/1.5.2-1"]
+commit = "92747a0b48f0e3ac3ae3b729a4109627956f511a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_dwb_controller/1.5.2-2"]
+commit = "8f0649fc6e99b534109b7c21d83c9183d483a3fe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_dwb_controller/1.5.3-1"]
+commit = "bf95a85b9eb7eed04d8f8f83179186a83806e930"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_dwb_controller/1.5.4-1"]
+commit = "ec69f607e08a020389ebd33eb68dcdbcba3fd021"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_graceful_controller/1.5.0-1"]
+commit = "51cd38d34b1865eb1541dd3c1cbf43ffee3e7e1d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_graceful_controller/1.5.1-1"]
+commit = "7f3514142f12b3b0edbb1fb961237a8bb8a2270c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_graceful_controller/1.5.2-1"]
+commit = "63adce29d9902c61a2e63c46c6df2a3987da7938"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_graceful_controller/1.5.2-2"]
+commit = "39309f7db9189a3991fe3ef95715bad7e979c1e1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_graceful_controller/1.5.3-1"]
+commit = "882180d91bed0dcfc6720ab6fa9218ac31f435fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_graceful_controller/1.5.4-1"]
+commit = "0f8f60d7903e4b2b9390b27facd908a510e7fd65"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_lifecycle_manager/1.5.0-1"]
+commit = "00348247c000839b8de4898eff0f7d6d04bc2dcb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_lifecycle_manager/1.5.1-1"]
+commit = "654942c79431e11f0050e0a5f5d10ce375d6ece2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_lifecycle_manager/1.5.2-1"]
+commit = "3f61ea3351a96ddbb7df92bad008d1cfef17687d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_lifecycle_manager/1.5.2-2"]
+commit = "5cc234a9ac05abad4b18e9c584b8a18ecd9a6f26"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_lifecycle_manager/1.5.3-1"]
+commit = "743abedecb17923523c6d33fc6a7863c6b4391c4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_lifecycle_manager/1.5.4-1"]
+commit = "3ab8512930a718a4589753061dffb7772e47a542"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_loopback_sim/1.5.0-1"]
+commit = "bbb73c85bbed79dfcae7c748170994ea4955e07a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_loopback_sim/1.5.1-1"]
+commit = "a0333733d60a97f62f16d0bbd09c06379febdfdf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_loopback_sim/1.5.2-1"]
+commit = "aa49d7bea727ef5ec5ab0d6d24d16e47b5724043"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_loopback_sim/1.5.2-2"]
+commit = "a22565fd12549067cdd5abaf9ea619643df61245"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_loopback_sim/1.5.3-1"]
+commit = "5eedfbfb36581013bf9913c3051423b350713ed1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_loopback_sim/1.5.4-1"]
+commit = "d7be2de0a8eb783586f546e5e2ba134cbe1bfc44"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_map_server/1.5.0-1"]
+commit = "ce3e88194250353cbcc1bd65aeb13748fe9cd333"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_map_server/1.5.1-1"]
+commit = "52b747c9d7743636d9dda1d1fff2b19009cfc5a3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_map_server/1.5.2-1"]
+commit = "a2a8cf4edf994bf4b3432d09b2f5d87bb182e43c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_map_server/1.5.2-2"]
+commit = "687d12c791b9c0ed244810d0e2d21a63766e73c7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_map_server/1.5.3-1"]
+commit = "dd96f7b0c2fe6dcf8cc9bddd35fc7e811249039a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_map_server/1.5.4-1"]
+commit = "5151ce44b04be66198090e14ca24d4c259ffe6d7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_mppi_controller/1.5.0-1"]
+commit = "f4e8ab60ce06cd349c6f32b193010709ca8e7f19"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_mppi_controller/1.5.1-1"]
+commit = "f36fba5cd856efa489a0cb1988b5e2060b63e5d1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_mppi_controller/1.5.2-1"]
+commit = "f24518ae18cad9211116c60c0ca83ffaaea1df78"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_mppi_controller/1.5.2-2"]
+commit = "6676cc258510e563a7e1965a263d57aa08ed865d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_mppi_controller/1.5.3-1"]
+commit = "2e3b8bc3061e161bb154507f8213f2d34e149d80"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_mppi_controller/1.5.4-1"]
+commit = "7fa8933fa6a9f8a9b55bce795a7113813be646e0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_msgs/1.5.0-1"]
+commit = "b7b8071a23ccdb1d7eef51f56ddd95e4217998c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_msgs/1.5.1-1"]
+commit = "469d0343b0d9fe21ef1c3b4301481267ab5ebb18"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_msgs/1.5.2-1"]
+commit = "3be6b5ab0d797a95e5f5d8da30b6835fc688805c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_msgs/1.5.2-2"]
+commit = "a5e53b26b7898c4fb399deace7f61338e7b4c57b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_msgs/1.5.3-1"]
+commit = "b8a02f7b4831001004bcd98a5f234fa606438256"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_msgs/1.5.4-1"]
+commit = "6f868e23b89fdef3cdd257ae05156e5edd8850c7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_navfn_planner/1.5.0-1"]
+commit = "7b7fadce0806530f21d16be605401e513d1a163b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_navfn_planner/1.5.1-1"]
+commit = "7546b13bb6386e686f7dc8b10f9139b35e06e2e5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_navfn_planner/1.5.2-1"]
+commit = "9f76ec986fe7a493d212c11fcd8fe2a34bf535dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_navfn_planner/1.5.2-2"]
+commit = "a430510a041601a434f239d4c4606abf5557dc20"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_navfn_planner/1.5.3-1"]
+commit = "b807761618cea97685a80a2337e79baeff551ec9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_navfn_planner/1.5.4-1"]
+commit = "9bd14ee3fd0efab9246014dedd00d52498785223"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_planner/1.5.0-1"]
+commit = "02365309cd82fe732889b3b6515c8d7b01a19838"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_planner/1.5.1-1"]
+commit = "c56aa9638aec7bafde8b673d300c60afbad277fc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_planner/1.5.2-1"]
+commit = "2d59fd8b3d72f2f1f3b61681eb74198c4129d336"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_planner/1.5.2-2"]
+commit = "252d90b384bb01573da717f6c91f8de981c7f0ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_planner/1.5.3-1"]
+commit = "d0c0271c5d821158e2b668593662bac7e5630657"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_planner/1.5.4-1"]
+commit = "2ac36b3fc753c0695139d4ee415f3f5fc395ae1a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_regulated_pure_pursuit_controller/1.5.0-1"]
+commit = "fd0792ed27bbcb21291b7bb1fe177a8c50bb97a0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_regulated_pure_pursuit_controller/1.5.1-1"]
+commit = "fd9a768a44eb0ab0162fbc99f89c07c7c19e18c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_regulated_pure_pursuit_controller/1.5.2-1"]
+commit = "bf9aa963c7e27d11f5de29d94603d588bba943a4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_regulated_pure_pursuit_controller/1.5.2-2"]
+commit = "246d49e7581958f97b1a1a382f88a9e06ea4a567"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_regulated_pure_pursuit_controller/1.5.3-1"]
+commit = "90f397743254c479eacd7777e73bff6259d79b57"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_regulated_pure_pursuit_controller/1.5.4-1"]
+commit = "dc6d6205867fd434cb144a70f19d4886baa47722"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_ros_common/1.5.0-1"]
+commit = "732fb36441f53f34c4a6e33feb7b1a57af6c43fe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_ros_common/1.5.1-1"]
+commit = "12a55fcb7aac7c42cfab3b97a969b375ab9ecff4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_ros_common/1.5.2-1"]
+commit = "dc3b7b8d120accf2ffc169fd3ff0eb563c2f008b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_ros_common/1.5.2-2"]
+commit = "f5c00e4a9ba7fd67a05575e1941fee940cc538cc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_ros_common/1.5.3-1"]
+commit = "ba1f58ab5807d7b6acc250863470277aec49f132"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_ros_common/1.5.4-1"]
+commit = "38d86f8a699601f309422b3249ebce4a791b80bc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rotation_shim_controller/1.5.0-1"]
+commit = "0fd6ec67fc9b73d59336f883ae7a24efdb3696d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rotation_shim_controller/1.5.1-1"]
+commit = "3565c55fe5c9a43ea198f12624918d082bc23c8d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rotation_shim_controller/1.5.2-1"]
+commit = "d383643da9f41cf9b5d8178a3e1a4f296002242f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rotation_shim_controller/1.5.2-2"]
+commit = "5e9450444b5925fb422d8feb9a32e9489479a38a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rotation_shim_controller/1.5.3-1"]
+commit = "c98b85e173e5de10d835b9e1bd3724d17d5c08ce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rotation_shim_controller/1.5.4-1"]
+commit = "d6a49e4c92028c5080b770a81fad6411df3ab4cc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_route/1.5.0-1"]
+commit = "ac75bc553bc6998beb7523a68b7fadf1b65fa2df"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_route/1.5.1-1"]
+commit = "b4746cb718304da95ff951b5f84078f82e08ed64"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_route/1.5.2-1"]
+commit = "863f0c3292f1796c69f0126d15b1b27f7277d631"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_route/1.5.2-2"]
+commit = "e6bb5f78e47293aa81820750fd88f2c8b79fdcb4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_route/1.5.3-1"]
+commit = "e220f3a4b1d1d1f5e531e701ee43918c29ecc1c5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_route/1.5.4-1"]
+commit = "a1ffdc9430025ffe06795e8e2f1fea9d72fe439a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rviz_plugins/1.5.0-1"]
+commit = "364be95f9918ff624b2d1c47f11b797ba004820f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rviz_plugins/1.5.1-1"]
+commit = "a45df0a2d2b75c43f0ca2b74eb19c58f8bbe1d2d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rviz_plugins/1.5.2-1"]
+commit = "bff3b1c8792f39c917e559efc4fa8f1d136584dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rviz_plugins/1.5.2-2"]
+commit = "152d51d72c00d4ff1a063ab629ba22391307a46c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rviz_plugins/1.5.3-1"]
+commit = "0bf43c7f8db6e409af056ec3625d1636f4915e94"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_rviz_plugins/1.5.4-1"]
+commit = "016471e67d42a986b151cda44e1d7b436d40d633"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_simple_commander/1.5.0-1"]
+commit = "a89683634104b8ada253bcd224fc5add71944ba6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_simple_commander/1.5.1-1"]
+commit = "21a9afd0e5fb9a423fed7e976176a8061e0167c6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_simple_commander/1.5.2-1"]
+commit = "a667dfb01a796810405572951a59563f83ea4623"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_simple_commander/1.5.2-2"]
+commit = "6a1e1e5445ba684a30a7a1a59803b2b5f573da17"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_simple_commander/1.5.3-1"]
+commit = "8b5458012e35d10b5d4280ead5d22621572e820f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_simple_commander/1.5.4-1"]
+commit = "508081b3e1e98f19ba4431145b4920dbec2d53d5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smac_planner/1.5.0-1"]
+commit = "2b7e8f21dc5034f452523f126e26a1bfabe2a8fd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smac_planner/1.5.1-1"]
+commit = "dde95b3098a822d07b5a25434bd779a5570ab950"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smac_planner/1.5.2-1"]
+commit = "4bd658074c87c7ce2243a744a114085a86244c03"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smac_planner/1.5.2-2"]
+commit = "fc29287a05a1ea7cab75e5ff7a018f8bd148a4d1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smac_planner/1.5.3-1"]
+commit = "3b505396c18575c33bb759a8b165432c37a3f1db"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smac_planner/1.5.4-1"]
+commit = "78695ef10c1e7f9edd4a1728ca663efb304ff8be"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smoother/1.5.0-1"]
+commit = "57282d21bf2c274f42ce90958e84f3393a186af6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smoother/1.5.1-1"]
+commit = "84242461c376d5ea1e40d41d1169cdcfa5461cf7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smoother/1.5.2-1"]
+commit = "faade8c4f82a3cb4078398829bd07bc50ea5a107"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smoother/1.5.2-2"]
+commit = "d65016aa3b22d95831f4bb3593075c4c595b3378"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smoother/1.5.3-1"]
+commit = "4338f9026bedf15961e52cbe4daf346be42ff25f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_smoother/1.5.4-1"]
+commit = "c22afa546fee4eca1ac8c903e0d86730694b1ed5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_system_tests/1.5.0-1"]
+commit = "083aefcef91459df98e6fafd71033777e4bacd79"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_system_tests/1.5.1-1"]
+commit = "2c9f97f535a70533d33edee0f9d3dd38def5fbc1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_system_tests/1.5.2-1"]
+commit = "696d0da5e241b7866c176c694b464c707c86922a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_system_tests/1.5.2-2"]
+commit = "decae663fc54abc6687cec116b456ad47e9d51fe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_system_tests/1.5.3-1"]
+commit = "414ab5516934110fa243b3b0c63d358bc004c53c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_system_tests/1.5.4-1"]
+commit = "9b2f71c42ba5b30168c59fc5eec767eb8d2d46a9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_theta_star_planner/1.5.0-1"]
+commit = "00d06207cad93ac1e96b20d54b15228bbc526315"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_theta_star_planner/1.5.1-1"]
+commit = "8a29ebda8e70efd9e1dfe7cd8e6695c5300f06cc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_theta_star_planner/1.5.2-1"]
+commit = "d1911673a3ca3d37ed2a612c3a60235867b0ad44"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_theta_star_planner/1.5.2-2"]
+commit = "58937ca4cfa307dea519370652d72f2ea0be38b1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_theta_star_planner/1.5.3-1"]
+commit = "244a22e25c1e2d4e4cee7bd58f9ef1881949facd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_theta_star_planner/1.5.4-1"]
+commit = "215023ad5af49a18e0e1289f9fc1ff493a2e31d3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_util/1.5.0-1"]
+commit = "164a2de483bd7c085bc9aba07caa76ff82c7249e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_util/1.5.1-1"]
+commit = "6e10dd0f1e978749fa86266698392aa83371ed51"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_util/1.5.2-1"]
+commit = "17200e295d80174af20580b5238f74fb98951f46"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_util/1.5.2-2"]
+commit = "4fe2ee3c2f2cf908a942dc5ba2e5e78b68e9ce30"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_util/1.5.3-1"]
+commit = "959b0581ee50edd7d6f9a3b3e95dbf01da60849d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_util/1.5.4-1"]
+commit = "9bec74c3db112599a202af50c54789656f07901e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_velocity_smoother/1.5.0-1"]
+commit = "10b698ae4f6909a3193e3c5eb33a118717458a13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_velocity_smoother/1.5.1-1"]
+commit = "b3cccd3801723834a7c52af52b2251737151ebae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_velocity_smoother/1.5.2-1"]
+commit = "f849a1ada60f6ac44382697e5986f2cd750403b4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_velocity_smoother/1.5.2-2"]
+commit = "f299e84169601ef5ed3d9eecb0346a5bfe8897aa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_velocity_smoother/1.5.3-1"]
+commit = "42075ae521ea2248c7afd39d63369630a7f7eaa4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_velocity_smoother/1.5.4-1"]
+commit = "d2b24655a46120505552242dfaacddb796788747"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_voxel_grid/1.5.0-1"]
+commit = "144609046a6fade9d17e6a74e4cfd06935573288"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_voxel_grid/1.5.1-1"]
+commit = "20784f4ea7fa5c1c6cbf569b0fe42defb0317c60"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_voxel_grid/1.5.2-1"]
+commit = "137e166ed807c75cd5ee31b382fb7fc03765a7e6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_voxel_grid/1.5.2-2"]
+commit = "ec265b520646743578079906b4a1f8c0400215e9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_voxel_grid/1.5.3-1"]
+commit = "b00e21abfc61eaed7e7c04bfd3b1d1a540e08da2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_voxel_grid/1.5.4-1"]
+commit = "a83d2069280297a3b8d4e3fc80352aec4ff4a4dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_waypoint_follower/1.5.0-1"]
+commit = "2670674f9879623e61c6b4f9bdec8c8cf0fcdcbb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_waypoint_follower/1.5.1-1"]
+commit = "052392130c71108cadbc9fd54d1f4d180e846f48"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_waypoint_follower/1.5.2-1"]
+commit = "685a84b9ba69815b43a58d3bee7b74c7b47be114"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_waypoint_follower/1.5.2-2"]
+commit = "687af9a1ca567926e0848749fe4ee7140bae1252"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_waypoint_follower/1.5.3-1"]
+commit = "09441e331303b8ccc6701debbebd6fad41946f44"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav2_waypoint_follower/1.5.4-1"]
+commit = "ac4c733fcd3e5edce51316b384958585ad1038ce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_msgs/1.5.0-1"]
+commit = "4b9254e33b9c15f079a4ae3270f7e80ef58ea819"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_msgs/1.5.1-1"]
+commit = "1739c1426cf095f0e554bc40f191b34aa72ae72d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_msgs/1.5.2-1"]
+commit = "d2bb8d33c08f6541532cd3087bbcc92903e16d21"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_msgs/1.5.2-2"]
+commit = "08db6ee493f3ffdce9e6bd0412cc29fbc2dc88da"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_msgs/1.5.3-1"]
+commit = "4c8d1847f627304edd8b390b61a9844e1078831c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_msgs/1.5.4-1"]
+commit = "199858b60c5c582519d7f6185da7e66209646bd8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_utils/1.5.0-1"]
+commit = "4143a686a40e09659500b41244bf693194ef44c8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_utils/1.5.1-1"]
+commit = "5761c67d28d2e7070e8bec51828934fd9dea1e7b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_utils/1.5.2-1"]
+commit = "f348598e2c32dd8998f709271419fe0ad514c08a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_utils/1.5.2-2"]
+commit = "5645dccc43091582aa7e1a9abbe94a9fb865baca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_utils/1.5.3-1"]
+commit = "a61cc11f06510ab08d9faf6883a71c1463ac0e2c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_2d_utils/1.5.4-1"]
+commit = "aacf05daf6b5fe3a61111d6c22fab115ec31fd60"
+seen = "2026-12-20"
+
+[tags."release/lyrical/navigation2/1.5.0-1"]
+commit = "b8d558c29b037ba6d0c7836daeb3903678e2e69e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/navigation2/1.5.1-1"]
+commit = "5350fd0e7f0d22fca9ee7b5a77c50883e948ef84"
+seen = "2026-12-20"
+
+[tags."release/lyrical/navigation2/1.5.2-1"]
+commit = "2d8cf5b343540bc713761e5e1f3dd19e1ff6a687"
+seen = "2026-12-20"
+
+[tags."release/lyrical/navigation2/1.5.2-2"]
+commit = "d07143d771bfc067de9cffee6e6d07db3a2f7504"
+seen = "2026-12-20"
+
+[tags."release/lyrical/navigation2/1.5.3-1"]
+commit = "bcb4da914ee205ad0fc9e3f4ed6a44c98ee59cf5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/navigation2/1.5.4-1"]
+commit = "2292b9191ba54aac605c538f055a7a966e2a44f0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking/1.5.0-1"]
+commit = "b09cdfb436f0057fa9da665eb329a330e1fe3919"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking/1.5.1-1"]
+commit = "3e6b75b317054ce7d517c999732135f8f88af899"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking/1.5.2-1"]
+commit = "24aec2f94b419cfb1bd4e0d4bf1675a6f873f1f2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking/1.5.2-2"]
+commit = "2ffee429859ab69f53236ff7470fc6798656ce13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking/1.5.3-1"]
+commit = "a81c980aff195f081776a26170562e949cbcc200"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking/1.5.4-1"]
+commit = "4e5997054daaf374c818aad2a5c95eeb3fcc98ce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_bt/1.5.0-1"]
+commit = "540e2a94e012071d3d300325f9274347436a186f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_bt/1.5.1-1"]
+commit = "25c56caf696bf9038b15a8680dfc4f19e9d57486"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_bt/1.5.2-1"]
+commit = "e61e6363223e7dc301664e3afe702d5198564856"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_bt/1.5.2-2"]
+commit = "a7ac6d258e325511e89c310765eae76423fde2be"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_bt/1.5.3-1"]
+commit = "a344a3ed83761a1ca7c7bf4508f104651ae4cb28"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_bt/1.5.4-1"]
+commit = "46b51fde3e8ada8eab68233720035f75f8afbab4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_core/1.5.0-1"]
+commit = "89aeadb769247b043f6e57a65965219b774cf179"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_core/1.5.1-1"]
+commit = "0e1a31bc3658babb6d933f83b52c2d12eb9c9dc9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_core/1.5.2-1"]
+commit = "baabcc6b3abbbbb1f5e6f7a410d29422de088a2e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_core/1.5.2-2"]
+commit = "3a1ac7f6283cfc149f4edf8d665428c9bad97143"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_core/1.5.3-1"]
+commit = "3905d280c997c37bc912fe2dd0fe8fd51ca123de"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_docking_core/1.5.4-1"]
+commit = "d5e9897ab4ab98c907d0033b0c02eaef50a2a1c4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_following/1.5.0-1"]
+commit = "277bc929fa2f71eca2b5800cd2dc91d5964e0bee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_following/1.5.1-1"]
+commit = "3b304005ad43e4541023dfd177714fbc84e40185"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_following/1.5.2-1"]
+commit = "44aa24001d71af247e2797e66b76dc7c7f6cc0a7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_following/1.5.2-2"]
+commit = "962306e967d50047ab9fcfb289fad701ee52c1af"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_following/1.5.3-1"]
+commit = "9ed5788771573e06266e8ff28bebaee5bb7ff851"
+seen = "2026-12-20"
+
+[tags."release/lyrical/opennav_following/1.5.4-1"]
+commit = "e971b61e43bc9f5ad50bb57e9db5026a614393f2"
+seen = "2026-12-20"

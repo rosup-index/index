@@ -1,0 +1,65 @@
+url = "https://github.com/ros2-gbp/imu_tools-release.git"
+
+[tags."release/lyrical/imu_complementary_filter/2.2.2-3"]
+commit = "f2c43dbb5239a205c9d20564f536699d56ff80d8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_complementary_filter/2.2.5-1"]
+commit = "f7fcd0d0fb25f5b755c182a25223f9fb65729409"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_complementary_filter/2.2.5-2"]
+commit = "b3d01e19baf99422caade9aa9b34fe4f78ebad3f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_complementary_filter/2.2.6-1"]
+commit = "610929b43bd45e77605c5e91418d468401b00a76"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_filter_madgwick/2.2.2-3"]
+commit = "e4c12c2e957b4ad35b02b35ae497394a16da0adf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_filter_madgwick/2.2.5-1"]
+commit = "7e46f62cf2c99da7e313473fdd76cc2ccac33f2b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_filter_madgwick/2.2.5-2"]
+commit = "9bb91ba568e05b0364f2cba52549dd04c7d83176"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_filter_madgwick/2.2.6-1"]
+commit = "d46e1445d142de4b2e2d695f74cba716a2787d9b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_tools/2.2.2-3"]
+commit = "73493f9a6c4d71bc90200d8c8948dd43ba0081e8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_tools/2.2.5-1"]
+commit = "dad336b520804a8af273a1ab3c57576c246e905d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_tools/2.2.5-2"]
+commit = "0d0f1f9641c195e288e87685a2bca2883040ec46"
+seen = "2026-12-20"
+
+[tags."release/lyrical/imu_tools/2.2.6-1"]
+commit = "57708b4a69c31113e3e93d7a0e22eeef50dfd871"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_imu_plugin/2.2.2-3"]
+commit = "6ec98b1805115ecf75c6028acc0b64e32d3d8a50"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_imu_plugin/2.2.5-1"]
+commit = "ba12794c6825000ea9ac092271e97c15c079c4b1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_imu_plugin/2.2.5-2"]
+commit = "e3cfd39086325610dbb916d21e6920d257378218"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_imu_plugin/2.2.6-1"]
+commit = "173afc2553238566ce0aeedef1da99c3556a9e74"
+seen = "2026-12-20"

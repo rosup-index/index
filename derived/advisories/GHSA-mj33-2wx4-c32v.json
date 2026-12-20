@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-mj33-2wx4-c32v",
+  "modified": "2026-12-04T13:32:49Z",
+  "published": "2026-12-04T13:32:49Z",
+  "summary": "Empty service and action advertisement globs fail to enforce deny-all",
+  "details": "# Empty advertisement globs do not enforce deny-all for ROS services and actions\r\n\r\n## Executive Summary\r\n\r\nMallory is a client who already has legitimate network access to a rosbridge WebSocket endpoint. An operator configures `actions_glob` or `services_glob` as `\"[]\"` to deny all corresponding operations, but Mallory can still advertise an action, or a service in an allowed `/rosapi/*` name under the standard WebSocket server path. This does not bypass network access controls, steal another user's session, break TLS, or by itself prove control of a physical robot. The narrow demonstrated failure is that an explicit deny-all advertisement policy does not remain deny-all at the code path that creates a ROS action or service server.\r\n\r\nI reviewed the public rosbridge_suite 4.2.1 source and `ros2` commit `aa9a7a33ddb3b1b45ddd6d2eead4c3d5eb800b14`, which contains the same vulnerable checks. I also reviewed proposed fix commit `ef76d2e882c1f641dce295b56a78909df3389766`. Validation used only local ROS nodes and test doubles: the two focused patched regression tests passed, the full `rosbridge_library` suite passed 180 tests, and no external target, deployed robot, vehicle network, or physical device was contacted. A public release containing the fix has not been identified. Version 4.2.1 is confirmed affected; the first affected release and complete affected range remain to be established from release history.\r\n\r\n## Background\r\n\r\nrosbridge_suite accepts JSON operations over WebSocket and maps them to ROS entities. The `advertise_service` and `advertise_action` operations let a connected client create a ROS service server or action server. Operators can restrict those operations with `services_glob` and `actions_glob`.\r\n\r\nThe WebSocket parameter parser deliberately gives two values different meanings:\r\n\r\n- an empty string parses to `None`, meaning that no glob restriction is configured;\r\n- the string `\"[]\"` parses to an empty list, meaning that a restriction is configured but no names are allowed.\r\n\r\nThe tested topology was a disposable software-only ROS environment with loopback-only discovery, repository test nodes, and mocked rosbridge send and logging callbacks. Mallory's prerequisite is an existing connection through whatever access controls the deployment places in front of rosbridge. The configuration is explicit and optional; this report does not claim that it is the default or commonly deployed.\r\n\r\n## Vulnerability Details\r\n\r\nMallory controls the `action` or `service` name and type in a valid rosbridge advertisement message. With `actions_glob` set to `[]`, `AdvertiseAction.advertise_action` in `rosbridge_library/src/rosbridge_library/capabilities/advertise_action.py` checks the list by truthiness:\r\n\r\n```python\r\nif self.actions_glob:\r\n    # compare action_name with each configured pattern\r\n    ...\r\nelse:\r\n    self.protocol.log(\r\n        \"debug\", \"No action security glob, not checking action advertisement.\"\r\n    )\r\n```\r\n\r\nPython treats both `None` and `[]` as false. The branch therefore collapses two distinct policy states: unrestricted and explicitly allow nothing. For `[]`, it skips name matching and continues into `AdvertisedActionHandler(...)`, then stores the new handler in `external_action_list`. In the standard server path, the parsed empty action list is not otherwise changed, so any syntactically valid action name reaches this behavior if its ROS interface type is available.\r\n\r\nThe service capability contains the same decision in `AdvertiseService.advertise_service` in `rosbridge_library/src/rosbridge_library/capabilities/advertise_service.py`:\r\n\r\n```python\r\nif self.services_glob:\r\n    # compare service_name with each configured pattern\r\n    ...\r\nelse:\r\n    self.protocol.log(\r\n        \"debug\", \"No service security glob, not checking service advertisement.\"\r\n    )\r\n```\r\n\r\nIf an embedding passes `[]` directly to this capability, any valid service name is accepted for the same reason. The standard `rosbridge_websocket.py` path changes the result but does not preserve deny-all. After parsing `\"[]\"` to `[]`, release 4.2.1 appends a pattern:\r\n\r\n```python\r\nif self.protocol_parameters[\"services_glob\"] is not None:\r\n    self.protocol_parameters[\"services_glob\"].append(\"/rosapi/*\")\r\n```\r\n\r\nThat turns deny-all into `['/rosapi/*']`. The capability's check then permits Mallory to advertise a service under that namespace. This standard-server service outcome is narrower than accepting every service name, and the distinction matters.\r\n\r\nThe proposed patch preserves the policy states rather than adding a new mechanism. Each capability checks `is not None`, so an empty list enters matching, finds no match, and returns before constructing a handler. The WebSocket node appends `/rosapi/*` only when the configured list is non-empty, so it no longer expands an explicit deny-all service policy.\r\n\r\nGitHub advisory [GHSA-gw49-rmg5-6f5f](https://github.com/RobotWebTools/rosbridge_suite/security/advisories/GHSA-gw49-rmg5-6f5f) describes a previously fixed `params_glob=\"[]\"` fail-open issue. It is useful evidence that the project intends `[]` to mean deny-all, but it is not evidence for this finding's severity, affected versions, or exact impact.\r\n\r\n## Exploitability Analysis\r\n\r\nThe established primitive is policy bypass by a client that can already submit rosbridge messages. For actions, the client can cause rosbridge to create a ROS action server under a name that an empty allowlist should reject. For services, a direct capability embedding can accept any name, while the standard WebSocket node permits names matching `/rosapi/*` because it expands the empty list before the capability check.\r\n\r\nCreating an endpoint can let the connected client receive requests or goals addressed to that name and provide responses through rosbridge. Whether this can impersonate an existing component, interfere with another node, cross a meaningful privilege boundary, or affect a robot depends on the surrounding ROS graph, interface types, namespace use, ROS middleware security, and process privileges. Those stronger chains were not tested and are not claimed.\r\n\r\nThe focused positive control leaves the glob unrestricted (`None`) and confirms ordinary service and action advertisement still succeeds after the patch. The focused negative controls set the relevant glob to `[]`, submit a valid advertisement, and confirm that the name is absent from `external_service_list` or `external_action_list`. These tests isolate the distinction between unrestricted and deny-all. An end-to-end WebSocket reproduction, endpoint-name collision study, disconnect cleanup check, and persistence check were not performed. No claim is made that an advertised endpoint survives client disconnect.\r\n\r\n## Proof of Concept\r\n\r\nUse only a disposable local ROS graph. Do not point these messages at a deployed rosbridge instance.\r\n\r\nFor the action path, configure the local server with `actions_glob` equal to the string `\"[]\"`, connect only over loopback, and send:\r\n\r\n```json\r\n{\r\n  \"op\": \"advertise_action\",\r\n  \"type\": \"example_interfaces/Fibonacci\",\r\n  \"action\": \"/mallory_blocked_action\"\r\n}\r\n```\r\n\r\nOn the affected source, code review predicts that the action server is created because the empty list skips the restriction branch. On the proposed fix, the request is rejected before handler construction. This protocol-level message was not sent to an external or deployed server.\r\n\r\nFor the standard WebSocket service path, configure `services_glob` as `\"[]\"` and use a unique local-only `/rosapi/*` name:\r\n\r\n```json\r\n{\r\n  \"op\": \"advertise_service\",\r\n  \"type\": \"std_srvs/SetBool\",\r\n  \"service\": \"/rosapi/mallory_blocked_service\"\r\n}\r\n```\r\n\r\nRelease 4.2.1 source predicts that the WebSocket node first changes the empty list to `['/rosapi/*']`, so this name passes the service glob. The proposed fix preserves `[]` and rejects it.\r\n\r\nThe patch includes two non-destructive local regression tests. From a built and sourced ROS workspace, they can be selected with:\r\n\r\n```sh\r\npython3 -m pytest -q \\\r\n  rosbridge_library/test/capabilities/test_service_capabilities.py::TestServiceCapabilities::test_advertise_service_rejects_empty_glob \\\r\n  rosbridge_library/test/capabilities/test_action_capabilities.py::TestActionCapabilities::test_advertise_action_rejects_empty_glob\r\n```\r\n\r\nThe supplied local validation record reports that both tests passed after the patch. Each test creates a local ROS node and a protocol object, assigns `[]`, submits the same advertisement shape, and verifies that the protected name was not added. Stop the local node after testing; do not reuse a ROS domain connected to production equipment.\r\n\r\n## Remediation\r\n\r\nKeep `None` and `[]` distinct throughout parameter parsing and enforcement:\r\n\r\n```python\r\nif self.actions_glob is not None:\r\n    ...\r\n\r\nif self.services_glob is not None:\r\n    ...\r\n```\r\n\r\nAn empty list will then run the matcher, match nothing, and return before creating a handler. In the WebSocket node, append the internal `/rosapi/*` service allowance only when the service glob is non-empty:\r\n\r\n```python\r\nif self.protocol_parameters[\"services_glob\"]:\r\n    self.protocol_parameters[\"services_glob\"].append(\"/rosapi/*\")\r\n```\r\n\r\nThe proposed patch implements these changes and adds one deny-all regression test per capability, while preserving existing unrestricted advertisement tests as positive controls. Before release, maintainers should add or run an end-to-end WebSocket test that starts with the textual parameter `\"[]\"` and verifies both the parser and capability behavior. Nearby topic publish/subscribe, service call, action goal, and unadvertise paths should be checked for the same `None` versus empty-list distinction, but no additional vulnerable path is claimed here without separate validation.\r\n\r\n## Summary\r\n\r\nIn confirmed affected 4.2.1 source, an authenticated or otherwise admitted rosbridge client can bypass an operator's explicit empty advertisement allowlist. The action path treats `[]` as unrestricted; the standard WebSocket service path rewrites `[]` to allow `/rosapi/*`; and a direct service capability embedding also treats `[]` as unrestricted. Local regression tests confirm that the proposed minimal patch rejects both empty-list advertisements while preserving unrestricted behavior. The first affected release, full affected range, fixed release, end-to-end WebSocket behavior, persistence after disconnect, and deployment-specific physical impact remain unverified.\r\n",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosapi"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosapi_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_library"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_suite"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "rosbridge_test_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "fixed": "2.8.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/RobotWebTools/rosbridge_suite/security/advisories/GHSA-mj33-2wx4-c32v"
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+url = "https://github.com/ros2-gbp/Universal_Robots_ROS2_Driver-release.git"
+
+[tags."release/kilted/ur/3.2.1-2"]
+commit = "e913fcaee21b64c73ca1671614b9602f151552ab"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.0.0-1"]
+commit = "c650ee18434d3a60fe8a65163078b1e39f04846e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.0.1-1"]
+commit = "7f8f8dd80de7cb41567ad9bf76e0a6a4b55385cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.0.2-1"]
+commit = "e9c6d737921f78a63cefe277246681742d002cd7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.0.3-1"]
+commit = "5f41d9eba4a6296a0a027652f26614a300f8fc89"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.1.0-1"]
+commit = "66b12490e0a0420d73f899f1f2b3736a35437b99"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.10.0-1"]
+commit = "4c45c703f13ee4551477dfc466746c80d74043b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.11.0-1"]
+commit = "43d9607fba37d2300c89fbbef6b998772979a969"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.2.0-1"]
+commit = "ffd86cd2b877a957fdf9be9ce9ae96a15fa88fce"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.3.0-1"]
+commit = "21eada3e59d2a3ddd4d1d0b20357fa1c817a6129"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.4.0-1"]
+commit = "d9b547081aa82ba95333914c3000e9da42b16bc1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.5.0-1"]
+commit = "d4a423b0b2089d0a70717dd803d381653011142d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.6.0-1"]
+commit = "8d11e34a209a5aa303c76c2a52e79634b390d1f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.8.0-1"]
+commit = "1c2deeebf63bd610184e30e2282a4993daf81e1b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur/4.9.0-1"]
+commit = "fdd61bb1d0107f32651fcc5edf22c53fcb4e7446"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/3.2.1-2"]
+commit = "6187920c6076460ed368f1ece64bb403c20f048e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.0.0-1"]
+commit = "c5fd283821d27a1279d8151cc80382d265567132"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.0.1-1"]
+commit = "c0e1eab16ac2b78c202150c4e814119321763f8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.0.2-1"]
+commit = "888f1e1294ed9f823a824b96ad53f7f6068888f5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.0.3-1"]
+commit = "82d8120a29499aeab5f5ced380e5378fd56181d5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.1.0-1"]
+commit = "a08bbfe10c5ac3f0da501366b71615cc1b01d775"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.10.0-1"]
+commit = "b68b3dfe7363dab49a336cbfd40989b6df46f244"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.11.0-1"]
+commit = "6d7ee633f4c3d8f727ac6303f6392e6e4b7a4923"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.2.0-1"]
+commit = "62e03698df6f367405b6f1530bab501d620f9d9d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.3.0-1"]
+commit = "ef6a67f48692c1ce97df368e7b7d5b2eb3b9eaf0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.4.0-1"]
+commit = "780f0e06f2cbba612f6c87b0c401d44a7f8a0120"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.5.0-1"]
+commit = "7c3ce621a18b12e232e5a156dd96dfba32ad86e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.6.0-1"]
+commit = "a7528cc2ad95e7ba1a55e97cff7d21eba4ced8f3"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.8.0-1"]
+commit = "6b0c2005242a88c1ed8e29f8a7f90cf78949c5c0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_calibration/4.9.0-1"]
+commit = "4f4c46fa4537707db2a31699bf02e9db01875683"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/3.2.1-2"]
+commit = "2dfbdfb84b46218dbb32618ec8d1aa37ee05642b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.0.0-1"]
+commit = "b35f0615378815887880dbca589445beb6bac118"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.0.1-1"]
+commit = "b713d3112d98dd4cf4d528e21050b0023349d0f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.0.2-1"]
+commit = "3b9551066ae626a162aeec887dbd27dfd9f87497"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.0.3-1"]
+commit = "f434abee859413244077831dfed67fde06b2785e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.1.0-1"]
+commit = "cc9976c320f11afd571157d9b88e06328689ea20"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.10.0-1"]
+commit = "f00f280635e2a0fceb0ed3b4658e42eef32b922c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.11.0-1"]
+commit = "54a7fa63becb1ff8c0bed4ff98708a951658c716"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.2.0-1"]
+commit = "c99fb4596f683e2594a5a35c8c45656e07a8a950"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.3.0-1"]
+commit = "b98bf0a42a3917b3789a304ecf6b13c6a0ae2528"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.4.0-1"]
+commit = "aa77def33b7287518ee3d4f63c0ddce8ea09f9e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.5.0-1"]
+commit = "6076450528d77e2f3c89845af6604e131901b407"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.6.0-1"]
+commit = "d30827fb87b95e1c80760fdc6ced00073b55cff1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.8.0-1"]
+commit = "51573253a17bb8c37787c84e4bc6b2341ed97b2c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_controllers/4.9.0-1"]
+commit = "48497e82b01562e652c5101e2dd134d079771858"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/3.2.1-2"]
+commit = "5e337ee9bc6f07ce1395f42491b49af1f21620b7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.0.0-1"]
+commit = "d5ae9d6565fbd3ad0dde700fcacd92f4daa14a48"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.0.1-1"]
+commit = "2ae09bbcf19d5fcbd5f43e22cf383977392222a6"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.0.2-1"]
+commit = "37200139755753fd0968f73db87c8757452c4e3d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.0.3-1"]
+commit = "549a7f17fa7bdd8b0eae1349b9ba97be8cc8dfbf"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.1.0-1"]
+commit = "0d66f0f926b96f2f3fc497609062b0e0abcf0723"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.10.0-1"]
+commit = "178b31854b7a363803ff6e523a780f0277e2e388"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.11.0-1"]
+commit = "1eb48cd229512be249be4888922a64ccf8c04d5c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.2.0-1"]
+commit = "76a5289aa387b0fbae5f8cb12ff1b2f181ed997f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.3.0-1"]
+commit = "7e0c6d4e839b8960bdb29401a85127e9e050e910"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.4.0-1"]
+commit = "54356de7a746e389a119756310f43b3a45e7824e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.5.0-1"]
+commit = "8d7a713d3fef7b9947d5c95e2df3b88a3941ada8"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.6.0-1"]
+commit = "0d3e2067286fcc9eaba615a587d84d7cad50a235"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.8.0-1"]
+commit = "886f86cb7cfcf197fdaac11cf755450de48ea1d5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_dashboard_msgs/4.9.0-1"]
+commit = "b806cfdb9d8dd4a814e6e43194178bedaa318e09"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/3.2.1-2"]
+commit = "96887444b06aa671344ca6a8bf31bdf25d8578d8"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.0.0-1"]
+commit = "77772bec81df9852ec92293aa19ebaf928eda741"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.0.1-1"]
+commit = "39fa08c6379cd325b9268a226d8079e81644c69a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.0.2-1"]
+commit = "c0b7723f11bb87551cdb5f4cf21618ef24862a80"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.0.3-1"]
+commit = "2b4a774479dbc94c63c51d45c5f91eaa5ad635c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.1.0-1"]
+commit = "80941733b8e9b9886853d18af8209e50d4b83df7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.10.0-1"]
+commit = "c792589abf281685aba22a60a080df3e0d2151fe"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.11.0-1"]
+commit = "3ba48a4d735a263ea6d4daa53646feee5c4e8766"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.2.0-1"]
+commit = "73a53c42dd0d44952a9bb79da29ecfc12028a56e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.3.0-1"]
+commit = "ec53e7f17321861bd5aea3f8446a7064e1ec8869"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.4.0-1"]
+commit = "26183ecb2601d4bcfc4739ebbafad3abf2141345"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.5.0-1"]
+commit = "d16eac71ae8817f7b2ddf08e1a752992ed1bb182"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.6.0-1"]
+commit = "4767968466b3e63c9c9be974679421df712cb605"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.8.0-1"]
+commit = "49bb2cc9a4756c184f6960a82b8067a4906fc144"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_moveit_config/4.9.0-1"]
+commit = "168d4dc2905ea0f4c0fee3cba1c11d102f7da2d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/3.2.1-2"]
+commit = "001d6d15f85c38c5dc51e0afb2aaa01dd776d40d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.0.0-1"]
+commit = "4c10cbd993fc907dd2cd5005608579d03b093a34"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.0.1-1"]
+commit = "ba25a48f83d04606074426afce2bceb12a05fcde"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.0.2-1"]
+commit = "7f8dbd44ba008e89ac6ac4f43f8d1ea98d3bbabc"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.0.3-1"]
+commit = "4b1773a7826df61319c354366d2a48cce554306a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.1.0-1"]
+commit = "db36a692208f8bdb6258fad245f5583d88d12eb2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.10.0-1"]
+commit = "272d6c53e1e3f010b996bf5737194a3781933cb1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.11.0-1"]
+commit = "8e88e58282b63a3e135bfd811c459db53f43ab45"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.2.0-1"]
+commit = "4db512037576e949de9ee64187a2dee193ac6f96"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.3.0-1"]
+commit = "9fb87d211ca6093fda1d8853d77c2911dbbd2f95"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.4.0-1"]
+commit = "251d21f694e241774b8f58e3c7a518b863b27624"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.5.0-1"]
+commit = "79320bbacc7cd4611cf05b47a75ff920602d5d62"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.6.0-1"]
+commit = "23760276ca4025eb6482e0203c568925b84452da"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.8.0-1"]
+commit = "f85712080a31e04876d50c672405992afb951947"
+seen = "2026-12-20"
+
+[tags."release/kilted/ur_robot_driver/4.9.0-1"]
+commit = "319ac772f1f1363a66478d21d3db81aad6ea830c"
+seen = "2026-12-20"

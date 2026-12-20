@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/crane_plus-release.git"
+
+[tags."release/jazzy/crane_plus/3.0.0-1"]
+commit = "6d97b33235d5415eec440f1abba92cb865f81b47"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crane_plus_control/3.0.0-1"]
+commit = "f86043420559134292b4b944c8414d4036319628"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crane_plus_description/3.0.0-1"]
+commit = "4d28ee5a61c221e5aae4b430bdde74968f8c1466"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crane_plus_examples/3.0.0-1"]
+commit = "9f7f59be2a9f18ec34f2269ea893f375cc29e2fb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crane_plus_gazebo/3.0.0-1"]
+commit = "ccce12c5b37d3aacd342eb4d3b981f50d865f661"
+seen = "2026-12-20"
+
+[tags."release/jazzy/crane_plus_moveit_config/3.0.0-1"]
+commit = "c04fead827aa66ba60f2af8a76343361121d06d5"
+seen = "2026-12-20"

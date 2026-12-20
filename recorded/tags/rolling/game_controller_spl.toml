@@ -1,0 +1,157 @@
+url = "https://github.com/ros2-gbp/game_controller_spl-release.git"
+
+[tags."release/rolling/game_controller_spl/4.0.0-1"]
+commit = "9f0cbad87ce07ae8a41ffc88b26e35614670adf9"
+seen = "2026-12-20"
+
+[tags."release/rolling/game_controller_spl/4.0.1-1"]
+commit = "0df9a750b7eb24371f5f828dd89cf6472e5bfc7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/game_controller_spl/5.0.0-1"]
+commit = "b3222f9d108b7adbf0a1bb1c2c6114733e8a1917"
+seen = "2026-12-20"
+
+[tags."release/rolling/game_controller_spl/5.0.0-2"]
+commit = "b6c2fb3c8281f4c9198143f76fa09ca7bc6d16db"
+seen = "2026-12-20"
+
+[tags."release/rolling/game_controller_spl/5.0.0-3"]
+commit = "56809fddefea58ac284b9ef1c701472aa9161775"
+seen = "2026-12-20"
+
+[tags."release/rolling/game_controller_spl_interfaces/4.0.0-1"]
+commit = "a5e23a59056280cd2fce685163897f9b791c326c"
+seen = "2026-12-20"
+
+[tags."release/rolling/game_controller_spl_interfaces/4.0.1-1"]
+commit = "e312374eff005baa120a64812879b7bd36a8f0e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/game_controller_spl_interfaces/5.0.0-1"]
+commit = "83ab8dd21aae466599b9b9e5cf1c4cdd1690d0d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/game_controller_spl_interfaces/5.0.0-2"]
+commit = "ebd2a4de996421135ca4258bf1eecbcadc733256"
+seen = "2026-12-20"
+
+[tags."release/rolling/game_controller_spl_interfaces/5.0.0-3"]
+commit = "024870370ad363943ac1094c389519c3e9d2be06"
+seen = "2026-12-20"
+
+[tags."release/rolling/gc_spl/4.0.0-1"]
+commit = "bae232171d9386ca4ba7eaaeba978376074be8cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/gc_spl/4.0.1-1"]
+commit = "7db7532c5833d2fd25edbad3bf25ebcf77a64a45"
+seen = "2026-12-20"
+
+[tags."release/rolling/gc_spl_2022/3.0.0-1"]
+commit = "9ab070a8f1f215dd971198345e4d83a7cee0310c"
+seen = "2026-12-20"
+
+[tags."release/rolling/gc_spl_2022/3.0.0-2"]
+commit = "b4ef7a99756dd3cd263006df49cbad5a1f2eaf0f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gc_spl_2022/3.0.0-3"]
+commit = "dee8760e452f09f4b646b81563993ad44e6a38c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/gc_spl_2022/4.0.0-1"]
+commit = "9d2a0cb54bd18b61a3c1b81fc914c9ba5263267a"
+seen = "2026-12-20"
+
+[tags."release/rolling/gc_spl_2022/4.0.1-1"]
+commit = "96b463a70083cea36a0612a75364c8a3c34e6df5"
+seen = "2026-12-20"
+
+[tags."release/rolling/gc_spl_interfaces/4.0.0-1"]
+commit = "8c83354cd165423a64ca66e81850abeb7a362af8"
+seen = "2026-12-20"
+
+[tags."release/rolling/gc_spl_interfaces/4.0.1-1"]
+commit = "40ceafe3b472fb84d11e1e50ab4458723e2638bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcd_spl_14/3.0.0-1"]
+commit = "caa6f050e23a9d70b0a88e214fe0c73e52d7b9eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcd_spl_14/3.0.0-2"]
+commit = "415b7b4e181be3e30cda6c25a1aaa8d03edabfdd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcd_spl_14/3.0.0-3"]
+commit = "1a46854b9b33e3700a9af27527c60de59eeb706a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcd_spl_14/4.0.0-1"]
+commit = "f4109c8c44b4e25444cce79525a24239fb7f23b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcd_spl_14/4.0.1-1"]
+commit = "14641993d5af11a694a02d4e4798214d1318ec41"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcd_spl_14_conversion/3.0.0-1"]
+commit = "9fbf97bcc6a246fc9a5ad868c083ca8ef939c7d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcd_spl_14_conversion/3.0.0-2"]
+commit = "997bcf9cf286c8b00a70a4570466c9ac36c5c4d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcd_spl_14_conversion/3.0.0-3"]
+commit = "26929709f833dba19424f89554c8c3c081a9437d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcd_spl_14_conversion/4.0.0-1"]
+commit = "55f74ee512a30fcd5f9846c272f329149b92eb59"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcd_spl_14_conversion/4.0.1-1"]
+commit = "3e096ab300261358e66d1874b3c3ba8fb01cca88"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcrd_spl_4/3.0.0-1"]
+commit = "afa0860be424152d9868c12401d3255e7296e06f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcrd_spl_4/3.0.0-2"]
+commit = "e4b009293d19b0d00f80dd57e440c2bcef6ebde6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcrd_spl_4/3.0.0-3"]
+commit = "f1e199678f899400c4c43d1201b6a116c3f2445f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcrd_spl_4/4.0.0-1"]
+commit = "dab84b9f86a7f87dfcdcf2efd92af52f2c3ad6f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcrd_spl_4/4.0.1-1"]
+commit = "7612ae795501c4bbd159a824ce3ebf24c349ac4e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcrd_spl_4_conversion/3.0.0-1"]
+commit = "6bec278f6ac0453773bf4597633c0546aa185ff9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcrd_spl_4_conversion/3.0.0-2"]
+commit = "7b97ac530b5210aac39a7653548fcc8e65c835fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcrd_spl_4_conversion/3.0.0-3"]
+commit = "67a92ad4ba86497c3585fb7d754f5e412aa93fdf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcrd_spl_4_conversion/4.0.0-1"]
+commit = "3e68cc06fb0312b3e47639c5995c66c98711a0fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcgcrd_spl_4_conversion/4.0.1-1"]
+commit = "e8f9b909d0d6f31357299651b044ad6d3751126f"
+seen = "2026-12-20"

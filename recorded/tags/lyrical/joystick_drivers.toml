@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/joystick_drivers-release.git"
+
+[tags."release/lyrical/joy/3.3.0-4"]
+commit = "e7e83c2c2f041ada004084610e0a67d97f146740"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joy_linux/3.3.0-4"]
+commit = "78bad7e3c30d7876f790b31dcaa8b6a8fd192326"
+seen = "2026-12-20"
+
+[tags."release/lyrical/sdl2_vendor/3.3.0-4"]
+commit = "3b45256c70c547389f014d277802b2e33b7268bf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/spacenav/3.3.0-4"]
+commit = "3d4d5a6c03d09c5f5f49196d602b6544b6534d50"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wiimote/3.3.0-4"]
+commit = "3bf199c1e531b8e1eefcae1a1b6294777eb89f15"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wiimote_msgs/3.3.0-4"]
+commit = "188ffbb9bc367934b3453b51a1cf41abe7716913"
+seen = "2026-12-20"

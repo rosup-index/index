@@ -1,0 +1,29 @@
+url = "https://github.com/MOCAP4ROS2-Project/mocap4r2-release.git"
+
+[tags."release/kilted/mocap4r2_control/2.0.0-1"]
+commit = "e32eb04328340bb789218717a2b0c08413b02e94"
+seen = "2026-12-20"
+
+[tags."release/kilted/mocap4r2_gt_tools/2.0.0-1"]
+commit = "a7a49a51fbab60e633db69c9664e748572d96a78"
+seen = "2026-12-20"
+
+[tags."release/kilted/mocap4r2_marker_viz/2.0.0-1"]
+commit = "407dc3432d9a9546293eb87c03157f5567d9a806"
+seen = "2026-12-20"
+
+[tags."release/kilted/mocap4r2_motion_tools/2.0.0-1"]
+commit = "0d45dbae834daa3fa99cbfa194d172345c030209"
+seen = "2026-12-20"
+
+[tags."release/kilted/mocap4r2_robot_gt/2.0.0-1"]
+commit = "d25354387513f489840e5d18e727c7285a61939d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mocap4r2_sim_driver/2.0.0-1"]
+commit = "2245da43221b79fe1e3ab41f6e734f0491ec0c74"
+seen = "2026-12-20"
+
+[tags."release/kilted/mocap4r2_tools/2.0.0-1"]
+commit = "b4fcd88c52d43ebe69e38942ab3178b5b1eb0c89"
+seen = "2026-12-20"

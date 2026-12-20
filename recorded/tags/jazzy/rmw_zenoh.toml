@@ -1,0 +1,149 @@
+url = "https://github.com/ros2-gbp/rmw_zenoh-release.git"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.0-1"]
+commit = "66959a9b931f1fc7161b9b3e182c482af25616e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.1-1"]
+commit = "c820611b287ab0af48717ff55e2f2eceba56fb90"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.10-1"]
+commit = "d38ea19c0312ace03d8e0c26990ea52fdcd315e1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.11-1"]
+commit = "fe3a3018928957d1f9b392bdeedf358d823e080b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.12-1"]
+commit = "39cfc9560403f6a8d459f35cc4f81828fdf44e89"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.13-1"]
+commit = "3980a24804fdfe074a70afda92c2cac559d6e5db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.2-1"]
+commit = "5fad84dfb1413a3c633f056948ab04bda4e1dcdf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.3-1"]
+commit = "08261d44e395b56952c646804845a0077978e945"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.4-1"]
+commit = "a1c261e80204674024ed0425a2207eecbf40e9be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.5-1"]
+commit = "d994f5bb9d5de35b7321cd59cdb40e2a3242bb91"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.6-1"]
+commit = "495e843d03ab2545ca8e6922f415e919dd7b984c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.7-1"]
+commit = "5d782e2cd9f7ac24d482796ed923674212838380"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.8-1"]
+commit = "b5c6efa767aed20a5308ee7211de0494ceebac76"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_zenoh_cpp/0.2.9-1"]
+commit = "abbf32e969a8e3b4a299242bd20a4f882733ccf4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.0-1"]
+commit = "cf8d3cbecebbea53335b68e04396c58d4308b3b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.1-1"]
+commit = "21df466aa55348ad4a99052af5a2ea833754a584"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.10-1"]
+commit = "491a81923fdebbd13fa7f7f3aab0e675bb039640"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.11-1"]
+commit = "626b3a2875bd8052a7a74f2981c34835451c8b56"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.12-1"]
+commit = "3b2a487e7d6943780f934163ec69092087d438c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.13-1"]
+commit = "7f6b4d63b0e5f0daac30efe5bd605e95621c866a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.2-1"]
+commit = "26297adb287dd00be09d7613f607679365614846"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.3-1"]
+commit = "b4079a8038fe197612605a085816e5a55e95bc39"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.4-1"]
+commit = "bd47ef4fc31f76750687ef211d54a562486e2073"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.5-1"]
+commit = "9163cebad182eb436f78f9216c66b7bd56781c49"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.6-1"]
+commit = "17603c7866ce820abcd8348de72f1f48b076c5c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.7-1"]
+commit = "b9a18d812485eeb74f610a94e168c03f7cd6a290"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.8-1"]
+commit = "2964dbea2eb6f79976688a81180c707bc2b49387"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_cpp_vendor/0.2.9-1"]
+commit = "6d4aee6cf7db181bdc4d357c6c4d63ba4deae9e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_security_tools/0.2.10-1"]
+commit = "72193321d8ed2bf559624acb009c6eb76ea4d3ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_security_tools/0.2.11-1"]
+commit = "7667cb834bcb64a342862149d947cb46466d4eb2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_security_tools/0.2.12-1"]
+commit = "17a04422ab6635f8b034fc65f0756c5d0583b67a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_security_tools/0.2.13-1"]
+commit = "d6d17ba043ecc71a5159774283a102f29d2ce5ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_security_tools/0.2.5-1"]
+commit = "a1541e191d75bf231d9270d04c2183798274307f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_security_tools/0.2.6-1"]
+commit = "b08cc90a47501c7f59a14c747f261e2cbae3d2e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_security_tools/0.2.7-1"]
+commit = "38c23a96ce86c8c5beee553b4dc950ec90ce2e91"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_security_tools/0.2.8-1"]
+commit = "7ab4bcbcddc0d8062f5f5624fd3dde7b34d611ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zenoh_security_tools/0.2.9-1"]
+commit = "1f950cc6accbfb8945f11938af4a9c652595ee65"
+seen = "2026-12-20"

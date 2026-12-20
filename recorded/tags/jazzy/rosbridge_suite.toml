@@ -1,0 +1,337 @@
+url = "https://github.com/ros2-gbp/rosbridge_suite-release.git"
+
+[tags."release/jazzy/rosapi/1.3.2-3"]
+commit = "72cbe2e3a2f5a98e160d86e54667eceda6d47114"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.1.0-1"]
+commit = "3585d6e0b12c08a749b91c78bb847dc61e25d779"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.2.0-1"]
+commit = "abc32cb6508f9ef904d1caf32e955aa28a320058"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.3.0-1"]
+commit = "efd5783e055f27409965188804ebcda053f2d02f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.4.0-1"]
+commit = "71887da5560e053fe4e9eebe5d6f1447366de279"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.4.1-1"]
+commit = "e06fbd96c1b1e1a582435558f0f80153bf863d68"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.4.2-1"]
+commit = "707a80f6c27dd88880ae49e7f73c9d9012254ac8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.5.0-1"]
+commit = "648a77e98c779fc97c661eaffc95e8ccc3078d06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.6.0-1"]
+commit = "6f4e3515f95e70468b791679520953e7356ee789"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.7.0-1"]
+commit = "2168e3ec800e45cada07d2c4a6dfb33bffadcd6d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.7.1-1"]
+commit = "100a71a3197c841c012c8e884a0b0f64b89c8375"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi/2.8.0-1"]
+commit = "4e9bd64df97a885db9a21c79e33f183dc137086b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/1.3.2-3"]
+commit = "697cc305441c19d030d17c756d093c4d11af6195"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.1.0-1"]
+commit = "50ed6f5ad6cae607842825562d83c3c77f23d83a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.2.0-1"]
+commit = "3e29493329179e77e02c31165b9009c605f65b8d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.3.0-1"]
+commit = "df092e291a75b1cded2fe6f302184a412817efd0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.4.0-1"]
+commit = "48509ffcefcf3b397a7e42918c05f3a35b93ada7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.4.1-1"]
+commit = "4524e16f35b1519da4cf44519d8be2909618a76c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.4.2-1"]
+commit = "d3d947345925194fdc224bb874f75b5b77248dd2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.5.0-1"]
+commit = "51c1248e3b42f48ac133e98eef7d4bd6f7514708"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.6.0-1"]
+commit = "34bc97f4a91a6dbab6dda550914bcf2388b50bfb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.7.0-1"]
+commit = "c732af1f77b24fbc4facfa7b08f4c64592ecf4eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.7.1-1"]
+commit = "c97c02bb465a771f9b61a636c9533b1211437113"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosapi_msgs/2.8.0-1"]
+commit = "354637f3b5d4b5fbbabf7cab128b7b86d4455d3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/1.3.2-3"]
+commit = "7e8eb24c489ea49ef698dd9e785d5220ea9a0acc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.1.0-1"]
+commit = "3ae4dea75a6fab27ea77cfaf34e3a67f34912e4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.2.0-1"]
+commit = "03a99a7b632038d2d66d8fde33dfe33bb2f1705c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.3.0-1"]
+commit = "86c36045e04adb4af70a10ad8d0d33301c7d8387"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.4.0-1"]
+commit = "365e6c33fd0833f83d6a9be2acdb7a611851b6fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.4.1-1"]
+commit = "ae8a8ae6342a33950043ddfe8246d6fc097df222"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.4.2-1"]
+commit = "8315588f77abd8998c0dc6219abae59fd6bfe116"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.5.0-1"]
+commit = "c3ff87041c92658a3b4e74053d4da5d3d0d32fb0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.6.0-1"]
+commit = "e1de993a23972465596ca633698380a7806f5471"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.7.0-1"]
+commit = "758acd3163894e2dea6818ef8b80f94c8fdfae08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.7.1-1"]
+commit = "d4bbcb9b191c7aefa39c14539d67dc33e555ceda"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_library/2.8.0-1"]
+commit = "a7b390bb5a4f147c273c3db61dfe61e8f4976f63"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/1.3.2-3"]
+commit = "4abc4e5de80f7e4dcb16bc59483edc78756191f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.1.0-1"]
+commit = "f8410adb63ccd08e34dea5afdd47c283c99d7c40"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.2.0-1"]
+commit = "0d036e38d04260b87daa8bc845f26adfa97bcb0d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.3.0-1"]
+commit = "92a9eb3c9252289f00367bc778e2d6faded89bca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.4.0-1"]
+commit = "4c35d29a081507057d699f482c60f3b601bec3bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.4.1-1"]
+commit = "13c9f95f5d08408b11a59e6be332401f2ded8d41"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.4.2-1"]
+commit = "93d718a776cf335adc663b297032fa322ef82cec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.5.0-1"]
+commit = "2a6e55c49245aade0175e1fd02dc57cde66562f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.6.0-1"]
+commit = "42fa10d54a689ad02569f6424fa1e4a9149fdf41"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.7.0-1"]
+commit = "7598ff37a995652f0796306b0439e79864db9ea3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.7.1-1"]
+commit = "08d2f3ba6ea54f2c3748adb5662376a9ecdc6dae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_msgs/2.8.0-1"]
+commit = "0d7f28d1ccee336e9529051550fa0be34aeac1c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/1.3.2-3"]
+commit = "84c89ddabc1e1b553a8f6116390450a08c8077da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.1.0-1"]
+commit = "10dddddeab9244d5a874859ff9937d6f0074e92e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.2.0-1"]
+commit = "f6145c7a840624a731f75bdb330bc6fb26b75a39"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.3.0-1"]
+commit = "c31ab470c0674f8efea20c729621c4b7509dba34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.4.0-1"]
+commit = "f1b13a27b8888b32a4f1b8ded04d4cb56d34ecaf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.4.1-1"]
+commit = "eb8f53e0b18e523239ac295178d7b2ef4a52414f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.4.2-1"]
+commit = "0a4743f5c5d7c4f415f72b4aa2582f78d46d4287"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.5.0-1"]
+commit = "718f8baafd1e35929ef046013f068c0ec6240d23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.6.0-1"]
+commit = "f46ed6d7153de0ce12b7bc34ca875e3677a8ea03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.7.0-1"]
+commit = "96dd913eeb1660ed28c61bdca1a44594f4399075"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.7.1-1"]
+commit = "79bb76c4c3920369d83621edc718699cbac65b85"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_server/2.8.0-1"]
+commit = "450f0a84c5c5e0a720c5a41dbd61ec7186003c0a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/1.3.2-3"]
+commit = "7259f925429829be861d8d96d1946e6923e61f80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.1.0-1"]
+commit = "2ffc2f639485bc8bc45d3d262b1330507faf2df5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.2.0-1"]
+commit = "ed1c5604fbe5317815daa2782069ffb0bc3a5dc6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.3.0-1"]
+commit = "a5f28840bc44eb81bf738a8cce5f604cc6a47806"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.4.0-1"]
+commit = "7962451efa8fbf1716c5cdfc96e2e9b1c4c4328a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.4.1-1"]
+commit = "251997ac54458713a6fefd6cab6810d9b932c4e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.4.2-1"]
+commit = "ecf3ccd4a4f5f8470e766f3a9de88ea941d418e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.5.0-1"]
+commit = "ce83816e1db39cbff94947dce8a1b3417bd13c50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.6.0-1"]
+commit = "48290a425b5312b8ad5773d113e9953f21000d80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.7.0-1"]
+commit = "2214210dd555f967e6957c043136beeffbbd5a11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.7.1-1"]
+commit = "d51b3dd4d5686834cb0c7655848dde3217819285"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_suite/2.8.0-1"]
+commit = "2179bbc4d1b59606cf94b04ab988a3a72bc882e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/1.3.2-3"]
+commit = "6b0fff188b9fd6ba9109f18426d8b055ea8332c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.1.0-1"]
+commit = "0c944deabe557513bf17d3464c0a4562338f7ce1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.2.0-1"]
+commit = "7f53773d89ade3c33a0b41063dd7ed20c0bd5247"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.3.0-1"]
+commit = "62b669cd640ceff131389c45656af2a545930d5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.4.0-1"]
+commit = "65c3e6c61ce0c9ebc8f39ccb4d1a929b41d5f09b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.4.1-1"]
+commit = "159f5c2b2b5ff139f9326c9f12487679a482dcf1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.4.2-1"]
+commit = "46c76fadeb7ceb0107c55c0e91c86086fde54e95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.5.0-1"]
+commit = "5af4fb6da0a4d3ce5e64fb02c63fd885aeb7263b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.6.0-1"]
+commit = "d2e29713404704e78a1667503778c6e8b31e02be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.7.0-1"]
+commit = "3b499cd8a351bcd54b0c241915617d1abb60a468"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.7.1-1"]
+commit = "0b9d146accc2e7a2e45938a3971322e1a8a2f4c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbridge_test_msgs/2.8.0-1"]
+commit = "7ed38984cd52781792723656a3046056f5616eb5"
+seen = "2026-12-20"

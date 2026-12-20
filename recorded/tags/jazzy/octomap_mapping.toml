@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/octomap_mapping-release.git"
+
+[tags."release/jazzy/octomap_mapping/2.1.0-3"]
+commit = "46c5a28db3bfb541e196459b79253c03d06336b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/octomap_mapping/2.2.0-1"]
+commit = "2287aefe102a50ed8eaccfc030ecee4e542b971a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/octomap_mapping/2.3.0-1"]
+commit = "918cf6c3585bab48f747e6301424388cc394363b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/octomap_mapping/2.3.1-1"]
+commit = "c5a27cc1300ca7b914aa5a1cf398a6aa237d9cc3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/octomap_server/2.1.0-3"]
+commit = "e0fd5d50c48edfe5c98c94f4b00536baa9a3c274"
+seen = "2026-12-20"
+
+[tags."release/jazzy/octomap_server/2.2.0-1"]
+commit = "5badd9a30530d2d16bec74c459ddbd667e894dfc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/octomap_server/2.3.0-1"]
+commit = "d50f0f59e12b7ed1dd6a733a170fb1e5f494891a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/octomap_server/2.3.1-1"]
+commit = "94afe46f1c57655d46155c0404a9b3f4e47d5bc2"
+seen = "2026-12-20"

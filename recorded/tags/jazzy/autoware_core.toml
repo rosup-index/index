@@ -1,0 +1,565 @@
+url = "https://github.com/ros2-gbp/autoware_core-release.git"
+
+[tags."release/jazzy/autoware_adapi_adaptors/1.8.0-1"]
+commit = "f068c637f7a701eb6a6e8a710310da7bd90d442a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_adapi_adaptors/1.9.0-1"]
+commit = "5f75e960bca1bbc0c43d695dbddc3ea550519692"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_adapi_specs/1.8.0-1"]
+commit = "ee6d2ccfcc06bf25d9c7090d20e080d06dffb451"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_adapi_specs/1.9.0-1"]
+commit = "98ee0cdf8ba235d898d2768c04e93fd852364697"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_agnocast_wrapper/1.8.0-1"]
+commit = "d184a4b0013eb069ff0c507b9a004bec8b2fe9a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_agnocast_wrapper/1.9.0-1"]
+commit = "35ac1e9c1847a78b583d751f089d5346832af324"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_awsim_sensor_kit_description/1.8.0-1"]
+commit = "42966bbf6682f761e98ec5260c68827614bffc69"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_awsim_sensor_kit_description/1.9.0-1"]
+commit = "11f1aa17e2f3703640b2d6e777c04cee5972e625"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_behavior_velocity_planner/1.8.0-1"]
+commit = "0cbbd8810cfb7600eba77439f4de69533a644efc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_behavior_velocity_planner/1.9.0-1"]
+commit = "5f8e2459dffecfdf4d9e263433cfe5e78ff8fc55"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_behavior_velocity_planner_common/1.8.0-1"]
+commit = "6f61f496b4c75bb694de934379acab477039500c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_behavior_velocity_planner_common/1.9.0-1"]
+commit = "589e6dc3a49031908cdbaf8ca30923c6349aa748"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_behavior_velocity_stop_line_module/1.8.0-1"]
+commit = "1eeb378accb6f9969eb9b62d65d2aa711efaa853"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_behavior_velocity_stop_line_module/1.9.0-1"]
+commit = "a413e2e61be0a5c9a2094b2d6766cb01022e61e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_command_gate/1.9.0-1"]
+commit = "4d530dff832405aa5ad50918d55befba817ccf08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_component_interface_specs/1.8.0-1"]
+commit = "9bea2ca98247c57aeb671dc4710d5235a883b0eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_component_interface_specs/1.9.0-1"]
+commit = "9a11c2643a56efe2f49d256d9a4d8c16fbc239d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core/1.8.0-1"]
+commit = "a24a3d19dd4046888a32ea73c262e3cbfa916f51"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core/1.9.0-1"]
+commit = "6ec838e80df4e602e3c05797101a84c8ef2060e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_api/1.8.0-1"]
+commit = "7bca8253f5755c30bd91dedca04a9ad1cb903219"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_api/1.9.0-1"]
+commit = "3fbbd285df813159cb96921c65838d2b1b232764"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_control/1.8.0-1"]
+commit = "d066f94a93231802083aef932c4d6cd960e05b9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_control/1.9.0-1"]
+commit = "57db6ee88e26aca518fe3f3865defd67d18a5fe0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_localization/1.8.0-1"]
+commit = "26e9d7679028c4930aa3a783ac262e17443987ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_localization/1.9.0-1"]
+commit = "6333dc23a54ea9d6b4cabe5ba9b2a2539cfe22bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_map/1.8.0-1"]
+commit = "da85c822be2c73980d457723f8197b400ac4e2eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_map/1.9.0-1"]
+commit = "ea10148f603589eaa7a9d1651d6b252c6b37e95a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_perception/1.8.0-1"]
+commit = "2763af053e046414e9a7b80c64dbc6a7adbc5c07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_perception/1.9.0-1"]
+commit = "a5de71f6a04b5c162b6badeba8fe50853b35e3d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_planning/1.8.0-1"]
+commit = "4dc0f0e75a20f5a72baea3a75ba5dfcf74ff81ed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_planning/1.9.0-1"]
+commit = "7a6b9a1b88a8a24c1972e14d4f28d3e2b6cb5aff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_sensing/1.8.0-1"]
+commit = "bf1de1c8db112d6585cb1489563294f594f47374"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_sensing/1.9.0-1"]
+commit = "3724208e0fb5526de38b79916e63cdef875ec183"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_vehicle/1.8.0-1"]
+commit = "530105dd84653cf3069443603bf984a01913a3d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_core_vehicle/1.9.0-1"]
+commit = "eff3beff36587d6e64a833ad682337404b415df0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_crop_box_filter/1.8.0-1"]
+commit = "3cb9a9b0b5c5e605eff7784622d03a9a18d8ffa6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_crop_box_filter/1.9.0-1"]
+commit = "a4214873396825321ae550e268c42a9a4cc4ca98"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_default_adapi/1.8.0-1"]
+commit = "07d57f44e8bf6bb37e6d470b05660869304c3bae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_default_adapi/1.9.0-1"]
+commit = "fb4f3e841b18c8682c779b8f7a822b2da155dfd0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_downsample_filters/1.8.0-1"]
+commit = "3c6b6b0d306186bef563a26620d61c42b5df0849"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_downsample_filters/1.9.0-1"]
+commit = "e26baf8735119c123c010c82987086d87a27e074"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_ekf_localizer/1.8.0-1"]
+commit = "459be0f444a58e82ea285c925512637114046ecc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_ekf_localizer/1.9.0-1"]
+commit = "33fe53c600fd4547567bf2f54a62ab0b2584f1c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_euclidean_cluster_object_detector/1.8.0-1"]
+commit = "85cfa1e721cf93044a6c9d877c0f373adb7f1ba7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_euclidean_cluster_object_detector/1.9.0-1"]
+commit = "18128a34b2ba6b5a153bee3ec51f236f9f922b84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_geography_utils/1.8.0-1"]
+commit = "71a75aa61269055d0be4e52451ea8e04f9afa00b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_geography_utils/1.9.0-1"]
+commit = "3873633a8ca08b8c373ea10691c0a0cb41dd8c52"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_global_parameter_loader/1.8.0-1"]
+commit = "86ced01f8d88b27a15f3fa7913e855e529a401c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_global_parameter_loader/1.9.0-1"]
+commit = "f7136eafc6909879a9ec562f2367c7c7d2042e6f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_gnss_poser/1.8.0-1"]
+commit = "a838c8510c38d25dceb5e2a9290098a881390ea8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_gnss_poser/1.9.0-1"]
+commit = "e61ea82b87503a009ad8b436b6f771bc72625b30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_ground_filter/1.8.0-1"]
+commit = "296aa70c86fb5288e68259eeb420a321efe2f30c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_ground_filter/1.9.0-1"]
+commit = "3f5fe65edbce835f3c8c1df495a9c9219f8683bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_gyro_odometer/1.8.0-1"]
+commit = "2b22d8cd582ba76f9e9b8bd69eccec05b85a30bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_gyro_odometer/1.9.0-1"]
+commit = "b6a28c933783c71f66a61efd7f426cbf49bf431f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_interpolation/1.8.0-1"]
+commit = "dbf8e5b40b62c99c1dc6048cd8e7550debb06b5f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_interpolation/1.9.0-1"]
+commit = "2a81f32c484a9bfe005f0760efb3132c38b5ba5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_kalman_filter/1.8.0-1"]
+commit = "79cce964859753b2255400d586075996fce6a5f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_kalman_filter/1.9.0-1"]
+commit = "829a5d6ef2ab9c11dfd4169c2ca2d524d17f2bce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_lanelet2_map_visualizer/1.8.0-1"]
+commit = "7989c90570bea49598f371299b0bef7f7f7b7af9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_lanelet2_map_visualizer/1.9.0-1"]
+commit = "a58ba61b9badbf33e77a99a6cefe8df19567d974"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_lanelet2_utils/1.8.0-1"]
+commit = "82c1781d57a67f3f49fcd3a481d61b98c87c1495"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_lanelet2_utils/1.9.0-1"]
+commit = "29c4747473ade1a0fecb842083cce72dd9d5d726"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_localization_util/1.8.0-1"]
+commit = "d46e70fd42cdd593f176c55a29330b89c685be11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_localization_util/1.9.0-1"]
+commit = "6d0c61b68c3701ecac9cae433c7be5b28703cb06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_map_height_fitter/1.8.0-1"]
+commit = "9ef1be90a43636f6191ed1de41fbaf8b96023f9a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_map_height_fitter/1.9.0-1"]
+commit = "c48c3a166ff3713d47c2ad520a1a11064c9842c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_map_loader/1.8.0-1"]
+commit = "dfe3345e2d183ad28d978bea40a5a0a8fa350467"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_map_loader/1.9.0-1"]
+commit = "5f62de53f5883e1ba3bd385d01db105ab31a20c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_map_projection_loader/1.8.0-1"]
+commit = "ebbfbfe57bf77e33a2d6cabcb0e2122810478ead"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_map_projection_loader/1.9.0-1"]
+commit = "08aebf2f4779aa765e07d51b8b3d931252077520"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_marker_utils/1.8.0-1"]
+commit = "e7ec22d64d143cf154e4a28a6916057edb272c57"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_marker_utils/1.9.0-1"]
+commit = "504ed18579acc23ccfe19a3c9ebc3ded4360f4ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_mission_planner/1.8.0-1"]
+commit = "e7482ecac63bf39b1d05a11a93ae5d7dcbee2fb9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_mission_planner/1.9.0-1"]
+commit = "86f5aae2ac271e67c161604d469f6a3e417b64bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_motion_utils/1.8.0-1"]
+commit = "83bb662f45adfdab76cc7746521209f92f6b3ec0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_motion_utils/1.9.0-1"]
+commit = "53c3b0040f2cc4c4290dbe7d151a22b1d12fd63e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_motion_velocity_obstacle_stop_module/1.8.0-1"]
+commit = "9477f3a0d64655e190a278fac1b0ee11abce79e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_motion_velocity_obstacle_stop_module/1.9.0-1"]
+commit = "782f11b4efddfd35432c41cb3ca282d73e512517"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_motion_velocity_planner/1.8.0-1"]
+commit = "a6f5c83234ec55ccbf0bfa5916c218def58db05c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_motion_velocity_planner/1.9.0-1"]
+commit = "e69d4ef5804b7afbfdbe340f849bd463c6a280d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_motion_velocity_planner_common/1.8.0-1"]
+commit = "532264d1cadba24475341c65a5241e4518e55fbe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_motion_velocity_planner_common/1.9.0-1"]
+commit = "c9a751085b4b3ef05c6b77f57f38f12621498c8a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_ndt_scan_matcher/1.8.0-1"]
+commit = "0657a2156d163c0c950a628c5cbdbe2b341f95e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_ndt_scan_matcher/1.9.0-1"]
+commit = "5f5dd1e6c37144cdece351474442bb4a5c450f2f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_node/1.8.0-1"]
+commit = "f31348a253ee16780c09b0d3760c6dc9321509dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_node/1.9.0-1"]
+commit = "c9a45106639a0a2437e27cc80f37ad141859e671"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_object_recognition_utils/1.8.0-1"]
+commit = "f9ededccd0dc0464eb5288b634ea4e0a0e18dba9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_object_recognition_utils/1.9.0-1"]
+commit = "d5f7a9a0f0a22d1f676a3c9bea73308ccffb756b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_objects_of_interest_marker_interface/1.8.0-1"]
+commit = "c2a0d85411306eff17cdbc6e290cac8a7c4fad10"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_objects_of_interest_marker_interface/1.9.0-1"]
+commit = "fbc64c6d2a7843bd47a74c781993e591df558381"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_osqp_interface/1.8.0-1"]
+commit = "abcc35f0a14587cab8fc1958522f410e71b41dcd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_osqp_interface/1.9.0-1"]
+commit = "04b77ed245689ba2cdeb6baef4c4e265ba152822"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_path_generator/1.8.0-1"]
+commit = "74b8a42c93fac57b9b0b258b3e8fd5db323b247a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_path_generator/1.9.0-1"]
+commit = "f32debc9f559dd346a9dee63af427b1cdf790931"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_perception_objects_converter/1.8.0-1"]
+commit = "8125268996bbc0fb01d0f1c43c507892336d3bc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_perception_objects_converter/1.9.0-1"]
+commit = "8cb04cbed1144825f8884080246b79552dd582d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_planning_factor_interface/1.8.0-1"]
+commit = "9afa6bbff72699ee53c5772acbc96d2ea1a7d8f3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_planning_factor_interface/1.9.0-1"]
+commit = "27e606ce59a0cea11081d409cf82e598f694ecf2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_planning_test_manager/1.8.0-1"]
+commit = "895200a51e644c1c43ae972476861647c7aa11ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_planning_test_manager/1.9.0-1"]
+commit = "0bc7d44a6b72aa38d415d5b55dd55587c83e4104"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_planning_topic_converter/1.8.0-1"]
+commit = "2043e5ee22f034b6eb12d390d546693a6a3bde53"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_planning_topic_converter/1.9.0-1"]
+commit = "a4d76381eb8f98d5acc39c77ebbd6fdcfd6669e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_point_types/1.8.0-1"]
+commit = "c1c5a60a40f82d7c15c5e1f7d3730e39aa902c6b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_point_types/1.9.0-1"]
+commit = "94dae96708c246bec4ce8678cfbf8d0393a8deee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_pose_initializer/1.8.0-1"]
+commit = "98cd466d7594b6b9a978ff99a3e51a4f57500b22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_pose_initializer/1.9.0-1"]
+commit = "52ea48f37ad606f8063b1b755874a2a2bf340a00"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_pyplot/1.8.0-1"]
+commit = "0ca370e196ce9f6fa470515eb92a9c2802d56292"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_pyplot/1.9.0-1"]
+commit = "e81993c4414fdade98e4260dbaba1c6165c943b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_qos_utils/1.8.0-1"]
+commit = "65b37b712763dfc429ba2dfa7c94703783849ba2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_qos_utils/1.9.0-1"]
+commit = "3a656cd59b9205e33843b98c528f313f9a9b16e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_qp_interface/1.8.0-1"]
+commit = "06ab5d50f1d5297563e4ef4c68bd35dfe2522dc2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_qp_interface/1.9.0-1"]
+commit = "78c5265ce9cdd8f9ad8e617aa3c5a083f3af2378"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_route_handler/1.8.0-1"]
+commit = "7bced9aeef1d6399c900ccf523a76028058c4d08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_route_handler/1.9.0-1"]
+commit = "5f7a931dbc390b68a90a5eb4b96e16db732672b4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_sample_sensor_kit_description/1.8.0-1"]
+commit = "a001936ab2de22119d90d6c471f04554610174fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_sample_sensor_kit_description/1.9.0-1"]
+commit = "a2531549e9296ab66917542dc4665f12ced05d1b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_sample_vehicle_description/1.8.0-1"]
+commit = "9a29f1e5b9e741a27849941305fd274fcfe080fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_sample_vehicle_description/1.9.0-1"]
+commit = "3dbe7dbd909895e8415000874d53519345e0d84f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_signal_processing/1.8.0-1"]
+commit = "1a12e9d95b07d004344fbe69f799adb2e829ca3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_signal_processing/1.9.0-1"]
+commit = "9994264a4db5d20a4a8bd6e82bfffa96284fe9dc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_simple_pure_pursuit/1.8.0-1"]
+commit = "d5447fa6168591b6fb9ca789fdad8dd0c63a1529"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_simple_pure_pursuit/1.9.0-1"]
+commit = "7b0c92a5f19576955f1916ed44c988f84f309927"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_stop_filter/1.8.0-1"]
+commit = "5f31d224c549b0312472a655c4486623af76443f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_stop_filter/1.9.0-1"]
+commit = "3585bbd84d94021e456207130a77efccffc11ad1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_test_node/1.8.0-1"]
+commit = "820fe0d22d3da4f367e4950fd4b57d6a9d2e23bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_test_node/1.9.0-1"]
+commit = "f6b1353d8166b6411978d674036c5aad9d029fb6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_test_utils/1.8.0-1"]
+commit = "59b08a9161e9e91d0defca0db4cbe934bb2262ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_test_utils/1.9.0-1"]
+commit = "86e3956bf4e3d9198e3e88c35bd7a179615b055e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_testing/1.8.0-1"]
+commit = "3ebc037bed83b9910c344808237901c83187abc0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_testing/1.9.0-1"]
+commit = "11d83adaa9e8f60310b2ea0c98db45a3a5419619"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_trajectory/1.8.0-1"]
+commit = "b1274e4a82c53ee0f3c05b6c092dd9084d1d327f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_trajectory/1.9.0-1"]
+commit = "829c11bde2305f89bb2f30fc9e7bf1d8cf90371f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_twist2accel/1.8.0-1"]
+commit = "d832e5beda4b14577bf4bcd0ca2c45d0011f3412"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_twist2accel/1.9.0-1"]
+commit = "ec6e47dc16f215d43a2175ce200996458e293e87"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_vehicle_info_utils/1.8.0-1"]
+commit = "2f2766a31226ef071b92720993612b4ce6ac4dd9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_vehicle_info_utils/1.9.0-1"]
+commit = "9c06c185604fc04172ac86f401aec94079433e97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_vehicle_velocity_converter/1.8.0-1"]
+commit = "55cd2ceeb98e0ed8f76dcbed0b873cf0d1016725"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_vehicle_velocity_converter/1.9.0-1"]
+commit = "28e00981540206f1177d25ef93b2d38041cac6c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_velocity_smoother/1.8.0-1"]
+commit = "d865e0fcd17a002c8fb6e6fc0b3377db11595dd7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/autoware_velocity_smoother/1.9.0-1"]
+commit = "c24f8ebf6684029a1e23b673666bb298897fce5a"
+seen = "2026-12-20"

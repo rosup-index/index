@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/diagnostics-release.git"
+
+[tags."release/lyrical/diagnostic_aggregator/4.4.6-3"]
+commit = "ce6a5443a9b4063bf2400fb900d1cb56f48160c3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostic_aggregator/4.4.7-1"]
+commit = "cdbab16d5f2c781b753f0639e029b6fce85d3294"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostic_common_diagnostics/4.4.6-3"]
+commit = "d8bcb134af9ff5d52e99f3c9e3b5d2f89d675ff1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostic_common_diagnostics/4.4.7-1"]
+commit = "78df12bdc8c57db02b1882170ef62b330594fd1c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostic_remote_logging/4.4.6-3"]
+commit = "42bd865592e0593941102ae7acfcd0b47ce0c36b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostic_remote_logging/4.4.7-1"]
+commit = "eb7e047b7a913dafb8ec7dc213b092a887950d55"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostic_updater/4.4.6-3"]
+commit = "43b8206a2da5f5f920351cb79a93e0669f3a7a98"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostic_updater/4.4.7-1"]
+commit = "af790d9e1fecb566e541a4f4b650d16ce2bb91ae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostics/4.4.6-3"]
+commit = "ad73a60e534c524879dfccd143bdda7cc9d45aae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostics/4.4.7-1"]
+commit = "8f8ebd8101f4b31c7eed1cd6df60789fe9d6818b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/self_test/4.4.6-3"]
+commit = "0669dfed928cab427a546a213fc51b9765c3de1e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/self_test/4.4.7-1"]
+commit = "dee9730c93a7bd447ad66aec810b95cca1c7372d"
+seen = "2026-12-20"

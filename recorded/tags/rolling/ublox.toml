@@ -1,0 +1,129 @@
+url = "https://github.com/ros2-gbp/ublox-release.git"
+
+[tags."release/rolling/ublox/2.0.0-1"]
+commit = "276427c79c4479c960408b135d1d8705c726e1b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox/2.0.0-2"]
+commit = "a92574b0fa5145cf7d5c4a19eed06a336ed56f1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox/2.0.0-3"]
+commit = "5902684621ab8261f6864169f9d9338ca7305290"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox/2.3.0-1"]
+commit = "c28cabd41eca78147f5f36fcfd999d742ce035f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox/2.3.0-2"]
+commit = "8604525aca11fbf2d2a51920e9caab23588ac450"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox/2.3.0-3"]
+commit = "2d85ed646da6998974f76b2e2dbd086401b46e61"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox/3.0.0-1"]
+commit = "5e8267a5b214395a893c03bd63ee7cd42dd643e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox/3.0.0-2"]
+commit = "0f1d5d9c3245153c11e94d96a0aec3613608324d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_gps/2.0.0-1"]
+commit = "b086fa38198fe0ebbc8f4b6c12acbc6a11a8d8f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_gps/2.0.0-2"]
+commit = "52a736f1a5d3045a88fb67eeab8de846f3d21d59"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_gps/2.0.0-3"]
+commit = "37334ffeef94461b3129a8ab847dbd8fb130db61"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_gps/2.3.0-1"]
+commit = "53c7eeaf8e97ef3b37d97bb7577006d205f22e2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_gps/2.3.0-2"]
+commit = "1ae4839d49273076278e8fc12368d1038801ad88"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_gps/2.3.0-3"]
+commit = "ae61d1e2b33979bbdc84943ba3de2bdb16f4c0d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_gps/3.0.0-1"]
+commit = "ca772940203ead2eee49de5f16112307951dee20"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_gps/3.0.0-2"]
+commit = "791ebf1a92bfc17c59f30d1339a5085b910e57b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_msgs/2.0.0-1"]
+commit = "6d6fa2e122426a440f10d03056e96a7824cfc1ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_msgs/2.0.0-2"]
+commit = "a619c88a76ff6eb6f3e4b4dc251583ae3c6f21a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_msgs/2.0.0-3"]
+commit = "e88b3828bcd10187fbc85897c16845667af6daf3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_msgs/2.3.0-1"]
+commit = "9036a5f3cebb42300ce604fb00e9e1d13ba8552d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_msgs/2.3.0-2"]
+commit = "10f9a5e7a8a190720efd36c7346e5ad3be860ed9"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_msgs/2.3.0-3"]
+commit = "952546de92b6fad2b708d83265a1483ec4f984c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_msgs/3.0.0-1"]
+commit = "f6f11fc9d9928460256305a6fa110b55ce96335e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_msgs/3.0.0-2"]
+commit = "21f8ea0ea12aa6f8fb7706b3142e8581c560c811"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_serialization/2.0.0-1"]
+commit = "e8583af82892c87bcd55af78d6cc5395b3ad9e10"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_serialization/2.0.0-2"]
+commit = "9d4e35dc1288b323061ff32b24a842b67f8da7d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_serialization/2.0.0-3"]
+commit = "80abfbc578394ebf4353f2d3533ac1fdc09c241e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_serialization/2.3.0-1"]
+commit = "4e75b430fcfbaa8f35276e6a2872b8c10bc0f6fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_serialization/2.3.0-2"]
+commit = "3cee8d963df26ebb9c49ce402276ba8c12a70c09"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_serialization/2.3.0-3"]
+commit = "591d184ed50d806361cb1d527cc1d48943b06cc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_serialization/3.0.0-1"]
+commit = "24a2543e09162c9d6833ea4e716f79c4bb5320a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_serialization/3.0.0-2"]
+commit = "07d7bf5bdc8bb83f0d80dd8cb2374e4b7f981aa2"
+seen = "2026-12-20"

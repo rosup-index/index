@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/sdformat_urdf-release.git"
+
+[tags."release/humble/sdformat_test_files/1.0.0-1"]
+commit = "ca914437b777cca74bc0f93143a25e6cb4f92147"
+seen = "2026-12-20"
+
+[tags."release/humble/sdformat_test_files/1.0.1-1"]
+commit = "dbaf4d1985698ef3b2a69c5e1684d61f70aa2ba6"
+seen = "2026-12-20"
+
+[tags."release/humble/sdformat_urdf/1.0.0-1"]
+commit = "5c57b5b0afff171a4642b03a524324c3ac73a51a"
+seen = "2026-12-20"
+
+[tags."release/humble/sdformat_urdf/1.0.1-1"]
+commit = "e38ebf3d65da9dc30fd1ccbea26ac029550085df"
+seen = "2026-12-20"

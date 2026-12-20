@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/rosbag2_broll-release.git"
+
+[tags."release/lyrical/broll/0.1.0-3"]
+commit = "cd007d39bf443462aec3cc0049ca5594c6769055"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2_storage_broll/0.1.0-3"]
+commit = "8d0c8c7cf7bec9720b10a828e5f0d5bf29512f73"
+seen = "2026-12-20"

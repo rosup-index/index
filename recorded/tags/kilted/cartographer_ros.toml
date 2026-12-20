@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/cartographer_ros-release.git"
+
+[tags."release/kilted/cartographer_ros/2.0.9003-2"]
+commit = "ce7418e06df02b6a10ef0cf1e2e71733a32cd91b"
+seen = "2026-12-20"
+
+[tags."release/kilted/cartographer_ros_msgs/2.0.9003-2"]
+commit = "6dbbf8f0f9ce1f40c12baa6089f52549ac3e489c"
+seen = "2026-12-20"
+
+[tags."release/kilted/cartographer_rviz/2.0.9003-2"]
+commit = "39e313b0cddac9140d60c6ca3de61a0d823ebab8"
+seen = "2026-12-20"

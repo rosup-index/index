@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/ros2launch_security-release.git"
+
+[tags."release/kilted/ros2launch_security/1.0.0-5"]
+commit = "3086a3748b7146492f8e41d0436696aa5b7a8549"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2launch_security/1.0.2-1"]
+commit = "82d8f10b6a33bfdaf01b515519cd3906f5d82f3f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2launch_security_examples/1.0.0-5"]
+commit = "1017ee5cb5d8fce14c6beeebb1a678ac74554549"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2launch_security_examples/1.0.2-1"]
+commit = "a87377b887693e45fd0c3bf06ace21a146a14375"
+seen = "2026-12-20"

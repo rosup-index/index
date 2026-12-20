@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/ament_cmake_ros-release.git"
+
+[tags."release/kilted/ament_cmake_ros/0.14.3-2"]
+commit = "8853013b3a13987e206ba97afe8bbedca53a1e3b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros/0.14.4-1"]
+commit = "893c1ff2cd83327633536a28ff0a15941d3c43fe"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros/0.14.5-1"]
+commit = "c578357b0acc88867b05834af645db89d908a806"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros/0.14.6-1"]
+commit = "34cc6091193cb52643b03e44de81f22b3d2acf73"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros/0.14.7-1"]
+commit = "7e1f12f484ef4394bcdf9cc984deda3eb57d4baa"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros/0.14.8-1"]
+commit = "08ee571e5a6443deaa808f7e9a2f771ed517bd0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros_core/0.14.3-2"]
+commit = "06e36a716e33a06330ca5616a616133f2142cc7b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros_core/0.14.4-1"]
+commit = "f3a81ec79944d48984b74808c77c477839ee09db"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros_core/0.14.5-1"]
+commit = "f6982f7df9b053a5f1e0b3897c49fb9506a80fc1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros_core/0.14.6-1"]
+commit = "a1f8da6a187a5f78937bdd87c2c4b1d3123fbff2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros_core/0.14.7-1"]
+commit = "00ae6b67713254b96b3d7e06c659ef20fb57dbec"
+seen = "2026-12-20"
+
+[tags."release/kilted/ament_cmake_ros_core/0.14.8-1"]
+commit = "bcfa558c3445444fa4c173b91055d4f3110d6df0"
+seen = "2026-12-20"
+
+[tags."release/kilted/domain_coordinator/0.14.3-2"]
+commit = "4c9cd6d71eb56eedc2f611cd62fd12c42424a0ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/domain_coordinator/0.14.4-1"]
+commit = "7630d3d20a89f289a58c3ea3f891b42fcf8ec29e"
+seen = "2026-12-20"
+
+[tags."release/kilted/domain_coordinator/0.14.5-1"]
+commit = "d8f5d121a89e7d2b35f20d8e3807c5a76164f263"
+seen = "2026-12-20"
+
+[tags."release/kilted/domain_coordinator/0.14.6-1"]
+commit = "40f322eb89e8bc5cb8477943dbdadfcb7a439b13"
+seen = "2026-12-20"
+
+[tags."release/kilted/domain_coordinator/0.14.7-1"]
+commit = "88495900013b51dff8443c0e06aaafaa1575703d"
+seen = "2026-12-20"
+
+[tags."release/kilted/domain_coordinator/0.14.8-1"]
+commit = "baac826bd08b62e502a4b74e554ab787ebd5d68f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture/0.14.3-2"]
+commit = "dc84bec9d69c02578a4fed915e024d5caa23fd91"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture/0.14.4-1"]
+commit = "7a050e8ba4b0ece1612ffadc6e49cbc9902549e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture/0.14.5-1"]
+commit = "95301497f77a6812bb98c00e092694a607cccb58"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture/0.14.6-1"]
+commit = "178228005115cf3afab45b22bf8bca6e57258a09"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture/0.14.7-1"]
+commit = "58b97146cd0bc04d83b46ea2a9a9fd14e8937890"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture/0.14.8-1"]
+commit = "afda497c1f6e399bdd1f598e6e400770d3313766"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture_implementation/0.14.3-2"]
+commit = "18fe9a068e78aa4fd9f8603d8c5ff49386f21480"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture_implementation/0.14.4-1"]
+commit = "cd2823a6141756fdca03bb162151e7a2d9ad9078"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture_implementation/0.14.5-1"]
+commit = "0660750a74539beb0540c665961c33f31e8c005c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture_implementation/0.14.6-1"]
+commit = "34812cc76d68e41d064439de6aa09f0ad698cc9a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture_implementation/0.14.7-1"]
+commit = "c8511ba95ebd190aad20163be1c6bcb4eef6b432"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmw_test_fixture_implementation/0.14.8-1"]
+commit = "87447f6f0854bdae0a1d70b0e251b4a237e25715"
+seen = "2026-12-20"

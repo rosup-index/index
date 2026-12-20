@@ -1,0 +1,257 @@
+url = "https://github.com/ros2-gbp/imu_tools-release.git"
+
+[tags."release/rolling/imu_complementary_filter/2.1.0-1"]
+commit = "6802074e4dd65b93c26392596db101bda9813cfd"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.1.1-1"]
+commit = "fd8db19e637c121ee4b002567369b872df0e466e"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.1.2-1"]
+commit = "070e87b9544a60b7d9fb5575b252cd09d2248005"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.1.3-1"]
+commit = "07d9145f9751e96783599c8de611a81fc4503533"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.1.3-2"]
+commit = "2ddecb06ed080376b2412057eff1278ed2c4842c"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.1.3-3"]
+commit = "b0f2877d8d2c342e37de08f1b33313385f2243b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.1.4-1"]
+commit = "16d545e5fc71b4c1dccd04e4f07ef9c9740b64ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.2.0-1"]
+commit = "f71e98063619c9fac2606354ce9ad4c88b7021b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.2.1-1"]
+commit = "e52987f52c01012ef0cbaf8fa63606ee00a57a04"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.2.2-1"]
+commit = "f39cb204770d1c84c98cfdb21bb0bdb24f4c585e"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.2.2-2"]
+commit = "0177e7434a64018f4363fb663acaad76cebcbfa6"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.2.3-1"]
+commit = "c842f4396d92d859eaef47247e9732af48a2d6c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.2.4-1"]
+commit = "8064a0121554890f840e0fb9f68d5bada8d089f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.2.4-2"]
+commit = "58ea6502bb47a40065670f488397827e01a885c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.2.5-1"]
+commit = "5d30953565f2624b5925b8a00a783344b3a125c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_complementary_filter/2.2.6-1"]
+commit = "72ea3920e1b0f3fb6d2dbc7428e109679d24264f"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.1.0-1"]
+commit = "276d627027b1d0a3cc109697da82e5c641837fc9"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.1.1-1"]
+commit = "d08c28b04dc14cadf25352c104deab9c07aac267"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.1.2-1"]
+commit = "06a33d18c4c58c9b4abab61f47d0dc0c1e735f61"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.1.3-1"]
+commit = "7c20b11224a2dd874d3bbe00685e6cf81c471ea6"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.1.3-2"]
+commit = "14673ba07a07c72ba065675d1db815cb114f66dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.1.3-3"]
+commit = "0732efcbbb8f41e80c48fdd17cb4491b53d5ef98"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.1.4-1"]
+commit = "7ee0d1935761f893a2886fa63bab087357798c86"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.2.0-1"]
+commit = "8d763b507d1901d9f53291b55a04cca13f524005"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.2.1-1"]
+commit = "78534e6d5caad55233fbf20a12a9aa3de865e43b"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.2.2-1"]
+commit = "bdc4a8aa3bb63a2cd4787455e26888584cb89da0"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.2.2-2"]
+commit = "33b42bf39fdf73d729b864227336709f590007c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.2.3-1"]
+commit = "67c38e7593db6d5f9d845b8d89d3be4359862d13"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.2.4-1"]
+commit = "f6fe815ae5112bb8740da34bc49956cf3723384b"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.2.4-2"]
+commit = "604e4c8cfb69b5f91ce1786137e6db4dfbfdc371"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.2.5-1"]
+commit = "326ba18c8a747522c4032ddc4bb72b8857bb23df"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_filter_madgwick/2.2.6-1"]
+commit = "6e685ddf1c953c6356ee3e3e36aa65a482ecf507"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.1.0-1"]
+commit = "ebbe2253201d4b1c4eee2efbaf5722762cdbea6e"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.1.1-1"]
+commit = "d9cb5d2a55177fd278c942dab16074d045a6217f"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.1.2-1"]
+commit = "e38a82eda532f3cb1ddfce5ce5cc6026d8640c95"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.1.3-1"]
+commit = "c70773cfc9558394695f43865bab58a5eab51a71"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.1.3-2"]
+commit = "30826259bb217feef50de0b152e0821e83ba9eef"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.1.3-3"]
+commit = "7b3ecffcf7d7fed3aaa94143ac484d2d72d4920e"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.1.4-1"]
+commit = "55e6288579063c80959f603f849213c6baaffb71"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.2.0-1"]
+commit = "8a41ced25e631717e56c24cfa375edff7d68ad20"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.2.1-1"]
+commit = "9c2ef29972248dba76cc2dad9c4c6da908df25ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.2.2-1"]
+commit = "4978e58d198802263f75322fb240ade98cdf8875"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.2.2-2"]
+commit = "05c974f91c9c62903e4bb82ce8e9e3770ff7ee84"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.2.3-1"]
+commit = "d641fc300ad0eb9d1014c0eadfa170444857e3e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.2.4-1"]
+commit = "5c7384ac74eec7032210a05bd2c35eedf0d6a24b"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.2.4-2"]
+commit = "b05b054aa6aaf252c2795d5a4e5f7bf5f5631c78"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.2.5-1"]
+commit = "a4ce1b263d8622458dacb2072ccc3f91de0e8a8e"
+seen = "2026-12-20"
+
+[tags."release/rolling/imu_tools/2.2.6-1"]
+commit = "cd7d524b16a0d0c350e866bee569f0ebba2b7428"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.1.0-1"]
+commit = "f45d1400d5cbe3346a35bc737ce1b76bd6d38438"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.1.1-1"]
+commit = "6e5d08ff96d8703260a6c63c0c192bfcb28b68f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.1.2-1"]
+commit = "223a1524453a2780e22d67b6a20c77c5aeaae39f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.1.3-1"]
+commit = "3815a177be56fd0d4e1ff9a78fe60b716c83e882"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.1.3-2"]
+commit = "b7e55a13e67eaa55f6afbc1ff81fb2c6bee3ea69"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.1.3-3"]
+commit = "810b67ca28f41dd6334ecc5b737613d5a3dd169c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.1.4-1"]
+commit = "dd8a1409694c079020a74626ea01d42353ed6a54"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.2.0-1"]
+commit = "3e794a6d7032dececcb967a07ada122a419ef1fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.2.1-1"]
+commit = "b338ac220b4e2e7f84ec2caa56cf6cd339c0b789"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.2.2-1"]
+commit = "bfc684cb442790ec560eabd8c1360e55fd777f7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.2.2-2"]
+commit = "27623b85b65f53a0e0a9a42987f348c09a10a7ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.2.3-1"]
+commit = "f86b4ae947942c9f43e091d2a15b6d4f11d4911e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.2.4-1"]
+commit = "3bbce52fb28838f5d4419984edb60c379643950e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.2.4-2"]
+commit = "99ca05d41106f4ccee46a34ba8417d883e06ea08"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.2.5-1"]
+commit = "41a94fbb1a6444460abec2c82189646aa40d31cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rviz_imu_plugin/2.2.6-1"]
+commit = "753ba098e03ad6b65435e0037885b9e7f3d195b8"
+seen = "2026-12-20"

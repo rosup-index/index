@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/rclc-release.git"
+
+[tags."release/kilted/rclc/6.2.0-2"]
+commit = "afc6afec544ef9e742a3b127d7dc34c1f453e129"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclc/6.2.3-1"]
+commit = "c5299135f84d4c3a9f2a83eaec8c8f291323e82f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclc_examples/6.2.0-2"]
+commit = "ec6f2ff8327c1dc8949afa1573b63329917e1c7d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclc_examples/6.2.3-1"]
+commit = "1ce03bccae4f47a60598821837f6a3dbcfe7c24d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclc_lifecycle/6.2.0-2"]
+commit = "c74f07592d9c0c183ac78a68d96f280e6003c003"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclc_lifecycle/6.2.3-1"]
+commit = "48e026142774de5fe9eb73971d017b16a232f229"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclc_parameter/6.2.0-2"]
+commit = "3300516b26754a75f39230ade3909f5a1d1fe887"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclc_parameter/6.2.3-1"]
+commit = "9d361f2001e84c402837fef2b4f4972a7d5054c8"
+seen = "2026-12-20"

@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/rospy_message_converter-release.git"
+
+[tags."release/kilted/rclpy_message_converter/2.0.2-2"]
+commit = "a32f5fe28d8213d406a8442f80d1529d987b5bb7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclpy_message_converter_msgs/2.0.2-2"]
+commit = "b56b412e357c1d7ce0274412acebd2a0ddfa1cac"
+seen = "2026-12-20"

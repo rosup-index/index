@@ -1,0 +1,41 @@
+url = "https://github.com/HayatoShimada/trackdlo_perception-release.git"
+
+[tags."release/humble/trackdlo_bringup/2.0.0-1"]
+commit = "6d851b91650ee37a9a4e8de76efaad9a571b87f2"
+seen = "2026-12-20"
+
+[tags."release/humble/trackdlo_bringup/2.0.0-2"]
+commit = "1c92e3abea8bd2c8fc8030602191dbc209a87c9d"
+seen = "2026-12-20"
+
+[tags."release/humble/trackdlo_core/2.0.0-1"]
+commit = "bae09fb533753a0a50836fa31c91fe1d83d4a977"
+seen = "2026-12-20"
+
+[tags."release/humble/trackdlo_core/2.0.0-2"]
+commit = "b4dea8b2a6d88cdd32a1f9a180d23dfda88bda64"
+seen = "2026-12-20"
+
+[tags."release/humble/trackdlo_msgs/2.0.0-1"]
+commit = "9eaf44b10342d89de296ea5685792e6f07225c83"
+seen = "2026-12-20"
+
+[tags."release/humble/trackdlo_msgs/2.0.0-2"]
+commit = "9f7f850bc70aaabc05ac150a1dd36e3bc39299bb"
+seen = "2026-12-20"
+
+[tags."release/humble/trackdlo_segmentation/2.0.0-1"]
+commit = "f1667a4608a77faf20a0ea9c76fa1d09fee450c3"
+seen = "2026-12-20"
+
+[tags."release/humble/trackdlo_segmentation/2.0.0-2"]
+commit = "bf7daf30a029ae9aced66f4399264227515e21f9"
+seen = "2026-12-20"
+
+[tags."release/humble/trackdlo_utils/2.0.0-1"]
+commit = "bc74ae4c57e9667804378d9bee3c78f23962229a"
+seen = "2026-12-20"
+
+[tags."release/humble/trackdlo_utils/2.0.0-2"]
+commit = "3a7a3a36abbf32ed93af7d34c68b70896958955f"
+seen = "2026-12-20"

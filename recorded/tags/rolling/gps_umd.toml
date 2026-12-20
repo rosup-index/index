@@ -1,0 +1,297 @@
+url = "https://github.com/ros2-gbp/gps_umd-release.git"
+
+[tags."release/rolling/gps_msgs/1.0.3-2"]
+commit = "7f6a5bf860d48223aa68fddc5a414fd545ebe53a"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/1.0.4-1"]
+commit = "d9ef92c4d0c9cadeb07fcc7ee7b1047e4a909889"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/1.0.4-2"]
+commit = "bb2329c0f4cb5d14b1176615135870a8957c009e"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/1.0.4-3"]
+commit = "7f010f337c78967a2f03729120171ea14a98c511"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/1.0.4-4"]
+commit = "12ed2c596897c09ea955d21fe723e4ee20bccaa1"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/1.0.4-5"]
+commit = "752ae70a2ebf32e3f9a4e18272fd318d9f84f261"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/2.0.3-1"]
+commit = "8e623bdca9bb0b65adc265cdf7b7744760e764bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/2.0.4-1"]
+commit = "c17dcb52a7de94f186a5b4f91d87a9150ab67324"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/2.0.5-1"]
+commit = "34f4485bd8d3a99b8b4ebf62309ee89100598d0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/2.1.0-1"]
+commit = "398c690f3e04b3d957fb29b1e19b860ebeb9eb62"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/2.1.1-1"]
+commit = "207e0f75f440316c5af3d2ed19f0dc3fc0ab74c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/2.1.2-1"]
+commit = "9d5a94bc4d18714d16d604e58f2bb330531ff860"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/2.1.2-2"]
+commit = "9314474818afa18779b3a7380c9002ee3bdc79f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/3.0.0-1"]
+commit = "f7ccfa0430031101d5923da5d73def760aa51249"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/3.1.0-1"]
+commit = "2bc27ab8cbe91494dcb5c853ab14488854abb723"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/3.1.1-1"]
+commit = "6630005ba446771e124282de5edbf03cdfc7fdbb"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/4.0.0-1"]
+commit = "ab02c2dafac0df8b98eaa6ded66f9bf174000ea5"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_msgs/4.1.0-1"]
+commit = "36d5146735854efa31f0ebf9964ba7735a579093"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/1.0.3-2"]
+commit = "bd2eff5700ec8c70284fb17054b894724581a81a"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/1.0.4-1"]
+commit = "16b7df37393b2fd43f6cfb17d88e8ca7718c9497"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/1.0.4-2"]
+commit = "7c2f5191b2086a62220067b71076677374c4c10d"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/1.0.4-3"]
+commit = "57ed39e9d85fdf171fc0529cd89e1add3c2627b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/1.0.4-4"]
+commit = "bb325bd15fd6a7fe799bdafdb1448d5d3fecef3f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/1.0.4-5"]
+commit = "993a7c311012e7dd2a7fba09e8e2b58b9b8125bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/2.0.3-1"]
+commit = "87ccbf74da27551e74ef79df9f2e89538a7d104a"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/2.0.4-1"]
+commit = "9a31b611731b288d0e6e348a809458bd3c6c1c86"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/2.0.5-1"]
+commit = "3d1e2c5d75bc338e07832f6a392df490f7979dac"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/2.1.0-1"]
+commit = "aa4b00fffe730b04858887400a4d92cd6aab0352"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/2.1.1-1"]
+commit = "f77a3ce8ce38f87a24d240ef16bd576bd27f1abe"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/2.1.2-1"]
+commit = "ee0d56e495cd8b79f926d2c1ee3479ae07d96858"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/2.1.2-2"]
+commit = "69eec61e511b0251ba1d67f0b5e4c1e52899d48d"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/3.0.0-1"]
+commit = "33a751aa0818f457009b781fdfa8e008e8f24f4a"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/3.1.0-1"]
+commit = "24bcc5d3207fcf23ffed4cf6a0b50543eb644ab7"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/3.1.1-1"]
+commit = "7ed1c0841e9605f9f0cbf233bbe7107aafa53d7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/4.0.0-1"]
+commit = "1def51aa7534f4472ac4ddaaf589a8ce656c998d"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_tools/4.1.0-1"]
+commit = "a2127d962d07cff6de0ff378f6b0dd1f9a25cabe"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/1.0.3-2"]
+commit = "d61d5455ca8ca85306fc54a73beb2d0e374c6f7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/1.0.4-1"]
+commit = "9f8b64840ec900a11b5bbdd137d335ce9f5d5465"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/1.0.4-2"]
+commit = "382ee57b5aa3fead4b334c5921f9934b863d56e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/1.0.4-3"]
+commit = "321a7da8139c2a2a1b6ff733ed16de9513bd9ae3"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/1.0.4-4"]
+commit = "290f9268e12470311dd0d9cebc85c362e61cca45"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/1.0.4-5"]
+commit = "a8de4028e1c5bdceacbca3bdbaa3c6d530583d7d"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/2.0.3-1"]
+commit = "ca7a228416f13c4003aa8e7ddcfe584762a0e34e"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/2.0.4-1"]
+commit = "027018a369f1cb324ff3cd7937456247e6b3620b"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/2.0.5-1"]
+commit = "acf7b74a3aa34be610d971fd3008cf013fc0d858"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/2.1.0-1"]
+commit = "2660ff89633601a87053cbab168167fdcad8f0c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/2.1.1-1"]
+commit = "c85ff4b55624f0a9f4e0c96f0d9d478faa06b22f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/2.1.2-1"]
+commit = "bf715c0e88e9619e1fa21b1543e9e681f591d9c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/2.1.2-2"]
+commit = "20eff3cb987cfacb7641ac06ae71b620bdf74bcf"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/3.0.0-1"]
+commit = "cefb893b452a04c9b81e185a38df2b037ff157ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/3.1.0-1"]
+commit = "42a6773235831961f128e09c4124789e370e6117"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/3.1.1-1"]
+commit = "d7dac440f25dab154286116c3a6229fb76aac4f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/4.0.0-1"]
+commit = "122c9c7c016f5a4a08e512903e87e51701269586"
+seen = "2026-12-20"
+
+[tags."release/rolling/gps_umd/4.1.0-1"]
+commit = "dc16ca2902c22dee202a12aae55d68e20375544f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/1.0.3-2"]
+commit = "728173f142216a4d650c12af21763f4e41833cff"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/1.0.4-1"]
+commit = "2b335475defd3f350e1a2897a45c009e317d279a"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/1.0.4-2"]
+commit = "a1b8685ca80fc8aa2f0570f832884b1941c22b78"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/1.0.4-3"]
+commit = "f7da60ab8af6ba2707021f2a7c7f59723c84d96f"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/1.0.4-4"]
+commit = "88a72f95d12e1d932d5771171158b0de384de236"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/1.0.4-5"]
+commit = "da27ad12e0f683e5b944d7899e1221efff7ff0d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/2.0.3-1"]
+commit = "b9ca72b10ead41d02c837e5581d305133014b0bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/2.0.4-1"]
+commit = "3f85c0bfc8f40ef1245070b81463ab4b3184ffa2"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/2.0.5-1"]
+commit = "620c5a9ede4a9e50b97a23c05d4515de70ac48e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/2.1.0-1"]
+commit = "5537e0b980c25a2a9f0408b37763cb9c42af3e89"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/2.1.1-1"]
+commit = "15d0588a70724a078302ba4e44c71899eaca3efb"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/2.1.2-1"]
+commit = "160ebd83245d33d48de15b1c92faff41af605591"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/2.1.2-2"]
+commit = "5461c955e862438c04a37c783e12a3c2d40edd46"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/3.0.0-1"]
+commit = "573014143c0095d2373a48e6d859ac7bc1bc85f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/3.1.0-1"]
+commit = "c86e9931af56ae32e4a0441ec8bcbc2130a97a15"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/3.1.1-1"]
+commit = "53394431cff0be6c2bc614c3218adc6eb543936a"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/4.0.0-1"]
+commit = "558a3e8def1dd73e1c79a11bcbee1110223631ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/gpsd_client/4.1.0-1"]
+commit = "a1e6cc97fe2a41ffba2facc978b0a01519a23355"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gnss_skyview/4.1.0-1"]
+commit = "4537616f1c0703343f4bf15c2927330191f54918"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gps_skyview/4.0.0-1"]
+commit = "b76447b64aa691a8d4345f40619ba8c81ab6c2e8"
+seen = "2026-12-20"

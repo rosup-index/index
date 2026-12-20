@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/picknik_controllers-release.git"
+
+[tags."release/lyrical/picknik_reset_fault_controller/0.0.4-4"]
+commit = "0c1102192c53670e096e589a9187153fbdfb904f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/picknik_reset_fault_controller/0.0.5-1"]
+commit = "22c4fc4d10fa3d212ac45fd4626ba4294d90b16e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/picknik_twist_controller/0.0.4-4"]
+commit = "7ce55c0bc4ce2ecec3b9f8717852028f1c39ee46"
+seen = "2026-12-20"
+
+[tags."release/lyrical/picknik_twist_controller/0.0.5-1"]
+commit = "d77c1af77fa5ac76ba1a65b8257d48ac61f9db0f"
+seen = "2026-12-20"

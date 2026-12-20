@@ -1,0 +1,89 @@
+url = "https://github.com/ros2-gbp/graph_monitor-release.git"
+
+[tags."release/rolling/rmw_stats_shim/0.1.1-1"]
+commit = "a9813e69c83e15f53a5d46ac27578f18ad48e7be"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_stats_shim/0.2.1-1"]
+commit = "3b10744c6b547fe0745015e1c980c0c07092bf55"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_stats_shim/0.2.1-2"]
+commit = "fd4e914c73e29d24cab7965dc3e1164b5eea5251"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_stats_shim/0.2.2-1"]
+commit = "f23437e8e833a62b548a5c1d58198f36d920c1b3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_stats_shim/0.2.2-2"]
+commit = "925b54b5751e0b2def392aa0bac52ba1a0140e7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_stats_shim/0.2.3-1"]
+commit = "4737b87247f0323610041c8b12ff04697c210965"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_stats_shim/0.2.3-2"]
+commit = "a392f3d1ff8bb3608e08f5e2b7060f6f3b4c2671"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor/0.1.1-1"]
+commit = "9a56221c26c37c05a26029340dec6229e02885a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor/0.2.1-1"]
+commit = "209c82fe8b322ebe2b16bbdcecc902948530be40"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor/0.2.1-2"]
+commit = "eb6918bd2aee73df812ed789a1e759981714031f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor/0.2.2-1"]
+commit = "562b40353fcc29ae07a0e960ea03c30841ad5f67"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor/0.2.2-2"]
+commit = "6ac91f67d5af7790d36294388b896c1e8e10800e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor/0.2.3-1"]
+commit = "2e71639055addc1a095b3caa9842972de0b37631"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor/0.2.3-2"]
+commit = "a7e1eb1c43345e4323692491ca44845d243a08ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor_msgs/0.1.1-1"]
+commit = "098d55c25892ba7fa544fbd513e6877bbe1ac1e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor_msgs/0.2.1-1"]
+commit = "939826e1924617784926a9dd3bc1f360a61ee69a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor_msgs/0.2.1-2"]
+commit = "a8184a162f969f1bd8c37883895a10b575ecf9cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor_msgs/0.2.2-1"]
+commit = "f93d969a04f278fef5d43f7d843ac3508dad186c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor_msgs/0.2.2-2"]
+commit = "fd051cbd94aeb8f2b6ac530cfef209396436ab19"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor_msgs/0.2.3-1"]
+commit = "a247b71fdd0dbdc2880c6a92bc351f879a9f2ccb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor_msgs/0.2.3-2"]
+commit = "9f070d16777ba6b343afe43f27c3e3db04ab4969"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosgraph_monitor_test/0.2.1-1"]
+commit = "1b7790bc400d8916f038b6f875bb8b6d2b9aeae1"
+seen = "2026-12-20"

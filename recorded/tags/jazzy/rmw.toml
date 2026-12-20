@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/rmw-release.git"
+
+[tags."release/jazzy/rmw/7.3.0-3"]
+commit = "b96a56bed0e8cd0043d608bf461e82dfb6f89890"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw/7.3.1-1"]
+commit = "785f02ef6ccd4c863ddb665f39498a854c14d0a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw/7.3.2-1"]
+commit = "222493cfcde420c1b3c9b4f65e9442848d10730c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw/7.3.3-1"]
+commit = "6ce768e1f1768e02d67dc486a7860eb4493dfe3c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw/7.3.4-1"]
+commit = "554979754279f62ec048efc29cf2f88080484ab7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_implementation_cmake/7.3.0-3"]
+commit = "16f876738fb57cb3200f29cf1789b4c8104a1ea0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_implementation_cmake/7.3.1-1"]
+commit = "7e0cca826ec27a0fe05672ed366b35468b492adb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_implementation_cmake/7.3.2-1"]
+commit = "6d00fe354fabf517c8303d501e4d2a92fc84c6c0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_implementation_cmake/7.3.3-1"]
+commit = "bf9e55a639bcd12542cb469e59a6185c8668b4d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rmw_implementation_cmake/7.3.4-1"]
+commit = "0f2d6565f8af200bd51715d93ca1f8bf7f4744b8"
+seen = "2026-12-20"

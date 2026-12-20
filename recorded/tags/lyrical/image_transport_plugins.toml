@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/image_transport_plugins-release.git"
+
+[tags."release/lyrical/compressed_depth_image_transport/6.2.4-3"]
+commit = "17548133f6b73ca8af3bb5ee7ac6d25019c448e4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/compressed_depth_image_transport/6.2.5-1"]
+commit = "e70a001bdc162d7ba6d6877f5d0603cc9b77290b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/compressed_depth_image_transport/6.2.6-1"]
+commit = "b7a666356a0f8f8f6cc3a59ec1d919b56bde94d2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/compressed_image_transport/6.2.4-3"]
+commit = "06fb3ad51c2a3d2d704bcb78c49acec007a91e8a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/compressed_image_transport/6.2.5-1"]
+commit = "8fa0e1d31894173d6e746f874dae2d8ab1ed3c87"
+seen = "2026-12-20"
+
+[tags."release/lyrical/compressed_image_transport/6.2.6-1"]
+commit = "c4c29d004c9fe48367f499d0a815a53ed268e1c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport_plugins/6.2.4-3"]
+commit = "c89bfdc066812f685aa93ed30a18e0ce7c7fe57f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport_plugins/6.2.5-1"]
+commit = "d335f3f6e034032143fe02bffb2aaf368d04fc8d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_transport_plugins/6.2.6-1"]
+commit = "fd8de91a42842f597dde8b3932e743d4db148c79"
+seen = "2026-12-20"
+
+[tags."release/lyrical/theora_image_transport/6.2.4-3"]
+commit = "a1bd639f5448ea61655041f5324ae36cc71f7507"
+seen = "2026-12-20"
+
+[tags."release/lyrical/theora_image_transport/6.2.5-1"]
+commit = "0afff786139527eae0706986eecd03ff34c7785d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/theora_image_transport/6.2.6-1"]
+commit = "c65f328ecb7d15396eabfd014dd22586572c0fc8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/zstd_image_transport/6.2.4-3"]
+commit = "94a33d10ab9fa6574b2de733c336ad87a63a3fa6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/zstd_image_transport/6.2.5-1"]
+commit = "e26ca5cecf71f6e39dd0736c14db7da06d85c2b3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/zstd_image_transport/6.2.6-1"]
+commit = "0ff7d9495eff67a281a27c2975e61220396326f4"
+seen = "2026-12-20"

@@ -1,0 +1,169 @@
+url = "https://github.com/ros2-gbp/Universal_Robots_ROS2_Driver-release.git"
+
+[tags."release/lyrical/ur/5.0.0-3"]
+commit = "cda03b5d73162f571fc8fac03908a273a79c765f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur/6.0.0-1"]
+commit = "123f7ba7444a6d6c9312b2318ac10b8c5f5ee99f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur/6.1.0-1"]
+commit = "acb7fe267b2a80810b85794997ce18448c0264d0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur/6.2.0-1"]
+commit = "3987138ec9a3c1be6081e0ab5086400ec3ae7aac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur/6.3.0-1"]
+commit = "744562971c005128c9556b4831d1de99b2475b7f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur/6.3.1-1"]
+commit = "2fe1e6c13929b42a3699644e6b86f02a1b454063"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur/7.1.0-1"]
+commit = "ba1d746331a83cf2245d80b3e0d3437e905885a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_calibration/5.0.0-3"]
+commit = "950c01e891dee082eeb4d21447fb2c58d41eaa1d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_calibration/6.0.0-1"]
+commit = "6d3e84b7874d2cf5184fc08b2bddc017af142b9d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_calibration/6.1.0-1"]
+commit = "44f922bdedb76a716e6c719e3c083b64fe873af4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_calibration/6.2.0-1"]
+commit = "d847973e9218d6a6b51f5271cbdf0e2597d5e250"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_calibration/6.3.0-1"]
+commit = "69657c67325fc4e0090dbf11adb3eb3d4878c483"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_calibration/6.3.1-1"]
+commit = "7ab30a751186d10129b54154a1267d1f45429f6a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_calibration/7.1.0-1"]
+commit = "91583daca724bf42501fcdbbbed2d1cb4db170ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_controllers/5.0.0-3"]
+commit = "d1687b668a80f7af3c168724c55560041c049b5b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_controllers/6.0.0-1"]
+commit = "c547580a3a626f32737bfada6f11b1984f546d5c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_controllers/6.1.0-1"]
+commit = "26cf6ecebe3fb20b3cbb7c072035d65f7cbef0d8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_controllers/6.2.0-1"]
+commit = "822cf9b51401e4ecf39946b9402fe2f53d599a87"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_controllers/6.3.0-1"]
+commit = "8de249233d9fd8ef8b7f4bfb260ee61e3608b223"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_controllers/6.3.1-1"]
+commit = "fe7edd2e4d04fdbe1294f51f6f4d13ddc34789ae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_controllers/7.1.0-1"]
+commit = "3f6f66cdc7aef12efc2995c721a991a0251f2a6a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_dashboard_msgs/5.0.0-3"]
+commit = "9e0798e2493f06a8256c5d37a115ec59b89d8d6d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_dashboard_msgs/6.0.0-1"]
+commit = "d00787a010b4f97ae9f1091bad21dc646cfb45e1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_dashboard_msgs/6.1.0-1"]
+commit = "4256012e20c49318e3e36d14a42bf164c11c3f59"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_dashboard_msgs/6.2.0-1"]
+commit = "483af416554f84d61f6fdd0caee84e67038b8ead"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_dashboard_msgs/6.3.0-1"]
+commit = "4790c4502d9ad3f8c2bb9875b63a12977f8f19b6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_dashboard_msgs/6.3.1-1"]
+commit = "6d3bd9aa7ffd7e50998db6ccd9122a31d58a0724"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_dashboard_msgs/7.1.0-1"]
+commit = "0692537e334c5e9bcc7fcc810d6d0e5c74a47cdc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_moveit_config/5.0.0-3"]
+commit = "29fef3d96e3ff0d963fc1ba46195c250b3f20a90"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_moveit_config/6.0.0-1"]
+commit = "fd418d6e2145ade87dd56e5f6bba139ae91490e0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_moveit_config/6.1.0-1"]
+commit = "4b1de46d1271025b9888e942f8168c0bd7b1aa37"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_moveit_config/6.2.0-1"]
+commit = "c5d4a009f773b1a303604bd9c93983106e2ade6c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_moveit_config/6.3.0-1"]
+commit = "9738b1c06acdf62a8315f15261140d0a82a7df3a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_moveit_config/6.3.1-1"]
+commit = "c8d6a727d689a3649aa0784821f21cd022b87a29"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_moveit_config/7.1.0-1"]
+commit = "92057d6920e134573ec2a75e75f64de840d43173"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_robot_driver/5.0.0-3"]
+commit = "119bcddc106e6fd074294623ca4beee2eb7a9f92"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_robot_driver/6.0.0-1"]
+commit = "5df008c154244bbe579fbcd73e98d0581f4efd8d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_robot_driver/6.1.0-1"]
+commit = "35ca066fb86a9509cf94f20b38a500428b0663da"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_robot_driver/6.2.0-1"]
+commit = "b5d943428d2e97feb5a6c9adf651b967ff7fa9d2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_robot_driver/6.3.0-1"]
+commit = "c58f86fb9a6b15225b0e6ec060bc04a629ffd90c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_robot_driver/6.3.1-1"]
+commit = "df147d4ea59b31063b558610d530eda0fe553fdf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur_robot_driver/7.1.0-1"]
+commit = "8ee9d9f3b2bf1f706a9e9084135b30f4a7527da4"
+seen = "2026-12-20"

@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/turtlebot4_desktop-release.git"
+
+[tags."release/jazzy/turtlebot4_desktop/2.0.0-1"]
+commit = "a46b22f437c4fff85a6b9dd005c40f5d8eba5858"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_desktop/2.0.1-1"]
+commit = "c216a96b2199bb366549440b715e0efb6a626cbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_viz/2.0.0-1"]
+commit = "a41ed5144a04782c1a256321e4f89543633593c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_viz/2.0.1-1"]
+commit = "3c98949db94bbc3bd79210b1ff0d34845105f51d"
+seen = "2026-12-20"

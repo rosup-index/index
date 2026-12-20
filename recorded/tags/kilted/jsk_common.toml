@@ -1,0 +1,181 @@
+url = "https://github.com/tork-a/jsk_common-release.git"
+
+[tags."release/kilted/audio_video_recorder/3.0.1-1"]
+commit = "aa0dc96f11e95451ca940c615c44f3a6a6284023"
+seen = "2026-12-20"
+
+[tags."release/kilted/audio_video_recorder/3.0.2-1"]
+commit = "b69ccadae67de41de6d6e663bccc6c8c2201cf04"
+seen = "2026-12-20"
+
+[tags."release/kilted/audio_video_recorder/3.0.3-1"]
+commit = "643192599cd40e3e84accc2b75574c4ae70f07ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/audio_video_recorder/3.0.4-1"]
+commit = "f8357921d8367c772e787628f24ce4086e343c5a"
+seen = "2026-12-20"
+
+[tags."release/kilted/audio_video_recorder/3.0.5-1"]
+commit = "19c5612e3d04deef33198a9568ce0b374ce9fa59"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamic_tf_publisher/3.0.1-1"]
+commit = "d8cd32d6c851732d961f217ffcd88eb330dc9354"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamic_tf_publisher/3.0.2-1"]
+commit = "28cf3bab3599eb4b402f528360b6c58e30e3a16f"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamic_tf_publisher/3.0.3-1"]
+commit = "6127fa9ef446e01f9096fab3748586a1a86684f3"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamic_tf_publisher/3.0.4-1"]
+commit = "ed86892ed7046b9ec52776ab3c3ce05a4dae4b5d"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamic_tf_publisher/3.0.5-1"]
+commit = "e57852aab2bf27bf54f0e2e16e98eeedbe624d99"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_view2/3.0.1-1"]
+commit = "588ca1a22fc512cbf97a6ae7714d918d961dc8ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_view2/3.0.2-1"]
+commit = "8719168d46d1a8706ab6d9579471c0dab867a0e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_view2/3.0.3-1"]
+commit = "6bd44fea1f0162319d8a93f218d45c75067c3e56"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_view2/3.0.4-1"]
+commit = "be997c57c81d23b4bddcd2cba2473a7891f43272"
+seen = "2026-12-20"
+
+[tags."release/kilted/image_view2/3.0.5-1"]
+commit = "d1135adb2efcbf97ddb759b88b8408976d7ff0df"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_common/3.0.1-1"]
+commit = "a874305599382f521d7638974c2d7a667be82b42"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_common/3.0.2-1"]
+commit = "c2108fa4cc1071bbfba4e00a8638c0918197f60f"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_common/3.0.3-1"]
+commit = "f276e44695cf3dafe3e8b6d178dea4f57cf166d1"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_common/3.0.4-1"]
+commit = "f9472bfc67cb510a1fee915dff1c57e04bde0954"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_common/3.0.5-1"]
+commit = "fa1732a52fc5ec79be6f4769dc9553603c54905f"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_data/3.0.1-1"]
+commit = "c7355dd1a97153d89354bc5d59a9cb6ae99e95ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_data/3.0.2-1"]
+commit = "81644a2332372ebe3b9c802c2ddb1149bd30026f"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_data/3.0.3-1"]
+commit = "0e911a7ec28d154cb41c79b3c75d4a5dfffd5008"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_data/3.0.4-1"]
+commit = "81b56a0c856667eb4fd6d008cfad7f80b5882873"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_data/3.0.5-1"]
+commit = "c75b56588570808ee0d8c60e7adb6dfc9e7b6353"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_ros1_ros2_compat/3.0.1-1"]
+commit = "0e5d2eca6ef0f8cd1df8b0ce4095cbcf134ea445"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_ros1_ros2_compat/3.0.2-1"]
+commit = "8f64c2a2fe8a90dd5b30006f32d5758d8ee57813"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_ros1_ros2_compat/3.0.3-1"]
+commit = "93ac53b7e85fbbf1a98fa32b89baa36dd87fb0be"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_ros1_ros2_compat/3.0.4-1"]
+commit = "5f4bfe0847c0149099840f18f10317993d863fee"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_ros1_ros2_compat/3.0.5-1"]
+commit = "23b558127c6ac0e96d954fe7ad9c821896197edf"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_rosbag_tools/3.0.1-1"]
+commit = "4121eb5cf2555098840dda7e405fb6917c1e0704"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_rosbag_tools/3.0.2-1"]
+commit = "2c4ed6128d04c6d4b8e806aaa5ea34f39207c54f"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_rosbag_tools/3.0.3-1"]
+commit = "1aa9da0df0cfcd23d4856625dff4e3c80f221680"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_rosbag_tools/3.0.4-1"]
+commit = "e7da36ca853c51aff39c9653b22ff19223638ff5"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_rosbag_tools/3.0.5-1"]
+commit = "1b4c8067ce173c591ae64ecb797d13af7fdf4200"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_tools/3.0.1-1"]
+commit = "7bd0e7fbde5f36b7556a767ab7f5fbfd2f69f5dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_tools/3.0.2-1"]
+commit = "c57ab81df680b59fb71f410e8ed651f2e0db0d6c"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_tools/3.0.3-1"]
+commit = "2d1eb7e78ec8157e93c2f8b60fc80f23ba8aecfb"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_tools/3.0.4-1"]
+commit = "346bcf71a0484f09f1948fb000c619800ca83e13"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_tools/3.0.5-1"]
+commit = "70f05164a5b8d124f0c12b6d831f829864ea87b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_topic_tools/3.0.1-1"]
+commit = "da24cbc5bf26ebc45a29ea30e2aa2d71b2a95525"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_topic_tools/3.0.2-1"]
+commit = "60654cc32b8f1654eca7d3141e29606bca195528"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_topic_tools/3.0.3-1"]
+commit = "4d4dfe1579ffdca191704d01104174131ce83fcf"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_topic_tools/3.0.4-1"]
+commit = "71680ff7c974c2444bdf22a49cd75060bba4de24"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_topic_tools/3.0.5-1"]
+commit = "8e8cb637e8c1810158b61c4837901c6307ef54b4"
+seen = "2026-12-20"

@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/executive_smach-release.git"
+
+[tags."release/lyrical/executive_smach/3.0.3-4"]
+commit = "71f43278b496a6a8ab81e9ef7cd95fc4727df446"
+seen = "2026-12-20"
+
+[tags."release/lyrical/smach/3.0.3-4"]
+commit = "59dd52df47c9db92afa038190153950b3cd58ba2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/smach_msgs/3.0.3-4"]
+commit = "727cefc723a70f1c94752b427f5821b7583b38fd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/smach_ros/3.0.3-4"]
+commit = "529e4dc352bf4d1f9e35cda6127e72bfe1559656"
+seen = "2026-12-20"

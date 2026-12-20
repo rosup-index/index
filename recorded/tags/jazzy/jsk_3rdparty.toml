@@ -1,0 +1,213 @@
+url = "https://github.com/tork-a/jsk_3rdparty-release.git"
+
+[tags."release/jazzy/chaplus_ros/3.0.0-1"]
+commit = "a7cf081fea6e44dea627b7911d123419d5eda5d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chaplus_ros/3.0.1-1"]
+commit = "96939db0ac94e106df153fa388236700ccae8344"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chaplus_ros/3.0.2-1"]
+commit = "6b8c2fb581ff38b4ea45d08a60c0d4592d601791"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chaplus_ros/3.0.2-2"]
+commit = "091e6bf44a2b8dd4cb97ef8d47ab437d25f6dce3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/emotion_analyzer/3.0.0-1"]
+commit = "039d4b7c69a38d50fbcce7d7f338985c92343496"
+seen = "2026-12-20"
+
+[tags."release/jazzy/emotion_analyzer/3.0.1-1"]
+commit = "347bb6d247e7e32aa32550141d99d7d1e301534b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/emotion_analyzer/3.0.2-1"]
+commit = "278e073ebf70bfc61f3b816d77562117f879b319"
+seen = "2026-12-20"
+
+[tags."release/jazzy/emotion_analyzer/3.0.2-2"]
+commit = "0bd44571d351e15ae3a845e13ed9eb8b9c5e692a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gdrive_ros/3.0.0-1"]
+commit = "2359f1fba95669d252b7ff0b0f26b3854de4fb7c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gdrive_ros/3.0.1-1"]
+commit = "b93afd6d2cfe20e3f06be3357fd0834f9718afb6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gdrive_ros/3.0.2-1"]
+commit = "be007c845ddfd70f6514e65e6f07f4751f444cfa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/gdrive_ros/3.0.2-2"]
+commit = "b2f8500b3236ef69747586cfb446f0322c7881c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/google_chat_ros/3.0.0-1"]
+commit = "b632763ec306327a9ace14e5130043a334fb995b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/google_chat_ros/3.0.1-1"]
+commit = "b5b49a7b912e3964fbb6982c2d56d63b89190a1f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/google_chat_ros/3.0.2-1"]
+commit = "07e7e824c25051c5b57e80d86bf7c24eb6c8a4fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/google_chat_ros/3.0.2-2"]
+commit = "b81d481f0b710c45bcb71a3f8b3bd8e27f6a23d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/influxdb_store/3.0.0-1"]
+commit = "a2118d8b07dfef0ce88c3734edf899a21b47d717"
+seen = "2026-12-20"
+
+[tags."release/jazzy/influxdb_store/3.0.1-1"]
+commit = "9e303d3838d03782eaad85be98192a653893b9a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/influxdb_store/3.0.2-1"]
+commit = "226de90ed7e9771d6f54f3f00fa0c525c05f65bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/influxdb_store/3.0.2-2"]
+commit = "d6dd8eaa46bf82c1f5fb192a9e3baae1669a11e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/jsk_power_switching_tools/3.0.1-1"]
+commit = "5528eef68fc5dd55ef8935f468bf4cc9e9b427ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/jsk_power_switching_tools/3.0.2-1"]
+commit = "f1878704bdd6bfb9034bde66bdcbb6825c775b33"
+seen = "2026-12-20"
+
+[tags."release/jazzy/jsk_power_switching_tools/3.0.2-2"]
+commit = "645dbeb10ed4983de3628b0aec93e2f5053e4465"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nfc_ros/3.0.2-1"]
+commit = "314615805205ea0d4efc7f17421b5d3a4e588d0f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nfc_ros/3.0.2-2"]
+commit = "7ce76f3743f3d36b78ec6b4db8ab7d94d11fedc2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/power_switching_tools_ros/3.0.0-1"]
+commit = "fa023da1b08ef44eff6ab1abdf23020fb64b7a07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/respeaker_ros/3.0.0-1"]
+commit = "dce964b2c31bace2f0e337140ed7de6556de6651"
+seen = "2026-12-20"
+
+[tags."release/jazzy/respeaker_ros/3.0.1-1"]
+commit = "d80757c648b7b765b72c28848124eb9372ad140a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/respeaker_ros/3.0.2-1"]
+commit = "8751943f3789f2167620c1909eb3242e3270bf96"
+seen = "2026-12-20"
+
+[tags."release/jazzy/respeaker_ros/3.0.2-2"]
+commit = "3db41d62688abfaf0c10ff3ff21e56b6e6ad86a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_speech_recognition/3.0.0-1"]
+commit = "3e72e911e83b259e682342211b915e32e7f5faed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_speech_recognition/3.0.1-1"]
+commit = "8e2c2e35af736fe05d2e7bf2d670f500998c7d48"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_speech_recognition/3.0.2-1"]
+commit = "624b8743839905a70972218b55912257860cc03a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ros_speech_recognition/3.0.2-2"]
+commit = "ae40f7bb72a5c8b78a98a52b8a65cb9951e957c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rospatlite/3.0.0-1"]
+commit = "de65683be8d02d9e0f73450a76ff84fb256c9f23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rospatlite/3.0.1-1"]
+commit = "2074bfd868083647dfdd86d1f6f9c1d60b18a373"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rospatlite/3.0.2-1"]
+commit = "75a714e4865d63b4ef303b2b4bf424312f369f5f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rospatlite/3.0.2-2"]
+commit = "4bf523f61d6e1e4d0a3876dffbdf23a2d85bb7d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosping/3.0.2-1"]
+commit = "e0bae93bdd8f8855dbe0d65cbaa86b96899e0cc3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosping/3.0.2-2"]
+commit = "0b733909de5d06f86206f1785102b61634b16f64"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sesame_ros/3.0.0-1"]
+commit = "0a8028b18aafe585981ed34c1caf9d7c43aadbfd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sesame_ros/3.0.1-1"]
+commit = "4844e55cb3ba2653256be6315e1ea3cea3000a35"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sesame_ros/3.0.2-1"]
+commit = "89d8fe1f04459a214e2420f55cb5430a18820acb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sesame_ros/3.0.2-2"]
+commit = "13701deb24374a80c05a0c6feefe5f6cadd59758"
+seen = "2026-12-20"
+
+[tags."release/jazzy/switchbot_ros/3.0.0-1"]
+commit = "0f252cbdebd951610e488c2077e3dda4bcc7f52b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/switchbot_ros/3.0.1-1"]
+commit = "4a405b94b1ab8a8b232a438717733ca6028a9224"
+seen = "2026-12-20"
+
+[tags."release/jazzy/switchbot_ros/3.0.2-1"]
+commit = "f3b1cf13bbc2503e4b39c7e746733fdb7cb510fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/switchbot_ros/3.0.2-2"]
+commit = "7b92b85eb230e1c95e65135683f2b8b427ef1d84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/voicevox/3.0.0-1"]
+commit = "1cdb8c2fe22d0b6809c9efdfd132538329fc7378"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zdepth/3.0.2-1"]
+commit = "f81fc91e1536e8f0e3f83bf57ec295f93dd7f71a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zdepth/3.0.2-2"]
+commit = "0f508d494ff27fee590b15e49f5f20513342392e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zdepth_image_transport/3.0.2-1"]
+commit = "02fd7620ef327004c12d547cc03f022fc07676dc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/zdepth_image_transport/3.0.2-2"]
+commit = "7fe20c7b77d4b141cf2d4176c14ff87e14559f7e"
+seen = "2026-12-20"

@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/kuka_external_control_sdk-release.git"
+
+[tags."release/humble/kuka_external_control_sdk/1.3.0-1"]
+commit = "50cab67353b4953bad5b5df83819c6b9ff7d1d84"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk/1.3.1-1"]
+commit = "b007c713967af264166189d05275bc6295d0235d"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk/1.3.1-2"]
+commit = "f5e16e03bc4b225cd25fb6ef2196de90eafae137"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk/1.4.0-1"]
+commit = "3f005a1e43717b199f87f48554771bacca06e674"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk/1.4.1-1"]
+commit = "835b93b268a457094afbec44f8f698beea3e05ef"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk/2.0.0-1"]
+commit = "b7ded722ccf61bcfaa5b4caf19edba7a037d2a8f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk_examples/1.3.0-1"]
+commit = "b8a00c2826093d12d15f7b7934400c7c184aa133"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk_examples/1.3.1-1"]
+commit = "c30baf86576f88717d806330bd664efb254eb7b9"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk_examples/1.3.1-2"]
+commit = "e3f40d617753b82818b17c1dbcd61c45e109495d"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk_examples/1.4.0-1"]
+commit = "ddb1f870f0a50b715730cca0dc5107dcfc895c8f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk_examples/1.4.1-1"]
+commit = "6f3d183bbb357178ebf1df9d77d109df21c66b15"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_external_control_sdk_examples/2.0.0-1"]
+commit = "87a0e331d848d7c9afaa5cf33e5487314de663f2"
+seen = "2026-12-20"

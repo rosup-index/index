@@ -1,0 +1,1321 @@
+url = "https://github.com/ros2-gbp/ros2cli-release.git"
+
+[tags."release/humble/ros2action/0.18.10-1"]
+commit = "21ee079cc832134f8b79f818083f6547ae78da74"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.11-1"]
+commit = "aabd08721349c35bd55f79ce49c56c2160983d79"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.12-1"]
+commit = "afcdc62d3a08adaf523f0211101239e928210fa8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.13-1"]
+commit = "98dab0bec806bf947a5023a1b2709e51e55b5d56"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.14-1"]
+commit = "72b218016b23832503d5eceef6fac245a473a4e8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.15-1"]
+commit = "e557dd0609ca5c607cb999ab376434e479b23f99"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.16-1"]
+commit = "d0749ea1b5b743bb6f90e8417a58bc5011d58e86"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.16-2"]
+commit = "a4ba47d99cfa59603c4ae97793eae6e21d995e92"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.17-1"]
+commit = "027adde5b1c79db8f820988b93ac19a2e38063e3"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.18-1"]
+commit = "a5b4851a250f7270857e51d949544ca2680dc5a4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.19-1"]
+commit = "c12f6997b570c179b0e47047329619e7ea4403bd"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.20-1"]
+commit = "f4b3e36e76369c54ba928aade45acd2a7a75ad6a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.21-1"]
+commit = "07909ded704086edc8b2a724f8efd8ba31a277bc"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.3-2"]
+commit = "c4433943abeba9e140846952b1a52c06e185d0af"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.4-1"]
+commit = "c3233dec46e0e05941425eec64497a5b4f9637e2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.5-1"]
+commit = "1dba0bcf8c84b2f3d8799f93466543e4845d8324"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.6-1"]
+commit = "2584d1a048082631b891de7c8d7fe5be50ac5356"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.6-2"]
+commit = "df26e05d36d9569ab48d195f296f29cc25256d0a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.7-1"]
+commit = "ea21cd94fcade8c5740d529de24fdab9f3a13f03"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.8-1"]
+commit = "a5ee034320128fbbf1475c5028c5f6f128361b3d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.18.9-1"]
+commit = "9100199593408062e9aa4ca8c84c48dbb6c369b8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2action/0.21.0-1"]
+commit = "e48655c64226260155e390e8d274e07f35c649cc"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.10-1"]
+commit = "97a3f66bd62b3dc7a76695815a6b468e9aebeade"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.11-1"]
+commit = "3ed13b9812b5292a261fdfe18f8b022df94bcfd5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.12-1"]
+commit = "c5fd88c45561a73cf8ea0b5a7e0e803ac33eebeb"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.13-1"]
+commit = "aff036c403724ff3848a65c1ed4cfa7a56fd43d9"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.14-1"]
+commit = "7de2c7b56fe00ca43fa70efc679fae81b69a2b86"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.15-1"]
+commit = "f1dba7214a153d2fdcbb7bb8d1ba9972f190a432"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.16-1"]
+commit = "ab3df9c6fd24739b34288649857bf5e1bea7b6b4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.16-2"]
+commit = "27f1f5a843b66af1444f345067168cd310ed3c47"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.17-1"]
+commit = "11e242429a4f95a57ddf7fea427801881bb8bc56"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.18-1"]
+commit = "9769289a1ce2487639e18d419f293cbd2dae054c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.19-1"]
+commit = "f75fc272ff65ecd412a29ac977a426629c7017de"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.20-1"]
+commit = "e0ae2822816728454a33405c09ccf27798cd17a0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.21-1"]
+commit = "92074542762e0b559e6498ed4bb624a517c85844"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.3-2"]
+commit = "7e3d4439a42e50ddc7ef86006db8babc3901c9f4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.4-1"]
+commit = "129b02ccb38dfbb19ada59a3f0ffd6908d3202b2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.5-1"]
+commit = "cfccff0f5b8c7015c2a04c67c074555e7975a295"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.6-1"]
+commit = "a4159b278ad44ed7a7d8cf048e00befccd5a1e47"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.6-2"]
+commit = "9a14a88bcd56e11a96c94b18fb61aabd8242be2d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.7-1"]
+commit = "611a259cff9670632c631af7c5348b96278592ca"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.8-1"]
+commit = "ec5f6596e18582a5f0cc28685af72714d4445148"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.18.9-1"]
+commit = "ce46a0285b9ec962372c7a4e4f29eb181561e7a5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli/0.21.0-1"]
+commit = "f775701768249b61ef7177bd98c7980924a3e6a7"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.10-1"]
+commit = "4ca50ea24322064b4c4b856630a05132697379f8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.11-1"]
+commit = "980e917ea75a4bdae3adc98d5e26788f0715462a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.12-1"]
+commit = "5d504d1cddaeeb126c93dc97b4d7c7cad88d4e29"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.13-1"]
+commit = "1b7cf0e313803e91a8f9cf2a7724f073aebb25d8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.14-1"]
+commit = "0eb6340c1512332a89d6bd689dbfe5a71b5f62fe"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.15-1"]
+commit = "43fcc8d53d5279b7edbfb63a81cbac2b49504afe"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.16-1"]
+commit = "cf49e117378a130601467b12adaa6db042e76256"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.16-2"]
+commit = "49fef894980b72dc4ee895dd886e77d0b171d529"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.17-1"]
+commit = "81b5c380db77bdb22b4449f2fcb48732a41cb672"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.18-1"]
+commit = "47c9e30604cebd21e2795b70e9176f39f5d572c0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.19-1"]
+commit = "3ecf019f27c3c9615fac69e3c7d0a5d56b7a1ffe"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.20-1"]
+commit = "ba9a6cd0370a159fc31695dcab6f84dcb1636c1b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.21-1"]
+commit = "302b2e66892f2a43236ae6b93723b98a2f2c03bf"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.3-2"]
+commit = "60afbdfe994347f0facfe998d01dc6bc66ac45a9"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.4-1"]
+commit = "c6fd07bc0d23cd57c281de7a101feb50076c753a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.5-1"]
+commit = "e210208e284e4b17cef5226f6b12fa7ace4d45c0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.6-1"]
+commit = "37de2043b47b89f0825e9119f632dc30798fe4f5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.6-2"]
+commit = "e0c12b014333c85b6826ccaae97eb08222bd4afe"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.7-1"]
+commit = "27c090d78bdaeb44161da1b61564d410a21af088"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.8-1"]
+commit = "ef5627414a6ce116d12b4451dbefdbcd84aa453e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.18.9-1"]
+commit = "9d30b94336ee429f563c31769a028f17ca54c2a2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2cli_test_interfaces/0.21.0-1"]
+commit = "6e7f280685f3598b1188954f87580e1727f5a4ea"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.10-1"]
+commit = "391991cffb92da395c63dd33e052288b61be05b4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.11-1"]
+commit = "86b3d2ac4cd304ff0c720bea22ec5b77484427b5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.12-1"]
+commit = "9c7f77d75e2e0d063c8676c34dceb68bd31c3a91"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.13-1"]
+commit = "408a8d7167873dcebf1de748dd8e3a889c07d4bc"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.14-1"]
+commit = "1a9a5778c45cf571bc9474a86862e815366e6252"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.15-1"]
+commit = "e1f0062f5e66fc932eedc8773d8e4ea5af0c3a03"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.16-1"]
+commit = "36233ef1ed123951394b0af16a0e1a4e9d70cd2c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.16-2"]
+commit = "71b87b96b395b7156755d6800894544f03b53f51"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.17-1"]
+commit = "e9878fa97edc8ad79233c51a21f0de7a90d81233"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.18-1"]
+commit = "2d561732d2bdc26999b49c8c37b17b0e0c1fe7e8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.19-1"]
+commit = "b4a56768411033bff0ae643104194e8025a10dc7"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.20-1"]
+commit = "44b43e2188f65daa86a474e6901e86f30353fbf5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.21-1"]
+commit = "c7fa034498338be1356f0b37105894edeaa11fa7"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.3-2"]
+commit = "d2a973ca3b49877773a31ddef5e977b6af80251f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.4-1"]
+commit = "b80effb6de1f7efb835252096e2293673ec51e4c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.5-1"]
+commit = "64afdb86c2c8e3e8ee44310801bd2f434de16236"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.6-1"]
+commit = "c3bd3b4ba5a23ed40a8e4875c067cb5238c8fa2a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.6-2"]
+commit = "c485858ca3a1195f3bae4e11a46fc3a0ad296d3e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.7-1"]
+commit = "2c24facf5129351e1f69dc5048b55d16d24e6b93"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.8-1"]
+commit = "838ae21dad82d9465cdd6c195c21a9b68b1f0e85"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.18.9-1"]
+commit = "2a5a3269006e000cc5b9e6c42aa295921798236d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2component/0.21.0-1"]
+commit = "ae7d6761f03fcea6061a69bbe2244bc6819b64e6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.10-1"]
+commit = "548d1d77096217d8ab09da4a048ad2a653cb9cbe"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.11-1"]
+commit = "c91fe5ecd13ea3bd77b43bcf69ef70653b3cbb5e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.12-1"]
+commit = "4019334fd5084805d1f4ff41d3df09a3d48cbbf4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.13-1"]
+commit = "591c4764bf2adcfc8a9b76d2a24fc5f4107c74aa"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.14-1"]
+commit = "33b3f6982f076f0f1cad3c2ce7a3e0ff0da3f3b2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.15-1"]
+commit = "4e299a111afd32cb1f2a8efd50e863c58a9f98c3"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.16-1"]
+commit = "42b1c73eace75a8015eb4012ea13c3bbfd21bf7a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.16-2"]
+commit = "cdfba818e72b37707e91e88c9454f77698b1d082"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.17-1"]
+commit = "9eb69411d7a2e3bc65a99f0a2ddd50b4bbae8ee1"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.18-1"]
+commit = "a4c4210390e24618892988c3ab517175512e28fd"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.19-1"]
+commit = "3622c6f24f2b30cf1b5b5f61232ebb34a5414c70"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.20-1"]
+commit = "21b8d5637ca33eb313d648ed7a66dd73fec65b86"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.21-1"]
+commit = "c635f357e030f75c4c6db60c4862f72522e1b7e0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.3-2"]
+commit = "54efdd50a7531939183a278aec2bbe0678ea98b2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.4-1"]
+commit = "552da14e630a74097a4b5763212b7de5a6ca6bf8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.5-1"]
+commit = "2adac1697cce0d0d6012dfd8a9e3405e3402e680"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.6-1"]
+commit = "7dabd1d96ac1e28076b16dfdfb30bcd1dbb97681"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.6-2"]
+commit = "3626f95a5ed3459ed10d45ac1ee2c2a42f2dbde6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.7-1"]
+commit = "6584019cf0f90c01dd89212dd9fa9ffdcbb5c35d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.8-1"]
+commit = "a2448777b04270b323ff19ac55ec3c4f134104b4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.18.9-1"]
+commit = "8c89f2f70e643610dcd7945a66eface20e5d1224"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2doctor/0.21.0-1"]
+commit = "2c343e26abc4aea2057c6c6c1ec26aec477e6507"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.10-1"]
+commit = "96e8544376e7c6d1ab8880644f40489820b8567b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.11-1"]
+commit = "da68221ab9bfaaa07d0fef85cdafb17c85ae5b64"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.12-1"]
+commit = "1eea68afa41ce89e5cea23667466944c31ea6928"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.13-1"]
+commit = "c74ed073703b30b3d544cf2e6b8466c21efdf3ac"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.14-1"]
+commit = "d12fc927948cb0b6e24db789a84784584ca8cb71"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.15-1"]
+commit = "da1a519089ddc6d1111827c34d33a4b130b2e30e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.16-1"]
+commit = "8d992f04dbc5274b74e73f9130467a7514ecff54"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.16-2"]
+commit = "187e03bb760c522af2ddd8a036e5606140938535"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.17-1"]
+commit = "10eba2808a10f536f8900a106fad14e8baae4a98"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.18-1"]
+commit = "b3c2349950c4a02385008132e4f278d454c98e96"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.19-1"]
+commit = "b9860584417023047a5267f80bdc1894db3da070"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.20-1"]
+commit = "f9fc1ca02d3b5d1d87e698930f7c0b78fa4bd938"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.21-1"]
+commit = "5d1262b9abeee0906e5738b38368ad6d0f454f6c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.3-2"]
+commit = "629df418665d4fc1c9f04cbf1cbbb2ae94652bc9"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.4-1"]
+commit = "162a42259650d2155951894d188cd81fcda00b36"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.5-1"]
+commit = "c138de3c71dd4a16478cb85962a309debf207ab8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.6-1"]
+commit = "aba4683574892f0c3c78929e4d11cd858e640cfe"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.6-2"]
+commit = "13d872eaeda0e691729921dea4ed9dc3c57c864c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.7-1"]
+commit = "a5c76e216f6378df5cb2b9228ac2e5a161f4ca60"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.8-1"]
+commit = "cc7131dcad015fc81a5665e6d5b537b7c5780829"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.18.9-1"]
+commit = "b40ebb472cd81356fa96f29f813d5a510bad0d9c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2interface/0.21.0-1"]
+commit = "de78171a6219137aa2fd1c325adc2f13a90d09c8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.10-1"]
+commit = "dd9609d8609c1963268a46bf74ebc3989a94508c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.11-1"]
+commit = "9db277f5be42df51947182429cd72a74861d9509"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.12-1"]
+commit = "c1af9487f210b465117c884aa14a5099a1791651"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.13-1"]
+commit = "73280d089531ce3fe08827fc0ab97e5f31bc1734"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.14-1"]
+commit = "a2ffb584f07c9b04212a170cbfe9e29bb75cd739"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.15-1"]
+commit = "44c4fcda6646359a37654015cd51d66368fefb0d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.16-1"]
+commit = "0513fdba21d46e57ca7aa45e77a31601350266cf"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.16-2"]
+commit = "395d6f288cf5afa6f52c53418d2e56b09b72a43e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.17-1"]
+commit = "63493003836ececd74493a37dbf4489cf40cfe8b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.18-1"]
+commit = "94416d2b8543f23de2c95dd99b64e89fd059572d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.19-1"]
+commit = "ef99a6cfbf175a135478e19d73dcd765eccb341f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.20-1"]
+commit = "84450dd0bcf8228d9e85361e22637e89989e54f6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.21-1"]
+commit = "ab40c32c9e1da42e5cb0318bcbb1a246bca7d491"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.3-2"]
+commit = "250dab270ff5f38d272ee6f21214169369d3b728"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.4-1"]
+commit = "df01dc675e89f547a15e00967ed37df7a5bd76b0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.5-1"]
+commit = "dc333abb1f6d3e86f1ca92d232581dadbef79205"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.6-1"]
+commit = "8839a8d009052f044086a21495bb5891d13dd4d2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.6-2"]
+commit = "84456357911122d8aebcc6a5cf75d675f635cfa6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.7-1"]
+commit = "fc7b763a4732b27a059ebc6f82600239904bc99a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.8-1"]
+commit = "498ba0e09220883cc1f142148e35398afb27c3c6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.18.9-1"]
+commit = "362b2620d417ca1a7c8dd17469dd2df2b02bf8ea"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle/0.21.0-1"]
+commit = "b569133e107b9426b4352772d9116e8f7bde0809"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.10-1"]
+commit = "5d9104b0c2dbd2d370702ce717fc5f6cfc66ad8b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.11-1"]
+commit = "2ba48f96942e0b6a4f74a84f56ddab0510bd0406"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.12-1"]
+commit = "3a151a283c38d47c0a1ac6f0f48e3f6cfaf6e835"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.13-1"]
+commit = "13170e01eccaffd84bdad44aa9f7ddadcabf1990"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.14-1"]
+commit = "f5f9b4d516c8b274b7f6cba5b164347496829cf4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.15-1"]
+commit = "0b186bf46e962934dda6209bd59691079eefef68"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.16-1"]
+commit = "7ec72b31753cbeaf3f910f27eb79d9d1e5c75285"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.16-2"]
+commit = "e7cde2c94bc10ca5b4fdc1c7ffa45609b691f883"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.17-1"]
+commit = "30c3479fa6202ff811f9092e7c4bbf266628a1de"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.18-1"]
+commit = "9ef229ac62805c3b9a16996a10db7b990e2341a2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.19-1"]
+commit = "b23d0f37eed583b2defdc6cb530309880533706a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.20-1"]
+commit = "bc7ced03025a985eebc12b06492b9580a8962692"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.21-1"]
+commit = "d7e76b356b2166a03999c3e8d62b77d8e18751e7"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.3-2"]
+commit = "193a133ba175a580c41c7fdf46b8e9318f05992c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.4-1"]
+commit = "c712996e1e0eaed3dea3986b8c01c4ac4f7849c2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.5-1"]
+commit = "d407c1b499dc2dfb7930d074b157e6d346eedc79"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.6-1"]
+commit = "00f34d7db6bf6de9d52d76a75f50151f120a1c38"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.6-2"]
+commit = "7fc2de5fdb16579c6cced7e2add93fd5b1168362"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.7-1"]
+commit = "bc25e732f9bbf3eb0fd0e8358973e4ae8612ad4a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.8-1"]
+commit = "189d1b2b62f342ebf361a6f84577db0c8ea6ac3b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.18.9-1"]
+commit = "0dc42fbd00eb1bb445d55270503207d58416e3d2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2lifecycle_test_fixtures/0.21.0-1"]
+commit = "a22b44c77ca33616cc394873aab18720e3dcea5a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.10-1"]
+commit = "e6c2cee4b82d97cb0d09af5577b34e6c9f08d71f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.11-1"]
+commit = "51c7e4a6bee52ff678f4fab2f7e057d916e2efa8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.12-1"]
+commit = "139ffa46ae0265a5e19677f9981eadc13781d279"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.13-1"]
+commit = "39bcc70a007b41060483353ffbf0e69357fe49a9"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.14-1"]
+commit = "2b60a0c44935c17e3c77f37a684492bf52c7c5a2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.15-1"]
+commit = "4e7aa0834dff0229ed767135968eb0d2c0f66a67"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.16-1"]
+commit = "02b4a6ec0c20440d7027a21103521180dcb1dfc6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.16-2"]
+commit = "c3d814ea18191b94dafb46bc2d5e0a97d7da1d7a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.17-1"]
+commit = "acf8b80f0c95da3e3a9b96d5c2b8b98d707b9a4c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.18-1"]
+commit = "36265fdd0c78c7a3e4975917fe8d273673bf782b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.19-1"]
+commit = "e4e29dc3705ff09ad4c7feed7952080df24847dc"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.20-1"]
+commit = "496147854b282964c9b113133a29c81975f304d1"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.21-1"]
+commit = "814cac2767cd5fd5fc55af2ae72367bc656466df"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.3-2"]
+commit = "e971aac16b3556a4c9ed5db2a2d5065a940d9fe7"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.4-1"]
+commit = "1a5a7ecf3f8dafe5ce13d715f6f9c6cb916a2def"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.5-1"]
+commit = "66502243850b9fcc15401ea0399d121f69d8594b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.6-1"]
+commit = "43bc3952716e45396efe71ac62f084822a288d1f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.6-2"]
+commit = "38b02fcbb6c0a7c0c0f023dc58c666676acac58d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.7-1"]
+commit = "0d1f753389ca4ecf49320db2cd91c72ec482d7db"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.8-1"]
+commit = "c430e378360b6294b97bbfc00e718b685b0a2189"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.18.9-1"]
+commit = "cf6d54e58bacc58e77329fa7d834131ebce937a8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2multicast/0.21.0-1"]
+commit = "433655c541c23ec5df3ed05e6f6ba9a1365732b3"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.10-1"]
+commit = "69f67c708338961adefaf6dd53e298ef3343db06"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.11-1"]
+commit = "30870b39ea59bb0aadc5d35d7e5a76aa0678a1f6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.12-1"]
+commit = "d9f77ea501f8285c8c4864f28c558b48d71a1d72"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.13-1"]
+commit = "f3b8f3c4df1c4242d50a93405c74491b23f46a12"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.14-1"]
+commit = "2dcd29f6f84594111208ad0c36152ea902dfa0e4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.15-1"]
+commit = "bbccbafb17cf5be379850f210c8a5a0c903bb8aa"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.16-1"]
+commit = "cdfa7e81dfb564d1071d03979fb80995c02ec067"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.16-2"]
+commit = "fab00c825017f8ef6793e0dd64c2f7f13c9c5092"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.17-1"]
+commit = "c66b6bfbf12f29ff165c78bb13a53483a4e6c49f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.18-1"]
+commit = "23f19b2f86ab8883d9c3a452ce12712dba38b6d0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.19-1"]
+commit = "8d9d395b9d4e85853a144116237b728b41f5a740"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.20-1"]
+commit = "623cbc37064af1a27739a3bb78a56d18942cdb40"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.21-1"]
+commit = "b09d387fe3893f845bb471061a4593dfbf35a4e5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.3-2"]
+commit = "3481540576b1ae8822749e17e2ccc551cd8696fd"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.4-1"]
+commit = "05c5c2f950c3767955f0ccaaa9a9a5fc81fa054e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.5-1"]
+commit = "f077b6d1272e937d313eff56b61a20899a527517"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.6-1"]
+commit = "7eb620a8a6a290ebbd27b9dc5b4bdb10ef3106b1"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.6-2"]
+commit = "a80e0cf99fdff9c1d6aecbb34fb4628c60a32896"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.7-1"]
+commit = "19caeb8b1c1076f15bc43f61254b680ef70133bd"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.8-1"]
+commit = "1b0e4b97f7e2a2ac99991fb1e5dc9273c98dd5b8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.18.9-1"]
+commit = "805480af1429bea9219eda2356e3f112f71988ee"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2node/0.21.0-1"]
+commit = "4c9e1940ea89650999ef33f6e8990edcfa2da50b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.10-1"]
+commit = "706e1bcb55a9e63ba844bfe802f8071f52ba8f19"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.11-1"]
+commit = "a22e6fd8bf70dba552069fd73797002faea373bb"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.12-1"]
+commit = "f3b934995cd101d48975561ed010d98c2101f0d2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.13-1"]
+commit = "7be5ef83eafb31657c924d0d0ad7dafacb3fe014"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.14-1"]
+commit = "2ba067fc5a50e71befbe2448f6068134fb933fa3"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.15-1"]
+commit = "d3881eec4d98f5d5c10f70dcde4d95218008a6ed"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.16-1"]
+commit = "d538c90e79b297c1b281ffce6a4f1fabe2017f01"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.16-2"]
+commit = "523755d72d76bed2f3771b95bccb03cc711aeb87"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.17-1"]
+commit = "2c7c03d0b4a47e9a4b76bc6cf1becf9fce319fee"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.18-1"]
+commit = "a25c2666c33d38a9cca68cfa75068f82544ea78b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.19-1"]
+commit = "9dbcebd147f0004522f1b8c5833626143bde63cc"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.20-1"]
+commit = "e9e84da50727c2b5b5ad8b8c3a6a0da6f4bcf0ab"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.21-1"]
+commit = "3fb097c8feee038def5f2224894ee17b2876a618"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.3-2"]
+commit = "7ae667403c7e6d622157e5f8a9857ce2eb1b4e02"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.4-1"]
+commit = "c299c5722603b06fb096a08911c907ef860bf693"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.5-1"]
+commit = "14e926b0923782e01b4a42913e36f61bbce974e3"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.6-1"]
+commit = "c9549e10fbd869484cd9f9ba2d372a1684221946"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.6-2"]
+commit = "24462d2b33ddc7b8607e5956c23ec66ba58a60b1"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.7-1"]
+commit = "943b4a7ce61811dd3b26ef7d7c3c2e3d424ee898"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.8-1"]
+commit = "74f3679659ae7847c14456cdb42216a6e3f01edc"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.18.9-1"]
+commit = "9908f2f6ad6de813e5183ebf126de4ee036531f2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2param/0.21.0-1"]
+commit = "60300e519ca921e4e2320a251c1f09521f0540d0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.10-1"]
+commit = "cce52c75c795cb5d4fa64ee92953d0fef0817325"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.11-1"]
+commit = "2a4fc356e074cbbf549e74e560fd0e037501fe16"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.12-1"]
+commit = "cffc0ab10b7d31a611d86feb2e8c5306c8f75a98"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.13-1"]
+commit = "03e14fdaaf2e5e18c66db04900daa780e3b3c598"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.14-1"]
+commit = "69ea6d8ac949b9472b4c50f5dc817af646b6573a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.15-1"]
+commit = "ba190208c499233c5426c4b8dd52d5cbdb2ce98d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.16-1"]
+commit = "6b2c4c3e351f347d472c34e7deb2e67dd867aae4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.16-2"]
+commit = "d44f6ea30874d32cd1b67199031246c282bf6806"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.17-1"]
+commit = "9523fe719342cbc87afdd6b8cb0e001e49bf4af2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.18-1"]
+commit = "12f8b1953e412164c101b5694ccec8cfb5995f2a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.19-1"]
+commit = "0ad7d5439856541e162b56dcf7e51ce10f39f365"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.20-1"]
+commit = "43038bced65a71452f37962c582320cdf223b1d1"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.21-1"]
+commit = "6867f0d012bb9bd1fca0d2feac9eb19e0d0b2b04"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.3-2"]
+commit = "b682a82ac502e15dcf3b3146e46b4c60ea20f307"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.4-1"]
+commit = "f34e3b206ec4cfddb8436ad0ee008a6f6ca96964"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.5-1"]
+commit = "23fe7a1f790de5b8f8dc7f088abeef538eb08011"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.6-1"]
+commit = "495129cfa75c1aa9f2659b2a52b083d0621a5ee1"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.6-2"]
+commit = "8eb3f96cccda532b13608328085dd686d168f6d5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.7-1"]
+commit = "0a9a2f3368bd385862b8ac17ccad5f519a4d32f9"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.8-1"]
+commit = "79d09f9d7e053d0884ccdae4cacaa33ed1c941eb"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.18.9-1"]
+commit = "2f4141073540625632c04290b796208a2cf215f8"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2pkg/0.21.0-1"]
+commit = "7558e58156fbed7b7644f0ba27b388fbe0077c1f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.10-1"]
+commit = "8b2075e6a9fc4dd96e1f9e1edd73a86833f07314"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.11-1"]
+commit = "48a311bd662be0ba6abc05625993f15d48a828ad"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.12-1"]
+commit = "f80b938f49c1e39d0904a247604d04bc7001e9c4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.13-1"]
+commit = "08fefae43f448171c78c1eacad6898e1719e4ea2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.14-1"]
+commit = "9072b444f510e3b812a56b8660a61fe1fe2e131b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.15-1"]
+commit = "18ee50f6c8c8bcac4ff8447be6fc9339b0be29de"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.16-1"]
+commit = "aa9040e576b45a761992e84dad2f3348d13ece28"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.16-2"]
+commit = "09e1412f5951645aae2598a90124051e05fd9df2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.17-1"]
+commit = "c155965283d685755a153d02c58e4d5989fc8fed"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.18-1"]
+commit = "c831ea775e925c3234d12246b892d659803b137a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.19-1"]
+commit = "c3f8389fbd53c6beed39f37832edafe415166a52"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.20-1"]
+commit = "26957b632671ce4745e017b6d420687a9e2c99ff"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.21-1"]
+commit = "cc29ae11ded340856cfc8d69b2ae92e9ff66f11a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.3-2"]
+commit = "c8dfcbfc873cc962ff1bc9ff01e4b77bc3ade2c1"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.4-1"]
+commit = "ee76b0e44c89aeca3e9ed59930a1f9a6be8de372"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.5-1"]
+commit = "bf6483b6a8674bc5297e6e5de267e0edd06ac6b3"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.6-1"]
+commit = "ddc02f7504da3d4ed3f8aa54b680eceaf87ff5f3"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.6-2"]
+commit = "533e89ce44f2941e501587169a2d4932c56f6cc4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.7-1"]
+commit = "b55bd2ac5319d45f3d9cca921cb33acb091bcfce"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.8-1"]
+commit = "0055991952e10a08701b104ea0ecd47af9511931"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.18.9-1"]
+commit = "ce7430335058d1ef6bcea38c5a92cb394805f347"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2run/0.21.0-1"]
+commit = "312bddc6e6183c922772b75d37e6dd01b6cec435"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.10-1"]
+commit = "4d2b2ccb66e0bc2f44e710792cc5de6d002dffe6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.11-1"]
+commit = "4caef383780a36e0d2b365af07d00eb362b4079a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.12-1"]
+commit = "14cf3b4e508258efdde9820e7224603a58ed7a27"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.13-1"]
+commit = "9c8a47aba6a3f1aa12595aff5909cb3bae183a50"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.14-1"]
+commit = "aaab9df69c3535725cf0672135b2c7479d346da6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.15-1"]
+commit = "edfd901c29ab2670f42950c6368de3d71f754e3e"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.16-1"]
+commit = "ceb64032c47b2f75fd565f38f7e4613b94ded673"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.16-2"]
+commit = "1e2fd556f5ed69d42db3b7161fa6544c1e27d609"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.17-1"]
+commit = "b365ade056dcbe3d3b27bbb91fa2a24b856608c1"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.18-1"]
+commit = "d4fa9ba7de49f2ad5a4aa84653ebd851443fcedb"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.19-1"]
+commit = "372c9ed6a55f73724f1c38908d27f373d05d0f1c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.20-1"]
+commit = "342b5a2e5cc965fda48187084fa0ffccc7bc685f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.21-1"]
+commit = "b349a33ffb62e03820f2e43fa3a06db24b7899ad"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.3-2"]
+commit = "ad8bc42b482f3e3a2f6bc74dd4472816afedeeeb"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.4-1"]
+commit = "d58bd2cb976a5f971e0211d1604bd8515201579a"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.5-1"]
+commit = "c0debcf0de90a4ac3192fd6f7f98c0d29dd2dabd"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.6-1"]
+commit = "e9be0826fe55fdcc42a0d4925ae8aba0a087631d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.6-2"]
+commit = "3d0750cb855068eb330ca598589d49af95c477d3"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.7-1"]
+commit = "d200796e8b80f22501b275c41300c8725ec9dbd7"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.8-1"]
+commit = "2991607a7895425b3ee4275c5a2fe1198d20cff4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.18.9-1"]
+commit = "06388e4046d119c658202c42dd5ad18b8a6ad5e4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2service/0.21.0-1"]
+commit = "2ffa440c6b52b7ce61fef815852310abdac63cee"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.10-1"]
+commit = "bfaf4c89b2709d7800700899fb198321ab70883d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.11-1"]
+commit = "742815af218c0d39a95dae4d64974813e660c499"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.12-1"]
+commit = "68da1a4c334ac7e9e51be101b9cf431bd1956dad"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.13-1"]
+commit = "8b52e775750ac15e3c90454c4fba6b22148d4187"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.14-1"]
+commit = "c7e6fa2b06eef7238275c84ade17350012ef9996"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.15-1"]
+commit = "7d908b261da228060937a1221416b1255b2c0ad3"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.16-1"]
+commit = "53be774e064845f075ab087472702f0cda0fcdb4"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.16-2"]
+commit = "2700130bec0b03e8c2c99a400d11f1ee277d0a97"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.17-1"]
+commit = "10c5b46cc15fd8f1e58fb303a0448f4f43920566"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.18-1"]
+commit = "a14f367c76d010e2bc96a7347d06a743ed9dc70c"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.19-1"]
+commit = "f8dc15e1ff3e3cec5051703bdc52aeddada0edeb"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.20-1"]
+commit = "11d3a4bfcdf39726357ddfbc05e995a6b9631f7b"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.21-1"]
+commit = "da2c67c116ebb9e67ae0e5acf7c27ac776640221"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.3-2"]
+commit = "ff9b35328c74608d9401968d7c227a93a1e64386"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.4-1"]
+commit = "8bf0c4bdb36b3c6ed164314175c662b438bc4da5"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.5-1"]
+commit = "997ae98f2481147a8380e42ddb172c019c8ebc69"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.6-1"]
+commit = "1f4f581acccaa2befdce396415f24bee594d200f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.6-2"]
+commit = "029482d78b73c777f0ff176d694485cc30f82ea0"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.7-1"]
+commit = "1ed95eef76077f8dc6eb165fcec6aa33f2da2f1f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.8-1"]
+commit = "5166029fb8c4e88af1133e4aee58cd9260af134f"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.18.9-1"]
+commit = "d80ef5a266a0d6444bd12555833a7d4d20804065"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2topic/0.21.0-1"]
+commit = "40a5d50ee6109723118e6bf0a210bca7838eeecf"
+seen = "2026-12-20"

@@ -1,0 +1,761 @@
+url = "https://github.com/ros2-gbp/mapviz-release.git"
+
+[tags."release/jazzy/mapviz/2.3.0-3"]
+commit = "4530d80eb34d0350971485ca44740c07f0ce00cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.4.0-1"]
+commit = "669b0c61526de792e82b1e078d79b8181962082e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.4.1-1"]
+commit = "3d116306f7280d17d14da682bfa43b6dd3ee8587"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.4.3-1"]
+commit = "adaa809f2d4a98bf51fe6f79726a3641267309d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.4.4-1"]
+commit = "d12b5072cd81d31fd1c900235f26e2841f2dcc37"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.4.5-1"]
+commit = "4adb92103d0143583bfdc817e23df526bcfae5c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.4.6-1"]
+commit = "753d73e79523f36994c046d19d189d5d28230da9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.4.7-1"]
+commit = "79ace2aac199dfa9e39a6c8f7ffd46ffed2dff22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.4.8-1"]
+commit = "a1b0663776e971738fe348d47693e92ba37011df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.0-1"]
+commit = "cfecc26d9708d45dba1c332478f1b41617fc7bd4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.1-1"]
+commit = "82984909927d55c00911d55b93df2f2bb34a781f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.10-1"]
+commit = "74dfbaf906278314a72aef4daa49e01b7ba17b32"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.2-1"]
+commit = "03a726b7b2da2eb56a94dda6563e1465fa3b9b5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.3-1"]
+commit = "0fbf6a8cd653055f0a054dceed663411bef2af93"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.4-1"]
+commit = "96c3695e0b9894c80cf31db5b60f78e71a38bf0a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.5-1"]
+commit = "e5f9df99ea625f40a6b928fd5207c6355b4210b3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.6-1"]
+commit = "bea4e23da3bf970599fdb28558f04b229c548591"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.7-1"]
+commit = "815ea4dd5a6e9e81f72c31ff8b8a1c21b8968b0b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.8-1"]
+commit = "20cada1ab303f0fa4a787b55761d892430443216"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.5.9-1"]
+commit = "78571bc657643b62cd42d082b64b0b06375c90ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.6.0-1"]
+commit = "efac872556752e3829665c38019c42eec94a8937"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.6.1-1"]
+commit = "27628a15b521038356dc548f869ea00d05ffd57e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.6.2-1"]
+commit = "1a4a713cbf8daf46b759b8923695f019c3d3579b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.6.3-1"]
+commit = "bb43550daaad9a0c19b63e497725a9e70b30f16b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.6.4-1"]
+commit = "fc2a1fcf26dfe6991315366e13aa6f11ef6292f3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/2.6.5-1"]
+commit = "627e1657fe3ec39e1ad54642fd0662f9247afdee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/3.1.0-1"]
+commit = "59a915ffd2acdb5a7506706fd570f75ca2d5623b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.0.0-1"]
+commit = "d764fe68d3b15999446b4a909d9872d602790a9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.0.1-1"]
+commit = "9088b6db32ca56802b5c1089a6ab15362f1c047b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.0.2-1"]
+commit = "3cc3b773b63f687f5d5ac75c26eda0dce6129495"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.0.3-1"]
+commit = "ab7ae1909588d5d1bb24d53c02d6db09f6788cb4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.0.4-1"]
+commit = "5b8ca32ff143f01e98064b7f99b3d7a5b592d501"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.1.0-1"]
+commit = "e3b76d319b3703547a0e2adeabc6ae2342a1b5b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.1.2-1"]
+commit = "f99d1bbbee72d7af3286a83631d4386b0bb30616"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.2.0-1"]
+commit = "43559487994b9d87c414c37ff5484d146123e727"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.2.0-2"]
+commit = "ac087f8152e16c5ecdcaecfd39340e1ed2fed21b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.2.1-1"]
+commit = "5b76956ef4eb1e78aeb1f5250362bd61672e693f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz/4.3.0-1"]
+commit = "f7dadf954668185a6f6e4a2dbe0520ffae184567"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.3.0-3"]
+commit = "c89e07171d3a49b50ca2c391f2c2e0eb15520008"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.4.0-1"]
+commit = "eec74fe1b97f41c4d910e71775d46d1e36f52c70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.4.1-1"]
+commit = "8f3af42e8b18d9a0b5ae54e97024ed26d5558613"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.4.3-1"]
+commit = "1814b69b518a8d50136f1c58935b5d01b4489332"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.4.4-1"]
+commit = "696ba191a97d51f0e720e31250df128f5513431e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.4.5-1"]
+commit = "60a0ccdfe2efe81be803a2024782bee0aec9793e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.4.6-1"]
+commit = "c851c532a043e65198473a3d52e2f6429ff35b78"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.4.7-1"]
+commit = "e9e43d1ea40088997215ec278609a27ea709bda1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.4.8-1"]
+commit = "1dbf59801b92b3dec2fc9a670d89cfd83afa1b9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.0-1"]
+commit = "c003a216dc6b9ae58029c827bf0285b5050bcb03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.1-1"]
+commit = "3156b16d677d0179db0627b7b6f3887f4b3a9a50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.10-1"]
+commit = "af91b81d146f4c77a0e71bf5aef702944840e0c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.2-1"]
+commit = "b3059eaead560e90dffe4bd8045965383cc3aaef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.3-1"]
+commit = "9811048ad5c51930e918361eb1fe8dd894364a18"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.4-1"]
+commit = "df7f681f58362597afcfc2005b5016421799d1fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.5-1"]
+commit = "4521f886b1908115e6ff22865ef040d946e4301e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.6-1"]
+commit = "cc8b33b7f7f2ec3f0a4e18c0aa72b3952224df8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.7-1"]
+commit = "956134fbc5b87f100ba23e143bafb068c7f19c5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.8-1"]
+commit = "492747176513a5fb48fcafe0be2ad47da69b529c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.5.9-1"]
+commit = "a98b397e98c15f24585ce40607ccbe0fec4bffed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.6.0-1"]
+commit = "20ae6e29beb95052eda424fb7e2fda4ea66c2091"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.6.1-1"]
+commit = "13b0f82e48057a02afc0f718f59c0cedf0738d3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.6.2-1"]
+commit = "3e73a682278945e319835da06714db633e1b5678"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.6.3-1"]
+commit = "7261f4706b36caab51b492c7119194a59a883993"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.6.4-1"]
+commit = "577e2433e11999eb017fb24d828dcf0a619c1987"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/2.6.5-1"]
+commit = "545dc170c3fdd11d7d9308f2d08dff18d3d49f99"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/3.1.0-1"]
+commit = "9ca49560bc73babaa91290b904bd294d0d6cbaa6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.0.0-1"]
+commit = "e6e058ea16e8125a224e9c284c6606a691873f7b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.0.1-1"]
+commit = "9c6ce67982c8b833419a48b5868bd9499893c992"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.0.2-1"]
+commit = "10a84e2fa5e604a0bb513d40be3e6b5330fd3472"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.0.3-1"]
+commit = "32504d82767694905c37ba9d745ba7fb76149bfd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.0.4-1"]
+commit = "68ffff39ce9cc1e7a75f7fe67a0e07c8c48535b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.1.0-1"]
+commit = "78da60bdc51d6397d1354f0afac22a48d1a47f20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.1.2-1"]
+commit = "689b0baddd59a03675e089e9ee40fdb663231bd5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.2.0-1"]
+commit = "725e3f652b769315563ad0b671acb6d2efeb889b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.2.0-2"]
+commit = "07d699b9d6c967d646b45e866f2856e9bcc0d747"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.2.1-1"]
+commit = "a17d3a7c6d62dc4f75f19ed85581b0e8ee6f8d99"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_interfaces/4.3.0-1"]
+commit = "b8f7f40bf4525fa79c2527419b6aa3686ce995bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.3.0-3"]
+commit = "753bce671094fcfc07cdd2be85d9a8d08671f98f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.4.0-1"]
+commit = "a6690d8f67d915c3c669e4a65139c293cec75118"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.4.1-1"]
+commit = "87048df3f1b27380645f3a08c79bb0f816cfb0b0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.4.3-1"]
+commit = "3297a8fc347a2f33c9dd5e250b472244f0c946d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.4.4-1"]
+commit = "bdac45483f5c91f332d0ecb4f708cbc8e4977ba5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.4.5-1"]
+commit = "b554ca7ee5b0e1db75bfefdb6ea1117b1d46c527"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.4.6-1"]
+commit = "5453ea3fe16ca2e5f6945726d0e00ad2e5080ab5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.4.7-1"]
+commit = "3a67b8d3245fa2fbf2f6f58abcd81b70399df961"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.4.8-1"]
+commit = "356baa5b2369fe6879f747686260c457a85b0117"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.0-1"]
+commit = "15e279f404ced53d7872a9f5a348c547e6bcd95a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.1-1"]
+commit = "9c3ec67f6b71a5afa6b46369e21b7671bea5442f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.10-1"]
+commit = "24c1bdac917863950cd29ea82a9de9398c7eadd5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.2-1"]
+commit = "6678adc5c5a7d66b2433d1ebfedacbe2eeed9a64"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.3-1"]
+commit = "14ed19537bfcfff93f52e795d1295bcfba8eae4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.4-1"]
+commit = "a698f3d5496d5c137962824e5e483a312f494025"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.5-1"]
+commit = "43b15dff46c915ede3927efe1d9aa5e781fb90d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.6-1"]
+commit = "4578c96982987c6eb48e724a6abeb67ebe414e3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.7-1"]
+commit = "3d72a2d2bc19822b37e57178c00e517bd6c1d1bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.8-1"]
+commit = "21d4a19396292038e8df967c95342fe62376bdc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.5.9-1"]
+commit = "e52d3608acba723aca9f742b29b4646b6669ae10"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.6.0-1"]
+commit = "4163e3f0d853a7ed89b0148c1a8d7a3b2da02c03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.6.1-1"]
+commit = "74862eaa6d5e9779cc7b70920422c2585903ba44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.6.2-1"]
+commit = "f028a8217730d814a75bb948bdb4604727e1b10b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.6.3-1"]
+commit = "04e2bbf31a5ad3bf0789ac8411be0e080fdca138"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.6.4-1"]
+commit = "fc3976bc01f0008488125a7c6cb99072459ed048"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/2.6.5-1"]
+commit = "0bd12c112868cc5b424b50d50e05edc692fa0912"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/3.1.0-1"]
+commit = "bd509d3af7d43a86be5b4eb47f9c3ce96f528cde"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.0.0-1"]
+commit = "81e7493ddeac422c2dc164f972164c945d5ccc8f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.0.1-1"]
+commit = "eaa72ab55cb39d92361d39cd803c55d5f6d63bd0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.0.2-1"]
+commit = "46e77224d814e075fc1c88fc1f377139a292aa1d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.0.3-1"]
+commit = "64591954089ebe61ab4de5f5556763a12b8c7b3d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.0.4-1"]
+commit = "b5587ac1ff3e3bea9a7b9bbb020d3191e95acad8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.1.0-1"]
+commit = "6231a1fec73f9471dd57fcb6d79a279ebcb1eb5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.1.2-1"]
+commit = "ce523c421e191eaed00293ad973e86c83461d135"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.2.0-1"]
+commit = "7c1178f323943ece4f9fb443f03950db0f911676"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.2.0-2"]
+commit = "d52d1a6c6cf074348f9d1a75eda70ee1fc859701"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.2.1-1"]
+commit = "4ed991e0a5c2100b39c88cf15ec633ad46e045dc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/mapviz_plugins/4.3.0-1"]
+commit = "b29b03aedb65cac4c85835a32a90715fcb7d44cf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.3.0-3"]
+commit = "1fd376251a241780b6b1b7f891c9c27eec819b07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.4.0-1"]
+commit = "1702b63acf5916bda147f8887b8f57b974c896be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.4.1-1"]
+commit = "2a40358011044b6c3ed48651c897c6b5a273618a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.4.3-1"]
+commit = "680040191422f6e068bc6fac57842b0f9ffa7908"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.4.4-1"]
+commit = "797e7bd1b47ef1baae4006e9a0b938bc9ee53056"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.4.5-1"]
+commit = "753f644e5836325951665953d788ecc423ab0817"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.4.6-1"]
+commit = "a2cca593b07f0c821f425426189e96aedbe9ab09"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.4.7-1"]
+commit = "47ecab46b7c8a51baf8c1411861e9480980974d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.4.8-1"]
+commit = "02e5b0e19e63945a112744d09fe3a9fa271830fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.0-1"]
+commit = "f5ed2be80ea27d7fd2dd5cd81f22c2568f8586f9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.1-1"]
+commit = "61ce2a72e21b3a17486e4414758f658ec5ea1bc5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.10-1"]
+commit = "911be75f793f742a0469a7ce8db9e6d0a4698341"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.2-1"]
+commit = "0f4e54e0e8712945fbe21818ebaf8d9f269f17e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.3-1"]
+commit = "45143413dccbe6f43505c7fa1d2da15105eb18be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.4-1"]
+commit = "1bce9ba860de5571fa074cd675cd5161afdfa786"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.5-1"]
+commit = "77bce66f9e1e6a694603d4e4e05495d90ebdbfc5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.6-1"]
+commit = "81db8a40687a0180c06e983758de92d481bf331f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.7-1"]
+commit = "c78231b41237176476a44b0e22d6beb187f24a3a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.8-1"]
+commit = "4fdcda1d60c893c13f4eb63d15d2d99b973b5cdb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.5.9-1"]
+commit = "0a1d470df21e88d971b6b1b712eb3ebfe7c20233"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.6.0-1"]
+commit = "3945eedfbc1229572854132684c4c0e9e7e54c9a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.6.1-1"]
+commit = "e529868f6a5b678c844f3b61e2903b0c2de9086a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.6.2-1"]
+commit = "83fe4354fae02099ae3a685edfdb5f26ed4eeaaf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.6.3-1"]
+commit = "13b45d1e88961ad583218d2e939a3c8a64c6b327"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.6.4-1"]
+commit = "961e5352368d9c59e179940e4d843217bd71a75f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/2.6.5-1"]
+commit = "558279bb23a4a341a59d9c20b3f4c0d42da2caa3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/3.1.0-1"]
+commit = "0ee75f960758965c32332ca0f0134a5f177a64ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.0.0-1"]
+commit = "32b4c38ffaee6beca085b144264327778cd35c94"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.0.1-1"]
+commit = "6a4d08f71fe720ad228fc35365dd7cbe33fd9a60"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.0.2-1"]
+commit = "b4a12a4576557eb23451dc802fed603c918d88dc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.0.3-1"]
+commit = "2c94f2336795571bbc545afb83f05dd4534ecd1a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.0.4-1"]
+commit = "0e827f7c7d9085b5f82553ee5e243a231dc296fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.1.0-1"]
+commit = "e16e5d016537b4da571dcb25362e17f1a19130e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.1.2-1"]
+commit = "9badb0c750cce1eedd374def4a271ce88f3b19b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.2.0-1"]
+commit = "ba0c93a584db7fa1a0724dac8a55af8cf28a16b0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.2.0-2"]
+commit = "6ab34c0deb169602a3a085a8751fc87e1cbd10ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.2.1-1"]
+commit = "212ea16e6a708a19bc49ac53045e14da78eb98c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multires_image/4.3.0-1"]
+commit = "24a63bedddde13b1bc03c88ebbc49985918f993f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.3.0-3"]
+commit = "1b3beab509ebdbe12474ad403d078ff79bc7441a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.4.0-1"]
+commit = "55623d03774c4a067ca9183cff2fecd4923e5a9d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.4.1-1"]
+commit = "7aa14df25a3cf5192d4ed705f76bf2a7659536a5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.4.3-1"]
+commit = "73ecd90d1cab837ad85ab51c5ef346339c19599a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.4.4-1"]
+commit = "73a535c3a0da6180ea6ca2b0e7423b2aa9c69976"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.4.5-1"]
+commit = "bd0fb618a4436e722a3ed5f1b129c6c93226e5e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.4.6-1"]
+commit = "be4cfe2f8f9dc4ef2f3316d0fa2a8081a19aeb74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.4.7-1"]
+commit = "60a5ec55a57553e3134cf5abce87f23e2c72643e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.4.8-1"]
+commit = "8bede08cc1f75750b35fca319605e4bd0c81dd6d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.0-1"]
+commit = "a837ed730cac3d2bde0e8cfe876ecfe4758f3b32"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.1-1"]
+commit = "1f6f7afe34f3cb9ed05af976cbe343a0e1d78cf2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.10-1"]
+commit = "dc0753067b4e0e8f439851db793ca59951496036"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.2-1"]
+commit = "ce4d36f78967c52b626c1cc6629ce2e47145da4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.3-1"]
+commit = "bbd83989f1274588a5dd2f5f4b985085c38125b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.4-1"]
+commit = "8dcd4e0aa9cf470e659a46cfd8b7c3ac7230b070"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.5-1"]
+commit = "4d4688e7c63791c6080d0e7f988ec1e09fbe77ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.6-1"]
+commit = "e37287a005babbfa566275156f6757f8d330067f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.7-1"]
+commit = "5facced941eb2405eadbeddecc1cca4774115c3a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.8-1"]
+commit = "ed94bcd97c1692063c957d5dbbe4b682dc447336"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.5.9-1"]
+commit = "b42efb2ac87e158c500843da2837fb4153a1ca16"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.6.0-1"]
+commit = "b7ecd6d3aeade922fa360b92c4868405a5ac91fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.6.1-1"]
+commit = "584a7b4f4b9b82205dffffdef3973f912a929f80"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.6.2-1"]
+commit = "6540ebcb0e65b7d9c3b06f5840d8fef931cb6605"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.6.3-1"]
+commit = "478741fd5b5e3be25e56ec348353934f700fdced"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.6.4-1"]
+commit = "2bd93d25965bb3c57ff0cb4e0f3e99a1e768d6c0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/2.6.5-1"]
+commit = "0f0b4184b78d688cfcb18ae40963b58998f5fc34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/3.1.0-1"]
+commit = "4774d4906d0e6dab900041d3de24186b68de8a7a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.0.0-1"]
+commit = "c55f91628e239876b05b84573c948a23fc77681e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.0.1-1"]
+commit = "710a793157d371e78fa1b783c943518337cd2750"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.0.2-1"]
+commit = "0d4a5a7727f0fbd4ce1889b95cf5f6aa66fb5234"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.0.3-1"]
+commit = "9a900da0d9691307e6145646edc7457e93068327"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.0.4-1"]
+commit = "f8a9be3e81ebef68a6e9b426e83dfc4626104ea9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.1.0-1"]
+commit = "94f4acc4484212864b7fbcacd27880fb8c037195"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.1.2-1"]
+commit = "1fe842435b5cc8737e8a58007176b1e33f1877c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.2.0-1"]
+commit = "8d9ea0610222d0ce330ae0b10154430697ffc1a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.2.0-2"]
+commit = "dbe5cba0b624ae253990196b8f7d99f17d29774d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.2.1-1"]
+commit = "ac564275e3497c432cde63e2d60a63841ba37a14"
+seen = "2026-12-20"
+
+[tags."release/jazzy/tile_map/4.3.0-1"]
+commit = "a8071cf0ff66845598da890e4a0620458055a07a"
+seen = "2026-12-20"

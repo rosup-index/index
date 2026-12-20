@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/iceoryx-release.git"
+
+[tags."release/jazzy/iceoryx_binding_c/2.0.5-6"]
+commit = "cd93f6a8b8a0aba7828db592fca2a61065227605"
+seen = "2026-12-20"
+
+[tags."release/jazzy/iceoryx_binding_c/2.0.6-1"]
+commit = "6237cfaf326c4f4c7f52ec205cfc875e77a27dcf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/iceoryx_hoofs/2.0.5-6"]
+commit = "2f62692079fe655eb34a51b2c22c2a8555b2a132"
+seen = "2026-12-20"
+
+[tags."release/jazzy/iceoryx_hoofs/2.0.6-1"]
+commit = "1798c560d532862fd1ff6dc4fe468643274f6e88"
+seen = "2026-12-20"
+
+[tags."release/jazzy/iceoryx_introspection/2.0.5-6"]
+commit = "8fb32f968a3828199e8fbe8086d9eea445d3942a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/iceoryx_introspection/2.0.6-1"]
+commit = "4917f9b5656f260fb9eae93e6976fa5061aef01a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/iceoryx_posh/2.0.5-6"]
+commit = "0bdf67fa301f17d3d141f07f6a038018ace95953"
+seen = "2026-12-20"
+
+[tags."release/jazzy/iceoryx_posh/2.0.6-1"]
+commit = "c82b9046433716005cc688977c3505e6ece248b2"
+seen = "2026-12-20"

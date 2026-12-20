@@ -1,0 +1,441 @@
+url = "https://github.com/ros2-gbp/examples-release.git"
+
+[tags."release/jazzy/examples_rclcpp_async_client/0.19.3-2"]
+commit = "22ebdcd852d59a81ed5bba17d854734b9773e314"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_async_client/0.19.4-1"]
+commit = "8a61aae631e4a7b75eaec9385bf64d272e487dc3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_async_client/0.19.5-1"]
+commit = "9e069ba22dc284c87bbcff8dff7d82973726a34d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_async_client/0.19.6-1"]
+commit = "d71139318aa399bae6f258dea79212155e10ab97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_async_client/0.19.7-1"]
+commit = "596bb266a1afc5387dbc0078f828e23033447f55"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_cbg_executor/0.19.3-2"]
+commit = "1ef564d1d8e913129539174241b165e96557a394"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_cbg_executor/0.19.4-1"]
+commit = "59a1ddcd3150eb580a593adb64d43f384191df5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_cbg_executor/0.19.5-1"]
+commit = "23527dce7fd63d96ab1dc9d0c29da1047f3199bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_cbg_executor/0.19.6-1"]
+commit = "cafed7bc8cf528d7d8ec565af8a83d7b802ebebe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_cbg_executor/0.19.7-1"]
+commit = "38190730d15be3b1e79a1df0a702d6313a3af9b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_action_client/0.19.3-2"]
+commit = "a566985931ae8cb68bc55a33198e34a8fbdc399b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_action_client/0.19.4-1"]
+commit = "fddd31813cf15e39e787379c6669bd5f36a984f3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_action_client/0.19.5-1"]
+commit = "b00129689036304b803314da7de3c0caddcabbc7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_action_client/0.19.6-1"]
+commit = "7d1ed4cdc407f0475047bb0167be677ebf753cd4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_action_client/0.19.7-1"]
+commit = "0a1737dbff0c6e41893ec3c5ce89f9c2866b4252"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_action_server/0.19.3-2"]
+commit = "ea7525224d802f0bd58352d8c93e89c340022b8c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_action_server/0.19.4-1"]
+commit = "afc6fa81d44132e10e507fb1ced443ff8a6b9eea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_action_server/0.19.5-1"]
+commit = "7d416bfb87a95e0cfe2040e65e4aa5b14c71528a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_action_server/0.19.6-1"]
+commit = "4f6d16c8e7bc375d7e190fb842bc79ffc1b97756"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_action_server/0.19.7-1"]
+commit = "1a1dfdfc911c26cd79b26e5c3e5d7e9461ba41e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_client/0.19.3-2"]
+commit = "e9fa944f36951da25b00b171c40c7bd91a1c2fd1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_client/0.19.4-1"]
+commit = "ec48e85fd9500302ef911a6c8e8083aea9134d67"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_client/0.19.5-1"]
+commit = "e401f90d52504ad57f4f80958b66a264a9d22500"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_client/0.19.6-1"]
+commit = "234f40b09546dff8c73b56685e680e4f09ea278b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_client/0.19.7-1"]
+commit = "0a6bc405f10470ad27b48ebd0639a883588ec36b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_composition/0.19.3-2"]
+commit = "468e7b14a1bd2ddb01b230f4fc155ecfd5c2ce11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_composition/0.19.4-1"]
+commit = "403504eef1104799cb560b86188f34d8b70a46d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_composition/0.19.5-1"]
+commit = "257209ed422f67b16099fa09e12d557d9a852013"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_composition/0.19.6-1"]
+commit = "63b5f9a5f07560015f6480a511bc12446e795f03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_composition/0.19.7-1"]
+commit = "13bcb4fd58af81a4e7d95c73892283c8569c34a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_publisher/0.19.3-2"]
+commit = "a9a6d5c79474fcb7a46341e0c703d4f3789d35df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_publisher/0.19.4-1"]
+commit = "2efab9be76af3b788ee8f06a3f43fdf36bc71461"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_publisher/0.19.5-1"]
+commit = "a11f6e7329155ca0b82b42aaffe1d9df3a55125c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_publisher/0.19.6-1"]
+commit = "51470307ca578e0b6ddafd381fd243c8a87c728b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_publisher/0.19.7-1"]
+commit = "98d9dda42050eefcc123ee67768075632164cf99"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_service/0.19.3-2"]
+commit = "b6e4d5ad76c1314ceb1bff89662b98000491c054"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_service/0.19.4-1"]
+commit = "7608f6207925ceaec3e0ad3a65d7e1a5cbbd663f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_service/0.19.5-1"]
+commit = "9aca4a947daf6e32af6a099d4769aa7b33b4a386"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_service/0.19.6-1"]
+commit = "e95a253b037165295654906724c86513c514786d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_service/0.19.7-1"]
+commit = "f330fd46e2e6eaa27cfb8d58031338eeeca4098a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_subscriber/0.19.3-2"]
+commit = "ceb49b8b6e22215acdd31e7b6fb4b338e22c8949"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_subscriber/0.19.4-1"]
+commit = "51085a7cdc7e60d40c5f523e193748e79d1b9dba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_subscriber/0.19.5-1"]
+commit = "bb23871b91a021d8038b11c73e2bda83258d5473"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_subscriber/0.19.6-1"]
+commit = "b6be3d35cae4086e4b4a25acc4956e3f5154dcd4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_subscriber/0.19.7-1"]
+commit = "56e5f81a3a400c9f0158570d3701372ddda4e63c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_timer/0.19.3-2"]
+commit = "46c336af5451f509d1fe534323d298a66f2501af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_timer/0.19.4-1"]
+commit = "8ccfde6efcf379fe568a24dfd552ad2eef07003f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_timer/0.19.5-1"]
+commit = "11fb0239bfbff9e6bc77808369225e6127dc771e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_timer/0.19.6-1"]
+commit = "ac8b7c224ac07a4e891077a98594ec953d366408"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_minimal_timer/0.19.7-1"]
+commit = "b27d99f78313729eddb8eabaa722847d5c345539"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_multithreaded_executor/0.19.3-2"]
+commit = "3e27075163826be9daa66544c943e0976d6900c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_multithreaded_executor/0.19.4-1"]
+commit = "198bc59389c12b3dcd106d51cacdc722d6afb5d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_multithreaded_executor/0.19.5-1"]
+commit = "4d1cc0f7aa5c19f9bcc05e37cdd437b5c132d479"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_multithreaded_executor/0.19.6-1"]
+commit = "7438735b3551894c0a9bb1ae674500e5e536c47d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_multithreaded_executor/0.19.7-1"]
+commit = "3582adc745ef65c66b58eba367305537429aaf35"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_wait_set/0.19.3-2"]
+commit = "f67527c51785f38616961738e797f6a0711ffd30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_wait_set/0.19.4-1"]
+commit = "07cecbcdc765f817583332f6cd674f5dc462b940"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_wait_set/0.19.5-1"]
+commit = "6d4e9aba87e5d9322d62241c0994321c67feec52"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_wait_set/0.19.6-1"]
+commit = "6a33fdd78e6772a3a7442906f2f2f5e4d7dab840"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclcpp_wait_set/0.19.7-1"]
+commit = "7936f4768f2a990a1d6e9c933401c4980b630eb8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_executors/0.19.3-2"]
+commit = "1dcadad3242106d8055971869841abc4143e6ccd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_executors/0.19.4-1"]
+commit = "3cd171437d698a92f9e5a2dae9b1ea9514e156f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_executors/0.19.5-1"]
+commit = "baaf0d0b531c870dbe52d66449c68e8486f06fa3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_executors/0.19.6-1"]
+commit = "cd79557951b51eade961a38eddb2337725ef91ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_executors/0.19.7-1"]
+commit = "a140e021bb95bf7b9bbc144c99d49283518d28cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_guard_conditions/0.19.3-2"]
+commit = "f1bc2dec46d466940b310ae12af691da6bbaf514"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_guard_conditions/0.19.4-1"]
+commit = "8e9f8d35826ef49362df7a763dd229f27d3b651a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_guard_conditions/0.19.5-1"]
+commit = "c65b074a3f9fe3cf1a30861c68f4663f76f97978"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_guard_conditions/0.19.6-1"]
+commit = "4721e484b0607a23f1b416b5236c5f610437d231"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_guard_conditions/0.19.7-1"]
+commit = "19909b10603ada7b74be8cb2660a8f50e526fe22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_action_client/0.19.3-2"]
+commit = "f2bc6f8f1e1730eb2caf03288e0f1d1be58ba347"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_action_client/0.19.4-1"]
+commit = "3c333603cacbdde270f94bd36697211e18f9e635"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_action_client/0.19.5-1"]
+commit = "8bb1bf52b4b98f770e99eba69a1fe859047328eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_action_client/0.19.6-1"]
+commit = "2a4d113060c4f8fd73a5c9836cf02d622d2a79a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_action_client/0.19.7-1"]
+commit = "701164b0f4f678aaca71312d83613c67261f9f31"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_action_server/0.19.3-2"]
+commit = "8f460382cefdc79099014f17c4c4405c4e2b9d03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_action_server/0.19.4-1"]
+commit = "0bfaa358a63b8bc1f7ecfa7f1db366afe7eb7639"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_action_server/0.19.5-1"]
+commit = "8798db9026fb67cf3e9509ac983c94af8bd04692"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_action_server/0.19.6-1"]
+commit = "a5275f1a2e55c72f5f968233257f42dd9254f854"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_action_server/0.19.7-1"]
+commit = "7d1b96be8a8311c967149353453cd9d56c117188"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_client/0.19.3-2"]
+commit = "8be0ccb5ca947518665ece2f2e041b2e10ea146c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_client/0.19.4-1"]
+commit = "d149821ca87d6608df40eb67fc9625e567a5d1a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_client/0.19.5-1"]
+commit = "6fe2ab2f3901f4d064ab477208c7c4ba2ff55b4c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_client/0.19.6-1"]
+commit = "cdff1372cbfeca90c978b61e922d21a45a6f8010"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_client/0.19.7-1"]
+commit = "18bf9d4ae1271b85cd698195bf81f7da5627f2d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_publisher/0.19.3-2"]
+commit = "dbbaae405f4851513a5f0e05399c415f6d411cee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_publisher/0.19.4-1"]
+commit = "46e87448dadb5671d4688a05ecf121c0c03abab9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_publisher/0.19.5-1"]
+commit = "dcf3947173058f83532f07336614c5b1b65d94c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_publisher/0.19.6-1"]
+commit = "4c0fa852fccd29142fa3fb12db336f25f2dd6d20"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_publisher/0.19.7-1"]
+commit = "9cbf97ad9f27c048060791793844b4afb1404a5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_service/0.19.3-2"]
+commit = "ddbbfb8ebf2715d08abb7cab6613348db6b96eab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_service/0.19.4-1"]
+commit = "974f22c135ba13dab49c95d5268e06ecd6d46805"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_service/0.19.5-1"]
+commit = "3c414081588e5afd39727bf7721f77757d9520cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_service/0.19.6-1"]
+commit = "3071985462050a571f31349e9d771e1ad05d08ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_service/0.19.7-1"]
+commit = "0288d6a71d72fb55150a403404f9acff043700e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_subscriber/0.19.3-2"]
+commit = "f879ce93796691e84d2079d3297fd2731a73e9fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_subscriber/0.19.4-1"]
+commit = "7d29ff785559ea11d79ae4e58b24a0d995e96166"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_subscriber/0.19.5-1"]
+commit = "05debe90599728bbaa432997a54f608f07ee403a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_subscriber/0.19.6-1"]
+commit = "0bf9176f0a5e2c03eecb560a739b48315be48799"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_minimal_subscriber/0.19.7-1"]
+commit = "c4ec7976646448c3281e339502573358a0ff66b4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_pointcloud_publisher/0.19.3-2"]
+commit = "35ffb0ecf213e9871d9c9a7a528ac60dc6f6db74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_pointcloud_publisher/0.19.4-1"]
+commit = "2d3126625922b57bdf5e07a97d251ce3678a6377"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_pointcloud_publisher/0.19.5-1"]
+commit = "aa6fa6f3f00e419e0b4c416998c55cf10f40dd92"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_pointcloud_publisher/0.19.6-1"]
+commit = "2ec5ba068d13c8f9a188c36e4567ebc6e8380c35"
+seen = "2026-12-20"
+
+[tags."release/jazzy/examples_rclpy_pointcloud_publisher/0.19.7-1"]
+commit = "0b1833ca60c134954a7c864d1bf65dcf94e8ee58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_examples/0.19.3-2"]
+commit = "2aab5dbab42d18a5fca2602de474e450a399faed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_examples/0.19.4-1"]
+commit = "c2236ee11ef8f07bccd6904e0db1d6579fd030d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_examples/0.19.5-1"]
+commit = "97701a8eb927facf430382b3ffcf2c11e73c6c7d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_examples/0.19.6-1"]
+commit = "1d734b9e0100019da76fb7e0807f6e7e0be1fb6e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_examples/0.19.7-1"]
+commit = "35b306f50bb4bcc12044b55d66a0441126df8a23"
+seen = "2026-12-20"

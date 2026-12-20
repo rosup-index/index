@@ -1,0 +1,81 @@
+url = "https://github.com/ros2-gbp/nodl-release.git"
+
+[tags."release/lyrical/ament_nodl/2.0.2-1"]
+commit = "96fc00cf7e6dad410417d2501f946333f5343699"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ament_nodl/2.0.3-1"]
+commit = "51f24da174342a26881460aae4d9f4da0393ee58"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl/2.0.2-1"]
+commit = "0642e9a2637fc260100a106c1b82948fcf0db91b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl/2.0.3-1"]
+commit = "e8d12e64712fa82fa2972735e96026afe4f52a66"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_common_interfaces/2.0.2-1"]
+commit = "9a266a1845c7c1cdd28ede854a7512143e550985"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_common_interfaces/2.0.3-1"]
+commit = "ba52a2882438973ed3ad64c7d445981592de0916"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_conformance/2.0.2-1"]
+commit = "608a9744b2bc97e2b05cbe1fd62847d4e226b886"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_conformance/2.0.3-1"]
+commit = "8defb7095440c4d27b0d5af385a1ceca2a0f8b9f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_docgen/2.0.2-1"]
+commit = "5f1d2e02476e5d8359a3c957200b31d22e9086fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_docgen/2.0.3-1"]
+commit = "34e8220a11e97a954afb3c5c0886c8852d94d068"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_generator_cpp/2.0.2-1"]
+commit = "c3bd631f5e52f3341f8a0439c39c8a551b93bf25"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_generator_cpp/2.0.3-1"]
+commit = "b4d45900bb816b0b958eae04bfb6cda712cfb83f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_observe/2.0.2-1"]
+commit = "f1946565ce62d640e65622aa7efc70bcde2a250b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_observe/2.0.3-1"]
+commit = "b5979579607f8ee22e5944b41f2d88c9e306125e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_python/0.3.1-6"]
+commit = "3bd0d86cce5538b9e6359047cef3469ee2b2069f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_schema/2.0.2-1"]
+commit = "e9f56685d177515aa08a2152454cb8e41ebc5ba7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nodl_schema/2.0.3-1"]
+commit = "ab9c263163fc0c92de36673ec00d3398aa193d3a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2nodl/0.3.1-6"]
+commit = "384c9da6602c11fefbaaca317a3fdead84f45707"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2nodl/2.0.2-1"]
+commit = "fd7d7951d664b2f93cf565174a900214fdc78828"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2nodl/2.0.3-1"]
+commit = "0ce9d5735806dd95679dfd6c3fe246c4841560a5"
+seen = "2026-12-20"

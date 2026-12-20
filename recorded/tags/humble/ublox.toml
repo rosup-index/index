@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/ublox-release.git"
+
+[tags."release/humble/ublox/2.3.0-2"]
+commit = "17eb9d28960492c76adb9cd37b41e64ae75a0cdc"
+seen = "2026-12-20"
+
+[tags."release/humble/ublox_gps/2.3.0-2"]
+commit = "798c57e76c5b0441148b22241166acd0c4362558"
+seen = "2026-12-20"
+
+[tags."release/humble/ublox_msgs/2.3.0-2"]
+commit = "5e72a5bf7f568dbc85a65328e1d7905a3f1c4553"
+seen = "2026-12-20"
+
+[tags."release/humble/ublox_serialization/2.3.0-2"]
+commit = "fb78feba0d3bf7c3e525e57c14d0c51ad4188112"
+seen = "2026-12-20"

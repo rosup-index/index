@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/aruco_ros-release.git"
+
+[tags."release/rolling/aruco/5.0.5-1"]
+commit = "9ef32a20402915da4a3febabef80d97c3a59a46f"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco/5.0.5-2"]
+commit = "976d1e693515f2a8ae67bf91d5dfa7c8ca83ebe4"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco/5.0.6-1"]
+commit = "0b6318ed1d1838f5edfadf1a18a378917ece7a5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_msgs/5.0.5-1"]
+commit = "7938091ebd1c7023cfed193add32d60e10f9d672"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_msgs/5.0.5-2"]
+commit = "4d83a2eb77f252e211f80a88e6abbed919c737d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_msgs/5.0.6-1"]
+commit = "aaa90ae434f8c501cee57345cd90eb0437126d0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_ros/5.0.5-1"]
+commit = "07d2d907f4813678461bd2e3a9feb45682e7c975"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_ros/5.0.5-2"]
+commit = "79df3acc80e22dead596212dd95cb25d91c2d72c"
+seen = "2026-12-20"
+
+[tags."release/rolling/aruco_ros/5.0.6-1"]
+commit = "f060594fede9a6216f02e64c59212c0eec007829"
+seen = "2026-12-20"

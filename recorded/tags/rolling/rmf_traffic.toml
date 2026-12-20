@@ -1,0 +1,125 @@
+url = "https://github.com/ros2-gbp/rmf_traffic-release.git"
+
+[tags."release/rolling/rmf_traffic/1.3.0-1"]
+commit = "89eb04c361a59436a8a4a81c57395f41cd3ca2de"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/1.3.0-2"]
+commit = "3b46613e4be634109954fef70a94063ab8df4abe"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/1.4.0-1"]
+commit = "82d7639e6bc92904663ca0d57f0604e16d0f7890"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/1.4.1-1"]
+commit = "8ee51657df51821b60fa81c6c2d61f6f2f201540"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/1.4.1-2"]
+commit = "8d67777e21b2cb8ca9cd86fa2a03c0867229d761"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/2.0.0-1"]
+commit = "4bdb629bb0665e127fc1661e348804653c79fe30"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/2.0.1-1"]
+commit = "30ddf0f7f731ed86363369f74d95d0a081718050"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.0.0-1"]
+commit = "72dc5d6d8a6fd80c2174adde24ae85a5ed5b6a35"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.0.0-2"]
+commit = "190e2690b75a4c2146c569081a480fcfbc73ee52"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.10.0-1"]
+commit = "940ec53cea5b24b55dda04eed47805b350363d6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.2.0-1"]
+commit = "8f74c5da7e9ba709e1601134ef85714a8e4ff4c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.3.0-1"]
+commit = "6871f2aec7b5f75268a6b07b21ad171898a54875"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.3.1-1"]
+commit = "d13de4f29acdca797b11614825eedb5e9cd71c31"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.3.1-2"]
+commit = "e5a274c71a2aba67774541403010eeaab5cf6de5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.4.0-1"]
+commit = "115cb3d6e520330da26430f58a4d87bba028ec61"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.5.0-1"]
+commit = "342afdc1a0b5c7066dfacd13570ae2b1c6961cc6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.7.0-1"]
+commit = "50455b06909cd5d05150b74251a73b401911acfd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic/3.7.0-2"]
+commit = "e1e4d5369f351b75945a797c06ecd55be8572b6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/2.0.0-1"]
+commit = "1980d19ce038b6a444367ab2ab83632933c3f866"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/2.0.1-1"]
+commit = "33bc8191fc4d7b4521e7c9c8894c4e8f7690b434"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.0.0-1"]
+commit = "dfbafb4ab8df8f677efe4a040c13d5086598d4df"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.0.0-2"]
+commit = "6bf5d6e5b9467cb2a78fb9e349bf98215497e335"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.10.0-1"]
+commit = "036e632158df74e0aaa8a9204cccf7bd29c54074"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.2.0-1"]
+commit = "d4aa9013f17fc4573607968556e08ae94dd2f125"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.3.0-1"]
+commit = "cdc56f87e07ec1319baef16ab9ff297480780bd1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.3.1-1"]
+commit = "e4e8d42032223b5e69f2ccb68bd43ac07fbd4412"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.3.1-2"]
+commit = "0b8151746b6206ac1f3b9207e1e2edb83e35958a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.4.0-1"]
+commit = "50b6ef2d854e46b63e2d744562e2b325aff8417f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.5.0-1"]
+commit = "e6c63ecd527d860a45610eb7fa60dd6e69582def"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.7.0-1"]
+commit = "9d2d345270cfca927a7f54ba34e367ad1e90db2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmf_traffic_examples/3.7.0-2"]
+commit = "1ad4a0cc1c7250ecc93af2309f804162e8a381cf"
+seen = "2026-12-20"

@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-mp86-55qw-3rfh",
+  "modified": "2026-11-25T08:09:36Z",
+  "published": "2026-11-25T08:09:36Z",
+  "summary": "Memory exhaustion from unchecked lengths in message deserialization",
+  "details": "Notes: The Debian/Ubuntu packages `robotraconteur` and `python3-robotraconteur` are built from the same source and are\naffected. Affected code was confirmed in every release tag checked, back to v0.9.0 (2019).\n\n## Severity\n\n**High, CVSS 3.1 7.5** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H`\n\n- AV:N / PR:N: messages are parsed as soon as a transport connection is accepted, before any service session or\n  authentication. Messages from an unauthenticated peer are limited to 512 KiB, which is enough.\n- A:H: a small message can make the receiving process allocate, and in most cases zero-fill, up to 4 GiB per field.\n  Repeated or concurrent messages can exhaust the memory of the host. A failed allocation closes the connection.\n- No confidentiality or integrity impact was found.\n\n## Weaknesses\n\n- CWE-789: Memory Allocation with Excessive Size Value\n\n## Description\n\nRobot Raconteur messages carry lengths and counts for their fields. The message readers in the core library used\nthese values to allocate memory before checking that the message actually contains that much data:\n\n- **Strings (message format version 4).** Metadata and data string lengths (up to 32 bits) were used to size the\n  string before the remaining-length check, in the asynchronous reader and in the synchronous reader path. This\n  covers all string fields, including string table entries.\n- **Numeric arrays (asynchronous reader).** Arrays were allocated from the element count in the message before any\n  size check. Complex and boolean arrays are also zero-filled.\n- **`Extended` header, entry and element fields (format version 4, both readers).** Sized from the wire length before\n  it was checked.\n- **Nested element lists and version 4 entry element lists (all readers).** Storage was reserved for the wire count\n  (up to 32 GiB of address space) before any child element was read.\n\nA message of a few bytes per field could therefore make the receiver allocate gigabytes. Version 2 string lengths\nand counts are 16-bit, so they are not affected in a meaningful way (at most 64 KiB).\n\nFor the new length checks to be effective, the asynchronous reader must also compute the remaining bytes of each\nmessage section correctly. Two defects there are fixed as part of this advisory: the version 4 header size from the\nwire was used as the header's limit without being checked against the message length and the current position, and\nthe remaining length was computed as an unsigned difference that wrapped to a very large value when a malformed\nmessage moved the read position past a section limit. Either defect would let a short message pass every length\ncheck. In released versions these defects only meant that section boundaries were not enforced for the rest of a\nmalformed message; no separate impact was found.\n\nWho can trigger it: any peer that can open a connection to a Robot Raconteur transport. On TCP this is reachable\nbefore a service session exists, with no credentials. The asynchronous reader and format version 4 are the default.\nA malicious service can trigger the same allocations in a client that connects to it.\n\n## Workarounds\n\n- Restrict network access to Robot Raconteur ports (by default TCP 48653) to trusted hosts with a firewall.\n- Requiring TLS or user authentication does not prevent the issue: the messages that trigger it can be sent during\n  connection setup, before authentication.\n\n## Fix\n\n1.3.0 checks every length and count against the remaining bytes of the current message section before\nallocating. The asynchronous reader also rejects a version 4 header size that lies past the end of the message or\nbefore the current position, and rejects any read that has moved past the current section limit. Messages that fail\nthese checks are rejected with a protocol error and the connection is closed.\n\nFix commits:\n\n- [`e365de0b9f`](https://github.com/robotraconteur/robotraconteur/commit/e365de0b9fbce2a3778528399bcd4ea881af4bed) \"Check wire-supplied lengths and counts before allocating\"\n- [`c023c4490a`](https://github.com/robotraconteur/robotraconteur/commit/c023c4490a93e6f5f4585653b9e1e37b06c0b4b0) \"Check the v4 message header size in AsyncMessageReader\"\n- [`0da5e364b1`](https://github.com/robotraconteur/robotraconteur/commit/0da5e364b1885c4b240fd64b9ef5b647231b5790) \"Reject reads past the section limit in AsyncMessageReader\"\n\n\n\n## Credits\n\nReported by Ugur Celik (@ucsurf). The related issues covered by this advisory were discovered during AI scanning\nusing Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-mp86-55qw-3rfh"
+    }
+  ]
+}

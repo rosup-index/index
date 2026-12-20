@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/flir_camera_driver-release.git"
+
+[tags."release/lyrical/flir_camera_description/3.0.4-3"]
+commit = "7bd42c8ba1ed4249f401de156967ffc39c899f64"
+seen = "2026-12-20"
+
+[tags."release/lyrical/flir_camera_description/3.0.5-1"]
+commit = "9e60e59759a8561069e1dafa42313fd9f62dc9eb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/flir_camera_msgs/3.0.4-3"]
+commit = "9bd53b132cf7e0e0b3548b182d0d5da7ebf5fc3e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/flir_camera_msgs/3.0.5-1"]
+commit = "53407ecd9be51dc783d32d1f9607d8551109df73"
+seen = "2026-12-20"
+
+[tags."release/lyrical/spinnaker_camera_driver/3.0.4-3"]
+commit = "65bbf11b0652be269ccf25859ab5a252984743b2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/spinnaker_camera_driver/3.0.5-1"]
+commit = "90da992aed51467a7055153bf0a0eb489c19c9b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/spinnaker_synchronized_camera_driver/3.0.4-3"]
+commit = "491cb87d62e3df36d7849600a2d14511d9ace1ab"
+seen = "2026-12-20"
+
+[tags."release/lyrical/spinnaker_synchronized_camera_driver/3.0.5-1"]
+commit = "56a620d8557200ed66f4a8eb1c20ebbe8967c3ca"
+seen = "2026-12-20"

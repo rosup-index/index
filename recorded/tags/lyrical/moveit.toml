@@ -1,0 +1,657 @@
+url = "https://github.com/ros2-gbp/moveit2-release.git"
+
+[tags."release/lyrical/chomp_motion_planner/2.14.1-3"]
+commit = "4280d5b587f170051e4e22f6f8df4ce63af4364a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chomp_motion_planner/2.15.0-1"]
+commit = "6ad94d3be60293a581f9a094cda4375f99e46633"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chomp_motion_planner/2.15.1-1"]
+commit = "ba3849dcc2d8942d473ec14109ec3bcbc418ebe6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/chomp_motion_planner/2.15.2-1"]
+commit = "31f6d9eebebc8d91576ce13bb90115aae128e4b7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit/2.14.1-3"]
+commit = "5e5e5c70daa3e1f1d583bd88f21d8ec01fc75b09"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit/2.15.0-1"]
+commit = "6793b22f9d1a20a83fabcacb2787ddb54d177be8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit/2.15.1-1"]
+commit = "a0143e61c45586ee3bd03f5e1f41b664d14bf270"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit/2.15.2-1"]
+commit = "3732c973b53df8dfb74f37ebc613bfa431c891ba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_common/2.14.1-3"]
+commit = "39af4b92928217a7abe676d06c02611184e116fc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_common/2.15.0-1"]
+commit = "e5293cc2028bf5ad475a3be55b2c18c2223096ce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_common/2.15.1-1"]
+commit = "cbc87db29f25f43c777d8a0c9b12734b54f3e584"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_common/2.15.2-1"]
+commit = "f872b6e670a609bfe7937061a887e238bf713c42"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_configs_utils/2.14.1-3"]
+commit = "b59d4f5cab19a92120a0ae8e5f5d1fd215bd076f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_configs_utils/2.15.0-1"]
+commit = "5d6f1ab370003adaff2905749dcdd7e7f2f696b6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_configs_utils/2.15.1-1"]
+commit = "eb3df58b01d0d370731c5166b0099da3a66c99a4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_configs_utils/2.15.2-1"]
+commit = "b502446461aae1b9e572b208e27037accd146494"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_core/2.14.1-3"]
+commit = "ca0cbc11d3abb79facb4aa2001f42b4db38fc206"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_core/2.15.0-1"]
+commit = "5508e8089c963ebf5f1e7b39605b28819c2d56f7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_core/2.15.1-1"]
+commit = "d27f9826afe3cc29137ed174085b34eb15c19007"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_core/2.15.2-1"]
+commit = "b36117b178427c9657782debb91e1de27e842bf2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_hybrid_planning/2.14.1-3"]
+commit = "4a80dc7541d0f17cb9423a4dd037e8850e1da5ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_hybrid_planning/2.15.0-1"]
+commit = "a8df3ab3798b96b63528d184d5b879c49666a8c9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_hybrid_planning/2.15.1-1"]
+commit = "3380817188397847fbf480a9999276a7c146c614"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_hybrid_planning/2.15.2-1"]
+commit = "c76326fcf55df3929fdcbb12620d9dfa7dd52a9d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_kinematics/2.14.1-3"]
+commit = "daf3ec116b02f7ea28ad97781ed01fedddc2da70"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_kinematics/2.15.0-1"]
+commit = "006c2a0ff13d5dd9d3985b132f7afce420e3529c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_kinematics/2.15.1-1"]
+commit = "80772986fca13fa7bc6f25a09d71980af9b15552"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_kinematics/2.15.2-1"]
+commit = "fa2b6dc37d55f95db8d47a847393f52f84ddbece"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners/2.14.1-3"]
+commit = "2ea66dfc2f189a05da2668485caa95eb63a8e8ea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners/2.15.0-1"]
+commit = "92c01817c853a7b1c87460481378a5dbc4b8edd6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners/2.15.1-1"]
+commit = "4c6a97742f73cb6f9ba55f67761d00954ff8768c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners/2.15.2-1"]
+commit = "55d4e5af9f9b7aac2ba93d67c597576d230b6cb3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_chomp/2.14.1-3"]
+commit = "05ef6e86199259f1b0bbf9cf60f6a1a507693462"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_chomp/2.15.0-1"]
+commit = "212316573528f370b22d4d683ebbbe03c6bf6582"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_chomp/2.15.1-1"]
+commit = "9d7588ac5c0bf030e0e23d7a88a6ca677d588241"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_chomp/2.15.2-1"]
+commit = "8f20a873b0433a5a258ff2e843742576efa6cfb9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_ompl/2.14.1-3"]
+commit = "4f6740433f30f164c1626d8b0ee6acd419ea3eca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_ompl/2.15.0-1"]
+commit = "5c207c74e30eb35d04f86247f64f159a4b6be9c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_ompl/2.15.1-1"]
+commit = "e9d340f1b17732729b91f36479ad727d0dba2cc9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_ompl/2.15.2-1"]
+commit = "b83ba86fd113e928532a55922880e3d40d0dfbbc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_stomp/2.14.1-3"]
+commit = "cd45fdff7237f2e6e82b139a05678d2234cd36b7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_stomp/2.15.0-1"]
+commit = "20016d15d6089172a86894e104b4a22f28bfa056"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_stomp/2.15.1-1"]
+commit = "d6488099543ebfec0f7d4166f9529fdf09621322"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_planners_stomp/2.15.2-1"]
+commit = "49f3021afc6a094b57f5d7dad250c07607b44ea1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_plugins/2.14.1-3"]
+commit = "1259f78d34ae196354a0930d599793405ff0b020"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_plugins/2.15.0-1"]
+commit = "80ae80326995bff9510fdd32ca8bb91d016bee0c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_plugins/2.15.1-1"]
+commit = "ee9d80ac2c5f464388e5a2d248881ad622da5ae1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_plugins/2.15.2-1"]
+commit = "f17dcb38f0bbedfdbd8714c16dc86ddbb87a384b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_py/2.14.1-3"]
+commit = "523f01987fbe93eadc4bcf9f512b92c6524216ec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_py/2.15.0-1"]
+commit = "f22f7b1b6bbd815b3a1a033259ed3e5c2fa4049c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_py/2.15.1-1"]
+commit = "82ff2d939c494aac1f8a29d12e76a1ece82590bd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_py/2.15.2-1"]
+commit = "62ead95479ea5093f6959fc4c4b0c19cf5870af4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_ikfast_manipulator_plugin/2.14.1-3"]
+commit = "12a3cc174715f0e1121694c2888a7d0be5fe2cd6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_ikfast_manipulator_plugin/2.15.0-1"]
+commit = "7db7bc1255195ee6f8a84d705303614481202e15"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_ikfast_manipulator_plugin/2.15.1-1"]
+commit = "10f36fdaf867842209d0234af91ef0e56231ba7d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_ikfast_manipulator_plugin/2.15.2-1"]
+commit = "770771c8b9eb9e97764d84d53b0e2862e94eb5d5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_moveit_config/2.14.1-3"]
+commit = "3969dee215b9267e03a5ce887e37b097458b61c6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_moveit_config/2.15.0-1"]
+commit = "21032a3e8ffa0721b974486d8d8ae14fbd8c71e1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_moveit_config/2.15.1-1"]
+commit = "c976916c33de0cd3fec9799e3d6bac190c5e095e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_moveit_config/2.15.2-1"]
+commit = "88d3e323539a1aec50b895099d0689f216521f31"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_pg70_support/2.14.1-3"]
+commit = "f63f1e49b471b4dfb285a160a1c944292d98d7f4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_pg70_support/2.15.0-1"]
+commit = "4758e7cdaa6a7a9f743b790aaae9901e8145e5e4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_pg70_support/2.15.1-1"]
+commit = "5b40942720572c8ecb8f72c67d69b2022101cb57"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_pg70_support/2.15.2-1"]
+commit = "90ebe2ba0b02fe4e251ed0c2dcef6c3ad13e78b4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_support/2.14.1-3"]
+commit = "e7f5d6d89ca5c23965f5fbc4454ff7914461e408"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_support/2.15.0-1"]
+commit = "bb027f2b2494de1f100ccf926f85d75c2ef37836"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_support/2.15.1-1"]
+commit = "ff154dfc65212fa498eec57a205561bee8a641ee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_resources_prbt_support/2.15.2-1"]
+commit = "4a35310e8421e164aa359fd3b77df88c6b1fbab0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros/2.14.1-3"]
+commit = "9c78a9232fc15eaa45f0c9961751bbc7df82ac20"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros/2.15.0-1"]
+commit = "c24fded830716a313b94eeb8fdc499e961f85f9f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros/2.15.1-1"]
+commit = "7b6221b88e15e9030ff7762f28d8bb19c8453cee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros/2.15.2-1"]
+commit = "2041c711d80396323a85f033b25552683fd7c82d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_benchmarks/2.14.1-3"]
+commit = "2cc1c63bc434fa7f0c3bcebbac167f6d213c2122"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_benchmarks/2.15.0-1"]
+commit = "19dc58a3d2d1a480d2b0f24babbe71ae91aa29a3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_benchmarks/2.15.1-1"]
+commit = "c580ea49269aa0c6378546d2ef8805a0f5dda4d6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_benchmarks/2.15.2-1"]
+commit = "f240da6c5a9b57e889a19cd018521e23887bddd9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_control_interface/2.14.1-3"]
+commit = "e9758865715d0c1af8a9aab2da5261655b3041cb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_control_interface/2.15.0-1"]
+commit = "265dd5898a120de6ab0ab14decbfc2c89a2ed277"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_control_interface/2.15.1-1"]
+commit = "4e24dff7d2aae3cb86a0c5dad3101b009e92231b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_control_interface/2.15.2-1"]
+commit = "8ae449eef9b3e7f783563dfeb1d45a49960b9204"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_move_group/2.14.1-3"]
+commit = "d6d76470fa2097dc0b5195ec84287173fcc19771"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_move_group/2.15.0-1"]
+commit = "d737013b6c43415a139807e94ebe7d7941f19337"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_move_group/2.15.1-1"]
+commit = "bc39c844abae0203f1fcf48b01aedf7e4a8478c6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_move_group/2.15.2-1"]
+commit = "c96505e43b72eac17192c49a163f2d4034a77274"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_occupancy_map_monitor/2.14.1-3"]
+commit = "a7a18dd200b8a7c285d085e6b2202925c4cac60b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_occupancy_map_monitor/2.15.0-1"]
+commit = "a99a76e1b8862048ed193ec3f1098976afd6af95"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_occupancy_map_monitor/2.15.1-1"]
+commit = "d0106e622efa9243c7900ad8639907e9fd227a7a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_occupancy_map_monitor/2.15.2-1"]
+commit = "b1a7d610be5b33c30e07962a2fee72c0565bdf1c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_perception/2.14.1-3"]
+commit = "d5f3a1f361f62c4f5233d91354c14bfbb36873c6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_perception/2.15.0-1"]
+commit = "6a85fe43f30848fde6592bd536fe461d903bb401"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_perception/2.15.1-1"]
+commit = "9bba7cf120eb1b1ba46ab66b169b6f89fbea2b20"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_perception/2.15.2-1"]
+commit = "680e4d7f58ce41619ca1283f57df1bc0d379a756"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_planning/2.14.1-3"]
+commit = "333f6887420917035f02de0690595122936f90f5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_planning/2.15.0-1"]
+commit = "b800bca635dbfc687cc2503870a62c020e68f186"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_planning/2.15.1-1"]
+commit = "357a82fda7a2eba7152c395c74a0be7f477ae5f8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_planning/2.15.2-1"]
+commit = "6f5f652701db63d5ab862ec46bee7e53ec7f32b8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_planning_interface/2.14.1-3"]
+commit = "3b5a0b4086652ec6c0eb11a01cac09d1f4f05615"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_planning_interface/2.15.0-1"]
+commit = "294f038d1e33fb69d4a4d40b30e20e0060573bcc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_planning_interface/2.15.1-1"]
+commit = "4977f2c64009ea95c39809fe1196bd95ec6a4859"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_planning_interface/2.15.2-1"]
+commit = "02259c6d067fbba7ebaeb7cd3b89f8d861629ce8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_robot_interaction/2.14.1-3"]
+commit = "a96f7e7f5676f0eeed553aa8103399fa356ddea6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_robot_interaction/2.15.0-1"]
+commit = "90e6edad2e2916f0b6c1bfbbdc1b2220525564fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_robot_interaction/2.15.1-1"]
+commit = "30a00c7e6a39c3ef4ebe21254a63c3baaf5c3f8a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_robot_interaction/2.15.2-1"]
+commit = "42946029a8b5b3eb4fba2374bd541fe655c05f8f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_tests/2.14.1-3"]
+commit = "2add85683b89bf9c01df264b78ae37fe70e73893"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_tests/2.15.0-1"]
+commit = "c67796f3486c4704f6e3291f3a8b7e86f8019217"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_tests/2.15.1-1"]
+commit = "511b5d3475556877ef2220eb2ad08f7b9ff76da7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_tests/2.15.2-1"]
+commit = "321e4c60421a99c766982150be8b2752de72109a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_trajectory_cache/2.14.1-3"]
+commit = "c4c4a148aea5e74f8ebfb57df5d7b172348098a4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_trajectory_cache/2.15.0-1"]
+commit = "fd2fc0679b7b1be4fe25c067c9de2a1628a6fd2d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_trajectory_cache/2.15.1-1"]
+commit = "57420e258d62b507c9cab4be03f2dce6f07eb333"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_trajectory_cache/2.15.2-1"]
+commit = "a547f87a7d56c9712930bf44f37f2848363256e2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_visualization/2.14.1-3"]
+commit = "ea69f40bae532332c095f9b71db20b6bf950a240"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_visualization/2.15.0-1"]
+commit = "1fc511ecc42e60d69993c0b9cd56767350529f45"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_visualization/2.15.1-1"]
+commit = "40ee949f0c9e7605eff914215bbdd585b313e243"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_visualization/2.15.2-1"]
+commit = "f4ce1f7c6e5726776712378e709b221ebbfdd043"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_warehouse/2.14.1-3"]
+commit = "4f144222512ead1ee97f01ec2177e70ed1ec1961"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_warehouse/2.15.0-1"]
+commit = "36514b673c2f96192463661ffd45040d4a70d68d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_warehouse/2.15.1-1"]
+commit = "8059cfbd9be50d4c0ea66c977ba814d32a6556c4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_ros_warehouse/2.15.2-1"]
+commit = "307d1fa11f188fb8000e75f6360015d3d5427c03"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_runtime/2.14.1-3"]
+commit = "179ba91ca3962c94a73178d2ccd0c315ce4f7994"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_runtime/2.15.0-1"]
+commit = "5bd40576a8d98448a03de7a74971f31c9e23f32f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_runtime/2.15.1-1"]
+commit = "f013973f2bd2835ed3d7efcc019d186ba30bd79b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_runtime/2.15.2-1"]
+commit = "01c6a799f8553850cb9818473e1daef2e043adac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_servo/2.14.1-3"]
+commit = "6ce5ab1ba0a12808f65006f9e8c390afbcbe019e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_servo/2.15.0-1"]
+commit = "87b13454eae3678998e68cba22822a51cdddf3f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_servo/2.15.1-1"]
+commit = "1da82d6798985eb4597409d4090520fd18d7f100"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_servo/2.15.2-1"]
+commit = "bb3c5ae9e3a1efb94545ff2eaa2bfe70c08c432f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_app_plugins/2.14.1-3"]
+commit = "c67670229c97f83c488e061a6b04dd9b29c09ad0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_app_plugins/2.15.0-1"]
+commit = "80cd08a27b10152b76e90a1661b580ca1f680729"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_app_plugins/2.15.1-1"]
+commit = "c2fc5fa27532f0cae5f3d1eb8d84a26a22e2ccff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_app_plugins/2.15.2-1"]
+commit = "d20716e9cf900a722f75437250d0e169815382bd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_assistant/2.14.1-3"]
+commit = "a72fdeb33350b071ca27b87a3b65cae97f4d07cc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_assistant/2.15.0-1"]
+commit = "5dec7a29fa7d7ea5d3e73719c5898aabce9db6e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_assistant/2.15.1-1"]
+commit = "e2f32d9d8df021692ca8348a829caaca39a9f98c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_assistant/2.15.2-1"]
+commit = "0f94611d14a215e0859564f5ad65554db4acf9de"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_controllers/2.14.1-3"]
+commit = "347809d07d8ecb7ddc7af75b9c11c652f950890c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_controllers/2.15.0-1"]
+commit = "ea5f113493c1afe16096637319b033f80f515e08"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_controllers/2.15.1-1"]
+commit = "2e7fd086fc1c2340e99aaaffa5fa5dd314594140"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_controllers/2.15.2-1"]
+commit = "3f128c1e41a1431d41fa1ad8bd8602749f7d677d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_core_plugins/2.14.1-3"]
+commit = "4d66fcc7727e05ae9e84d692fb6840ca819aaaaf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_core_plugins/2.15.0-1"]
+commit = "b3ff0156ad44179119bb491aab44e25784345746"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_core_plugins/2.15.1-1"]
+commit = "3e9a19d31ee1546a25f17a2689b651c8cffe27a0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_core_plugins/2.15.2-1"]
+commit = "5619c4add73c9469c8565fe09f08574b8822d2b0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_framework/2.14.1-3"]
+commit = "a98285e688460bbc6a5422d7a0199e5d5343a494"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_framework/2.15.0-1"]
+commit = "d53d7dfdd07e7cee08044a998408eadba3277e7a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_framework/2.15.1-1"]
+commit = "10e8b540a6eb7d1444b8f5a9e3591351764f076a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_framework/2.15.2-1"]
+commit = "b27100ce7c2a778b4bff25e54c17d87b482b8fe8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_srdf_plugins/2.14.1-3"]
+commit = "b5a8df59d1c213ee2646ad1acde1a874a8d626e9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_srdf_plugins/2.15.0-1"]
+commit = "bae23265ffdaa35495de7d2f36ec438c0510e014"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_srdf_plugins/2.15.1-1"]
+commit = "614b654ba9fa775563e4adb233535fae8a896d33"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_setup_srdf_plugins/2.15.2-1"]
+commit = "051d530db4e6d83f1c3dd3662a1f31a6f2be807d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_simple_controller_manager/2.14.1-3"]
+commit = "f745491bc7eef42b289e185ac93ff19ebcc23c0e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_simple_controller_manager/2.15.0-1"]
+commit = "c734cfc80bd328947e0f634176b3ba5040a5b070"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_simple_controller_manager/2.15.1-1"]
+commit = "5069dd506e89390b34426a6cb9e2b59e0a983bd5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/moveit_simple_controller_manager/2.15.2-1"]
+commit = "af4f3032e8016f80f6c8100666f3b7d214070f14"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pilz_industrial_motion_planner/2.14.1-3"]
+commit = "cb2d306e312d7c57492a18c398b704e4d537c6d0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pilz_industrial_motion_planner/2.15.0-1"]
+commit = "fa3f5df05c967af65186485a57a7c924af1a52bb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pilz_industrial_motion_planner/2.15.1-1"]
+commit = "e63b0049c031a0d2ed08c609a81d01fd1db858d1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pilz_industrial_motion_planner/2.15.2-1"]
+commit = "1aeb0c25a1bd8b5d01fd7d7ea2ef1496530839b8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pilz_industrial_motion_planner_testutils/2.14.1-3"]
+commit = "b8d082e9548a6e5a5a38a6039eb2f0034d3d400e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pilz_industrial_motion_planner_testutils/2.15.0-1"]
+commit = "63aeadf12fee65e4131f78b0b76765f4694698f9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pilz_industrial_motion_planner_testutils/2.15.1-1"]
+commit = "afa399b5dd86b3278b79cd2ee4a7084814896a0e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pilz_industrial_motion_planner_testutils/2.15.2-1"]
+commit = "7e6b1d63b6bc659b5b9f78df2456d7f2f20f5b5c"
+seen = "2026-12-20"

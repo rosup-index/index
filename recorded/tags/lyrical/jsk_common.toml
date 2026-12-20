@@ -1,0 +1,217 @@
+url = "https://github.com/tork-a/jsk_common-release.git"
+
+[tags."release/lyrical/audio_video_recorder/3.0.1-1"]
+commit = "778b607904d643a2736271252a8bb9fe27c7f5ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/audio_video_recorder/3.0.2-1"]
+commit = "02be4a2205e972f8b8f7c3dd17c3ffc5c8fdc22b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/audio_video_recorder/3.0.3-1"]
+commit = "fd32dfd19c3c12623dff8f60b83f294230ffedde"
+seen = "2026-12-20"
+
+[tags."release/lyrical/audio_video_recorder/3.0.4-1"]
+commit = "7ecc62e7c2e33a0091845d123aa9ab1e020ce73c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/audio_video_recorder/3.0.5-1"]
+commit = "110a7629de4968c0acd43f0e04a061eeacd5b572"
+seen = "2026-12-20"
+
+[tags."release/lyrical/audio_video_recorder/3.0.6-1"]
+commit = "b15dee6cc848869b4ac3085c35363f70882ad4e9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamic_tf_publisher/3.0.1-1"]
+commit = "e8b3b8cb3d36f30aa70c2eba35c464e0e20be257"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamic_tf_publisher/3.0.2-1"]
+commit = "0f502338809377c3f68a2cc4422b359b4ba93e25"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamic_tf_publisher/3.0.3-1"]
+commit = "47194fcc06fec33349b2b5af3ef266ec6534abe9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamic_tf_publisher/3.0.4-1"]
+commit = "3baa20add16c7bbdb8c124260eca76704d4c5f6a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamic_tf_publisher/3.0.5-1"]
+commit = "79ca1e40aa31fe35c7432ff15d0b1195cd93157c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamic_tf_publisher/3.0.6-1"]
+commit = "de2936aebe9d18ab88d66033f7b035138d06ba0c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_view2/3.0.1-1"]
+commit = "46bf23c7b7d4eb8defdf3b3b343dbfd3a7c996d5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_view2/3.0.2-1"]
+commit = "30b68d7443675b36917c8ec1cec1a0e58d4272a1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_view2/3.0.3-1"]
+commit = "ff95d9d11ea234f3f2201a8493c6d96863412c09"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_view2/3.0.4-1"]
+commit = "f3b56c296dc47a7015c2bea363a3ba0a035b816e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_view2/3.0.5-1"]
+commit = "c90eaab7c769c0c0324fb883634614b5c87053f2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_view2/3.0.6-1"]
+commit = "fa388e159416717a03949861fe23357af08eb2ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_common/3.0.1-1"]
+commit = "e91633e6f0add755f22a965d528c34d623f9ba46"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_common/3.0.2-1"]
+commit = "ca567c9520b294aec33c916169e4b0c4530e4a5d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_common/3.0.3-1"]
+commit = "3b6c1f3d15f13f604f895431c6517b4dac2564c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_common/3.0.4-1"]
+commit = "8756be977bdbae8fcf6273bcfdcb51b9057a1614"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_common/3.0.5-1"]
+commit = "08959a09c49f80859efff197b5e9226877643485"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_common/3.0.6-1"]
+commit = "1eb52fdd9a90e5db029e5147b8b763c37fa00420"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_data/3.0.1-1"]
+commit = "50b047c2a936fa6f38c3d7aa7896e9694840035f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_data/3.0.2-1"]
+commit = "0eeabb79488345fbb781fdc181c4027f058c04a9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_data/3.0.3-1"]
+commit = "b1aea827838503c841cbe6b16cba7582df338847"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_data/3.0.4-1"]
+commit = "1031293b4828a9756aaef571c1a112d02ab29e23"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_data/3.0.5-1"]
+commit = "4c2089c4f6382b534e3b657cfd17f44f3cc2db12"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_data/3.0.6-1"]
+commit = "d8b93029f9432d99872d043760c6e3f72b170cd6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_ros1_ros2_compat/3.0.1-1"]
+commit = "ad9a0ffd21547b254841f3a20794cbc2359d28c2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_ros1_ros2_compat/3.0.2-1"]
+commit = "da6b8256e2350a374c464341257499cf1f01b1ea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_ros1_ros2_compat/3.0.3-1"]
+commit = "45b2b078499e6eca9d76cf79abd41ff712328ea4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_ros1_ros2_compat/3.0.4-1"]
+commit = "733690ddb129d6552cb6c4ccc2a8d3d6944e29d1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_ros1_ros2_compat/3.0.5-1"]
+commit = "7a4515f7b119ade9b55a0ac5cdb5bef8b465a76d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_ros1_ros2_compat/3.0.6-1"]
+commit = "bf62e764d7966d9d5f2fc1afcb2a0c84e41c75ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_rosbag_tools/3.0.1-1"]
+commit = "cc0be7386ac6932e6e3f3beb2eba8584f4db7113"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_rosbag_tools/3.0.2-1"]
+commit = "241915070f503168345142a1a1f6be7215e81dbe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_rosbag_tools/3.0.3-1"]
+commit = "6f20aafa717ead9bf6f4d5f6823aa2a482e599fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_rosbag_tools/3.0.4-1"]
+commit = "ddf04578dab18e08614f8d1fc74f46ccb3c6b141"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_rosbag_tools/3.0.5-1"]
+commit = "56bc7a1fe274934ded3509e5bb00d203b2defb1a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_rosbag_tools/3.0.6-1"]
+commit = "d52b1c8f93c0b58d1612dd8b7811816761601e61"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_tools/3.0.1-1"]
+commit = "29318bbe8ce4f1b425a87e89b2ab46186a5a24a4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_tools/3.0.2-1"]
+commit = "3a97ecaf4a56cb4ce9c7971844146399fbe2a8c7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_tools/3.0.3-1"]
+commit = "f74f46fff4579c8ce3b53aced058ab4a8a5acdb1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_tools/3.0.4-1"]
+commit = "fb8d0bdf154adaad1b92f2f36585e3cd7af4c9ce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_tools/3.0.5-1"]
+commit = "c211cd1b303acbfbe9060f9964517c3cd5623457"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_tools/3.0.6-1"]
+commit = "99abd6c35f3a9686e38745f1c9a2a3f08a7591c8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_topic_tools/3.0.1-1"]
+commit = "2114bf97a2365936fdaee6499f310a0674e28f07"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_topic_tools/3.0.2-1"]
+commit = "eb4fd4c3cda8e9d4a83744a106c3ec5fc4297cb7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_topic_tools/3.0.3-1"]
+commit = "73d7e6785a2ba27be2360e583b6b262aa4a8af51"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_topic_tools/3.0.4-1"]
+commit = "2317bd344ac3cf592cd962556c8b98ac9b6d5c72"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_topic_tools/3.0.5-1"]
+commit = "e3d2369b605ce7d0259f1174f25cfcbf13ed3214"
+seen = "2026-12-20"
+
+[tags."release/lyrical/jsk_topic_tools/3.0.6-1"]
+commit = "e7d8aaf612adf76f1ba1f22228af0f59338afdaa"
+seen = "2026-12-20"

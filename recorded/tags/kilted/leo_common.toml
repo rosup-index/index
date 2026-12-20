@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/leo_common-release.git"
+
+[tags."release/kilted/leo/3.1.0-2"]
+commit = "b53bb6217b74f74693d9c236576e092aba0f3f07"
+seen = "2026-12-20"
+
+[tags."release/kilted/leo/3.2.0-1"]
+commit = "7d1a06f3c6ddbc2be2a0e8298c66d0ad09742a6a"
+seen = "2026-12-20"
+
+[tags."release/kilted/leo_description/3.1.0-2"]
+commit = "95feff9449b4ae6ea486111080001e461fe0d0f7"
+seen = "2026-12-20"
+
+[tags."release/kilted/leo_description/3.2.0-1"]
+commit = "390b95c8ae4aa698e50c8f056ed05634bf1ab8f4"
+seen = "2026-12-20"
+
+[tags."release/kilted/leo_msgs/3.1.0-2"]
+commit = "0fb0da842b1ea31ef86dfe19e389478fc8b6e880"
+seen = "2026-12-20"
+
+[tags."release/kilted/leo_msgs/3.2.0-1"]
+commit = "ba60db4a7a0a416c0a61dddd9d726219e2dd27fe"
+seen = "2026-12-20"
+
+[tags."release/kilted/leo_teleop/3.1.0-2"]
+commit = "b3010445dd898a5eb3445a11c3cfc4bc369428c7"
+seen = "2026-12-20"
+
+[tags."release/kilted/leo_teleop/3.2.0-1"]
+commit = "9b60fea2e00b8d6ca2bfa976937c97c01f0d3b3d"
+seen = "2026-12-20"

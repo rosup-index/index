@@ -1,0 +1,77 @@
+url = "https://github.com/ros2-gbp/andino-release.git"
+
+[tags."release/humble/andino_apps/0.2.0-1"]
+commit = "c030fb6741b496dd776bf81881ca8f9ae7ff54de"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_base/0.1.0-1"]
+commit = "2bd7e9c53774b053454e3c360e4d7a84750e571f"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_base/0.2.0-1"]
+commit = "5e565a06f879bc3331f4bd90613e390b311678ca"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_bringup/0.1.0-1"]
+commit = "c756f847fb5cfc2bd4e4d1fef205369d689af7bf"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_bringup/0.2.0-1"]
+commit = "4da94ca9801b9efc5b01657184c740c4abad6789"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_control/0.1.0-1"]
+commit = "9b72a28246f6944b9c6ba9eb3adee54886f17b75"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_control/0.2.0-1"]
+commit = "024414ea86bbf2689ffe4b600b2224e81f25ccf7"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_description/0.1.0-1"]
+commit = "fc0d2c229d08bd1b3d5bcf51f533e5465711bc6c"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_description/0.2.0-1"]
+commit = "2276fadc87074624c0a690f6606ced4406f2916d"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_firmware/0.1.0-1"]
+commit = "c140e6cddbf59965e00330f54a97424f50c39eca"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_firmware/0.2.0-1"]
+commit = "f20924ba620caa4cb185a4c86e98267cfc8c92d5"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_gz_classic/0.1.0-1"]
+commit = "dfced6c860b3ba037265c5bbba7345ab398c72b9"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_gz_classic/0.2.0-1"]
+commit = "0c01919d0df4bdd91341973bf463a05fe1d4d587"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_hardware/0.1.0-1"]
+commit = "d53c25cb821880d1927334b11fb0a888f2157e61"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_hardware/0.2.0-1"]
+commit = "8d8238fa7fbbf6d714cb7acf1cf06195894defb6"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_navigation/0.1.0-1"]
+commit = "f469116cb40f3d9b7cad95383895d124c1c554a4"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_navigation/0.2.0-1"]
+commit = "a01c2d40562736c56160bcfd8ed8e2bae5eba6f7"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_slam/0.1.0-1"]
+commit = "8d9d38bdc061b52dec34f852bdec68a0e633e5b9"
+seen = "2026-12-20"
+
+[tags."release/humble/andino_slam/0.2.0-1"]
+commit = "a5a2e0ae6b7280379447016528500e646c14d3e5"
+seen = "2026-12-20"

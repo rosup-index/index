@@ -1,0 +1,213 @@
+url = "https://github.com/tork-a/jsk_3rdparty-release.git"
+
+[tags."release/kilted/chaplus_ros/3.0.0-1"]
+commit = "040083d2eba1a302f190356f850875c5b2936a06"
+seen = "2026-12-20"
+
+[tags."release/kilted/chaplus_ros/3.0.1-1"]
+commit = "17d7cbb3847b63c2a140abc024f0ee9f41580c9b"
+seen = "2026-12-20"
+
+[tags."release/kilted/chaplus_ros/3.0.2-1"]
+commit = "51557c110a6f4a00a1585cc4731b4dcc20fd53b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/chaplus_ros/3.0.2-2"]
+commit = "d04cea8dbf249bfb44e23b4064aef88e2bd0dd65"
+seen = "2026-12-20"
+
+[tags."release/kilted/emotion_analyzer/3.0.0-1"]
+commit = "8623d1433eb690c60f1da5866de14936230e3426"
+seen = "2026-12-20"
+
+[tags."release/kilted/emotion_analyzer/3.0.1-1"]
+commit = "e6b3e8a9507170d62d3bc7d024af2f876b34ec8e"
+seen = "2026-12-20"
+
+[tags."release/kilted/emotion_analyzer/3.0.2-1"]
+commit = "1108b6e69c363929e8d3da9f336a0aabfe96b0ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/emotion_analyzer/3.0.2-2"]
+commit = "26e6efb992df949fb695516428b9d807417ffb7d"
+seen = "2026-12-20"
+
+[tags."release/kilted/gdrive_ros/3.0.0-1"]
+commit = "4e4026e7e6363e3b7007cc4cf783fb4d0befc11b"
+seen = "2026-12-20"
+
+[tags."release/kilted/gdrive_ros/3.0.1-1"]
+commit = "fd8d6ecd72237b96ee5d90e9ed2f8307e00b9a2f"
+seen = "2026-12-20"
+
+[tags."release/kilted/gdrive_ros/3.0.2-1"]
+commit = "5682aac3ed20ff7e5b8888b7d616ebd719010637"
+seen = "2026-12-20"
+
+[tags."release/kilted/gdrive_ros/3.0.2-2"]
+commit = "3042b22be49116dc6fd4f885127b93e57b286ffa"
+seen = "2026-12-20"
+
+[tags."release/kilted/google_chat_ros/3.0.0-1"]
+commit = "9e772e0a0740be6ca92a766d2c014bd5c609ef84"
+seen = "2026-12-20"
+
+[tags."release/kilted/google_chat_ros/3.0.1-1"]
+commit = "2bbb2ac0d3780b362a29f2f07d6b2407ba9f6baf"
+seen = "2026-12-20"
+
+[tags."release/kilted/google_chat_ros/3.0.2-1"]
+commit = "4353eb8653892ffe55a00f7d7015c8557d72153b"
+seen = "2026-12-20"
+
+[tags."release/kilted/google_chat_ros/3.0.2-2"]
+commit = "252fe20bb204b647075af78f5e547556e5645c2f"
+seen = "2026-12-20"
+
+[tags."release/kilted/influxdb_store/3.0.0-1"]
+commit = "eef7811334f049cca2eb0799d2193120a5f25904"
+seen = "2026-12-20"
+
+[tags."release/kilted/influxdb_store/3.0.1-1"]
+commit = "f22c83919e903e2f56f6c786b26c7be98bddb699"
+seen = "2026-12-20"
+
+[tags."release/kilted/influxdb_store/3.0.2-1"]
+commit = "387547aaffc27aee432b30b3dae5444d8d45d0e4"
+seen = "2026-12-20"
+
+[tags."release/kilted/influxdb_store/3.0.2-2"]
+commit = "a4ab49cd92e01c877d0de90911774978aa7a2309"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_power_switching_tools/3.0.1-1"]
+commit = "877ee48acba58cfcbdbd490846c163ace7ae0a30"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_power_switching_tools/3.0.2-1"]
+commit = "d2dfa88d48a5fad6c0fa1c3f2750709cbe9616a9"
+seen = "2026-12-20"
+
+[tags."release/kilted/jsk_power_switching_tools/3.0.2-2"]
+commit = "c74da5564675b630330d4a3055e76b826f023dbe"
+seen = "2026-12-20"
+
+[tags."release/kilted/nfc_ros/3.0.2-1"]
+commit = "b294867836892dfe7aacdef635c9b06ef5b8069f"
+seen = "2026-12-20"
+
+[tags."release/kilted/nfc_ros/3.0.2-2"]
+commit = "1b06d313388ff69ef3e4eb9e88d57568d28107f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/power_switching_tools_ros/3.0.0-1"]
+commit = "1ccb53c44cfa0b5bc9953497f36350a096a9d76a"
+seen = "2026-12-20"
+
+[tags."release/kilted/respeaker_ros/3.0.0-1"]
+commit = "a505fdf6e286eb5d630a280522b8e8621e2ac075"
+seen = "2026-12-20"
+
+[tags."release/kilted/respeaker_ros/3.0.1-1"]
+commit = "6219143ff087c425ed731820f35e49089a65fe40"
+seen = "2026-12-20"
+
+[tags."release/kilted/respeaker_ros/3.0.2-1"]
+commit = "3293acac997822947a142a6d7c360b272f90ccc4"
+seen = "2026-12-20"
+
+[tags."release/kilted/respeaker_ros/3.0.2-2"]
+commit = "be33c329b0934db23ab33345d8cb37d08dbd1a05"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros_speech_recognition/3.0.0-1"]
+commit = "3945f5008cf4c7193aaac4598d7843256c5d11f4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros_speech_recognition/3.0.1-1"]
+commit = "f4c9e8e172d9bf2cd3a9d32f321c94abcf56dc77"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros_speech_recognition/3.0.2-1"]
+commit = "f2977602b0e0492c677bbc3fe90ca925deb5ccdf"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros_speech_recognition/3.0.2-2"]
+commit = "b7a62b835c3b05b1d8f1684b37bbb0adf966fe5f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rospatlite/3.0.0-1"]
+commit = "ad07f4a3e2f5b3e1fe0f3a121350f729f205b047"
+seen = "2026-12-20"
+
+[tags."release/kilted/rospatlite/3.0.1-1"]
+commit = "2cea324a3aa70cf638c1a655065355dc7369036c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rospatlite/3.0.2-1"]
+commit = "0b12a23a026b05fff0ae8cd36e01dcda7a0e92fe"
+seen = "2026-12-20"
+
+[tags."release/kilted/rospatlite/3.0.2-2"]
+commit = "336d51872a59140b0583969f7515923832e9d47e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosping/3.0.2-1"]
+commit = "1c8d13605f78c688f858e511c357ec97efda68f7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosping/3.0.2-2"]
+commit = "127805b324ae4e0aa896897821c08554d7082684"
+seen = "2026-12-20"
+
+[tags."release/kilted/sesame_ros/3.0.0-1"]
+commit = "d68b462bbfc32261ac1ab06d899e0be3df74333f"
+seen = "2026-12-20"
+
+[tags."release/kilted/sesame_ros/3.0.1-1"]
+commit = "c1491ca24910f2570438f3d2b6cb7aad96ae2fb7"
+seen = "2026-12-20"
+
+[tags."release/kilted/sesame_ros/3.0.2-1"]
+commit = "3a982e2405ca204481abe88bfa39a5f22bedb980"
+seen = "2026-12-20"
+
+[tags."release/kilted/sesame_ros/3.0.2-2"]
+commit = "a4729bac9bb89ba31d81b7715c6f43ea4ecada23"
+seen = "2026-12-20"
+
+[tags."release/kilted/switchbot_ros/3.0.0-1"]
+commit = "5d9726a0e661d194ed4f155fa96818290463da20"
+seen = "2026-12-20"
+
+[tags."release/kilted/switchbot_ros/3.0.1-1"]
+commit = "63e778a46724094e29d58af55f5ad95969022767"
+seen = "2026-12-20"
+
+[tags."release/kilted/switchbot_ros/3.0.2-1"]
+commit = "014636e2ad12bd8db8e5bddb2afeb557512d883a"
+seen = "2026-12-20"
+
+[tags."release/kilted/switchbot_ros/3.0.2-2"]
+commit = "26e656e6c4fe8f252c0e85756f852327998f0e2c"
+seen = "2026-12-20"
+
+[tags."release/kilted/voicevox/3.0.0-1"]
+commit = "9ac76abb67f1ec92a8bf49e43789427f05e57507"
+seen = "2026-12-20"
+
+[tags."release/kilted/zdepth/3.0.2-1"]
+commit = "b9d676c2330e2e5eb3cf07c0f657cb401b2c69f5"
+seen = "2026-12-20"
+
+[tags."release/kilted/zdepth/3.0.2-2"]
+commit = "2a9f053633817de70b3a41ac9a6d312426705da0"
+seen = "2026-12-20"
+
+[tags."release/kilted/zdepth_image_transport/3.0.2-1"]
+commit = "20f54bbd706babcc61cb5484d7d6a0d969424cbc"
+seen = "2026-12-20"
+
+[tags."release/kilted/zdepth_image_transport/3.0.2-2"]
+commit = "46526d276c87af9716bc5ad37b99c78928dbcf26"
+seen = "2026-12-20"

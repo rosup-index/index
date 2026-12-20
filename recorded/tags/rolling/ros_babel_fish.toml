@@ -1,0 +1,153 @@
+url = "https://github.com/ros2-gbp/ros_babel_fish-release.git"
+
+[tags."release/rolling/ros_babel_fish/0.10.1-1"]
+commit = "ba498ca83a7a9b831937d11850551bfbd4c3a1c7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/0.10.2-1"]
+commit = "90859d91f9ae578de71719f4300e69af76eb26d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/0.10.2-2"]
+commit = "9d8a8bc97c469cf4349a57e2b06e3405dd267fc5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/0.9.3-1"]
+commit = "72b057f8b5393d4a9eee6ebe458e27fff5f7b709"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/0.9.5-1"]
+commit = "3bdd67fc5c9176524303e7a234d003bfc5258ade"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/3.25.11-1"]
+commit = "03e561f7004dbd33fb0f0dd4edcf8f53ce6d0213"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/3.25.111-1"]
+commit = "e347a4c17d761b4bbfa859bf207d3b042798ad5a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/3.25.2-1"]
+commit = "ca4b560b15cfd7cb25e5b557af87c498da8cfb42"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/3.26.30-1"]
+commit = "51f9c91143d103dc3abd3fef6bc7642831552a56"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/4.26.40-1"]
+commit = "14677cede352c2c83c9eb78bee55836b438278ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/4.26.41-1"]
+commit = "6bc0634ae7eb6a298ed8e33517d35147e022782a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/4.26.42-1"]
+commit = "4f7b227cc81eebbd502df6e6bcff33d668c321aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/4.26.43-1"]
+commit = "ad90ae008c1c13edbed60f03fd95bbcddbfe7f54"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/4.26.43-2"]
+commit = "7ff80b52381110fc8d9a83d7a252c5ddb94542db"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/5.26.110-1"]
+commit = "0d784ff5ae709c3f6f403f06711a7b0b1be30225"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish/5.26.90-1"]
+commit = "a7105fbeab6faeff4515a455c3b948e466553502"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/0.10.1-1"]
+commit = "0606ddfb72c3fca9d09ff1d12bb20e31d1497824"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/0.10.2-1"]
+commit = "331ff73d3ccab4145420240392537e053a57dc33"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/0.10.2-2"]
+commit = "32916768d3fa279d0203bcfacb897fd861ac9efc"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/0.9.3-1"]
+commit = "6b0d6f51b32b7c9a9b38f987ecba606cff845b64"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/0.9.5-1"]
+commit = "b70153dcf28935f92ade8681299e409f4bb46389"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/3.25.11-1"]
+commit = "45b65fc617f4ff118dcea4bd9ad907dc6e212ac1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/3.25.111-1"]
+commit = "3a63bc940326a0383388077b9b3bc68ac156b7f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/3.25.2-1"]
+commit = "ce563fe917a72f23dd64639a4f016b2c57c369b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/3.26.30-1"]
+commit = "7b0374a0e5d0358802d93a892babde4635868f22"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/4.26.40-1"]
+commit = "b2a0d2359a723453f5438716984b54fb146ec28b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/4.26.41-1"]
+commit = "c7e77dbac02081995b4e49bc34b387b9f64f5695"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/4.26.42-1"]
+commit = "b375da9f840e4bd3ae195d62fe0ed1905514e166"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/4.26.43-1"]
+commit = "230d5de1cb7a788e26a24d5e8c9d422b3f1eb87e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/4.26.43-2"]
+commit = "e79c5677a07a6277fcfb0a791fa481b9059d87e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/5.26.110-1"]
+commit = "2ae327436efd216c4a05dd22bae079a59b16b026"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_test_msgs/5.26.90-1"]
+commit = "4a20e4a59069da86c0ee9de24e94dd40489f4518"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_tools/4.26.41-1"]
+commit = "b1f4709e273728ac741af686d1758995c43e7623"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_tools/4.26.42-1"]
+commit = "4f8cc4d151629474f63f05136d49fb95c5d145f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_tools/4.26.43-1"]
+commit = "e6de6654aa04e8dd8a41be45169fd960359cbec2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_tools/4.26.43-2"]
+commit = "792281e3b0f34cd5dab3847a73ced28a61b66e5f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_tools/5.26.110-1"]
+commit = "d1a3a740eb92c9983ec9aa8f094dd37d90ca2be0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros_babel_fish_tools/5.26.90-1"]
+commit = "795e4b808e3f6c17657acb224ac74c6b6fb35c36"
+seen = "2026-12-20"

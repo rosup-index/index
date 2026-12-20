@@ -1,0 +1,217 @@
+url = "https://github.com/ros2-gbp/vision_opencv-release.git"
+
+[tags."release/rolling/cv_bridge/2.2.0-2"]
+commit = "7693181d266e17c3be76e532c86e7d18429813ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/2.2.1-1"]
+commit = "d6826f07780000c906beaea91e2ea9d5fca68f34"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.0.0-1"]
+commit = "0af2c3be4475c8738508400210b38723fed94dec"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.0.1-1"]
+commit = "086586bb1c97deb99b2a09f62a7d06dc7d2ce1a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.0.2-1"]
+commit = "ef4079482e8e6940d42c95d374220b8344bcab2e"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.0.2-2"]
+commit = "237203264d33933de42424db9937e2bb7ffe09f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.0.2-3"]
+commit = "1c684065fd4814fb54efe275661f6abb15a3bf6f"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.0.3-1"]
+commit = "dc9028668c9f794326882b2098b1fe7871cae561"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.3.0-1"]
+commit = "3fdeb9ce6b0c0cd4a864a7e3b0362507e48a7c16"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.3.1-1"]
+commit = "99ef8d65cf232da300d475bb6d8fe39b6a456b5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.4.0-1"]
+commit = "3d841e4cdeee9f49c540229d1fb051838c4a6f9f"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.4.0-2"]
+commit = "d21a5e4cd8f5d8606103161fc215b62c1bd9153e"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/3.4.0-3"]
+commit = "1431947ea9cb327024b5e24baca2bf64cac598ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/4.0.0-1"]
+commit = "8cd39b955dec1f28f9ae42e03c792539f0335065"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/4.1.0-1"]
+commit = "0fa77b760b54eb36e8cf648b442d3a5636aeb0fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/4.1.0-2"]
+commit = "5c64b8f946b214d7e2f776bd90c40c5d30d9090a"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/4.1.1-1"]
+commit = "52637d9bf41cdfb23a7a8daad909ca0c37b314c7"
+seen = "2026-12-20"
+
+[tags."release/rolling/cv_bridge/5.0.0-1"]
+commit = "f2f03b95a2df1d9e0d86d902ca9239bfc4d7c6bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/2.2.0-2"]
+commit = "3c4709bc4e3f73b0da52c8cf4c645cd4428b0432"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/2.2.1-1"]
+commit = "b031020e0e628f28235240545e83a7b6452ebe91"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.0.0-1"]
+commit = "37bede70185133732b46380cae5442ceda714888"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.0.1-1"]
+commit = "e9adcb63dd29c33df66ba7dcff75d8b600e5ec08"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.0.2-1"]
+commit = "6128079ebc0d02d9e737efff983954ecb4648251"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.0.2-2"]
+commit = "3e55adda27a76eddb0fb977235cfd56a936be8b3"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.0.2-3"]
+commit = "5930652f10352d3feb38085e14066e63c750f041"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.0.3-1"]
+commit = "80283930127657a371d908cb3c7f99813b6a8afe"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.3.0-1"]
+commit = "a916ee03f6616d0b7e26cc0dc02b1065bed7982b"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.3.1-1"]
+commit = "601885e4a453dce53a673ed2d4cadca2b78f7f47"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.4.0-1"]
+commit = "35e438976afcd1f145e466b21345766b42fc68d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.4.0-2"]
+commit = "347b8ee5409a830c061a958123b955c4c55d26e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/3.4.0-3"]
+commit = "6df5abf97cb15259e8b0eaf73ea0fb07f1b3487b"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/4.0.0-1"]
+commit = "36157cb6bf7374a741f97ab0bcdd284534868ba9"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/4.1.0-1"]
+commit = "703aa0fc8d80c67f488253b2a4e574bbd93757a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/4.1.0-2"]
+commit = "5760a712466f6c5d70ec9657584fb4984ea86481"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/4.1.1-1"]
+commit = "450ff859eb479ea6dfb0976bc148465d33d7d624"
+seen = "2026-12-20"
+
+[tags."release/rolling/image_geometry/5.0.0-1"]
+commit = "44ce7e8393a455eee54e9e07e033e744cc41dacb"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/2.2.0-2"]
+commit = "b242ec1a8b05e2d1174ef924492393a8460fec0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/2.2.1-1"]
+commit = "20197e14383fa86d71170120d12a99ace6472125"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.0.0-1"]
+commit = "a81042e8ae19c40e8e484a37f6791ea4f7d6126d"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.0.1-1"]
+commit = "93c8d91ee915cc37b3f6049068d2477c24095744"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.0.2-1"]
+commit = "531f3c08d0307f4aab5a2d15a758b7db5529974b"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.0.2-2"]
+commit = "cf9cc109e0345e1dfb27fa41c3cf4d66cf96ad8e"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.0.2-3"]
+commit = "e1b84fc09dd3cb14aeb414ea3410659fc5524603"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.0.3-1"]
+commit = "6794515daed56cd86b3545138c337b77d87a710a"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.3.0-1"]
+commit = "f66966565809d4db4ea9c0a49c67cd605ab0121f"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.3.1-1"]
+commit = "fa2222b2de1745b6f958e5b17aaf09c5b82484f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.4.0-1"]
+commit = "3a1158af2abf1ae0f547056e284e8d1f6c6a6488"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.4.0-2"]
+commit = "a27d792f902e824a041e5269572481781f326555"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/3.4.0-3"]
+commit = "2f4644d378c52354c9cca530b347640329a66283"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/4.0.0-1"]
+commit = "922da5282e13db8f4fba898356399de38c031c35"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/4.1.0-1"]
+commit = "644863a3ee32533e12bc5ce511a5cdb41ae27620"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/4.1.0-2"]
+commit = "782aca5a31aa71045831ae1c674d2a7d8f194153"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/4.1.1-1"]
+commit = "ccfef7dcb6984c2ac8fa90ab160eb246bf0c258c"
+seen = "2026-12-20"
+
+[tags."release/rolling/vision_opencv/5.0.0-1"]
+commit = "547a36554ac957d5ec8223636417a6a009c9717e"
+seen = "2026-12-20"

@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/off_highway_sensor_drivers-release.git"
+
+[tags."release/lyrical/off_highway_can/1.3.0-3"]
+commit = "528a2410184709e6ddd7b7932a029970f0551870"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_general_purpose_radar/1.3.0-3"]
+commit = "c1d039f952d007636011ee8ca6743ea78c97859e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_general_purpose_radar_msgs/1.3.0-3"]
+commit = "4f88a68211e523d3e77a6e18f04ea5dbad8e5a69"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_mm7p10/1.3.0-3"]
+commit = "a9d038a07abf27ec9580eb4e31f40829f6f5d48f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_mm7p10_msgs/1.3.0-3"]
+commit = "0e389ebe1c02a0c38758201222012b45f1ec1587"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_premium_radar/1.3.0-3"]
+commit = "706ade1ea73a573506b8410dda4ab73c7d3ac279"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_premium_radar_msgs/1.3.0-3"]
+commit = "f0fe30284c2cd3877ad2cb1d3560708a3c9ad940"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_premium_radar_sample/1.3.0-3"]
+commit = "5d2d709ab9c4396e4d7ca378a0870b18de696a3f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_premium_radar_sample_msgs/1.3.0-3"]
+commit = "5fe91d2f2b2eba28ca82d10845c05f9c8dcefd09"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_radar/1.3.0-3"]
+commit = "2f01484298d10d337cf114550e5d774bce0f6630"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_radar_msgs/1.3.0-3"]
+commit = "fee9563bea38080ec17abad0683f2585fa9131b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_sensor_drivers/1.3.0-3"]
+commit = "701ca8c002502d89f335c24c3b6770a4c54e4708"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_sensor_drivers_examples/1.3.0-3"]
+commit = "708887a0571f34b9162dba6f65807fb788b8f1cf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_uss/1.3.0-3"]
+commit = "a29c737a35fbfb5bcc50acb3405f1c4ccfad76dd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/off_highway_uss_msgs/1.3.0-3"]
+commit = "4a232db4adf7d285a7b56bb451214938e48ed8ef"
+seen = "2026-12-20"

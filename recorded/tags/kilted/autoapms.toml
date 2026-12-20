@@ -1,0 +1,197 @@
+url = "https://github.com/ros2-gbp/autoapms-release.git"
+
+[tags."release/kilted/auto_apms_behavior_tree/1.4.0-1"]
+commit = "db43002f12015336f9e745bb517b09eeb2a8df3c"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree/1.4.1-1"]
+commit = "8677358ca9ad7a8203c16991c2939ad8178f10f5"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree/1.4.2-1"]
+commit = "146e7600befdc71fe9b5ee4e012a39533702f555"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree/1.5.0-1"]
+commit = "e6d5c67d52444a760fd9a9dd0685ea10d636dbe4"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree/1.5.1-1"]
+commit = "a726758b8cd4cfec8961e8eca5dd714c515d4ea7"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree/1.6.0-1"]
+commit = "ed72959af160476bfdd97e6fc2d8dba4b2319f32"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree/1.7.0-1"]
+commit = "46ea631a96cbaa0b4568732f4bcb7f33816b3f9b"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree_core/1.4.0-1"]
+commit = "b74f864c42a980ea72c308dc9f4cc5da24a40826"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree_core/1.4.1-1"]
+commit = "69bc9fada9f5a82d3e0e161e8f1b6f81300c0f07"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree_core/1.4.2-1"]
+commit = "8c242910acb26e8885c718b032b9b9a8dce57089"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree_core/1.5.0-1"]
+commit = "b25c1da2c346f09ffff3c0dc7694c102667477cf"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree_core/1.5.1-1"]
+commit = "336d544d7e4c46a79a465621193fae3a8def0425"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree_core/1.6.0-1"]
+commit = "33399a67fbea128a01f1a13c58388e917aefe666"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_behavior_tree_core/1.7.0-1"]
+commit = "a999596764492636bae9257f1e735cfe530292cc"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_examples/1.4.0-1"]
+commit = "3ab181caa0bec9109604c0da849393a1a1e96fbc"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_examples/1.4.1-1"]
+commit = "6fd8670d9d1dbf9993da06ddc4f46a44446ec2d2"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_examples/1.4.2-1"]
+commit = "5c06c4db47de8b5028a7007c09015870fba1e264"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_examples/1.5.0-1"]
+commit = "04bf55fe05012c7bc9f093cca3dea2b673a0b0ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_examples/1.5.1-1"]
+commit = "739fc408d636eb3139ead0323801bbefb6f3d472"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_examples/1.6.0-1"]
+commit = "73265e484a1932ce4a11043dc4d9e8a5363ed479"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_examples/1.7.0-1"]
+commit = "50eee3321ecfbb31f9fbef0316316effde44efad"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_interfaces/1.4.0-1"]
+commit = "5ec21b514c9a77b12a7cb4f4c8cd4c26860288d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_interfaces/1.4.1-1"]
+commit = "fedf77cacdc181900cff8e01da98b3f8e09774e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_interfaces/1.4.2-1"]
+commit = "b62a615a721ff1170e77bf304a52c972d71a810b"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_interfaces/1.5.0-1"]
+commit = "efaf9860372983316612a2c5ddc27c9ea46ccce4"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_interfaces/1.5.1-1"]
+commit = "b61568a76d629a44a1d6d4c6cc92a6661a03d0a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_interfaces/1.6.0-1"]
+commit = "10f8bf98b670bc5020da4949187c273c7b680f51"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_interfaces/1.7.0-1"]
+commit = "a82136374392a31fe566b3023b509da900f882ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_mission/1.4.0-1"]
+commit = "ddab198bdfc8027eeff534bed2fb520b80ba5e1b"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_mission/1.4.1-1"]
+commit = "41e47fb2b0dbcac7103d4c275c577f51acdf265d"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_mission/1.4.2-1"]
+commit = "1074a787a85d7375df05f04332b7fbed6d818680"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_mission/1.5.0-1"]
+commit = "41b259bef252f9846873687b47bf457134e4ecf6"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_mission/1.5.1-1"]
+commit = "b28d1e60993aa23c35e168017567c4893c373a12"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_mission/1.6.0-1"]
+commit = "4cac2f04ec03e9d31cb2f7e5a25b8df3abf7cdae"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_mission/1.7.0-1"]
+commit = "4ee10aa5ce82d59461a92b7ae122f848fd2a08a7"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_ros2behavior/1.4.0-1"]
+commit = "d74f0ef6aaae45a7157729973ea9e384156ee842"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_ros2behavior/1.4.1-1"]
+commit = "c057e5cfca07a8fdd56495ca191442bf50db7274"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_ros2behavior/1.4.2-1"]
+commit = "9106aaf5b551acdf1f1840451da26a50d955eacb"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_ros2behavior/1.5.0-1"]
+commit = "b1bcc28732cc4bd9b89e1e3317ecaf3e9c4623d2"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_ros2behavior/1.5.1-1"]
+commit = "da587bf9ed8bd61407b86776742b8f00713fbecb"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_ros2behavior/1.6.0-1"]
+commit = "6acc6a752c6e78c85a91345fb652b828a10cb784"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_ros2behavior/1.7.0-1"]
+commit = "2e65685ce42c3cd0a5673455ad7b3294930dc068"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_util/1.4.0-1"]
+commit = "b9482b3aca7a47bbe7e4eee8bcc89621ccf93114"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_util/1.4.1-1"]
+commit = "0c8e1849e4cef97158da417f5e3faa1cc7197428"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_util/1.4.2-1"]
+commit = "27545defa22e4016496a4aa166647e5336f0ee60"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_util/1.5.0-1"]
+commit = "5116668cae2870987abfdecd278fe3992b22ebaf"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_util/1.5.1-1"]
+commit = "d6de51897dde3d3ebf1d2310fb67ea912f0fbb50"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_util/1.6.0-1"]
+commit = "9636ba67ebf2d535b26b8c0999c270b57720cb27"
+seen = "2026-12-20"
+
+[tags."release/kilted/auto_apms_util/1.7.0-1"]
+commit = "4533737630802bac1ddba2c8786cc72411fba85c"
+seen = "2026-12-20"

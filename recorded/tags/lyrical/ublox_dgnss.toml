@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/ublox_dgnss-release.git"
+
+[tags."release/lyrical/ntrip_client_node/0.7.4-3"]
+commit = "becc9cf1d1b2116868c7d93f315c2daf42104eb9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ntrip_client_node/0.7.5-1"]
+commit = "42d75ee08c64ae9adb60a9f7b9278be9828b0bc1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ublox_dgnss/0.7.4-3"]
+commit = "1db97b52e48c01da4262337f19a7f8f879d9d893"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ublox_dgnss/0.7.5-1"]
+commit = "75c5fdcede02c329ccbaa4e6a3cbb555e594a7cd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ublox_dgnss_node/0.7.4-3"]
+commit = "672fc8a4dee57efe86d6f21a8177c53bc2519e36"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ublox_dgnss_node/0.7.5-1"]
+commit = "450c3ee692e6d3383e553d7a5d6ec63a8564593c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ublox_nav_sat_fix_hp_node/0.7.4-3"]
+commit = "308594b7b39d8f770b25f44e3377d03486019f0e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ublox_nav_sat_fix_hp_node/0.7.5-1"]
+commit = "54ef52799f073dc70678dcd0eeef9f7b74a5a9f1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ublox_ubx_interfaces/0.7.4-3"]
+commit = "7fe555991fcbe5d99df7237efd5926dca11541de"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ublox_ubx_interfaces/0.7.5-1"]
+commit = "1e843ce3ad43d2c0b5c574a9ff7af63993e41a67"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ublox_ubx_msgs/0.7.4-3"]
+commit = "8831184af50f3c03adbddeb6d29c6aea8404c196"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ublox_ubx_msgs/0.7.5-1"]
+commit = "28c1f7eb9e8da25815a26e75e017b4e834e5af01"
+seen = "2026-12-20"

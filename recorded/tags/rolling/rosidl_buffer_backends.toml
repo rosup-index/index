@@ -1,0 +1,73 @@
+url = "https://github.com/ros2-gbp/rosidl_buffer_backends-release.git"
+
+[tags."release/rolling/cuda_buffer/0.1.0-1"]
+commit = "9b4d4fb16ba95d717e5dfc4e1810377d6eb4540a"
+seen = "2026-12-20"
+
+[tags."release/rolling/cuda_buffer/0.1.1-1"]
+commit = "898617cea9b7586c602f2b62492540d12bd576c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/cuda_buffer/0.1.2-1"]
+commit = "3852c7cb47b56b3af3b6a4be7205050d168f6099"
+seen = "2026-12-20"
+
+[tags."release/rolling/cuda_buffer_backend/0.1.0-1"]
+commit = "e78dbb10f8c0adbb2bd561d88209796b21ddb3b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/cuda_buffer_backend/0.1.1-1"]
+commit = "7677176b55a7d33c48b5a0fec9e06fdaccc9cc74"
+seen = "2026-12-20"
+
+[tags."release/rolling/cuda_buffer_backend/0.1.2-1"]
+commit = "87527fc3db6312c2f3cef5d057ef7b3e99e11bfd"
+seen = "2026-12-20"
+
+[tags."release/rolling/cuda_buffer_backend_msgs/0.1.0-1"]
+commit = "706b885e9de9f821feea27b4746e93590498251e"
+seen = "2026-12-20"
+
+[tags."release/rolling/cuda_buffer_backend_msgs/0.1.1-1"]
+commit = "2bf0c1aefc9502508638c8b58d76c74a06bdb902"
+seen = "2026-12-20"
+
+[tags."release/rolling/cuda_buffer_backend_msgs/0.1.2-1"]
+commit = "dccaa8e25b2eaba721829cfa5eb1885eafe6c3c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/libtorch_vendor/0.1.0-1"]
+commit = "7f809884f1ad90c5aa0c2e3fe58503cde491211e"
+seen = "2026-12-20"
+
+[tags."release/rolling/libtorch_vendor/0.1.1-1"]
+commit = "4806e689503860db8ab0a3e7591624ba9c35a2c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/libtorch_vendor/0.1.2-1"]
+commit = "3cdb0d8278e67173fcc8e78b60a2e2497c65f07e"
+seen = "2026-12-20"
+
+[tags."release/rolling/tensor_msgs/0.1.0-1"]
+commit = "eb6185775e06160ad5b16e957b50907c0d72dd53"
+seen = "2026-12-20"
+
+[tags."release/rolling/tensor_msgs/0.1.1-1"]
+commit = "00dc6ee8a3b578e230c348d7be614f76b13350b3"
+seen = "2026-12-20"
+
+[tags."release/rolling/tensor_msgs/0.1.2-1"]
+commit = "d31b828d20277b2ab1f6b59da4793de73d59b537"
+seen = "2026-12-20"
+
+[tags."release/rolling/torch_conversions/0.1.0-1"]
+commit = "a661e055797b9210bdcdb4d40f4479d0fb7f77e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/torch_conversions/0.1.1-1"]
+commit = "ec333b4c1eb9d941e857c020f34ca6fbb77de065"
+seen = "2026-12-20"
+
+[tags."release/rolling/torch_conversions/0.1.2-1"]
+commit = "aac522e626fa79a76418b1893d966bbc7ed7cbb5"
+seen = "2026-12-20"

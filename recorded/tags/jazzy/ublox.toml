@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/ublox-release.git"
+
+[tags."release/jazzy/ublox/2.3.0-4"]
+commit = "4de0d3af5abd05e2823b6947261f9c0fa83e6bfa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_gps/2.3.0-4"]
+commit = "f5d7776b5a2919a6764491726d07c5370b2488a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_msgs/2.3.0-4"]
+commit = "81c2cba3a487d742189f3022efc01fb794ef7034"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_serialization/2.3.0-4"]
+commit = "85717ac55a1696788eb7d8b2e85a01c76f471781"
+seen = "2026-12-20"

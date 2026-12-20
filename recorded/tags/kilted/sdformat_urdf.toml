@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/sdformat_urdf-release.git"
+
+[tags."release/kilted/sdformat_test_files/2.0.1-2"]
+commit = "db145fd7c98366e446a9dd717a3c472edb41af15"
+seen = "2026-12-20"
+
+[tags."release/kilted/sdformat_urdf/2.0.1-2"]
+commit = "65636203b247461582abc38a66ea26225305b4b5"
+seen = "2026-12-20"

@@ -1,0 +1,137 @@
+url = "https://github.com/ros2-gbp/clips_executive-release.git"
+
+[tags."release/rolling/clips_executive/0.1.3-1"]
+commit = "4474286fcb4acd89683577f481a2941c3496acca"
+seen = "2026-12-20"
+
+[tags."release/rolling/clips_executive/0.1.3-2"]
+commit = "d5147db30084302f34350a466352fb38e6f17f76"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_ament_index_plugin/0.1.3-1"]
+commit = "357722e4bbc21ada238bf134ae62c4820bedd59c"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_ament_index_plugin/0.1.3-2"]
+commit = "197814f0e83dbaefab588dc43225811ca88085eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_bringup/0.1.3-1"]
+commit = "7ed6a9af4ef579d7116a7f51a2ade407835f4e9a"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_bringup/0.1.3-2"]
+commit = "28fcdc200f8325bd748cdb652c12cb7fceca2354"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_clips_env_manager/0.1.3-1"]
+commit = "54e9f611d7e13b6bbc3580f8d9da69de5d844b7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_clips_env_manager/0.1.3-2"]
+commit = "9317d9f928107ff5551d10f23e8088fdc9516eb1"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_config_plugin/0.1.3-1"]
+commit = "809455688655619a7753cd5df07f407c6d9a86be"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_config_plugin/0.1.3-2"]
+commit = "562845848665ff11f88a92c271a17567b6259b90"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_example_plugin/0.1.3-1"]
+commit = "b6cdab4298b874aa0be92af4c1d3c05c54edbf4b"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_example_plugin/0.1.3-2"]
+commit = "dd9734d241ad1c97413d29505158918288783926"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_executive_plugin/0.1.3-1"]
+commit = "03dbfda7e34d8bde47d9b782fe68a1ef5ab0c9c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_executive_plugin/0.1.3-2"]
+commit = "e2df92759f3d31f6d9bd6b6908a039fa8d06822e"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_file_load_plugin/0.1.3-1"]
+commit = "94b510a7006598de6fc9391145d87abb9b099e19"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_file_load_plugin/0.1.3-2"]
+commit = "24f372ebdf0ac436f8f5f33a211bb1a0a32d10c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_msgs/0.1.3-1"]
+commit = "c32fd082fc1d544fc7e8aaab9fb671af0a61f295"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_msgs/0.1.3-2"]
+commit = "7ec671005923d4776e3c4055064165b233f69f04"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_plugin/0.1.3-1"]
+commit = "f00ea43687535cb913f014461ded446d9279522f"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_plugin/0.1.3-2"]
+commit = "13a71154a9d31c66af1d1636b6f7175dbfd1ab7a"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_protobuf_plugin/0.1.3-1"]
+commit = "7a0bb8e5de326c2637db84ebb853dc7ec4f69bc5"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_protobuf_plugin/0.1.3-2"]
+commit = "f4384bfe11fd1ad6b74f5159b74d6532589669b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_ros_comm_gen/0.1.3-1"]
+commit = "2fbde60f125931293f4e08840236e393400f55e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_ros_comm_gen/0.1.3-2"]
+commit = "56879799f93926905d61fbe5c87bd3fa7e3d9bce"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_ros_msgs_plugin/0.1.3-1"]
+commit = "31700924784b70706c6c59fb3d271fb527949eef"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_ros_msgs_plugin/0.1.3-2"]
+commit = "09dd1590be7acf2aa875306d24e1efb5882f0761"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_ros_param_plugin/0.1.3-1"]
+commit = "289c4b5c312a35f2e6facdfd9cae4f35d9f698e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_ros_param_plugin/0.1.3-2"]
+commit = "af43d6b596f83e9df319d82a544c3cfb858fa65c"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_tf2_pose_tracker_plugin/0.1.3-1"]
+commit = "c9b8f0634941d73d71c6b32bf880abb982ccc352"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_tf2_pose_tracker_plugin/0.1.3-2"]
+commit = "c1c9bedb70e2047136753edafbbc10356178e0a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_tutorial_agents/0.1.3-1"]
+commit = "ef56b09585d4f48fa4c5509980805b8af6537775"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_tutorial_agents/0.1.3-2"]
+commit = "8e50fb11fc10d2b88a3bf2061cae4ff814711c4b"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_utils/0.1.3-1"]
+commit = "aa805c9e734c83e18970894c03d4b04b13972883"
+seen = "2026-12-20"
+
+[tags."release/rolling/cx_utils/0.1.3-2"]
+commit = "95a7649b43d31a4ce2eee020c62980c2d8855b6b"
+seen = "2026-12-20"

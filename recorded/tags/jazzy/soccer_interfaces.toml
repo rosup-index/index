@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/soccer_interfaces-release.git"
+
+[tags."release/jazzy/soccer_geometry_msgs/1.0.0-2"]
+commit = "889363aa5db8950eaa22156ff7e66d46ab9acc61"
+seen = "2026-12-20"
+
+[tags."release/jazzy/soccer_interfaces/1.0.0-2"]
+commit = "487f6200cb1c1e90d8270b7631a4a64a8236a437"
+seen = "2026-12-20"
+
+[tags."release/jazzy/soccer_model_msgs/1.0.0-2"]
+commit = "ebf0e34af5420aeb209be524c5792b13da56c101"
+seen = "2026-12-20"
+
+[tags."release/jazzy/soccer_vision_2d_msgs/1.0.0-2"]
+commit = "c7037ba9eb39939b2e5008c671d14566ff53b9cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/soccer_vision_3d_msgs/1.0.0-2"]
+commit = "53e5c907b54c8767acd236cc367a537656904b95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/soccer_vision_attribute_msgs/1.0.0-2"]
+commit = "f44eead2de262caf02988809719f54cf89f5d8d7"
+seen = "2026-12-20"

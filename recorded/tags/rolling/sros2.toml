@@ -1,0 +1,217 @@
+url = "https://github.com/ros2-gbp/sros2-release.git"
+
+[tags."release/rolling/sros2/0.10.0-1"]
+commit = "0a69331bd6d06c3e12e2cc0e6b4bfd48ba2fe96d"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.10.1-1"]
+commit = "1f770b78ee2f183f205c2e3406eacaafe12f86bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.10.2-1"]
+commit = "a50f2acf1b40d4e195441fc633581e2e16a12db5"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.10.3-1"]
+commit = "7f9cc6a714c3bfddf921242725b2b251a038ee61"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.10.3-2"]
+commit = "bcea4e1077128ccf7b5fa6429e22182adcc26a2c"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.10.4-1"]
+commit = "0b7ab35bb1bdd09198b4b1c54c47929972abdadf"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.11.0-1"]
+commit = "b8ff9304c4f1a977e7dad43d2270b0d0756261e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.11.1-1"]
+commit = "cac9398f1bebce0c870f6daf9185b4149e32b538"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.11.1-2"]
+commit = "7dab21d365449399ae0fa1a6c9fc21eb645fedb4"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.11.2-1"]
+commit = "7f78810c3d7d645d799fad260b1611db6fae119e"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.12.0-1"]
+commit = "8b2c1bc4c443bbb71bc8164cf5e8a0e60bf5872a"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.12.1-1"]
+commit = "93cb5d66f2f615b35d61a19a0919d14aa00116bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.13.0-1"]
+commit = "f6b9702a61776ff40ad7631ecac8bbcf02dd31e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.13.0-2"]
+commit = "1603704778425fca6f2d79a181f6639875720509"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.14.0-1"]
+commit = "edc5df8fed33572fe1b17b3d75b0fc9750de9543"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.15.0-1"]
+commit = "7d942736b035d6b4d8657ecb77497151214e34b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.15.1-1"]
+commit = "49754a3069a8259c21c74f7727630590ba10c9d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.16.0-1"]
+commit = "074942e05543f6a5ab8c918db4441628b4c4e1e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.16.1-1"]
+commit = "a1baf01a6f2eeffe8962598abd1654039cbf9047"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.16.2-1"]
+commit = "0c2b5f6c5168471302388eefd802b2b1aade1b5a"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.16.3-1"]
+commit = "b03079764c7d701262cd6c05ea21e16ada77a64f"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.16.4-1"]
+commit = "861eaaa47d5cb64be045b7386987098df89b8d00"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.16.4-2"]
+commit = "284ab7c8d94e15093a52113fef27a0965e8cb775"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.17.0-1"]
+commit = "31339f1f87b1f4cae6735aace7417aafbe9b235d"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.17.1-1"]
+commit = "bfcfd00787dea8677ee4628d5918cfc1b7d3ab36"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.9.2-2"]
+commit = "a838528041cdd9c5506a6166cf93d0bb48ae2f06"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2/0.9.3-1"]
+commit = "bfbaea197c7c8ca626bc731c5661d493a56cb421"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.10.0-1"]
+commit = "fdc067f00c5e676244445c69bab3565ee6f0ab2f"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.10.1-1"]
+commit = "7106ea7ceeb0ae97ec29cb13ed73d04f69acae30"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.10.2-1"]
+commit = "f1a61eeac46b32493b82df16e1a0676569df2a92"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.10.3-1"]
+commit = "422d6a3fe8101ee64ebe75fd130b58a50726234a"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.10.3-2"]
+commit = "3dfade8f7b550c800c5f0e343b8df5b80202fbe0"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.10.4-1"]
+commit = "edaac4386a03c94972592fe2c4c13f9a3e8210f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.11.0-1"]
+commit = "0f08b259bbf14b0d30c21c0ae3d09ab31ba5fae2"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.11.1-1"]
+commit = "c4a9c7c5cd3a3a36b16591643b5295e34b02daa1"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.11.1-2"]
+commit = "b9f5a8abb45a61de30ad478c0f8368fc12a5a345"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.11.2-1"]
+commit = "128e258fc89f08e36acc5e45cee6b17d65996d56"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.12.0-1"]
+commit = "3d49d606f123dfe98d3e49f3fab2035d62460ef4"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.12.1-1"]
+commit = "c2175791b29494cbcfa3dc79cbdad5c4771dbfc5"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.13.0-1"]
+commit = "f69468aac747419fae416b8a85638d1c5df023fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.13.0-2"]
+commit = "48d9ba24f4de05f8597d2d43d99cb279782b84d3"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.14.0-1"]
+commit = "ddceda6738d0e411c59547f46b2da0c960a9fc8c"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.15.0-1"]
+commit = "a2cb82d009f0eb5cabfec877599cc71714b7141c"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.15.1-1"]
+commit = "12a51521d0473892f40f6003e843e7e38d88bc5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.16.0-1"]
+commit = "79f6114ad81ef9c49c38e7b77dcde672c01369e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.16.1-1"]
+commit = "b21ac8f3108136627e76bb53d1f77dd397d6222e"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.16.2-1"]
+commit = "7ca13bf52ca2b55fcc3cefc3f7b33722962e2ad9"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.16.3-1"]
+commit = "83ea8f7afd30fa2020cbe84dd1b76eab0c5f65ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.16.4-1"]
+commit = "e251b5debc138dcddf7189e4f29dc62bc8401bc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.16.4-2"]
+commit = "7524b50a50ffd124a0593cf03ef8609bd5fa4850"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.17.0-1"]
+commit = "ab1442f8300610e8c9966be3016f88eba45486f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.17.1-1"]
+commit = "559c377e891b149fe18f43897f6709a8377a0d77"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.9.2-2"]
+commit = "262fc20e29b3f96a9f2cf68a6fecc581e05df0c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/sros2_cmake/0.9.3-1"]
+commit = "f5c329059cdc82a696a06fc14cb7ed706225a603"
+seen = "2026-12-20"

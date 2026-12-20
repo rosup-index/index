@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/greenwave_monitor-release.git"
+
+[tags."release/humble/greenwave_monitor/1.0.0-1"]
+commit = "a67f9a0a2c659f365aaf7648725f898769758483"
+seen = "2026-12-20"
+
+[tags."release/humble/greenwave_monitor_interfaces/1.0.0-1"]
+commit = "07e6d8b7738ca01d0f2a9494c75546a3659034fc"
+seen = "2026-12-20"

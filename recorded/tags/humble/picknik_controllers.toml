@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/picknik_controllers-release.git"
+
+[tags."release/humble/picknik_reset_fault_controller/0.0.1-1"]
+commit = "a6d0f278cce227061c6968adecb9fa70a8406e82"
+seen = "2026-12-20"
+
+[tags."release/humble/picknik_reset_fault_controller/0.0.2-1"]
+commit = "60834d6f19e0a7e5c4cf004b7141172b88aa9958"
+seen = "2026-12-20"
+
+[tags."release/humble/picknik_reset_fault_controller/0.0.3-1"]
+commit = "50e8d59d0e9e6c44c8c4ed10a1e8d01340ce55c0"
+seen = "2026-12-20"
+
+[tags."release/humble/picknik_twist_controller/0.0.1-1"]
+commit = "bfc8a9f9c4182caaf80ffd9a5d6bd7372564f836"
+seen = "2026-12-20"
+
+[tags."release/humble/picknik_twist_controller/0.0.2-1"]
+commit = "672b63d4429f98f352ac47ddfba5b80db60c223b"
+seen = "2026-12-20"
+
+[tags."release/humble/picknik_twist_controller/0.0.3-1"]
+commit = "bea086060bcaeccc43e2e8d0a099ffd690da73c0"
+seen = "2026-12-20"

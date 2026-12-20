@@ -1,0 +1,365 @@
+url = "https://github.com/ros2-gbp/fuse-release.git"
+
+[tags."release/jazzy/fuse/1.0.1-4"]
+commit = "567ca89d82930391ef518b7b638143c157a96a15"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse/1.1.1-1"]
+commit = "146b505aa3208d25a2e7c1b5d170efc44094bc45"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse/1.1.2-1"]
+commit = "475b592cb29b3d0a86b6b00848b77f9a236c7da1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse/1.1.3-1"]
+commit = "d35c4cc40e430f2d228ff92c5c564762f437b5fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse/1.1.4-1"]
+commit = "d0e1ff623d54f403071c7f474e1643739597ce3c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse/1.1.5-1"]
+commit = "05cbdd8a802fcc0b8ea22146e1f84e2b406c9f4c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse/1.1.6-1"]
+commit = "180de067805e475e32723961315ef46313deb211"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_constraints/1.0.1-4"]
+commit = "109c8044c85344810b5e348aa420601c138a1318"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_constraints/1.1.1-1"]
+commit = "1200006240989303f086811f226ab7a841a124d6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_constraints/1.1.2-1"]
+commit = "a3464dd67ba781ebd2e7d0f5bbd3e1909b6d341f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_constraints/1.1.3-1"]
+commit = "b47ec665931a87bbde7d33d5f59a9893f7c68000"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_constraints/1.1.4-1"]
+commit = "60bd2f1b3baa56ddf8368aae0224c10acdf50ecf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_constraints/1.1.5-1"]
+commit = "52f633db4c87797276a9551e8b74dc2c3d9a0564"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_constraints/1.1.6-1"]
+commit = "7557c2cbe81df670bc2e3fa6bc0c389f96c3bd8c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_core/1.0.1-4"]
+commit = "20b96fdf01ed59657976c4098b5dc784ffbc0616"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_core/1.1.1-1"]
+commit = "b3b1cb3f75ff1d3fa4e45646dbdbf24f5497857b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_core/1.1.2-1"]
+commit = "8dfea061a3a4476944319ee0dc6e5e813309507b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_core/1.1.3-1"]
+commit = "fcb7a0bff8d7dbaf09e5653df029f0c9ba34a2be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_core/1.1.4-1"]
+commit = "d68a26b13794e5bec2b255909b9afa042df311ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_core/1.1.5-1"]
+commit = "ef0c97cf3d17e6378f332f7773e33033f7cd1f1d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_core/1.1.6-1"]
+commit = "16e7926f0236555f3309c3c46edea7b51d00dc6c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_doc/1.0.1-4"]
+commit = "8efe6035d895a28cf97f16f3649143c2e4dbcc51"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_doc/1.1.1-1"]
+commit = "24121e81f24f166c52c66267ea0be8332a1446a5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_doc/1.1.2-1"]
+commit = "1dc47a7ee6865caee6532254054be9cf91897f73"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_doc/1.1.3-1"]
+commit = "2619f114c13b9b6d22fe0e7b255de38295a57eab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_doc/1.1.4-1"]
+commit = "8933bfe73b1df1bd96a201489ac64b5ea9c468cf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_doc/1.1.5-1"]
+commit = "34eeb2bd33ab3353f27804fab13be66df1191ff0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_doc/1.1.6-1"]
+commit = "e7c482cdbbeea90f4fcb420af586b5d2b4ae96df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_graphs/1.0.1-4"]
+commit = "a29a1d83f50c536272f7f4f4d85badfc0214b2de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_graphs/1.1.1-1"]
+commit = "d0b61c3be9af005a8bc82a956e46093c53dab16d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_graphs/1.1.2-1"]
+commit = "4264af96bf9a252890b00820986d0356d8987944"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_graphs/1.1.3-1"]
+commit = "4d07ab0374ac0eaa86420e90345a9368eaf4ca75"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_graphs/1.1.4-1"]
+commit = "86d09b057e6aed546b19fa863df1c41b35a11870"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_graphs/1.1.5-1"]
+commit = "48833a2b16db9cbfda5b759298f518a83961772e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_graphs/1.1.6-1"]
+commit = "cdfea7f4d0a3d403e1aa4b5abacaa630422291a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_loss/1.0.1-4"]
+commit = "2af8eb2458bbaa6cc1eecae7ec1c9970a7fce882"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_loss/1.1.1-1"]
+commit = "0f73e371eac052747faaa867ca413ef08c36d9a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_loss/1.1.2-1"]
+commit = "8e40666c34e9a5202db9db4e472de06c577bc3b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_loss/1.1.3-1"]
+commit = "9421a4269e13c0dbe7bf998aff1311fef6110a63"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_loss/1.1.4-1"]
+commit = "30bad125fbed599c4973510ae85895601069142f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_loss/1.1.5-1"]
+commit = "ac663aeac9e29b09f6a77a94c9a78bc53a7fc91d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_loss/1.1.6-1"]
+commit = "905b93e617c3e40a252495b76d96b254f273e5ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_models/1.0.1-4"]
+commit = "8d274c656c2fe37a90f21e3919a6d6681c2b5fbd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_models/1.1.1-1"]
+commit = "4b3d2a3c62eda494d2a2dc9feb8d8bb73406c7f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_models/1.1.2-1"]
+commit = "e4ba9a4b0fcc44df610ee29620bf12278ff88205"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_models/1.1.3-1"]
+commit = "9d1688a33962cc6f3781de33e86387b055e93b64"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_models/1.1.4-1"]
+commit = "9458f0907d0b88d9072fe7baf4e322af0452e975"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_models/1.1.5-1"]
+commit = "9c981e7989e31f480ccaafbe78dea0ecbe30e21d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_models/1.1.6-1"]
+commit = "25c0a5cfa1d9bcc2f14baf6fd1656fed76ad0a57"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_msgs/1.0.1-4"]
+commit = "dc4910568c3189b94c2ff593f709306795c3bdce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_msgs/1.1.1-1"]
+commit = "9abf81408525991f00ffa99f9b9d52f2143819ef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_msgs/1.1.2-1"]
+commit = "3c3e0c8d16e2ff5c08f58a68e48ecf1f02845bc0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_msgs/1.1.3-1"]
+commit = "8c392e364c495566381f3e2b718126445920f4bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_msgs/1.1.4-1"]
+commit = "6493d416b46ac98f8d4955764a2133f652960f43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_msgs/1.1.5-1"]
+commit = "b7d72c140064c81e4cc97d21d8428ad7bbad91d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_msgs/1.1.6-1"]
+commit = "2dd96063178fccf30d5870eaacb9634a3ef7d3c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_optimizers/1.0.1-4"]
+commit = "db1eaa3130f1cbf14f996fc33ce15fbfb519ac68"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_optimizers/1.1.1-1"]
+commit = "cfabad7a430ea1c75b98f294edddf5dd4679e1c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_optimizers/1.1.2-1"]
+commit = "788e8661d056ac5dcd80f6ed8042cfd2ade95329"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_optimizers/1.1.3-1"]
+commit = "06aa545a69146b7c58be261644acf0e7caee5cb6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_optimizers/1.1.4-1"]
+commit = "c6c6c655a1068fd17bb8d49ce4d7d1958bcd810f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_optimizers/1.1.5-1"]
+commit = "113030e011eef58e5c33030f8a89ddc1adbe4a8f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_optimizers/1.1.6-1"]
+commit = "138cab72b69932326f05bc82f2baa58ac8aa489d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_publishers/1.0.1-4"]
+commit = "465e4cff7e67feb6c8c58d8f52116e82056c4504"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_publishers/1.1.1-1"]
+commit = "e42da48d8d0c58cb5bff839478ed8e423e959f74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_publishers/1.1.2-1"]
+commit = "ecfc87457b0814a324b6e08a098fb8cdb94fa425"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_publishers/1.1.3-1"]
+commit = "26657f844087652681ec2fb3820b74659185032a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_publishers/1.1.4-1"]
+commit = "d2654ff1ab646545f88d25e55312c3861747b528"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_publishers/1.1.5-1"]
+commit = "ace4bae137e0fc3a974359ce0e0e5392dde883a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_publishers/1.1.6-1"]
+commit = "872fe50fcad7df749490d82b41bcb048afc630af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_tutorials/1.0.1-4"]
+commit = "213289e882ca4d1197e109f60bd434fe22d6a49e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_tutorials/1.1.1-1"]
+commit = "f232a1b1da77324067d9d5fa4433af543fd2f9bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_tutorials/1.1.2-1"]
+commit = "72c1562f1adf6e5e52d88e1f925c3bc86d99558d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_tutorials/1.1.3-1"]
+commit = "361c62136f031db318febfb1fc1b63d1b43b3e4f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_tutorials/1.1.4-1"]
+commit = "4ecc69bf64cb7bdca203f5ab83cc20c51b5ef12a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_tutorials/1.1.5-1"]
+commit = "7863e1743685c55ae5e4550abe714ac69d2674ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_tutorials/1.1.6-1"]
+commit = "7536937c0d31713a9bcf67a1d5b1c5b606834e55"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_variables/1.0.1-4"]
+commit = "32a94a15c6255d319770f11bc5780ceee84d3e9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_variables/1.1.1-1"]
+commit = "145adf8242958fb6fcd560f0dd2290831f56b5c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_variables/1.1.2-1"]
+commit = "301f835437d32c6d3421b357ad73438263c359fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_variables/1.1.3-1"]
+commit = "0caaf51f5d4e68e2dedf9a3600ffcf66cd3e8ad5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_variables/1.1.4-1"]
+commit = "3b72a2a1a8a3f373809ba70b5b76dfd390065c3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_variables/1.1.5-1"]
+commit = "a15d7bedf61caab63281b390b6bb56d954579228"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_variables/1.1.6-1"]
+commit = "6a7afc8344559db63d56c0abebaa7c274efb4138"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_viz/1.0.1-4"]
+commit = "a5c18f0e89c2ce1cabeaf54dcd6b1f0f1e8531d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_viz/1.1.1-1"]
+commit = "1368b1b48e2bbd395801fa762ba6b607f9c81054"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_viz/1.1.2-1"]
+commit = "a95d8cb06e47ae87534a0e7773938786d84cdbf1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_viz/1.1.3-1"]
+commit = "fa260e84a1bdce3ee15dc5f2a8d5343d8d1fc899"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_viz/1.1.4-1"]
+commit = "d562b93f5c39c813d9952944cbcd4557e86c7706"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_viz/1.1.5-1"]
+commit = "9e8c8908d3d2f003da9dfa3cdead7e6d0414a75e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/fuse_viz/1.1.6-1"]
+commit = "1fe7d39de14b59a18f1246ac133ee15a03690669"
+seen = "2026-12-20"

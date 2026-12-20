@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/rclc-release.git"
+
+[tags."release/jazzy/rclc/6.1.0-3"]
+commit = "b34236539056dee4ec3a309c0c3a4c8db6ebd383"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclc/6.1.2-1"]
+commit = "eab946b7ca4ad6faab6cf0f69842210c8cf9dad3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclc_examples/6.1.0-3"]
+commit = "c337bef2b8518d838a103f525de33bab614c50ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclc_examples/6.1.2-1"]
+commit = "eb4fcbf5517ed4a020b0d34e57963bc6e94e2d46"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclc_lifecycle/6.1.0-3"]
+commit = "63cb85126fa62f19193ad312fb39b8f15ab223c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclc_lifecycle/6.1.2-1"]
+commit = "d0c7ecda92889b4b76d2d5fc6dfdf6c8da559437"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclc_parameter/6.1.0-3"]
+commit = "75d6c45f9192e3d14b1b982bf9c25d70e42729e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclc_parameter/6.1.2-1"]
+commit = "02b71cf883f8170b3f395712837f9835376b8f9b"
+seen = "2026-12-20"

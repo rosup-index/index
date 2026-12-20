@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/rmf_traffic-release.git"
+
+[tags."release/kilted/rmf_traffic/3.4.0-2"]
+commit = "72d49801dbd9a397b8e0ca210d2578bb0a50894b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_traffic/3.5.0-1"]
+commit = "2764487f49655d7cf9638be2fdb05f71bef0a897"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_traffic_examples/3.4.0-2"]
+commit = "7a37cc01dc9af8cabfc2ae16722a3069b93ea8fb"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_traffic_examples/3.5.0-1"]
+commit = "6d69768991cd0a34f011fbbc8ff7d008e1e25969"
+seen = "2026-12-20"

@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/bcr_arm-release.git"
+
+[tags."release/humble/bcr_arm/0.1.0-1"]
+commit = "df96ee19a18c121dccaec02e55c9aa577a12c841"
+seen = "2026-12-20"
+
+[tags."release/humble/bcr_arm/0.1.1-1"]
+commit = "b8124f2aae33bcbb8953b3098d949cda911d3e03"
+seen = "2026-12-20"
+
+[tags."release/humble/bcr_arm_description/0.1.0-1"]
+commit = "6a9f42306704c81e5ddaedb937fe2299b6341318"
+seen = "2026-12-20"
+
+[tags."release/humble/bcr_arm_description/0.1.1-1"]
+commit = "67d9df4e05a0df2cd93364fece4e595e843d782e"
+seen = "2026-12-20"
+
+[tags."release/humble/bcr_arm_gazebo/0.1.0-1"]
+commit = "7fc5b8a671e74b9d90bcc1481b82493757dcacfa"
+seen = "2026-12-20"
+
+[tags."release/humble/bcr_arm_gazebo/0.1.1-1"]
+commit = "020ce40a6750248fe1a107eedf8e7605167c22fd"
+seen = "2026-12-20"
+
+[tags."release/humble/bcr_arm_moveit_config/0.1.0-1"]
+commit = "a2f8433d1cc38b655250e3aedb750c2f4f4a9cb9"
+seen = "2026-12-20"
+
+[tags."release/humble/bcr_arm_moveit_config/0.1.1-1"]
+commit = "d35ccc280758bb06dc9be5acf03b09be22d980bb"
+seen = "2026-12-20"
+
+[tags."release/humble/bcr_arm_ros2/0.1.0-1"]
+commit = "843dd038fb6bf09e6570bdd87c25d678d8f0d3c4"
+seen = "2026-12-20"
+
+[tags."release/humble/bcr_arm_ros2/0.1.1-1"]
+commit = "2e2c28eee37feb95d8c3a7f7bd0d79cb23893d9f"
+seen = "2026-12-20"

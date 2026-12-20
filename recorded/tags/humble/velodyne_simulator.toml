@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/velodyne_simulator-release.git"
+
+[tags."release/humble/velodyne_description/2.0.2-3"]
+commit = "8c85e231b0d256ed4374801e7fed2b8ed749631f"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_description/2.0.3-1"]
+commit = "5e8b7c9d579dc0e46a9b2bfcf6026236038fc94f"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_gazebo_plugins/2.0.2-3"]
+commit = "5f0aab26f72318f0825d5dbec2b2a0722766b6ae"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_gazebo_plugins/2.0.3-1"]
+commit = "9bd6c3eb7da9490d80492e378b195389ed61fd91"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_simulator/2.0.2-3"]
+commit = "d6cfb132fe7ce8e4d413f2ac96700223c37cf066"
+seen = "2026-12-20"
+
+[tags."release/humble/velodyne_simulator/2.0.3-1"]
+commit = "bf865a75390be66850dba3e25e9ef5f59eea022d"
+seen = "2026-12-20"

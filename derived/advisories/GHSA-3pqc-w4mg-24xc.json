@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-3pqc-w4mg-24xc",
+  "modified": "2026-11-25T08:11:56Z",
+  "published": "2026-11-25T08:11:56Z",
+  "summary": "Type confusion when unpacking pod array fields in the Python package",
+  "details": "Notes: Only the Python binding is affected (PyPI `robotraconteur` and the Debian/Ubuntu package\n`python3-robotraconteur`, plus any Python build from source, including Pyodide builds). C++ applications and the other\nlanguage bindings are not affected by this issue. The affected code was confirmed in every release tag checked, back\nto v0.9.0 (2019).\n\n## Severity\n\n**High, CVSS 3.1 8.6** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H`\n\n- AV:N / PR:N: the pod is unpacked from any received value of that type (function arguments and results, properties,\n  pipe packets, wire values, memory data). Services without user authentication accept these from any client, and a\n  malicious service can send them to a Python client.\n- A:H: the Python process accesses a Python object as if it were a NumPy array, which leads to invalid memory access\n  and can crash the process.\n- C:L / I:L: out-of-bounds reads and corruption of process memory cannot be ruled out, although they were not\n  demonstrated.\n- The application must use a pod type with a numeric field that is a fixed-size multi-dimensional array or a\n  variable-length array with a maximum length. That is a property of the target, so AC is L.\n\n## Weaknesses\n\n- CWE-843: Access of Resource Using Incompatible Type ('Type Confusion')\n\n## Description\n\nWhen the Python binding unpacks a pod (a fixed-layout structure type), it unpacks each field according to the element\ntype found in the received message, not the type declared in the service definition. For a numeric field declared as\na fixed multi-dimensional array, or as a variable-length array with a maximum length, the result was then passed to\nNumPy C API calls (reshape, size and resize) as if it were a NumPy array, without checking. A peer could send that\nfield as a different element type, such as a string or a list, so that a non-array Python object was handed to these\ncalls. The calls then interpret that object's memory as array metadata. This can crash the process, and out-of-bounds\nor corrupted memory access cannot be ruled out.\n\nWho can trigger it: any peer that can send a value containing such a pod to a Python application: a client of a Python\nservice (subject to the service's authentication), or a service that a Python client connects to.\n\n## Workarounds\n\n- Restrict network access to Robot Raconteur ports to trusted hosts, and require user authentication on services.\n- Avoid pod fields of the affected kinds in service definitions used by Python applications that talk to untrusted\n  peers.\n\n## Fix\n\n1.3.0 requires a NumPy array for pod array fields when unpacking and rejects other element types with a data\ntype error.\n\nFix commit:\n\n- [`58f0d3220d`](https://github.com/robotraconteur/robotraconteur/commit/58f0d3220d644697b48be214f12b6586068b57b1) \"Python: require numpy arrays for pod array fields on unpack\"\n\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-3pqc-w4mg-24xc"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/joint_state_publisher-release.git"
+
+[tags."release/humble/joint_state_publisher/2.2.0-4"]
+commit = "d83a42f6db70cc374b797502403b32105fa8215e"
+seen = "2026-12-20"
+
+[tags."release/humble/joint_state_publisher/2.3.0-1"]
+commit = "3708dcce351bf6d61099f33f02f1cf16686cb7cd"
+seen = "2026-12-20"
+
+[tags."release/humble/joint_state_publisher/2.4.0-1"]
+commit = "bdf53736f5ad9f6de00ad0afa3a15d19b585cc1e"
+seen = "2026-12-20"
+
+[tags."release/humble/joint_state_publisher_gui/2.2.0-4"]
+commit = "3fdc430e8bcde43a6c46436371613d65c6b9c979"
+seen = "2026-12-20"
+
+[tags."release/humble/joint_state_publisher_gui/2.3.0-1"]
+commit = "eb23e50900739c97e66da61eb007b3ecdbdab0cb"
+seen = "2026-12-20"
+
+[tags."release/humble/joint_state_publisher_gui/2.4.0-1"]
+commit = "46edd407e827718b8ce7eea0980dcb2042cb1987"
+seen = "2026-12-20"

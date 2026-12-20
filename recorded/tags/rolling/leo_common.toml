@@ -1,0 +1,129 @@
+url = "https://github.com/ros2-gbp/leo_common-release.git"
+
+[tags."release/rolling/leo/3.0.0-1"]
+commit = "d3c56464d7f3172a70406ad809b814b5ccedce63"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo/3.0.1-1"]
+commit = "0c1fd0a0a9d034f8c04ce7d53acaa2dd94b828bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo/3.0.1-2"]
+commit = "d55d0fcf6f2149baed198c64eef68e56c29709c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo/3.0.2-1"]
+commit = "4db0cbdf39ea046e18ccbb0b9dc9dc3bd0e2c549"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo/3.0.3-1"]
+commit = "fb908a97861b43c2c72b2ec5ed193a3adf0f5201"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo/3.1.0-1"]
+commit = "496ca3f136716a9a153103e46120b376741b7064"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo/3.2.0-1"]
+commit = "4f56d87295e3f637c35ae0ae157a8b5f386421b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo/3.2.0-2"]
+commit = "e33d429a87b432fc915c88acacf0a53ad7fc4228"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_description/3.0.0-1"]
+commit = "73d8099a1d1a5b9ca6b735052fd27a434486b4a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_description/3.0.1-1"]
+commit = "dfb64af1f52f218a2a52901ee11f06229dcf13a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_description/3.0.1-2"]
+commit = "28f25feb7fee6060b829b55ee325e074f6d4836f"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_description/3.0.2-1"]
+commit = "2246ec9a3be0da4af1dbf11a736580580b635466"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_description/3.0.3-1"]
+commit = "fb10fa4cfb080e6967126b19ac1abc4c85aa85f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_description/3.1.0-1"]
+commit = "582004bbd1b126027a89ac935ffbe94a012d1a1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_description/3.2.0-1"]
+commit = "47cac2a83de0d076b862b0186c0eb25330562551"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_description/3.2.0-2"]
+commit = "348764e528db927eb9ca520af1b7820824f42c2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_msgs/3.0.0-1"]
+commit = "f90632e2d7eded8fe45bd4d4705d0678216dd23c"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_msgs/3.0.1-1"]
+commit = "c4ea1349cbc54fbf1ce0f0a41eca1f4d20ae3ace"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_msgs/3.0.1-2"]
+commit = "4c8ff711029a63d29b477bb256cbdfcf178c45f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_msgs/3.0.2-1"]
+commit = "6bdccf4308db29a528659f1fd96a1a0532303048"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_msgs/3.0.3-1"]
+commit = "2c43fcac7fbd2eb73a20aaa6cfb273b60ed0aa89"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_msgs/3.1.0-1"]
+commit = "20b9fbfadc699d113c09e37a614291dd877da939"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_msgs/3.2.0-1"]
+commit = "b8c614261682b4648a5413b188b4d5ad552ebf50"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_msgs/3.2.0-2"]
+commit = "ec09bb044493eae780ec77efd827f30c42202111"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_teleop/3.0.0-1"]
+commit = "d71846d42a8f2924286298d2e1ec92b5c70eada6"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_teleop/3.0.1-1"]
+commit = "909eb596b4b3372cf83b1d0289525f9efcb384dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_teleop/3.0.1-2"]
+commit = "cfba7fd98e0336a6118e63eb40c5376f7f8fd39c"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_teleop/3.0.2-1"]
+commit = "04bd2da0d9eb756fd3d4a3d9fa4176d8fa84a17f"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_teleop/3.0.3-1"]
+commit = "62b99f851ab3d7a86d2687981077d7fd3ca5eeb5"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_teleop/3.1.0-1"]
+commit = "57e8737cf440c19c2821903f41c35f748a985d03"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_teleop/3.2.0-1"]
+commit = "3b92b33e6541e945c8f77151415f8b6a8dd2a245"
+seen = "2026-12-20"
+
+[tags."release/rolling/leo_teleop/3.2.0-2"]
+commit = "3df906b43bebdae2cb40cb0d8d875f31095c237f"
+seen = "2026-12-20"

@@ -1,0 +1,157 @@
+url = "https://github.com/ros2-gbp/rmf_ros2-release.git"
+
+[tags."release/humble/rmf_fleet_adapter/1.4.0-3"]
+commit = "953201f8b68df1a6c82371894340195759061b9b"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter/2.1.2-1"]
+commit = "495ba220d6a9e6303e25e4324fbb6e9a14bcae84"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter/2.1.3-1"]
+commit = "543ec23a8bda3e615491cd125258affd0f522370"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter/2.1.4-1"]
+commit = "e1360aa763f4fcd8321d9d98cf069b093ec3364d"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter/2.1.5-1"]
+commit = "6d0d3fe82aa73fe9a422ba07e7e6f7a8a5f72c17"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter/2.1.6-1"]
+commit = "e24d07ff604a0c6eab2a87f92826e7afe5cc5cd7"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter/2.1.7-1"]
+commit = "8723b65a34b4f7c21dfc37981c3e5b2e69013a56"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter/2.1.8-1"]
+commit = "199474329d772efa8853a327a4aa6978193bd64d"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter_python/1.4.0-3"]
+commit = "cf85abe5fbd77810ddf3d50e8e48d6be9fccd479"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter_python/2.1.2-1"]
+commit = "3faf1655a5ac876dfdf76e7c4c7205e30cb8b6b2"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter_python/2.1.3-1"]
+commit = "2b5d5ab13d949320221714bc0d3bda5d702edf11"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter_python/2.1.4-1"]
+commit = "404e7790e0826d42f76e62137f0783ca184666fd"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter_python/2.1.5-1"]
+commit = "9f0c6c0a4463c5f5b9de353454723508300b0e4a"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter_python/2.1.6-1"]
+commit = "789db67f63c4485f2a772b7af11bdc755cfabd85"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter_python/2.1.7-1"]
+commit = "495ee684538396be514f2744148850d201f89093"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_fleet_adapter_python/2.1.8-1"]
+commit = "81a89fc936aeac0e1be972b8163cfad9c9d02d25"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_task_ros2/1.4.0-3"]
+commit = "b316594c9c5cc3c9e971d7f6cc17af23ae85029c"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_task_ros2/2.1.2-1"]
+commit = "70bc2a658981ca44939ea483adf535b037deccd3"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_task_ros2/2.1.3-1"]
+commit = "70d88d0a4a6813e85ee40fc930fcfe3882f46fb4"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_task_ros2/2.1.4-1"]
+commit = "d83b93665fc4251924d4aedf4a77aeb92aa203eb"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_task_ros2/2.1.5-1"]
+commit = "1e7ffefacc9a215231cc693349a2dd06434ca153"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_task_ros2/2.1.6-1"]
+commit = "614dd66e7321052c4050b9017564735728c87285"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_task_ros2/2.1.7-1"]
+commit = "60a15868fb4c71404c70c0a13c9c1dc6e74afe16"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_task_ros2/2.1.8-1"]
+commit = "4fb441d5da6195342305704502ed72caa9f9683d"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_traffic_ros2/1.4.0-3"]
+commit = "493d6fff4ecc207ab64a322eae52ed7b55118d6f"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_traffic_ros2/2.1.2-1"]
+commit = "5496071f1df7bf297b3747093a2c70074fd1e466"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_traffic_ros2/2.1.3-1"]
+commit = "e7af72640f696fda7f834c255b684dc8fc427d91"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_traffic_ros2/2.1.4-1"]
+commit = "2e760e85fc049a2f1c1b56b4e621216ae2510613"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_traffic_ros2/2.1.5-1"]
+commit = "84845fc9c1e3208b00e13a02e720fb639c418788"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_traffic_ros2/2.1.6-1"]
+commit = "c4f82df984b736ebfd3f16bb136b0776bd3568c1"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_traffic_ros2/2.1.7-1"]
+commit = "3bb2316ef0dd44ac07048df64000c1561d3f0220"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_traffic_ros2/2.1.8-1"]
+commit = "0fd3803de40176be5847078592bee3d054dd4026"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_websocket/2.1.2-1"]
+commit = "7ec60720d6a3de5c46b1ca80bccb76de2248324b"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_websocket/2.1.3-1"]
+commit = "4b848c63b0e3d3420699a25a64257c4756ebdca3"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_websocket/2.1.4-1"]
+commit = "1c56914499d297691cf23a222e629f0a81ab5c0f"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_websocket/2.1.5-1"]
+commit = "5ec2a0847ba29b1ae4f77e1e320aecfb55722e7b"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_websocket/2.1.6-1"]
+commit = "036e8fc3fb3044ac7770115ddff9d665901c1982"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_websocket/2.1.7-1"]
+commit = "86f934da6586ebdc1ed48c8b2dc3c86d1d2ccfaf"
+seen = "2026-12-20"
+
+[tags."release/humble/rmf_websocket/2.1.8-1"]
+commit = "89e612579d9daf155f898bdf6a3cb19d2c295e31"
+seen = "2026-12-20"

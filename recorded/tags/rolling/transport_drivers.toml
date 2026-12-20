@@ -1,0 +1,105 @@
+url = "https://github.com/ros2-gbp/transport_drivers-release.git"
+
+[tags."release/rolling/asio_cmake_module/1.0.1-1"]
+commit = "872cfbf5b536cbe5c434d1d0105287ccb64a3b3c"
+seen = "2026-12-20"
+
+[tags."release/rolling/asio_cmake_module/1.0.1-2"]
+commit = "e7a3fbf68e7430e4dfa334dd4f3fa3d684b3f385"
+seen = "2026-12-20"
+
+[tags."release/rolling/asio_cmake_module/1.2.0-1"]
+commit = "1c2c08e468fc4403c1cf2272bf280a02dd4e9d1f"
+seen = "2026-12-20"
+
+[tags."release/rolling/asio_cmake_module/1.2.0-2"]
+commit = "18c134f52d9d6d7a4a5b4f999994eca7a854ab7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/asio_cmake_module/1.2.0-3"]
+commit = "116bb101dc0bfc3054c77c7f21c25950f8fe0861"
+seen = "2026-12-20"
+
+[tags."release/rolling/asio_cmake_module/1.2.0-4"]
+commit = "8fca7f5d4454e98d30a448643527c83c1ce86315"
+seen = "2026-12-20"
+
+[tags."release/rolling/io_context/1.0.1-1"]
+commit = "7eee0d23650a1053a070d03c49b177777d671b64"
+seen = "2026-12-20"
+
+[tags."release/rolling/io_context/1.0.1-2"]
+commit = "a834fe7db8fe07140105248c563177b4c381e2bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/io_context/1.2.0-1"]
+commit = "acf98f73d7d43666eab721e8e6e6e2c876b277c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/io_context/1.2.0-2"]
+commit = "700335842eb49223ea481b833b8c7c7544fa4a77"
+seen = "2026-12-20"
+
+[tags."release/rolling/io_context/1.2.0-3"]
+commit = "c643b23ddac83542b700173d20e62fde3143ef7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/io_context/1.2.0-4"]
+commit = "d19884f602f533c53516f999c64ddbfb1567e04a"
+seen = "2026-12-20"
+
+[tags."release/rolling/serial_driver/0.0.6-1"]
+commit = "8b5e4d34e3f9d236ff4450ce97e874478438c197"
+seen = "2026-12-20"
+
+[tags."release/rolling/serial_driver/1.0.1-1"]
+commit = "bb839bf47146b7dfa37f7e901c8ca85a3d61facb"
+seen = "2026-12-20"
+
+[tags."release/rolling/serial_driver/1.0.1-2"]
+commit = "a1cbf83f0299761a297fd558a36d47d7d3b3425c"
+seen = "2026-12-20"
+
+[tags."release/rolling/serial_driver/1.2.0-1"]
+commit = "a82386cef4acf8fcde40d149b0541d10c88d30f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/serial_driver/1.2.0-2"]
+commit = "cf1b02b18192b37e639b2c485885ff09fe28e806"
+seen = "2026-12-20"
+
+[tags."release/rolling/serial_driver/1.2.0-3"]
+commit = "5b14e2c9bc4cd956a787b6b94e60b1b927a9e4bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/serial_driver/1.2.0-4"]
+commit = "d91340f912ef6ffe2e0adec02eb7eaebe77ab9b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/udp_driver/0.0.6-1"]
+commit = "b97b27ef81ed3ded31251c6b3b40f5d87b681a26"
+seen = "2026-12-20"
+
+[tags."release/rolling/udp_driver/1.0.1-1"]
+commit = "1ed47dd886e4ce8c8f7971b68a52c08d574c4876"
+seen = "2026-12-20"
+
+[tags."release/rolling/udp_driver/1.0.1-2"]
+commit = "159c8d03dc6a6b63b60bb7d1aef695c0ec1a59b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/udp_driver/1.2.0-1"]
+commit = "def9d2089d635159d721c0edfff5ab377fd699a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/udp_driver/1.2.0-2"]
+commit = "796267235f48fad52fa8fc4818e020d4a96b379a"
+seen = "2026-12-20"
+
+[tags."release/rolling/udp_driver/1.2.0-3"]
+commit = "6687fb0cf8866979dffca6fdea7dd91244cb24d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/udp_driver/1.2.0-4"]
+commit = "5a049a2964d23781a93bf7e65ff298148f0c002b"
+seen = "2026-12-20"

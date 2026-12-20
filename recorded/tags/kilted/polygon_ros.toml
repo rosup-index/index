@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/polygon_ros-release.git"
+
+[tags."release/kilted/polygon_demos/1.2.0-2"]
+commit = "ddf997aecbe6b65d56d41e0e97f4700affbd9a52"
+seen = "2026-12-20"
+
+[tags."release/kilted/polygon_msgs/1.2.0-2"]
+commit = "0cd7740db47ef996bbe741536a4b2d38b9b3286a"
+seen = "2026-12-20"
+
+[tags."release/kilted/polygon_rviz_plugins/1.2.0-2"]
+commit = "4b39fbc68d3c0cc266316f76c71b85b81c6361f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/polygon_utils/1.2.0-2"]
+commit = "b9a6e5a398470c182e90c525fc02764ce0a0e607"
+seen = "2026-12-20"

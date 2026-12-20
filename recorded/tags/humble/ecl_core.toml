@@ -1,0 +1,101 @@
+url = "https://github.com/ros2-gbp/ecl_core-release.git"
+
+[tags."release/humble/ecl_command_line/1.2.1-1"]
+commit = "60f7592ddfb36a3581ad02c4f1f46dbe95861d80"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_concepts/1.2.1-1"]
+commit = "997e53a9ce075fad67364bda373f42b7b605c3dc"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_containers/1.2.1-1"]
+commit = "4432e5f58cc42623cb1afaeecdba4447acd71a2a"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_converters/1.2.1-1"]
+commit = "f5135b2a4e8311631b60a3767fb63142c478d791"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_core/1.2.1-1"]
+commit = "7d6b442f6bf13724afce81541c4a53f9aa45a985"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_core_apps/1.2.1-1"]
+commit = "c651a635ac18e2cf94f9cd4b9d382155ec61aea4"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_devices/1.2.1-1"]
+commit = "a8e2ef818c6ee3fe471c360d8bba2790377c9ef2"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_eigen/1.2.1-1"]
+commit = "02e1311e56961fd13827536676e1ad41186f228d"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_exceptions/1.2.1-1"]
+commit = "fc2794f9b8875151da443d274c33c4e33ff4d892"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_filesystem/1.2.1-1"]
+commit = "a8c6a9121a6ab47eba96e3f49bfcdd138882bd3d"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_formatters/1.2.1-1"]
+commit = "72c0315b06e1d7ac44f953715b178feb3036c9b7"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_geometry/1.2.1-1"]
+commit = "54f226a9f1b6ea2dc00e0b730ad1b76fcb3c901a"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_ipc/1.2.1-1"]
+commit = "951424b9af268d42c7b38ef04b0d0bee9148075e"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_linear_algebra/1.2.1-1"]
+commit = "c0ff6ed885caa1f043e22952d2f2b21907da1221"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_manipulators/1.2.1-1"]
+commit = "4f8f5665058a5abfacdc1a0f33e73cd0afb67621"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_math/1.2.1-1"]
+commit = "d060b5c99fd52ffd9bc54f7b1d9b7286799ca1ca"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_mobile_robot/1.2.1-1"]
+commit = "4c1768ae0bace52f474e88d6ee0d0cd4b5aae973"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_mpl/1.2.1-1"]
+commit = "0765357d6c85deb4684fdf65a32171119536c084"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_sigslots/1.2.1-1"]
+commit = "44da182e2f68211449c74f766438b5767407a7d1"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_statistics/1.2.1-1"]
+commit = "7e5e541f43951fc0fdcc3b337e233af9298e6092"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_streams/1.2.1-1"]
+commit = "eafc3a3c073aca357af8137b2896f8e1f6285dea"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_threads/1.2.1-1"]
+commit = "d9f47aff87cb7a96a1a8f9ef74a7eb4e44a40b1e"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_time/1.2.1-1"]
+commit = "6d75d4262871de340809bffdaa6b3b5abfab2386"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_type_traits/1.2.1-1"]
+commit = "66efc5d59b75635e33eefd31e4c953ccf6df7a9f"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_utilities/1.2.1-1"]
+commit = "a06384f5d1871a36471167ceea483b0a12a65722"
+seen = "2026-12-20"

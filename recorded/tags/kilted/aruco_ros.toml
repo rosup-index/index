@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/aruco_ros-release.git"
+
+[tags."release/kilted/aruco/5.0.5-2"]
+commit = "bd062f00a26d517fe5e544a4e7cf0b88433b7b20"
+seen = "2026-12-20"
+
+[tags."release/kilted/aruco/5.0.6-1"]
+commit = "5498f743af5daeb8ec2a1de1f95f3a0fcb30d5db"
+seen = "2026-12-20"
+
+[tags."release/kilted/aruco_msgs/5.0.5-2"]
+commit = "c3f5ebd35ba65ce0c355e0608d9675f82da6c658"
+seen = "2026-12-20"
+
+[tags."release/kilted/aruco_msgs/5.0.6-1"]
+commit = "5891489de6eb867f89e7363286c6eb3c616c4348"
+seen = "2026-12-20"
+
+[tags."release/kilted/aruco_ros/5.0.5-2"]
+commit = "bd2be737ccab0d26cb8f481dab3979cdeb93b55d"
+seen = "2026-12-20"
+
+[tags."release/kilted/aruco_ros/5.0.6-1"]
+commit = "57a0bb0e002b4440c4ab90651f3607bc9ffe43b3"
+seen = "2026-12-20"

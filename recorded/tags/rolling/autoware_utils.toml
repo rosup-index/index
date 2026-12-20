@@ -1,0 +1,293 @@
+url = "https://github.com/ros2-gbp/autoware_utils-release.git"
+
+[tags."release/rolling/autoware_utils/1.0.0-1"]
+commit = "2e391696f0073bf87109a01b9fd4e3d43f0a280c"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils/1.4.0-1"]
+commit = "97421980757b39459b03658cf59956d1893f268a"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils/1.4.1-1"]
+commit = "6c42413c0e1579666277fa1a4562fe6381776cae"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils/1.4.2-1"]
+commit = "c74b818c38dc3a1760475c8161622ccf560d2b79"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils/1.4.2-2"]
+commit = "531863b6e916cddfcdd98d2b8a507d606cc62dcd"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils/1.4.2-3"]
+commit = "bf527c794a33c5d1c551f7737316eecedf2d6172"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils/1.7.2-1"]
+commit = "511efcf3f5a4dd26574ca29335f4f4a0b5aaa9b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_debug/1.4.0-1"]
+commit = "71f29b04d7be49e3e891aff49074b0fc820c7ad2"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_debug/1.4.1-1"]
+commit = "365c625c99f6744cc254526c3c3096834f888efc"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_debug/1.4.2-1"]
+commit = "dfd473c5f888e942d69da5ad59ebd7cc0833e610"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_debug/1.4.2-2"]
+commit = "8cff884dd6a73d9bb9fb9dc2543019a814ea0e6c"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_debug/1.4.2-3"]
+commit = "e652b4239dd7660fa7b2b53091869e27c9e78a80"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_debug/1.7.2-1"]
+commit = "c1eea194893d5202693fb859e4d3b7db07f749a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_diagnostics/1.4.0-1"]
+commit = "cfdb19262cf4105b69c474c9ad5f7f9dcab69e1d"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_diagnostics/1.4.1-1"]
+commit = "37c4fee777298c1a3fc2575729f288463a9e026e"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_diagnostics/1.4.2-1"]
+commit = "9ed172f7dfe7330e5bd0f39f155ba8e19759c34a"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_diagnostics/1.4.2-2"]
+commit = "1b9271004ffb20abf793c6db3ab315dc744aec5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_diagnostics/1.4.2-3"]
+commit = "9d66c8f5e96fbcdf3b7745f6e97961978ca9c570"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_diagnostics/1.7.2-1"]
+commit = "19da6e5d7cde89ec392b64942db2fa6beaee834a"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_geometry/1.4.0-1"]
+commit = "49b1d1be39c42a023e96a4e537771b9a9c9e204e"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_geometry/1.4.1-1"]
+commit = "1b352e53962020e4aa4913beb69d549a4d0ebd06"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_geometry/1.4.2-1"]
+commit = "c03c5fffa0324bae33c701ce28e8c9fc81bc0389"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_geometry/1.4.2-2"]
+commit = "ecd922fb79145b0ba537408c6911b6e487e54386"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_geometry/1.4.2-3"]
+commit = "fe5a41d213e5e817819eff6af4e5770187323117"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_geometry/1.7.2-1"]
+commit = "7ec80c13a89c7ae087f94547d3dc4efe6177297e"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_logging/1.4.0-1"]
+commit = "eb3c10c874aa2ab4d5c7680fb51865d3df4f1861"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_logging/1.4.1-1"]
+commit = "5a21a1571d6644086c4fcfc82547a82aa7d19c7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_logging/1.4.2-1"]
+commit = "ab9c783d796be5cf75bd5df9c1c15f3d90fefe14"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_logging/1.4.2-2"]
+commit = "6847e024cbc51a9b31af6b2b1db06972a317d7e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_logging/1.4.2-3"]
+commit = "dbe9be58ab9e55f47d63f7731e411abc3895149a"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_logging/1.7.2-1"]
+commit = "2b1402f28cd623776b82f2e8b806d4bd99e56259"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_math/1.4.0-1"]
+commit = "aaf482248f9cd1007f5a01e1980bc215d9130d5b"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_math/1.4.1-1"]
+commit = "7a4263269cf79a87c95aef1ebd1595ec1b6ee6b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_math/1.4.2-1"]
+commit = "0bbed896c0ce26f407dc9eca9be356a91727f08d"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_math/1.4.2-2"]
+commit = "e8ffd5a73014bd8d9e64ec7349af8d166ff897a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_math/1.4.2-3"]
+commit = "6aaa1f6d9aae04eab1c684364291621bec40e2dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_math/1.7.2-1"]
+commit = "d9b87cacf203989a4983728f54a77d8643eb046a"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_pcl/1.4.0-1"]
+commit = "c1745f65a5bfc8793354b37028a9ce13d6574844"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_pcl/1.4.1-1"]
+commit = "195715c29af84535cc7013caf7002d8b3dd328f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_pcl/1.4.2-1"]
+commit = "9c77d1586e669afd574a4b5074d7ec2b813a231c"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_pcl/1.4.2-2"]
+commit = "1973af4f38dc129ecd548691abbf1c46e3034f89"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_pcl/1.4.2-3"]
+commit = "0b3c03c2764acfae40ef864bd166617aafe2b7fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_pcl/1.7.2-1"]
+commit = "97e281fab3970208ab8f210e49c12cc353659d89"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_rclcpp/1.4.0-1"]
+commit = "13d3a2ee9628b060edba2cada302243cd8fb6701"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_rclcpp/1.4.1-1"]
+commit = "0894434b4d0f1dd9c9e8b9b090489151002dfe23"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_rclcpp/1.4.2-1"]
+commit = "598cd0ca8264b63c7f0ea64536a2b7d58ffb8daf"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_rclcpp/1.4.2-2"]
+commit = "a6f571b3e33f3fbd48dcff5f25ee2ce8f2bc011e"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_rclcpp/1.4.2-3"]
+commit = "58c46255ac70c1bf8829a923eaea0d111c09d455"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_rclcpp/1.7.2-1"]
+commit = "e5c99dbb09fd89a045cc4e2f2744cb956c82955a"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_system/1.4.0-1"]
+commit = "74c03a13de5ccafa929feb710646eaf20f431bb5"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_system/1.4.1-1"]
+commit = "36f214ce7031b756f9ba63eb04ef41ca6f766611"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_system/1.4.2-1"]
+commit = "ff3f4479eb0222c52adfd5941e4c53cf585d8aa4"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_system/1.4.2-2"]
+commit = "9088b8070c1a7501053cd957e6fd5b576a28ca35"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_system/1.4.2-3"]
+commit = "4a2733ef07987de276994b2975283c372780a710"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_system/1.7.2-1"]
+commit = "03b2798b51740f2540ff63d922ef606f10225ce6"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_tf/1.4.0-1"]
+commit = "8116f18ded071fcb149af8de398d3bde526a72b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_tf/1.4.1-1"]
+commit = "1a9fff56734bbac8bb9f10a286b1b68635303a97"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_tf/1.4.2-1"]
+commit = "17a9c0ee595c88dad564a27f9b5054f361eabd51"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_tf/1.4.2-2"]
+commit = "c5f55dac8f4496a6a72356286440ed2b3dd36425"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_tf/1.4.2-3"]
+commit = "c74966303b2d581f48b398e4e60d17bf85113008"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_tf/1.7.2-1"]
+commit = "dad89ce4c8c76c21081089422b934cd992e83cf9"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_uuid/1.4.0-1"]
+commit = "96ff966a06a23a33c87af5c9defa37233c8dd667"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_uuid/1.4.1-1"]
+commit = "6a1334be439435b2ab0e6dfb4ffec220c81185a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_uuid/1.4.2-1"]
+commit = "43bdd7d9ff002a575db5ff9d2a3b5add85fe91f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_uuid/1.4.2-2"]
+commit = "a18764f8c475769689fd0abe6c1a7d5f286759a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_uuid/1.4.2-3"]
+commit = "45721f9b9328bfab0ee4b8b47e02c4d3353c5e5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_uuid/1.7.2-1"]
+commit = "2e02706e731ba96abeee8f72011f7572aee6bdb3"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_visualization/1.4.0-1"]
+commit = "3c1f61ea8c3dadcbf5d0c0379df2bb7617fea383"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_visualization/1.4.1-1"]
+commit = "39293a56ae7532864de094c2d7b89067d93f1910"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_visualization/1.4.2-1"]
+commit = "16df1c8afd350cb50a3e6c903ec856d68fa902ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_visualization/1.4.2-2"]
+commit = "2c626a2fe206c70a8baa8c1552508f39b1a53456"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_visualization/1.4.2-3"]
+commit = "8e475cade1a7f19af40b72c6aaa532c080e63c80"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_utils_visualization/1.7.2-1"]
+commit = "c39a3683a3bdae54420c6ff8f5dcdfddd027c9a4"
+seen = "2026-12-20"

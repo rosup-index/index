@@ -1,0 +1,245 @@
+url = "https://github.com/ros2-gbp/rcutils-release.git"
+
+[tags."release/rolling/rcutils/1.0.1-2"]
+commit = "18fa009f3c602728fa8e96186d209605afd27c0a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/1.1.0-1"]
+commit = "4ffc2b85b3fa04a5241d8ed41e7989f128925fd0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/2.0.0-1"]
+commit = "6b8046b7bb3f252c0150f2b1579033f71ec1af03"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/2.1.0-1"]
+commit = "7307a6ea5627b05ddbac608f5b0b0dd07178d984"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/2.2.0-1"]
+commit = "d60cdf719f609d2863081e587b93289b1db0d002"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/3.0.0-1"]
+commit = "8e7424f4da2940c708c614b42abe2a4fedbf32c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/3.1.0-1"]
+commit = "a3e4388959189b0eb6caa19f56e074cddb50bfab"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/4.0.0-1"]
+commit = "691abd56d1fcf4297dd4ac242673265412b64be7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/4.0.1-1"]
+commit = "87b9783c1c78195a8210a0df0911c6672b001a0d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/4.0.2-1"]
+commit = "3eaeb81ae44413f8c0041132b9cc5150f8209311"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/5.0.0-1"]
+commit = "720b28f88880a274346db0eba727d8fd4e033333"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/5.0.1-1"]
+commit = "8bc19a5e3189fa9f4e842ef4b72692592daadc6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/5.0.1-2"]
+commit = "92e34a6cd55707d817531934c82ddc72dd7ed381"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/5.1.0-1"]
+commit = "2c66b25216b4a2cb03aa8d4c20ced269b696483a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/5.1.1-1"]
+commit = "9a6a104148983d04707eb266256024d53144df9e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/5.2.0-1"]
+commit = "179585ca190e0447d6572faeb092ac43ee347b0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.0.0-1"]
+commit = "addd58ef9cbf362a62ede02daf3225aa946d63be"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.0.1-1"]
+commit = "3e259eb23ce154e562fbe6f891b2eea0f7237f7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.1.0-1"]
+commit = "3f5576bc6eab8b2b72918fda409ddbcb0ab34541"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.1.1-1"]
+commit = "bc2b37378db6c605446961e2d2bde6ea250c000c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.1.1-2"]
+commit = "7c9b3f2e37972ca63fad9d78023c84fba78971d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.10.0-1"]
+commit = "952e8790c29f90651619d544055011fcf5dc209d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.10.1-1"]
+commit = "0e0d19f5db78d763681d6013727e81e2ff08c1a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.2.0-1"]
+commit = "23a788ca23c9b393bd1863dc2275d02c8d701936"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.2.1-1"]
+commit = "81b5479a3d22396bc7714eda07eca68bf2b8158e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.3.0-1"]
+commit = "4dbb2519d5a45f98657dbcd9e15c86c5af13d162"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.3.1-1"]
+commit = "3e754d133f54bd16b7c05af86b001d0a500167e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.4.0-1"]
+commit = "8bd7b379e0e2a662108962362c799588a1cb5253"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.4.1-1"]
+commit = "3c5d27865a7241c6cdd77326bc7e6d476523da22"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.5.0-1"]
+commit = "771f7a95b8c39bc8dc3f8d6ebeb0773120a55cea"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.5.1-1"]
+commit = "0ee03340a7102e153998c3206ac850cc3df811cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.5.2-1"]
+commit = "ec491280fc2ca6e23aaedd040f8c65d39b40b8ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.5.2-2"]
+commit = "218049d788674caaba00599e98e32cf53ed17d0f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.5.2-3"]
+commit = "e61cfe5b9bda0dec364f7850652d0d399acc964c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.6.0-1"]
+commit = "a13d486f36f746db4c668fe38c77d616a42cdbf7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.7.0-1"]
+commit = "13dd90878c92c95cf6abd4071aa13c23482cb1a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.8.0-1"]
+commit = "3a2a1802d774b44d43b17183e5a569177a45a5a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.9.0-1"]
+commit = "9cabe7839211fabed652cc29ef6c2321fa58a168"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.9.1-1"]
+commit = "5ca47e994c11468bc2c88c9a46453913e2d31ade"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.9.2-1"]
+commit = "231651e11856d5b67fb974f8a883518ecec517d3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.9.3-1"]
+commit = "b7ff3495da7b27ac108abf61b250fb15476f86a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.9.4-1"]
+commit = "c190ac5f1b233afb2290807f6f3e9ebda6ccd6bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/6.9.5-1"]
+commit = "6a3ae9f8e4af40fa35c61f2cd8866d6312f11f6c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.0.0-1"]
+commit = "f288e9ebcff48bb99b9fa226f85084b37d84c7c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.0.1-1"]
+commit = "e4e015424d6f0f8fd0fcc02ff0585206909b2199"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.0.2-1"]
+commit = "a576e6f962f21bc7bfc8d95088693e66c3028750"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.0.3-1"]
+commit = "c6dd02e2a9ce625917f0f553d119b579507ad188"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.0.4-1"]
+commit = "4c933767f8a308dfed349fec613768dfa1a7361d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.0.5-1"]
+commit = "8a138dcea330774b4d1262e6293fa8559c450860"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.0.6-1"]
+commit = "f9d1bfe201b53acb18adbdb29384d9190c41b2d5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.0.7-1"]
+commit = "7b014bfda1cf04cc05a16da71d0283d379d67dd5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.0.8-1"]
+commit = "ce0a746016a616a351229539fa81c42e507799b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.0.9-1"]
+commit = "afc3ebd56dc2a29ae6c2d50ecabda8a1cd55fc17"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.1.0-1"]
+commit = "e4371834a2d1036bfc61560f7919fc57aa7908bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.1.1-1"]
+commit = "bd92416cc7275559f57030f1f2c8b96ad99d1ddb"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.1.1-2"]
+commit = "7ece5dee99e96ee6db85585257b7c1be67964cab"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.2.0-1"]
+commit = "a4e5cd8c204f0d899f3469ea42c5f0216552ea8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.2.1-1"]
+commit = "1ef578f363930169a0828d5be2cfd25d22f17632"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.2.2-1"]
+commit = "c952ae42ba384816e7164362666b3da3321b0315"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.2.3-1"]
+commit = "8c65054d3a6abcf519f80ee16ff9d18d1a0e9d6e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcutils/7.2.4-1"]
+commit = "337b5d73accb09bae4c6b2b203859460d544f239"
+seen = "2026-12-20"

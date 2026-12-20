@@ -1,0 +1,65 @@
+url = "https://github.com/ros2-gbp/turtlebot3-release.git"
+
+[tags."release/lyrical/turtlebot3/2.4.0-1"]
+commit = "284a492ed02d64253296f3709862fceb0ba2796e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3/2.4.1-1"]
+commit = "a868c3bae806572884972a09b1d7a1f98407b2b0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_bringup/2.4.0-1"]
+commit = "1cd093dd1506a1e339c2f9104c30762083dcc01f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_bringup/2.4.1-1"]
+commit = "f5558a9614a4dfb614a0130bdd7c09dc9d6773e5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_cartographer/2.4.0-1"]
+commit = "70a69fefb2f5a2c577276721d162c6f243f9fe55"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_cartographer/2.4.1-1"]
+commit = "9d9090d6dfec45d257bec5e7c3508a90d551fc30"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_description/2.4.0-1"]
+commit = "f6236db7da76b45d73a43e2018c65ab1a0aa7279"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_description/2.4.1-1"]
+commit = "acfb74baf8d6ba7cbc72176a42cdfb7fa2382e28"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_example/2.4.0-1"]
+commit = "8e6e9f04ea2b395602746cd195a91277021e51d5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_example/2.4.1-1"]
+commit = "2011872392a212165d790b4005924c23cd3c91bb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_navigation2/2.4.0-1"]
+commit = "3c3e9490bbe479467d54b888845d2ec10aac5e71"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_navigation2/2.4.1-1"]
+commit = "cbb739df2447eb442ae1cbdf1ca480d6ba0c646a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_node/2.4.0-1"]
+commit = "bb194ef23c4e4c563ebd0eb1fa57d5fba267c428"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_node/2.4.1-1"]
+commit = "4ad8ca7b915327cfe604fc0abb8cfc90948bf206"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_teleop/2.4.0-1"]
+commit = "b7b936065203379d91c8e86248e0e539e216e3cb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_teleop/2.4.1-1"]
+commit = "1574f4929c999513bf6461ae1f56ef1f42cb38ff"
+seen = "2026-12-20"

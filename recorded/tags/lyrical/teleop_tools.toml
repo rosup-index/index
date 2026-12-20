@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/teleop_tools-release.git"
+
+[tags."release/lyrical/joy_teleop/2.0.0-3"]
+commit = "f8b5aa9587f6060137d1f6a48a11801dc0bd11c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joy_teleop/2.1.0-1"]
+commit = "d19a05d3b1faded257c4f435bade8a3ebd88520c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/key_teleop/2.0.0-3"]
+commit = "701d373d7b3286fdcba390536687f93b69c324e7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/key_teleop/2.1.0-1"]
+commit = "fec846ff30ccf5099298edaedd032542ee338fa1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mouse_teleop/2.0.0-3"]
+commit = "03bcf2c95a2ea1618398c32b6e064ce69b95703a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mouse_teleop/2.1.0-1"]
+commit = "3ce9add891ebc00b374d7a4234bede6c52c1008e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/teleop_tools/2.0.0-3"]
+commit = "5ecf8bd979d71bc92d2c7718341e2603ed5df9b3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/teleop_tools/2.1.0-1"]
+commit = "712da9a0d2d60e02a1e772e1b52fa0f7133f61a1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/teleop_tools_msgs/2.0.0-3"]
+commit = "4685a5db6b07d7757efda952e708aa994aeeb7bd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/teleop_tools_msgs/2.1.0-1"]
+commit = "633b22f5afe6fc8a1848d420e5ded3598ac1a5a1"
+seen = "2026-12-20"

@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/orbbec_camera_v2-release.git"
+
+[tags."release/jazzy/orbbec_camera/2.10.6-1"]
+commit = "447412effdc5d1b7a95946433b74bc23beb2d68d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera/2.10.7-1"]
+commit = "27b346b07ff0f081964728d55fd41eca998958da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera/2.5.4-1"]
+commit = "6de73f75be377f02582921b4f7d548c68b815e7a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera/2.5.4-2"]
+commit = "221864d4d06657b1cba381aba59b07bdc3fad340"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera/2.5.5-3"]
+commit = "8a7b6c2f239ffe755fdf4b1882875b2e7b78e5a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera/2.6.3-1"]
+commit = "b0115ddcefbaf0c07175b41af66f4d55dc1658af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera/2.7.6-1"]
+commit = "9c78a4d51d5c82c18f82db1d0f22050e8e432929"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera/2.8.6-1"]
+commit = "06442fdb4eb024773535c744c1cab035e279b3c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera/2.9.3-1"]
+commit = "b69aab51735e37dc87671b00d2ae1601f0fdcd58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera/2.9.3-2"]
+commit = "8a919b1eccbbe4339c34354060b4ab528e59386c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera_msgs/2.10.6-1"]
+commit = "1de3e8d6f3f3f18e30f8bacf66f46487cef6ee0e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera_msgs/2.10.7-1"]
+commit = "c675a76b78db665e1292cd4bb7d185385bead015"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera_msgs/2.5.4-1"]
+commit = "21ae0ef5a7e4afd8482c679ae607677e124bd389"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera_msgs/2.5.4-2"]
+commit = "ba92f8ab3a692a0a60ab806221c53bef5cc455a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera_msgs/2.5.5-3"]
+commit = "9537a6771c42628bd06de89ac6202049d3191e74"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera_msgs/2.6.3-1"]
+commit = "f2b83ae7f52bb28745a48e277315f07085a612c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera_msgs/2.7.6-1"]
+commit = "2386bb4b9e30d07fd3d3a0668f309796608c3364"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera_msgs/2.8.6-1"]
+commit = "dab36dcd44d97137928e1a6773929c081cec614e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera_msgs/2.9.3-1"]
+commit = "b785d220fc5e43c9c009c8aedebd5f94a379fa01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_camera_msgs/2.9.3-2"]
+commit = "1a2c78ae6d4a0a828f8473e298c5b80aad9fb5cb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_description/2.10.6-1"]
+commit = "0b897a32f556d2e67dac28c1ca961578992cfa64"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_description/2.10.7-1"]
+commit = "20d9d38b32756d81db879d24f95cbd176d009aef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_description/2.5.4-1"]
+commit = "77702a7fad02a75af678c536906e596e880dad4c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_description/2.5.4-2"]
+commit = "269549451a0c298be85a0bc34879e0dda8573a91"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_description/2.5.5-3"]
+commit = "8831cdbe7c9318ff43b80f4ea49d3241de851f95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_description/2.6.3-1"]
+commit = "17223599bb41a1e2b0a54f95681c7053f7725f57"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_description/2.7.6-1"]
+commit = "f1f00abbe38efc6d2ca1ab5f4125f0ab44d0f1d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_description/2.8.6-1"]
+commit = "2f718675b9aeba19f76361b44204fea4cdcd8b1e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_description/2.9.3-1"]
+commit = "74d44d6bb298173a6acb84bc2e924b5f13f8c0e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/orbbec_description/2.9.3-2"]
+commit = "98a1a71ac2bfa4a0872651822f672917baf7cae3"
+seen = "2026-12-20"

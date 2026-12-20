@@ -1,0 +1,73 @@
+url = "https://github.com/ros2-gbp/rosidl_buffer_backends-release.git"
+
+[tags."release/lyrical/cuda_buffer/0.1.0-1"]
+commit = "dd2d0a8e7bcfc03edcbadcbeed410b61348d8626"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cuda_buffer/0.1.1-1"]
+commit = "234e3befde0f1c858967ef8300c12aebac3942f4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cuda_buffer/0.1.2-1"]
+commit = "acfef40aa549978aea03fac3ed5d104cd39b8de2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cuda_buffer_backend/0.1.0-1"]
+commit = "492c4660929722437dcbb08a406dbf394a707a8c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cuda_buffer_backend/0.1.1-1"]
+commit = "57b3cc1a605246aa5dcdefee41fedb01959ab2a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cuda_buffer_backend/0.1.2-1"]
+commit = "7534e7d1f71b74dac79c65a69e79e5d2d5f7534b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cuda_buffer_backend_msgs/0.1.0-1"]
+commit = "988fb1ef2093c8340ef38d0a4fb2c13c1fce3260"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cuda_buffer_backend_msgs/0.1.1-1"]
+commit = "0b0ae92bd4faff603b628a3830937ba2efa0f854"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cuda_buffer_backend_msgs/0.1.2-1"]
+commit = "67d8c8691e090008f0da0932fd194ae579034865"
+seen = "2026-12-20"
+
+[tags."release/lyrical/libtorch_vendor/0.1.0-1"]
+commit = "af527f9e1e91b2806345297f7148821b5a894b72"
+seen = "2026-12-20"
+
+[tags."release/lyrical/libtorch_vendor/0.1.1-1"]
+commit = "8be14157b80b2704824c7087f38257e9c7f0d08b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/libtorch_vendor/0.1.2-1"]
+commit = "bd04ac622f8ca467f0a28a0170e700d1abc818c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tensor_msgs/0.1.0-1"]
+commit = "205fe7c302f43a3edf8fd084d7128f2fddc7f235"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tensor_msgs/0.1.1-1"]
+commit = "f26d19296fc4d316525a65e5d4189763587772ba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tensor_msgs/0.1.2-1"]
+commit = "55624cdf0c2edb879c5b82e0eb32806a41cfeb84"
+seen = "2026-12-20"
+
+[tags."release/lyrical/torch_conversions/0.1.0-1"]
+commit = "dc4c8bf945798807f296a6f6b27f059a0e97ffb6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/torch_conversions/0.1.1-1"]
+commit = "8eda8d691f93309d17b74586ada1e835032c6db2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/torch_conversions/0.1.2-1"]
+commit = "98027f448d2ff08cb455065b938a5c8a78599501"
+seen = "2026-12-20"

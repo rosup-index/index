@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-xgqj-p3j3-8jw4",
+  "modified": "2025-04-02T22:18:11Z",
+  "published": "2025-04-02T22:18:10Z",
+  "aliases": [
+    "CVE-2024-42002"
+  ],
+  "summary": "Code injection vulnerability in ros2topic hz verb",
+  "details": "### Summary\r\n\r\nThere is an arbitrary code injection vulnerability in the `ros2topic` command-line tool, affecting ROS 2 distributions Jazzy and earlier. The issue affects the `hz` verb's `--filter` option, which accepts unsanitized user input and evaluates it using the Python `eval()` function.\r\n\r\nCVE-2024-42002 has been reserved by Canonical for this issue.\r\n\r\n### Details\r\n\r\nThe vulnerability is located in the `main()` function of `ros2cli/ros2topic/ros2topic/verb/hz.py` ([line 87](https://github.com/ros2/ros2cli/blob/jazzy/ros2topic/ros2topic/verb/hz.py#L87) for Jazzy). \r\nWhen the `hz` verb is used with the `--filter` option, the unsanitized user input is passed to the Python eval() function, which  evaluates the expression. This allows for injection and execution of arbitrary code.\r\n\r\n### PoC\r\n\r\nGiven a ROS 2 system with a published topic, run the following command (Linux syntax):\r\n\r\n`$ ros2 topic hz --filter \"__import__('os').system('cat /etc/passwd')\"  /topic_name`\r\n\r\nThe input string will be executed as Python code. It will import the os.system module, and display the contents of the `/etc/passwd` file.\r\n\r\n### Impact\r\n\r\nThis issue falls under the Common Weakness Enumeration (CWE) category [CWE-94](https://cwe.mitre.org/data/definitions/94.html): Improper Control of Generation of Code ('Code Injection'). It affects ROS 2 distributions Jazzy and earlier.\r\nThe extent of the impact on a specific system is influenced by its environment and application implementation context. However, some of the risks this vulnerability introduces include compromises to system and data confidentiality, integrity and availability, and possible abuse for lateral movement and privilege escalation.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2action"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2cli"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2cli_test_interfaces"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2component"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2doctor"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2interface"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2lifecycle"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2lifecycle_test_fixtures"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2log"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2multicast"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2node"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2param"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2pkg"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2run"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2service"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ros2topic"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "Rolling"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/ros2/ros2cli/security/advisories/GHSA-xgqj-p3j3-8jw4"
+    }
+  ]
+}

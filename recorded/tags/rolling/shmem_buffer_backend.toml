@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/shmem_buffer_backend-release.git"
+
+[tags."release/rolling/shared_buffer/0.1.0-1"]
+commit = "f6dadd149e02333952048790ed94cd35ab18b0b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/shared_buffer_backend/0.1.0-1"]
+commit = "d023db87959974799b081ea20ec049e7db8d6d15"
+seen = "2026-12-20"
+
+[tags."release/rolling/shared_buffer_backend_msgs/0.1.0-1"]
+commit = "edddd8ff45f9735bf7f11f581f095d6b34c1e17e"
+seen = "2026-12-20"
+
+[tags."release/rolling/shared_buffer_backend_py/0.1.0-1"]
+commit = "9768ce48adffe2542bc15b7cf3a88e05166c4948"
+seen = "2026-12-20"
+
+[tags."release/rolling/shmem_buffer/0.1.1-1"]
+commit = "4a95b65a4410c355b9ae22fa2ad4ca27ebec7b4a"
+seen = "2026-12-20"
+
+[tags."release/rolling/shmem_buffer_backend/0.1.1-1"]
+commit = "f39a3e6ff0b2eba6780a6e2882ebd7a4b8a56ef2"
+seen = "2026-12-20"
+
+[tags."release/rolling/shmem_buffer_backend_msgs/0.1.1-1"]
+commit = "d9842ce6d01969a9d8401ffafe4fc5773a95baeb"
+seen = "2026-12-20"
+
+[tags."release/rolling/shmem_buffer_backend_py/0.1.1-1"]
+commit = "881fd9877e64228b83a7e730d9f257e4c3ebf418"
+seen = "2026-12-20"

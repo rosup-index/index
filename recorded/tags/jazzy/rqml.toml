@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/rqml-release.git"
+
+[tags."release/jazzy/rqml/3.26.40-1"]
+commit = "8666d1e898887ee99fdd1a1419d809c1c860863d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml/3.26.41-1"]
+commit = "4fd6d7d3bbd73a40d691466446810e8647aa97e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml/3.26.42-1"]
+commit = "8ea070cfdd924633bfc86559f0da18cdd6394c23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml_core/3.26.40-1"]
+commit = "7d2b5c49618cf5b9cb1f36d3c83f9a0fcd2debb0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml_core/3.26.41-1"]
+commit = "b3f9ad6415962e8105a6e229ea2be1df28b7c3df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml_core/3.26.42-1"]
+commit = "612904ed182d44c28b4f207fd251b37e63426f0e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml_default_plugins/3.26.40-1"]
+commit = "9165718f1e4c613b2ba3ba16b701f0efd2b07a24"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml_default_plugins/3.26.41-1"]
+commit = "d7b7497aef62c82c2237b26fa583c3d3075343c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml_default_plugins/3.26.42-1"]
+commit = "71af630b4f11a05ee00ea89f9f128411a746a057"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml_plugin_example/3.26.40-1"]
+commit = "2557c6f61644cf0bd178a00472439c19013c2d3d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml_plugin_example/3.26.41-1"]
+commit = "106a660d16bbc97800fafb66cfe482b18a1a9e0b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rqml_plugin_example/3.26.42-1"]
+commit = "c4e74d22c2c17a43219c15a547fa8b226a6f80df"
+seen = "2026-12-20"

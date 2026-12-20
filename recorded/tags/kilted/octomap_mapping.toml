@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/octomap_mapping-release.git"
+
+[tags."release/kilted/octomap_mapping/2.3.0-2"]
+commit = "187c99cda9715d1f50795d600ee792ec3c5f8300"
+seen = "2026-12-20"
+
+[tags."release/kilted/octomap_mapping/2.3.1-1"]
+commit = "a325c98039ff0ce67bca8359019f8e3d640d49a5"
+seen = "2026-12-20"
+
+[tags."release/kilted/octomap_server/2.3.0-2"]
+commit = "9242c3b91d5ef8c7e4f870cd44a9dc6f1e4e04be"
+seen = "2026-12-20"
+
+[tags."release/kilted/octomap_server/2.3.1-1"]
+commit = "4cbb22d4a646c864ef400ad77258ff9fb6833b48"
+seen = "2026-12-20"

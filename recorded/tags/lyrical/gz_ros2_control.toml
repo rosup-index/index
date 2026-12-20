@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/ign_ros2_control-release.git"
+
+[tags."release/lyrical/gz_ros2_control/3.0.7-3"]
+commit = "a1437e343c6179dc07379b2b2a6522e667a60216"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gz_ros2_control/3.0.8-1"]
+commit = "edec478d8b63cad5dd313c8817abacc44efb8db5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gz_ros2_control/3.0.9-1"]
+commit = "ff26ef84cb803b122a10895c6ecaa6dfbfeb5ef5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gz_ros2_control_demos/3.0.7-3"]
+commit = "c5496fb48267e2e39d2f048a0b989c16795ddbfd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gz_ros2_control_demos/3.0.8-1"]
+commit = "5d16e47e98abe0de465f5a17a3c5152a1f059606"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gz_ros2_control_demos/3.0.9-1"]
+commit = "71161d4a6b74194b81adeba86cf328e596f6ceaf"
+seen = "2026-12-20"

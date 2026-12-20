@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/beluga-release.git"
+
+[tags."release/lyrical/beluga/2.2.0-1"]
+commit = "59a7dd5a5a4936328aa5e940edd5b5c8c1d95d6a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/beluga/2.2.0-2"]
+commit = "460ede9095155a84078e6db3206f6cfe47cc3f04"
+seen = "2026-12-20"
+
+[tags."release/lyrical/beluga_amcl/2.2.0-1"]
+commit = "d0b663a0e3463c28abaa304e3ef4907bec93c026"
+seen = "2026-12-20"
+
+[tags."release/lyrical/beluga_amcl/2.2.0-2"]
+commit = "b78df0d0409f325c43c3f3de4d0b4cd6bccc0e64"
+seen = "2026-12-20"
+
+[tags."release/lyrical/beluga_ros/2.2.0-1"]
+commit = "d16c5929013e44b621ca5218d76fa567728ce28e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/beluga_ros/2.2.0-2"]
+commit = "ef6b7c87408a81210c0e531bb362ae732676ea28"
+seen = "2026-12-20"

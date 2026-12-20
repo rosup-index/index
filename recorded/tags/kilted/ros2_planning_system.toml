@@ -1,0 +1,265 @@
+url = "https://github.com/ros2-gbp/ros2_planning_system-release.git"
+
+[tags."release/kilted/plansys2/3.0.0-1"]
+commit = "c76892aaaf7adecf2d94e02e1c0ffd0ae5494684"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2/3.0.1-1"]
+commit = "0407668e4e8da7e2d4af6fd66865305f5a57f86e"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2/3.0.2-1"]
+commit = "26ec4355fa1b29eb988d8bbc2fbe30b26b01fc52"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2/4.0.0-1"]
+commit = "c8dbefd20782931f07e43453a13cf3fc555fa6c2"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_bringup/3.0.0-1"]
+commit = "2ec3e0eac3cd4b96333c4b774aa3e84e7102048f"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_bringup/3.0.1-1"]
+commit = "7b1c611d52227bc91cb05dd8a8f07953794dd41b"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_bringup/3.0.2-1"]
+commit = "6cbd2bd2d1dec2fe7f839a28de9dd413a0d575b2"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_bringup/4.0.0-1"]
+commit = "b6002f0c1ead9793ff52b93a723dbbea8804dacd"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_bt_actions/3.0.0-1"]
+commit = "5d13d6ca94c28a925185d07fee4a81ca0cc2a8a6"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_bt_actions/3.0.1-1"]
+commit = "807be1ff607b4ef2361fa7c32ba73ef247941b3e"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_bt_actions/3.0.2-1"]
+commit = "c2fbafbbd87137cee28e2207701f6cfb1e32b8fb"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_bt_actions/4.0.0-1"]
+commit = "e9dde550d249947a8cd1e227bd5f02548db12b92"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_core/3.0.0-1"]
+commit = "34724f6cfffc88ea2b9f87d1d3ccc1b19b327a33"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_core/3.0.1-1"]
+commit = "c4b2e2b991c854276a87659b7de6df558045248f"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_core/3.0.2-1"]
+commit = "6145ccf35fdb362fb3b2634bb5c9238f4f92af94"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_core/4.0.0-1"]
+commit = "9db36397ab5b271ba6dceaef6bbb3b42ca2a6fa7"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_domain_expert/3.0.0-1"]
+commit = "e4afdd89c5bfc6df97c275ab30f4a908ee4b39b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_domain_expert/3.0.1-1"]
+commit = "bec46a24376dfddde6d254a64466e1a5690ca14f"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_domain_expert/3.0.2-1"]
+commit = "30080b5c978d47d56751d57859789422a009fe0c"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_domain_expert/4.0.0-1"]
+commit = "3de2aac053d24f9e65a72ba83db43a545f976571"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_executor/3.0.0-1"]
+commit = "1602d2257c49af427517f4bf0954ef8fd634b90b"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_executor/3.0.1-1"]
+commit = "a19d6907d2bc945d07ee35a9d2db7af0e73bc884"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_executor/3.0.2-1"]
+commit = "5c4fbe14c6f6d7d454af018338b7d98be5b0be64"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_executor/4.0.0-1"]
+commit = "367245f5c12fae3f7c7710e0398ed9c0bc252435"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_kairos_plan_solver/4.0.0-1"]
+commit = "ad46d2cd4e30d603529bd514aac96096d30020d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_lifecycle_manager/3.0.0-1"]
+commit = "ed46c13f7ec0f3edccc48a2d28baaf98aa83e5c4"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_lifecycle_manager/3.0.1-1"]
+commit = "011d06b971915e5ac46b77d29894ddeb073ce365"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_lifecycle_manager/3.0.2-1"]
+commit = "2e05ea96807cdea1f819fa3604c60bd727031b1f"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_lifecycle_manager/4.0.0-1"]
+commit = "ab4b162ad8292426336fa1a29afb0d7b9b46d7dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_msgs/3.0.0-1"]
+commit = "a51703c20bd12872149d9aedeb87db19afd49f6a"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_msgs/3.0.1-1"]
+commit = "6fa9dda2bea57cf21b209996185d043647bfe280"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_msgs/3.0.2-1"]
+commit = "fc2b813003c30f910eb9b94d491ec008ca6ff0e5"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_msgs/4.0.0-1"]
+commit = "e1411bd68c2e392a0714304faf6f2fd4b386cc41"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_pddl_parser/3.0.0-1"]
+commit = "8b02111c6352ccf4f861c8a92eb1262d825e62fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_pddl_parser/3.0.1-1"]
+commit = "20cc613eec44dfe69dc1d66a31701f6f1afe4edf"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_pddl_parser/3.0.2-1"]
+commit = "7a0325bffc23ee893451affc9e610443b5113284"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_pddl_parser/4.0.0-1"]
+commit = "5182eb0d6b382f543651ce17d5c85ccffb28a0b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_planner/3.0.0-1"]
+commit = "ace3e6155a32f075e377b12a4ba9c6f24b66a453"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_planner/3.0.1-1"]
+commit = "103418f03fe09e1fb344c717c7382ca17b77ae29"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_planner/3.0.2-1"]
+commit = "465be1bf90392e073076904a928788e37f083519"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_planner/4.0.0-1"]
+commit = "9665df5db2df4f02663a2c33b1a7089dd9868d02"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_popf_plan_solver/3.0.0-1"]
+commit = "a980e1a7598d65ed4dfe822eee71634ddfc2259a"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_popf_plan_solver/3.0.1-1"]
+commit = "7ec4907dd7edc51327dd9b742e5016d1b56e589b"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_popf_plan_solver/3.0.2-1"]
+commit = "e3399643954dbf3267c8bedf7e3c47facd2a0165"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_popf_plan_solver/4.0.0-1"]
+commit = "d53d801b3e2c2ec2bd39bae8e9a784af91237ffb"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_problem_expert/3.0.0-1"]
+commit = "e1c9f7f5def35eaa30823fce4a96fc71cabf7f17"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_problem_expert/3.0.1-1"]
+commit = "879b78ccaaae16398b0238e3cf73915f26781112"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_problem_expert/3.0.2-1"]
+commit = "b72b1d71c685eba71f004732744683b803949bf0"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_problem_expert/4.0.0-1"]
+commit = "56adbbd1a2dfb208d215f82a8cfdf22b62647ef2"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_support_py/3.0.0-1"]
+commit = "32a832e37b30137e56ddacebd6f85cb4752385e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_support_py/3.0.1-1"]
+commit = "65690517825e51bb828e2c2253633341339e6221"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_support_py/3.0.2-1"]
+commit = "0559fa39aa1cbea5ba93d5a26f218d149678f876"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_support_py/4.0.0-1"]
+commit = "f2a0fe2aa2d218912e1e90c54a673850c09ae0b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_terminal/3.0.0-1"]
+commit = "1126fd238fc033412d4b15dfab633ee4260491eb"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_terminal/3.0.1-1"]
+commit = "8a2af2f71fd36e59c011e975e5dbf40375dfc1ec"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_terminal/3.0.2-1"]
+commit = "262cadfebbba1002c2bd1b44b165c7412f41ab67"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_terminal/4.0.0-1"]
+commit = "b65cceec0ed4549b5ce812fa73cca1142246c801"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_tests/3.0.0-1"]
+commit = "f940139a71a9a5d0ae8f6b6f71d5a408e74cf768"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_tests/3.0.1-1"]
+commit = "6adcb81645dd556e70c7205eca3aae7ac0d44beb"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_tests/3.0.2-1"]
+commit = "c61790fe2e0332221506daa9422239f9bcae74cc"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_tests/4.0.0-1"]
+commit = "ee77494a5ec04921ff6d7d51f787df872dab3aab"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_tools/3.0.0-1"]
+commit = "368f936aefc2fc01792f7ec18a6666ad73002e9b"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_tools/3.0.1-1"]
+commit = "4b28c9613d55ec51199a86630237c3cc88ea3c5e"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_tools/3.0.2-1"]
+commit = "6d8c526a26018ea73676f9362878c736e01cadc2"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_tools/4.0.0-1"]
+commit = "77e41c9312982aed69b19480f9ca24a1edf010eb"
+seen = "2026-12-20"
+
+[tags."release/kilted/plansys2_tui_cli/4.0.0-1"]
+commit = "80664ef63a1bcce337eab80209d3351e1265a8a8"
+seen = "2026-12-20"

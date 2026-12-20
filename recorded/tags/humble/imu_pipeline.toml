@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/imu_pipeline-release.git"
+
+[tags."release/humble/imu_pipeline/0.4.1-1"]
+commit = "e5450795df72c599f4b351edc13b128df5f4af5f"
+seen = "2026-12-20"
+
+[tags."release/humble/imu_processors/0.4.1-1"]
+commit = "e15ad4a314144bddf68dc4142b9ff3ca4c964547"
+seen = "2026-12-20"
+
+[tags."release/humble/imu_transformer/0.4.1-1"]
+commit = "62f2924d56ec9c4e21459073705a1f23e7711118"
+seen = "2026-12-20"

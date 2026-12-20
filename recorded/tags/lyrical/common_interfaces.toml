@@ -1,0 +1,145 @@
+url = "https://github.com/ros2-gbp/common_interfaces-release.git"
+
+[tags."release/lyrical/common_interfaces/5.9.2-3"]
+commit = "9789618ee29f3f8874f48ad7ffd595b9ad92124b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/common_interfaces/5.9.3-1"]
+commit = "431b4495f96039c8da4c53e8e0ef9c2ab8fd6d55"
+seen = "2026-12-20"
+
+[tags."release/lyrical/common_interfaces/5.9.4-1"]
+commit = "f82ff2275bd9bfe4846a891a710ed2a685f3e691"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostic_msgs/5.9.2-3"]
+commit = "bc7ecfee3b46497f2b380882be9623d4664d67a5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostic_msgs/5.9.3-1"]
+commit = "cc9a873aa3de7071df9a9d26f4b25c35bedb6738"
+seen = "2026-12-20"
+
+[tags."release/lyrical/diagnostic_msgs/5.9.4-1"]
+commit = "e1f3a8a50bf4ff30f2d1367d1c29e52dd865fd8a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geometry_msgs/5.9.2-3"]
+commit = "a844e39994688792c4b51a9bf45b419365941536"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geometry_msgs/5.9.3-1"]
+commit = "2546f57e3f5f9eb50cfbb7d38218bffd49739e47"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geometry_msgs/5.9.4-1"]
+commit = "3bf4bb108a226d8af57ca3866400acce6b7e9d3c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_msgs/5.9.2-3"]
+commit = "6a233f1c3383d6cb1ef0550de3f2aa9231d64f8b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_msgs/5.9.3-1"]
+commit = "97852b869f5709434203076526ac013749cdf5d3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nav_msgs/5.9.4-1"]
+commit = "84749706dd4e4e3082d224ed9b5aab42f033ffa2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/sensor_msgs/5.9.2-3"]
+commit = "2814095acca29f6e35a529a63eab140759b06ea9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/sensor_msgs/5.9.3-1"]
+commit = "186443913960b08822d11f4a06613a1758337c31"
+seen = "2026-12-20"
+
+[tags."release/lyrical/sensor_msgs/5.9.4-1"]
+commit = "b2db1683b4fa3baae2c05f2a41a234c62d3ae278"
+seen = "2026-12-20"
+
+[tags."release/lyrical/sensor_msgs_py/5.9.2-3"]
+commit = "11cfa6d78ad40441cf6da579f495d24b9cfb5f7d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/sensor_msgs_py/5.9.3-1"]
+commit = "ae4c6105ca00e2159f8da766fb3ffaa6c7043451"
+seen = "2026-12-20"
+
+[tags."release/lyrical/sensor_msgs_py/5.9.4-1"]
+commit = "2774d0cd1d2c393d1a98d55b530201868d439540"
+seen = "2026-12-20"
+
+[tags."release/lyrical/shape_msgs/5.9.2-3"]
+commit = "f0d682d681e2e798505cf8627e6ea6d62b85c8e5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/shape_msgs/5.9.3-1"]
+commit = "28f1dcc829d91460e7aefa99bcf676e1dda0ca0c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/shape_msgs/5.9.4-1"]
+commit = "049f08ff9a9e4052a1f1ce6e51eee27b2462acec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/std_msgs/5.9.2-3"]
+commit = "28db005c8895ca6506d4c760ac9bd201ebfa0768"
+seen = "2026-12-20"
+
+[tags."release/lyrical/std_msgs/5.9.3-1"]
+commit = "9a297bfde19662e478f77227032d12bc5235f25e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/std_msgs/5.9.4-1"]
+commit = "745730a2bb473279302fe064956582e7b8c87d14"
+seen = "2026-12-20"
+
+[tags."release/lyrical/std_srvs/5.9.2-3"]
+commit = "481f773ead101e74ef9e1b4138c17307c476fc57"
+seen = "2026-12-20"
+
+[tags."release/lyrical/std_srvs/5.9.3-1"]
+commit = "e18590334305754ba97a3c87856cf28ccd462786"
+seen = "2026-12-20"
+
+[tags."release/lyrical/std_srvs/5.9.4-1"]
+commit = "b7ea7b824f9bc9251efe4c27766a016f9142c724"
+seen = "2026-12-20"
+
+[tags."release/lyrical/stereo_msgs/5.9.2-3"]
+commit = "18342d2078a481e8b180ab0b9d03302c8717625b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/stereo_msgs/5.9.3-1"]
+commit = "0d200c86a52d209fd5e2b9f92eefef1cfeeb0662"
+seen = "2026-12-20"
+
+[tags."release/lyrical/stereo_msgs/5.9.4-1"]
+commit = "d7770ad577ead9e7ef8c5150356c1966c429a58f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/trajectory_msgs/5.9.2-3"]
+commit = "9a251acada74666283b2656e38bfad3c0b439cfa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/trajectory_msgs/5.9.3-1"]
+commit = "96492aa8ae69e37e18f812887202e908f4127194"
+seen = "2026-12-20"
+
+[tags."release/lyrical/trajectory_msgs/5.9.4-1"]
+commit = "0b6e41fa121015e88c7c5d79488d943ce2c5f356"
+seen = "2026-12-20"
+
+[tags."release/lyrical/visualization_msgs/5.9.2-3"]
+commit = "7810f49127bc7d4adeb49a78f2c257d46f8adea9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/visualization_msgs/5.9.3-1"]
+commit = "92596592f9cc273a2aa5801c03946e968c4a36d4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/visualization_msgs/5.9.4-1"]
+commit = "3f6d65401dd2e65972d3e0de6a0e571f09baa905"
+seen = "2026-12-20"

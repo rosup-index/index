@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/ecl_lite-release.git"
+
+[tags."release/humble/ecl_config/1.2.0-1"]
+commit = "9c847ea42db6203b27473396d5cc2a004246cbe6"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_console/1.2.0-1"]
+commit = "b60392671e49ee2ec0d32c68c2e96c8519483bce"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_converters_lite/1.2.0-1"]
+commit = "0364dcd35d2ba5aa3cc8b4980707d13ad0fcc40f"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_errors/1.2.0-1"]
+commit = "2c3827de7cb05a8c6bf817a3c60043d439c57305"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_io/1.2.0-1"]
+commit = "4eb92381bf158e5980256ed26f8aae40413783c9"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_lite/1.2.0-1"]
+commit = "2ae5311596e4f2ae3d19b3941a5d83c0a6c97099"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_sigslots_lite/1.2.0-1"]
+commit = "306dae34a1cc526d763e57a0d849fac887316aa5"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_time_lite/1.2.0-1"]
+commit = "106caba2ac1084dde546f808d5b4b60389de0443"
+seen = "2026-12-20"

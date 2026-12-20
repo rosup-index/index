@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/rqml-release.git"
+
+[tags."release/kilted/rqml/3.26.40-1"]
+commit = "affccda352cd193518aed99b249e190f0110fbab"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml/3.26.41-1"]
+commit = "dba8af38f5e8cad73f1a6d8db46f1e778d3216ab"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml/3.26.42-1"]
+commit = "598f9219f3f8aed8890add22578fc13cbfcd97c3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml_core/3.26.40-1"]
+commit = "cd8bc2b443572983e1d73717c4de32fe18bda2b6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml_core/3.26.41-1"]
+commit = "12a2c8e707958bf945c11bc317d0acd62f7acb46"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml_core/3.26.42-1"]
+commit = "88cba9fe3c670c0c740f7ae7b1316497654c6b24"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml_default_plugins/3.26.40-1"]
+commit = "6f312e08738b8c47c70f5514fdc91789cdb97beb"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml_default_plugins/3.26.41-1"]
+commit = "fd53d1dd1fbf7cbcb3e9f69fe3d26e2b39eb297a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml_default_plugins/3.26.42-1"]
+commit = "5f1f64c75ff9a456fa399f6a87ee033f719294c3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml_plugin_example/3.26.40-1"]
+commit = "2b61b44ea07c0d8dd92fb10e792f9bd5384d7d50"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml_plugin_example/3.26.41-1"]
+commit = "e96e9635ea1ff8a1ff441fcafced19d8b67ff300"
+seen = "2026-12-20"
+
+[tags."release/kilted/rqml_plugin_example/3.26.42-1"]
+commit = "1883aa29e44cab20c5e0fe6b97565255b4bf1aff"
+seen = "2026-12-20"

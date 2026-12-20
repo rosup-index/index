@@ -1,0 +1,129 @@
+url = "https://github.com/ros2-gbp/rcl_interfaces-release.git"
+
+[tags."release/humble/action_msgs/1.2.0-2"]
+commit = "6248b1594e917b95851293ba20a7c3465348ef49"
+seen = "2026-12-20"
+
+[tags."release/humble/action_msgs/1.2.1-1"]
+commit = "715fc5cfffdc8dd84ebb74b6ffda8231ee032c3e"
+seen = "2026-12-20"
+
+[tags."release/humble/action_msgs/1.2.2-1"]
+commit = "07ce7dffa6363f07c805935d5a99e8a4584e8bcd"
+seen = "2026-12-20"
+
+[tags."release/humble/action_msgs/1.2.3-1"]
+commit = "6567e0555f6c2d71a09bf851b74b11f53cdb3743"
+seen = "2026-12-20"
+
+[tags."release/humble/builtin_interfaces/1.2.0-2"]
+commit = "64893cac59b88d10460c218ea6e78aa21e963f1e"
+seen = "2026-12-20"
+
+[tags."release/humble/builtin_interfaces/1.2.1-1"]
+commit = "3f312e522480d0cb376403a7ce368a5c0fea2436"
+seen = "2026-12-20"
+
+[tags."release/humble/builtin_interfaces/1.2.2-1"]
+commit = "313f0a09383c0d9c3c88d3bfcd1ce0c430717885"
+seen = "2026-12-20"
+
+[tags."release/humble/builtin_interfaces/1.2.3-1"]
+commit = "78f983fc7dcedfc6e3dc3a8f550509ff287a3121"
+seen = "2026-12-20"
+
+[tags."release/humble/composition_interfaces/1.2.0-2"]
+commit = "2ddeadd20c289d2f258b102452ac4f5fcd704c6a"
+seen = "2026-12-20"
+
+[tags."release/humble/composition_interfaces/1.2.1-1"]
+commit = "4279d2abaec587bd4e631b6216997783e01aee9a"
+seen = "2026-12-20"
+
+[tags."release/humble/composition_interfaces/1.2.2-1"]
+commit = "43b99c5eea80b5c2fa7bf1e144492cecaca9f70f"
+seen = "2026-12-20"
+
+[tags."release/humble/composition_interfaces/1.2.3-1"]
+commit = "8530b07b41c3651a7e36707b0ea92bf5cdde3b7c"
+seen = "2026-12-20"
+
+[tags."release/humble/lifecycle_msgs/1.2.0-2"]
+commit = "1a898e19892f7c786b1ed3f587d2f01aebeba1f5"
+seen = "2026-12-20"
+
+[tags."release/humble/lifecycle_msgs/1.2.1-1"]
+commit = "6d4f4ce1a6f4ec993b6cbd8112623e81a11a8207"
+seen = "2026-12-20"
+
+[tags."release/humble/lifecycle_msgs/1.2.2-1"]
+commit = "47361f30e84a4e0d5efc53123077c9676b29034b"
+seen = "2026-12-20"
+
+[tags."release/humble/lifecycle_msgs/1.2.3-1"]
+commit = "6cfb0ceab840e83a8de5b4fcf580398689ccdda5"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_interfaces/1.2.0-2"]
+commit = "33737122f9ba640d0f4a7346af300185388d3d77"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_interfaces/1.2.1-1"]
+commit = "20f5125ef3e37d4c8f99359f0a31664c0e09f30e"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_interfaces/1.2.2-1"]
+commit = "c94abed6d9b644a59d402278505d8d5ea3cae3a0"
+seen = "2026-12-20"
+
+[tags."release/humble/rcl_interfaces/1.2.3-1"]
+commit = "9d097b3ee88e93056abb3a472b5220bdd86c50d3"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_msgs/1.2.0-2"]
+commit = "fd7a84d1267fe0d31beb04d97ffdcaea3ab1f00c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_msgs/1.2.1-1"]
+commit = "a236107127dca3e4540f6d3dab11ea0fc2562e15"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_msgs/1.2.2-1"]
+commit = "5d92fef788ba4913b8f99fab7425a4ae76735442"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_msgs/1.2.3-1"]
+commit = "056d0f0e065deae566ba59c5fac0cc4fcad116a2"
+seen = "2026-12-20"
+
+[tags."release/humble/statistics_msgs/1.2.0-2"]
+commit = "a7c0dfe12754d62316a9fa35ca925b849e783412"
+seen = "2026-12-20"
+
+[tags."release/humble/statistics_msgs/1.2.1-1"]
+commit = "daa199846667319a125fd939c8d5ca2012e17172"
+seen = "2026-12-20"
+
+[tags."release/humble/statistics_msgs/1.2.2-1"]
+commit = "54bfd933f4e310dba024d48ad9a4b12df6e23138"
+seen = "2026-12-20"
+
+[tags."release/humble/statistics_msgs/1.2.3-1"]
+commit = "723c4cf4a49ec9597e8ba449e12ff5b51b9a24db"
+seen = "2026-12-20"
+
+[tags."release/humble/test_msgs/1.2.0-2"]
+commit = "63ce63d61a6e4705a4bf4bdbf377f82dd5233bbf"
+seen = "2026-12-20"
+
+[tags."release/humble/test_msgs/1.2.1-1"]
+commit = "e56768734f15c1bcf5d39473a92c36992b4b87d7"
+seen = "2026-12-20"
+
+[tags."release/humble/test_msgs/1.2.2-1"]
+commit = "1e483511d52c92b555cc68354ed81e4adc505cec"
+seen = "2026-12-20"
+
+[tags."release/humble/test_msgs/1.2.3-1"]
+commit = "6d939289747715c4b56b4349169469abd00c4f99"
+seen = "2026-12-20"

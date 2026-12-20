@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/sick_safevisionary_ros2-release.git"
+
+[tags."release/humble/sick_safevisionary_driver/1.0.1-1"]
+commit = "5244aa4fc49fddce5be6b67d0699be05b10469d2"
+seen = "2026-12-20"
+
+[tags."release/humble/sick_safevisionary_driver/1.0.3-1"]
+commit = "360bdadf900dc5b997aeb841858e2062f9272591"
+seen = "2026-12-20"
+
+[tags."release/humble/sick_safevisionary_driver/1.0.5-1"]
+commit = "a59f8296e1193c605fa6d500ef49d3f26d2784b0"
+seen = "2026-12-20"
+
+[tags."release/humble/sick_safevisionary_interfaces/1.0.1-1"]
+commit = "b7c02a6362d3ddbaaa27c9409c05a2a1f477235d"
+seen = "2026-12-20"
+
+[tags."release/humble/sick_safevisionary_interfaces/1.0.3-1"]
+commit = "2d830a00e13d0a0592f88f06e60b6428da437290"
+seen = "2026-12-20"
+
+[tags."release/humble/sick_safevisionary_interfaces/1.0.5-1"]
+commit = "604d8b9b4aed7c8b3bdc28557f78e820bc0a8857"
+seen = "2026-12-20"
+
+[tags."release/humble/sick_safevisionary_tests/1.0.1-1"]
+commit = "80f552a59d4eb6da5557561e368f109b218ad0b6"
+seen = "2026-12-20"
+
+[tags."release/humble/sick_safevisionary_tests/1.0.3-1"]
+commit = "e2f4b3bc8b665dd45f89ce6718650b2e8612394a"
+seen = "2026-12-20"
+
+[tags."release/humble/sick_safevisionary_tests/1.0.5-1"]
+commit = "403268b7f0fd92df80603d49352df5994f3d602c"
+seen = "2026-12-20"

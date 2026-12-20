@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/leo_robot-release.git"
+
+[tags."release/lyrical/leo_bringup/2.5.0-3"]
+commit = "5d067ae832388bc1ee5f7eee3d31505f7c100636"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_bringup/2.6.0-1"]
+commit = "b83f6f1b237af3ef0030e62754f4c93db172835b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_bringup/2.6.1-1"]
+commit = "0bcba76b702ef55c1f37283ae41fb0795119efdd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_filters/2.5.0-3"]
+commit = "1e0bf77d71212df378b1723e2b3adb5164c03c22"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_filters/2.6.0-1"]
+commit = "e3369cc3987893d67a38c7ffd31d45cb9f1b8758"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_filters/2.6.1-1"]
+commit = "25c9c06b75662a78f597b11caff86c9d245adcf5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_fw/2.5.0-3"]
+commit = "5cf7f1f183c64d7bf29ec20d48223a527f4624b8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_fw/2.6.0-1"]
+commit = "25f4376fa4ad83460324c6b43fb5a8ffd1fb948d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_fw/2.6.1-1"]
+commit = "c84c3fad219fcc3f2582bebbc80f2de7c95d115d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_robot/2.5.0-3"]
+commit = "4e768f7349bf7f55876d5383e8260602bd3a1819"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_robot/2.6.0-1"]
+commit = "9b7468ea9a0f10729a2a81feff654ad7ce59a8a0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/leo_robot/2.6.1-1"]
+commit = "6f5e837a89f4e2b7e3542c420add43ceb29802a5"
+seen = "2026-12-20"

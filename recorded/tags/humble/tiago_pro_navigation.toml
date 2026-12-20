@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/tiago_pro_navigation-release.git"
+
+[tags."release/humble/tiago_pro_2dnav/2.13.3-1"]
+commit = "9d8f71f6b5288c5144511e2fa2357193a471b81f"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_2dnav/2.14.0-1"]
+commit = "40d5fda4fe3c0d2fd443672a018a956fca605139"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_2dnav/2.15.0-1"]
+commit = "7e6ac2a6c1ea75908d4b0d1d2abe992d74895955"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_laser_sensors/2.13.3-1"]
+commit = "78b168cf966c9a11ddcc12531a1b44ff666e33f6"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_laser_sensors/2.14.0-1"]
+commit = "7532e8119f901619c53cd6d51ade667ff07f03fa"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_laser_sensors/2.15.0-1"]
+commit = "17b8abcf898e8e2790f330e7704022c4995877d7"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_navigation/2.13.3-1"]
+commit = "299fef3f50cba113626c297e35d2fdb86b27249a"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_navigation/2.14.0-1"]
+commit = "ab70084cba6b11f8484b4b820e41cbb6c95c6d98"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_navigation/2.15.0-1"]
+commit = "f4c6da962d5f5aee112f14871315f3588a56faf5"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_rgbd_sensors/2.13.3-1"]
+commit = "67e7e3657813a6409d190f8b922f0bb79cb8b61b"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_rgbd_sensors/2.14.0-1"]
+commit = "9d518d03f36fd4b3e9da114619d6c23976f458e8"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_pro_rgbd_sensors/2.15.0-1"]
+commit = "2e92c33e8761b3fa5e7bc1372f60437372173227"
+seen = "2026-12-20"

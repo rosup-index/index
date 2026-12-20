@@ -1,0 +1,389 @@
+url = "https://github.com/ros2-gbp/open_manipulator-release.git"
+
+[tags."release/kilted/om_gravity_compensation_controller/3.2.1-2"]
+commit = "ac16732795f0c96ff18da01590db52e196f944a7"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_gravity_compensation_controller/3.2.2-1"]
+commit = "2df8c1a903559e78a4ea22bb2b01aa941ed35ff7"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_gravity_compensation_controller/4.0.1-1"]
+commit = "f367db8e008e6c9e5575c43347ec25ea11c82348"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_gravity_compensation_controller/4.0.5-1"]
+commit = "11ce4576d7d09421824ad96284fef3749a22bc49"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_gravity_compensation_controller/4.0.6-1"]
+commit = "76bf7b33d291cd918a7efd66b80f670c2abd90e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_gravity_compensation_controller/4.0.7-1"]
+commit = "f3291b3251d6bf413fd2637c26c04d3f0f0bebfa"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_gravity_compensation_controller/4.0.8-1"]
+commit = "f7ef90720df7d281cc61471925d1094a20bd2912"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_gravity_compensation_controller/4.1.0-1"]
+commit = "6fd17fa4d6421e108f952be5acb0b34b12044678"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_gravity_compensation_controller/4.1.2-1"]
+commit = "f8e2cc52ba9d7bc47929333f1aa3ee5b93927bb5"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_joint_trajectory_command_broadcaster/3.2.1-2"]
+commit = "bcba2b9159f4547c0a1582e81bac645b43623eb4"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_joint_trajectory_command_broadcaster/3.2.2-1"]
+commit = "ca4a96c33e89b15aa28d20da3ad94fe5422d0b91"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_joint_trajectory_command_broadcaster/4.0.1-1"]
+commit = "470680dec30ffbd6e1ecde14508e14f080ac7e37"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_joint_trajectory_command_broadcaster/4.0.5-1"]
+commit = "8c1552502eaa7df1cf1ab6a76cbf438fafa4efbc"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_joint_trajectory_command_broadcaster/4.0.6-1"]
+commit = "8ed99715d3e03781fce060fc653b42805a871c19"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_joint_trajectory_command_broadcaster/4.0.7-1"]
+commit = "86eb8a10146eed1b79dec612505b78fa4eb24bda"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_joint_trajectory_command_broadcaster/4.0.8-1"]
+commit = "fdab52399fd1b6abc18eebdee5d7b7e54ec1da89"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_joint_trajectory_command_broadcaster/4.1.0-1"]
+commit = "1b4c1560a1f8441a44eb0ad6bf48879700e41bd4"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_joint_trajectory_command_broadcaster/4.1.2-1"]
+commit = "08e90181e4a33a6a0b719fa463e0503e5ead2370"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_spring_actuator_controller/3.2.1-2"]
+commit = "d88c5361b8e4c76bf26e01fecd8ba6c8c67779cf"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_spring_actuator_controller/3.2.2-1"]
+commit = "1bbc1a4a1937b767effb9a99ac53b4eef9d4f9b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_spring_actuator_controller/4.0.1-1"]
+commit = "571220f2e7d1b37f68c15e9aba203c0c2dbc1011"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_spring_actuator_controller/4.0.5-1"]
+commit = "e3bfe384fd56ada0de5eb36d532de36d2ef41e5d"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_spring_actuator_controller/4.0.6-1"]
+commit = "eb4f68617c025273d9127bca7a734d2d9f3d4dea"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_spring_actuator_controller/4.0.7-1"]
+commit = "1f2340b4006fe6b0773e818cdc8406bbf667b273"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_spring_actuator_controller/4.0.8-1"]
+commit = "b35e07ad74a853f638709210bed34e5acb867f10"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_spring_actuator_controller/4.1.0-1"]
+commit = "74b60833f3b0548123aef71055236e7c511f2da4"
+seen = "2026-12-20"
+
+[tags."release/kilted/om_spring_actuator_controller/4.1.2-1"]
+commit = "ed6873e3168870cfbeca116cbc18b3fb8f820b74"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator/3.2.1-2"]
+commit = "bc5a9b99ad6bf3b2a5ad1a777a6140ff4dd12004"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator/3.2.2-1"]
+commit = "0a5a82c068f81e1bc02bfd3effe6dd1a720dd931"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator/4.0.1-1"]
+commit = "221840871cff1c05404f4d48802047a27fdc4b84"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator/4.0.5-1"]
+commit = "ca06f52a68cf8330adcb50d5416b7bc7189ca760"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator/4.0.6-1"]
+commit = "81dbe4dedf52d682fb9c62ae954cdb9358c9b19a"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator/4.0.7-1"]
+commit = "a076e4f8a82d1d8b81b104b523367d98c617f64d"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator/4.0.8-1"]
+commit = "9be023d797e32465b00a265e5b63d5660693815e"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator/4.1.0-1"]
+commit = "4bf46daf6d81d7470a0960159f83b1f17dec1203"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator/4.1.2-1"]
+commit = "d44a3dce66a1a7c96e352782971fb9126169d564"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_bringup/3.2.1-2"]
+commit = "87fb45ffcc651b5a223d59e498df201e4f892f10"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_bringup/3.2.2-1"]
+commit = "70bb9fad7b6fef7cde6d190319c8cf568773674a"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_bringup/4.0.1-1"]
+commit = "535224767bc993bd5878559b12c3a8b2e0d49e45"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_bringup/4.0.5-1"]
+commit = "92b6734f21c3c765a1f34f6241644473333c0178"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_bringup/4.0.6-1"]
+commit = "7c81aa382d2e3a5d8fc1f696c24cdb1e4bb44efc"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_bringup/4.0.7-1"]
+commit = "5f906da706f2662195c2cdd0d00b0246048b6407"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_bringup/4.0.8-1"]
+commit = "86c6a6cd72f9bf86cefb9766a40c98c182303d39"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_bringup/4.1.0-1"]
+commit = "6a1745405835d0cbec79cc3108bb7308bd7afff3"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_bringup/4.1.2-1"]
+commit = "2f4ac167f367ef1c4dba8f7bced7718e077ab04d"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_collision/4.0.1-1"]
+commit = "287ab20bce4b34d452764dff2fecc70dd8cc5ce6"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_collision/4.0.5-1"]
+commit = "daea19c43587ec6ba5cdb439e3ff4e51cc23a335"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_collision/4.0.6-1"]
+commit = "285817441dc97669141361143d18bd1cb174352d"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_collision/4.0.7-1"]
+commit = "330630f58bf25aae41b81a65ac57820033e9a015"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_collision/4.0.8-1"]
+commit = "3c14d180f6d9581ac66c1ff92ed9f2ae91a6086e"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_collision/4.1.0-1"]
+commit = "3cd3b7f62392507142ae0e1614c2e4407ac37cef"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_collision/4.1.2-1"]
+commit = "eda962f442992b1a19d9b6866401f886ed835b32"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_description/3.2.1-2"]
+commit = "1eea35f682101152e547e507e983def771406b3b"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_description/3.2.2-1"]
+commit = "a866e11e7fb1726a9737d33000962b058446a4dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_description/4.0.1-1"]
+commit = "42ce0b4c6650850f6db927cd47c71bd84458c197"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_description/4.0.5-1"]
+commit = "75082ef15ee9bec0b76e66f280b96c9aebd6b25c"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_description/4.0.6-1"]
+commit = "98022d4b5c4fe1613f9996414f8e07496d41e49f"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_description/4.0.7-1"]
+commit = "7d2ba3a9ff8e9a0f764476b64a06444a74ef6bf9"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_description/4.0.8-1"]
+commit = "6ef31f15f4e6616cf9593a02173a7c9e4a8ff809"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_description/4.1.0-1"]
+commit = "f760a6109aae55f391dd9712506edd81bd9f1be2"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_description/4.1.2-1"]
+commit = "47d112132769e89c9be140acde5971d1762f2f54"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_gui/3.2.1-2"]
+commit = "9adc7c29cf5bf073caf93f08e6de593a4e58ec61"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_gui/3.2.2-1"]
+commit = "e7538430ea47019000b06d8d78e97ceae6f10ff8"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_gui/4.0.1-1"]
+commit = "17cff3058fdfbbd86aa69abdd354bd431465b535"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_gui/4.0.5-1"]
+commit = "1c6b898b5f608471db8b05324e6c832f47ce2b72"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_gui/4.0.6-1"]
+commit = "a3db4cf7c3828df2be50ef11a0d79074943f5c4f"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_gui/4.0.7-1"]
+commit = "b81e095dc02674ad953e7fc052bb000e43ab2108"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_gui/4.0.8-1"]
+commit = "2b9e6f650b3d6eeebc5ba3097290158b77004595"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_gui/4.1.0-1"]
+commit = "f1b141fd7950f36fc56f0a1ed96b5f68995aaab0"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_gui/4.1.2-1"]
+commit = "e7b5d8fc9cc5371e1bea25ea63799f6e576b2af6"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_moveit_config/3.2.1-2"]
+commit = "9c9c72c54d073ef41f159c8d4fee2cce1d64ab07"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_moveit_config/3.2.2-1"]
+commit = "708d911e9a89a39102b57182096e493d4e1a20bd"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_moveit_config/4.0.1-1"]
+commit = "292ec2ae893390b0568fff7503a78d36b4d7abb4"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_moveit_config/4.0.5-1"]
+commit = "da529b706ae4953ddac671fcffc98ca21b6abb46"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_moveit_config/4.0.6-1"]
+commit = "064332f541846322cf7f923f46f3b1f733edd3e5"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_moveit_config/4.0.7-1"]
+commit = "24755fe95f367219ccc0f0664936cbc98af72539"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_moveit_config/4.0.8-1"]
+commit = "093eb06a368a55601fb200d49490a3260b8af20d"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_moveit_config/4.1.0-1"]
+commit = "1e2992132aaf857724b6e56fb408ea0938dab606"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_moveit_config/4.1.2-1"]
+commit = "a884402b2161a0a57d58f4659f3f493ce4b57d52"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_playground/3.2.1-2"]
+commit = "63f3fe0d846123650f406e9f88a6f16ac9718b3f"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_playground/3.2.2-1"]
+commit = "d03c6342d18756abee1756c430fc7ff339b80355"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_playground/4.0.1-1"]
+commit = "40a12cbc4bae1b85c118bd114d6da40d9ec26ad9"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_playground/4.0.5-1"]
+commit = "dc35af0c9731e348e3f8d2713e1d6fbbb8fcc88a"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_playground/4.0.6-1"]
+commit = "6e884aa597de4fe0308027442824d96cb166423c"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_playground/4.0.7-1"]
+commit = "5d698e85a9d3fa15f49517ead459f212bfe2aa5a"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_playground/4.0.8-1"]
+commit = "d62dae17d278e2ddd4c52b9605d07405d5c0a944"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_playground/4.1.0-1"]
+commit = "6f56f319c3f8452a1ac142e6a014ca4ec985b97a"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_playground/4.1.2-1"]
+commit = "2cead6ec34d1c127db0e9ce4d465ad354db4fef9"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_teleop/3.2.1-2"]
+commit = "963133ea96c206647168b48036d0ed7f239a85da"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_teleop/3.2.2-1"]
+commit = "8c87806d74f9d5cead57f94693d5a93081339f5d"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_teleop/4.0.1-1"]
+commit = "4a4d041a7ca25d8e9b95519c56a13f8056984262"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_teleop/4.0.5-1"]
+commit = "77f873ed055c662116ede09b07908d30fac7c992"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_teleop/4.0.6-1"]
+commit = "c172983194836ff94e3d8e4b53cde8a337ca4d54"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_teleop/4.0.7-1"]
+commit = "071421885993855edd97e2f4799cf701f9ea5f52"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_teleop/4.0.8-1"]
+commit = "d45c2cb755df3283a42efc2984592903fd4e5a47"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_teleop/4.1.0-1"]
+commit = "038e8c578b64a755ec702c9a9a9dbc5263232a99"
+seen = "2026-12-20"
+
+[tags."release/kilted/open_manipulator_teleop/4.1.2-1"]
+commit = "cfaa1231e7e9d797fdc3c600306b251ab36ff3fb"
+seen = "2026-12-20"

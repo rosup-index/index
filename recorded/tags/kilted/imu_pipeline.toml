@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/imu_pipeline-release.git"
+
+[tags."release/kilted/imu_pipeline/0.5.1-2"]
+commit = "a5eb6fdbc7e62c93feaf5605bc73f9503999e5c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_pipeline/0.6.0-1"]
+commit = "78f15cb3a0e75158ea012c240848f4974d130abb"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_pipeline/0.6.1-1"]
+commit = "6f5a5e1e4ad7a8c7dc1bc6979ac588ecf5f3be66"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_processors/0.5.1-2"]
+commit = "bc4041fbd969a6b70ff87d3e529866cad61add89"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_processors/0.6.0-1"]
+commit = "f4a8d97655e5f0b923f3a290d299f84f97ac4b13"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_processors/0.6.1-1"]
+commit = "6ba6da96cc846779e00d6383cfc1812eecf7db1a"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_transformer/0.5.1-2"]
+commit = "a9e3750eb546cca697563efdc458d458eb368f02"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_transformer/0.6.0-1"]
+commit = "44e8e5ea72a1907c9ed32e487770560ec5e381cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/imu_transformer/0.6.1-1"]
+commit = "1de3ff736496d0189e70d8f086484ef004fb7e7a"
+seen = "2026-12-20"

@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/googletest-release.git"
+
+[tags."release/lyrical/gmock_vendor/1.16.1-3"]
+commit = "68a4849b0bbf598aab04c17fc8cfe74c2101e6df"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gtest_vendor/1.16.1-3"]
+commit = "81d0753db77ecf530bc4b3e2f57d11c0876bd401"
+seen = "2026-12-20"

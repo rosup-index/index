@@ -1,0 +1,129 @@
+url = "https://github.com/ros2-gbp/foxglove_bridge-release.git"
+
+[tags."release/kilted/foxglove_bridge/0.8.3-2"]
+commit = "f8d230efc50539f33ac5d0c3812805cc74f2b6dc"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/0.8.5-1"]
+commit = "45c479bc165bf83eff9c10383f6489a8b02a7d9c"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.2.1-1"]
+commit = "9b79c7df5b1f076c7ad4007c64498875ad7f5763"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.2.2-1"]
+commit = "068146a5314269631158417dc7308934912c3e50"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.2.3-1"]
+commit = "3077f005da44631a055f6a25dafadbc7c81a4aa4"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.2.4-1"]
+commit = "df44a17f081eb141eb018dab74df84d2dffa8bc5"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.2.6-1"]
+commit = "9596a025163f40aaedfd3deb9d9c51cf0d7e03fa"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.3.0-1"]
+commit = "df7c8caf578a8d56e41b29704300ee6310d3ed07"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.4.0-1"]
+commit = "c573dd3fccaa95e3a21ef57aafedb535e2b69fd5"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.4.1-1"]
+commit = "caa0ae1ff48232e5ac7258abd14a4316243a1084"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.4.2-1"]
+commit = "cefd97bc571d8fa0f4c5f991e82987248f8f25ec"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.4.3-1"]
+commit = "db353d51da8bee361ede88aabcb5f058cc22182e"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.5.0-1"]
+commit = "887ed0056aa13c15c74cc1ec13804301ad27a991"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.6.0-1"]
+commit = "7b6c38da2101e625647b3c5b75183b8c07637422"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.6.1-1"]
+commit = "36bd190f3f5bd4704627ccb5021a559fd86152ff"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.6.2-1"]
+commit = "b422da8a8edc6bdca9ee186c10d86fe18c39f1e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_bridge/3.6.3-1"]
+commit = "8ab58651116f0f09d1cf46fca364b8b457149fa5"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.2.1-1"]
+commit = "b9545c5b4033ce6718754ee79321b1f992f74b8f"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.2.2-1"]
+commit = "cec443c5ad70da503ca0b9a30963444e58b0e8da"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.2.3-1"]
+commit = "71fbbd525a23a7b178563aa5edd0e80964046a4f"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.2.4-1"]
+commit = "4bc5d99109e4f9f8867a69cf142aee49449c4129"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.2.6-1"]
+commit = "c8306ff13f74df69aabe4725e91634c1f5fc6c2f"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.3.0-1"]
+commit = "5e33be61d11fdbbb4289444fba417752ea71fa06"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.4.0-1"]
+commit = "57f162fe9ca622a3f87df17acc6f8460e75d27cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.4.1-1"]
+commit = "eade766e8efaace5dad55d47b7d10c42d49435b2"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.4.2-1"]
+commit = "e1b82e9042cdd5afdc8b22523054a629414d8cc7"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.4.3-1"]
+commit = "34d5e0d48391080aa9f0a6c500e6800f78db4124"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.5.0-1"]
+commit = "08883760affe8afe3d1ce4c1dd25a8be596bde94"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.6.0-1"]
+commit = "5281456f90e01a12e483227250ebb4e7bc7e23f2"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.6.1-1"]
+commit = "1fc906abd464f7eaa83e441246d5a66886be525c"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.6.2-1"]
+commit = "16ca544f81733f717137ce6aa30b64bf6af303e8"
+seen = "2026-12-20"
+
+[tags."release/kilted/foxglove_msgs/3.6.3-1"]
+commit = "dd9c22b4d669a703e2c5ed369371bb07cde711e8"
+seen = "2026-12-20"

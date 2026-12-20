@@ -1,0 +1,13 @@
+url = "https://github.com/ros-drivers-gbp/flir_ptu-release.git"
+
+[tags."release/humble/flir_ptu_description/1.0.2-1"]
+commit = "977bb844dd4aa361fd6cd607a5156ba4e569166f"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_ptu_driver/1.0.2-1"]
+commit = "1dbb9ae667a211d083688d3d363820a337c3af01"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_ptu_viz/1.0.2-1"]
+commit = "b104fbc8cb9c743efc043012baedc531a80e83c4"
+seen = "2026-12-20"

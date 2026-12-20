@@ -1,0 +1,197 @@
+url = "https://github.com/ros2-gbp/pal_gripper-release.git"
+
+[tags."release/humble/pal_gripper/3.0.0-1"]
+commit = "4275121ed87e72489d1efb09e2d033e6dcdaac86"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.0.1-1"]
+commit = "16248618703537ec5fa5eb68a2cec77181e69fb6"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.0.2-1"]
+commit = "74e3bf397b16c61b5d283f96afc68b65da394f75"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.0.3-1"]
+commit = "556a9b734345ee69b74585423a1a677695737071"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.0.4-1"]
+commit = "b4f8b3231b992674d7a9121056fe7f47029f383f"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.0.7-1"]
+commit = "ad1201be2c1b84015fdfa3068b70f839d6c41dbf"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.1.0-1"]
+commit = "a7c4246f4b777b177fed1aba59b5433b5299deb5"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.2.0-1"]
+commit = "c0fde76cfe8ebafc1accfd183098ce503778d7a5"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.3.0-1"]
+commit = "2b588ee49d73fc5a505be7fe191ee9f9cf28b1fc"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.4.0-1"]
+commit = "c35075ae23d24afa24bf233f48274488a2bcc770"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.5.0-1"]
+commit = "a4660c0a184bed517ec33cbaa7aef52eeb822f86"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.6.0-1"]
+commit = "e98f84edf76a2f23ead6088bdfc1aa2d7968e268"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.6.5-1"]
+commit = "88573f80a8fe1c5cb4964ac0af4664d85d4204e2"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper/3.6.6-1"]
+commit = "9f8e811a420bd2634f8457d9fcb1a1d53d3f3586"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.0.0-1"]
+commit = "48f9cd8e53f6dd8b35dee914626f1edf91543fdd"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.0.1-1"]
+commit = "98f48948454a1b3e87446e072fe4ab991073f3f8"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.0.2-1"]
+commit = "974391f3062c996f6194cd4ad448b08ed716b799"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.0.3-1"]
+commit = "89857c3a8c680de0378589f815668aba80cb659a"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.0.4-1"]
+commit = "d61201114a4a8b8d3fb03403bbe691d5fb90b052"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.0.7-1"]
+commit = "4e23f51c87fd07dd181c977abe08795ef4a96b31"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.1.0-1"]
+commit = "f22572a25bbe830668110f1cf8705f2188774450"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.2.0-1"]
+commit = "15fa6fa0b6ad3c6611d746147b8128bdd3c5870a"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.3.0-1"]
+commit = "935def25e952906fb789571bd9dd57c2b5fc75d5"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.4.0-1"]
+commit = "af9f1a5131caded89010fde9cfd2b6c62374ad51"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.5.0-1"]
+commit = "f92848bd31357e0961261859b9bd9dd8f138219f"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.6.0-1"]
+commit = "41bf069c77d76b275b791df7717ef196c5fa90e3"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.6.5-1"]
+commit = "786d0bdf0189564f78a3061efa0b1d6620062078"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_controller_configuration/3.6.6-1"]
+commit = "c690794e8d6be2720cebbd3e906b33df43e792d8"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.0.0-1"]
+commit = "dad51442e58ec66e65c59abf2012c91780af0d35"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.0.1-1"]
+commit = "54472526db6278220d6fc40e6dc935c24a44fac4"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.0.2-1"]
+commit = "44df2d8922df26f0d9d69baaca688b1c7335af72"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.0.3-1"]
+commit = "f7ac376d5201f73734cdc6baac65a5f663ebbfbd"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.0.4-1"]
+commit = "fee156e73e3c8dd082fe4b795a8872e72d8b0bf8"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.0.7-1"]
+commit = "0217e9bb096cc19e4188621ad073b8ce5a701c70"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.1.0-1"]
+commit = "fc490e0ad75038e8988635faff76e6a0e514a997"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.2.0-1"]
+commit = "916cc01eedd2416b723b33b4debeb3018f2b6919"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.3.0-1"]
+commit = "e7ddf733e819de26aa9167debc70364bfa8e79de"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.4.0-1"]
+commit = "75e96aeab66ca392d416402621b9409b35bd6caf"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.5.0-1"]
+commit = "a7b1ac03a47bc40f39f742454dac7c06146ded64"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.6.0-1"]
+commit = "a3f91169320c2ed621a91c263b4b9f4f1b10f5a1"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.6.5-1"]
+commit = "b555965ee0a44444fcb64917cebf3ec9ce49df2b"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_description/3.6.6-1"]
+commit = "26d95d472acd7630c13effbb31c8845de7a5f7cb"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_simulation/3.2.0-1"]
+commit = "faeee4b3c8a626e890d0d2667396b586604728bd"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_simulation/3.3.0-1"]
+commit = "3a570e2404298d6fecf564cc1a030ff77f8744c8"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_simulation/3.4.0-1"]
+commit = "8f3882d1d744445f6308284a1186bb641331b6df"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_simulation/3.5.0-1"]
+commit = "81fc4f8a745425275d1b960f17445fd324a380ba"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_simulation/3.6.0-1"]
+commit = "36ffbc176e38d543f658b853c0a134dd99ea0410"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_simulation/3.6.5-1"]
+commit = "b628119c59322a553a6d339ace2f1e3f7121a88b"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_gripper_simulation/3.6.6-1"]
+commit = "8880694bb4effb7296141ea1480418ff3ec96b92"
+seen = "2026-12-20"

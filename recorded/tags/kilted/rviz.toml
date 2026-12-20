@@ -1,0 +1,681 @@
+url = "https://github.com/ros2-gbp/rviz-release.git"
+
+[tags."release/kilted/rviz2/14.4.4-2"]
+commit = "baad94214a70e5a6b2b5490e3e4b2228a1bdad7d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.0-1"]
+commit = "8d8b591455b1cd377138189410ab7736e185328e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.1-1"]
+commit = "2b91ba479a2513c695eb84aedd077239d242e70a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.10-1"]
+commit = "ed6117d4b811a18a872c2fff73f75ccc7cc9cdc8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.11-1"]
+commit = "b73a8ac7c1da234e47a8bd4d6718250254fa50af"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.12-1"]
+commit = "e951e25d6fd443174878e4792483bed458e3f3fd"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.13-1"]
+commit = "b400d5c7f48ff9b1512c8f328296b75900b7a7c4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.14-1"]
+commit = "6d6eb1cd4b9a2fed7903bfe7f55b6a4851b72dfc"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.15-1"]
+commit = "672f1378db9a62769e23b8e30c9e58f661d59b5b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.16-1"]
+commit = "cfd7d83c70e3e047c57279ff4e600d89028f9da4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.17-1"]
+commit = "fbb8b00d8634e8209b5d4d8521854a17f6032d7c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.2-1"]
+commit = "fde40a29a108a601fb7f654cc3911327c86e6643"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.3-1"]
+commit = "9b22fccc29cc98428811ed6af0a870de7c050773"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.4-1"]
+commit = "cec1ab50bce20f10548039bb3df6fbb333be490c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.5-1"]
+commit = "8d1f370e6989346e9a2c10353a87d638b9b287d6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.6-1"]
+commit = "c1e59dc320667b73feacebcb2417e6ea59e93186"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.7-1"]
+commit = "036cf0f286126c3ca3e8edb84976753655f09c0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.8-1"]
+commit = "32330f80bd38a685d2babceee555c6f0591f86b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz2/15.0.9-1"]
+commit = "5716149d349f4585fe182e15c50142d0bb6cbaca"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/14.4.4-2"]
+commit = "f3ce17d19c7f97880250f42bb5aa1dbc3f490605"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.0-1"]
+commit = "be4dd0adbdd8ea7dc8281adfea034daa227ee506"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.1-1"]
+commit = "7d3aef1cf351131b78abb5923dc24dc0075fdda0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.10-1"]
+commit = "4898f480b061f57a45aa237cb195764c17cd3856"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.11-1"]
+commit = "c35b5a2687c5133e267624d02247ffa1315e20da"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.12-1"]
+commit = "76d63c409871a445ab2816f2d292030c23094ea5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.13-1"]
+commit = "f84743d510f1f71a09e57e3f2d95c0f30d788baf"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.14-1"]
+commit = "0c815a6f7f203c78057dd0c85c8fcf08cb47bacc"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.15-1"]
+commit = "711fa691e14f25224406bdf9a0e2bc8ba8efb287"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.16-1"]
+commit = "1fa330ab3c3674b9d48123643b20ac06a0732b61"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.17-1"]
+commit = "8a5fc2a5889e767ccb10358ca78096865732b4f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.2-1"]
+commit = "9ea606e3e0d505f705812a5245d61b3c8cbed5a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.3-1"]
+commit = "18cd9b181a222ee4c505016b18b6f49c5114ce24"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.4-1"]
+commit = "cdc10c924006fe3f48b3207d63ed3986f93e27b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.5-1"]
+commit = "c2f6b39ada94c72a5b265ee63e103be156dec5b5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.6-1"]
+commit = "ff9e071b1053136551ff93a0400a849ecd475eca"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.7-1"]
+commit = "094182fb2bce03764726a83e026515cf44ec3fdb"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.8-1"]
+commit = "ffeeafd0c4473a83dd8e38df82311e90d0f6f2ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_assimp_vendor/15.0.9-1"]
+commit = "e50379ff5927be0bc3b77edfe18995ffd521f736"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/14.4.4-2"]
+commit = "b67d6f54846733563859653cce64e8f8c06f7c05"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.0-1"]
+commit = "990b2ca2ccba808c7f1ee2969f5a1f4da1168e80"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.1-1"]
+commit = "7adac42dc114237c086e637981485bc77b1aa807"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.10-1"]
+commit = "c899924346060166592853bce45e5241e7016d4c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.11-1"]
+commit = "20a61d8ffc9f2b01182f0b0b5b399cdad357e951"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.12-1"]
+commit = "c91c8c41d8e83afa0fdb74b6c202198c9913a1dc"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.13-1"]
+commit = "643d54bb41538c3d522fbd49d0dfe1cb0421a74d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.14-1"]
+commit = "13ef494c755e77f3b7f50bffe3bdd98436610ead"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.15-1"]
+commit = "0d43d217ab5dfee80a25a414a386d15f35b2fb1f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.16-1"]
+commit = "e90d19637bb3ed295f1ca14b9536b6e6ee541c05"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.17-1"]
+commit = "dd0ca1b6222b2e4a67a9992de5461cc33f5a2e33"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.2-1"]
+commit = "45d7d002fbe32a703b50f032508de3f8c422006a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.3-1"]
+commit = "2b085b872398b528885d8348d8eaed4724dd80d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.4-1"]
+commit = "96e4d84502a30c8e40e76d452e88624b2723590f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.5-1"]
+commit = "cb604775bda64b652028ccd9073ef937250e406e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.6-1"]
+commit = "8ad671cc9e4063943039a90a461dd59649f93105"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.7-1"]
+commit = "e0075a7c67e109ba3c1d37cb770f26270a20fc01"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.8-1"]
+commit = "d6c440a01802eda95f441319f4ab882f57e52f69"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_common/15.0.9-1"]
+commit = "592381d1d1452ff0ea8f09ee6efa00e652b578c2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/14.4.4-2"]
+commit = "9d59efa749c9097505396a26437bdd311a673c01"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.0-1"]
+commit = "75e38b9a2f2d48f1e5951ba5a9fa4e9ce1967e11"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.1-1"]
+commit = "bd48cd874db76126916ecadf60b80920ed0044c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.10-1"]
+commit = "be365149a9a046aac9bc8097e37cf32b2b537c93"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.11-1"]
+commit = "e0fca9968edb8264ac8ec16cf5856977d2c01792"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.12-1"]
+commit = "aa8ca0f08f3b10fe0237618c59378ea3c4e79172"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.13-1"]
+commit = "2e1f7b2c7907e0d8a3fb215245f7d9963f851c94"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.14-1"]
+commit = "bc792017210baabf94b65e04933f0a9bd46746b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.15-1"]
+commit = "161b0cedfb19b9a3f8d41ffbd72d1df9ce9ec1af"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.16-1"]
+commit = "9582eec79d35aabb5ffcec7e1f06a625b3aeee43"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.17-1"]
+commit = "0aa165c6c6c9c29de97515d0c07953e2e7c49b29"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.2-1"]
+commit = "c08c17f327c210961445c2348e81ee08e545d421"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.3-1"]
+commit = "4d653eaa21d9106205a2851cf5786d19abd20b63"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.4-1"]
+commit = "1f07d5932e9cf61462b4de37ffbe546f797f54bc"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.5-1"]
+commit = "48c0551fd9a7490150abf714cd09615692c896f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.6-1"]
+commit = "b8acffbc041a897d37c673fbb603f24267e82b4e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.7-1"]
+commit = "9781116e23110f3eac646439ad14c2ecc825532e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.8-1"]
+commit = "1feea86f99abad426d51020464be42a62de41b7a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_default_plugins/15.0.9-1"]
+commit = "2c2ab829dc4a1b5bccb146a317be15e136cb8db1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/14.4.4-2"]
+commit = "43e50d94c3b05716e23b741cbd5c118217bbb634"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.0-1"]
+commit = "b1e774848720963ea50a0cab3113c832b95f556b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.1-1"]
+commit = "318ffb1be3d91e3eaa9ba49f220ed97c920f5908"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.10-1"]
+commit = "08eda05cd05aab2a712372ccca5278685f4accd0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.11-1"]
+commit = "25b9ef9fd7b9910161b52082c3d35f67687250b6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.12-1"]
+commit = "a2f542902690344b0f5fb61a1b476985651fb323"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.13-1"]
+commit = "82ce3cd1839f88e89873825e1c5fd7757f17c3db"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.14-1"]
+commit = "fa3495e6d2fb0430c845ce182dcc87f60be86cbc"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.15-1"]
+commit = "f470ac4bd4fe4e2975cc8715376d98b3793e398f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.16-1"]
+commit = "8c1ebe501a20e8cf75427acbed3ebf30586f6122"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.17-1"]
+commit = "8f5d3954bbf1703454ba6f7113deb7936796b45c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.2-1"]
+commit = "59012240bf0069a1514b9be38089bad7a7cfd0ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.3-1"]
+commit = "0b6d439e0a385a45a4b2d626be5c611f695e436d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.4-1"]
+commit = "15cb82f2954948a3868001e2ea3472029b813d94"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.5-1"]
+commit = "4f32842cdd2b995c465dc08068f1992a72bcdd68"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.6-1"]
+commit = "2c38932c9778154e8b80f112ea6fafe74b308157"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.7-1"]
+commit = "a308750644df5ce08dbb2799c4a6d135e0d2a6d8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.8-1"]
+commit = "0d3b60419dd26f82eac6fa09591ae6f67e1adbf5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_ogre_vendor/15.0.9-1"]
+commit = "2bb22f83e3b07a399477097db8f85b8d2ceaabc6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/14.4.4-2"]
+commit = "da4b792d42a4ef8e4e259ae776dbf09e16bd6873"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.0-1"]
+commit = "0fe4ec1757e93ed62ecea83ffb53adeb76bdc296"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.1-1"]
+commit = "0cf230d4c3cdaa9f120898710ffbc1ded535155a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.10-1"]
+commit = "4042a7d3d05fda13da11926fc58b21bcd35a38aa"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.11-1"]
+commit = "7c668d86deb3a4c9bc3d2dc41b39a584cc61a4ef"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.12-1"]
+commit = "1f92f5c40ea4d3462e935da1132652cace6c9e5b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.13-1"]
+commit = "42f2fc1aa4a98c9a1be9df557a21afe99375b3de"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.14-1"]
+commit = "9f99ace78413ec4f1b5adebd46e88feec814b59e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.15-1"]
+commit = "a9f8e56dfc5dbf40818b07dd1f0c20e84aa47c6d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.16-1"]
+commit = "84ff92dd005af207d61e2bed425efefa1e038434"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.17-1"]
+commit = "789e2e7080b0e391ffd8e8ea8c27cf1e3b9449db"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.2-1"]
+commit = "65f902628d349c2f3dcc937b1e01f0e632ddeba3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.3-1"]
+commit = "24f133d592455566148ba0a9498fe33efb2e4995"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.4-1"]
+commit = "c24ebfd0c0703ee7063dab78c6a6bfe01bdcb385"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.5-1"]
+commit = "cadbbb9bf3df7b5233c8427a7a292e51e52b40c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.6-1"]
+commit = "65ae27faa6392065fae78914e1431b7b16ae401f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.7-1"]
+commit = "05ee89e8bce984aa3f8c200d460f785acbdbb080"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.8-1"]
+commit = "0bbc1d9b4e021efc54fd3e4c78cf2102c22247af"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering/15.0.9-1"]
+commit = "124d8393d763e7587dfc81a69ebea5d188c9244a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/14.4.4-2"]
+commit = "a3c90901e636667b93422129d58b1339d7cafaf3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.0-1"]
+commit = "e6313a8f32a0c8ccc4f006d25092eb504b727a0c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.1-1"]
+commit = "ab1d90c83bc881c5cd79a16a7a3f514a4a694780"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.10-1"]
+commit = "2ee94b9f03dbfa3d44393824f02e812c92da107a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.11-1"]
+commit = "2fd8ec4addcedef7e572a35b6d0fb21e927781ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.12-1"]
+commit = "a4cd9c459182238a579fa24476ba80aa6eb2e163"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.13-1"]
+commit = "a51c4659b7ee07f2b1b8cfc3328d5e57e204c6e4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.14-1"]
+commit = "53c9da12fb5bf1792e6922065ed0b359a64bf46c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.15-1"]
+commit = "86c092f83acbed8600d62aff9f56a229008509af"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.16-1"]
+commit = "d2abde5c684aef11bddb4ab71a226db72f237639"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.17-1"]
+commit = "d7d274b0b2014d9c9c6d62ecf9c965969f3bbf68"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.2-1"]
+commit = "d23525499499ef7814d421e0c833f02290bbe58b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.3-1"]
+commit = "063beef054ce9a9c9f6aed499640ca1fcad0774e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.4-1"]
+commit = "cc29604a026514771355e20df578d620739f784f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.5-1"]
+commit = "4196b09590801ed9985fa3b7362e0b03519aae19"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.6-1"]
+commit = "a01222497d3fc35238ea6157c6a1edbc276e8069"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.7-1"]
+commit = "639ff1b9ff783f2c79f636b488789d0a1fb7ca76"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.8-1"]
+commit = "a8b1e44fa80933df42e40a3802c32667e83beed3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_rendering_tests/15.0.9-1"]
+commit = "65adede57a03c66df9307f8f2e4977a4f82ce092"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.0-1"]
+commit = "beb682344bc165cc404360545eb5f83a2faf3c74"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.1-1"]
+commit = "dc9659b153c8ae607205850fb8eb462e57f2fe3b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.10-1"]
+commit = "39299b08dbe9806c38a52647d9d242ac3e381f95"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.11-1"]
+commit = "e8d50ea38da1a06a47f1d4a34b7d569fad553c30"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.12-1"]
+commit = "2bbbd2729b9e5a60d2683d223c3afaaec949f54b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.13-1"]
+commit = "3b61d55ab221ca13ad5a61e2dca8a92eef687bc2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.14-1"]
+commit = "5e22d42e74a2edec5cb42e51e5ce03d19bc2778c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.15-1"]
+commit = "012643b120b492f49da61f2f6ba2849e7ab0889b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.16-1"]
+commit = "ee369092143b2ed4864a2308da86dc561798096d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.17-1"]
+commit = "99c5e153e90e4b82909404db31af7ef5ccfded17"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.2-1"]
+commit = "d0565a780bfce1c5de7be05fdfc447b1046bf5b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.3-1"]
+commit = "3282d00f08381c4d173b98b303a2822c69254faa"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.4-1"]
+commit = "be77c6bf2015d5ad385950abd05b0409817c3aa7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.5-1"]
+commit = "e6459c3421b7b6682bb76b140683392794fce7f4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.6-1"]
+commit = "e83d7d42dc9a953edafe83cb2703b49bbffcc71e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.7-1"]
+commit = "f2888bfb7ceb9fc2591aad95f44d4fc2dbc76a87"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.8-1"]
+commit = "21bda18f9cbb27abb078b59304d9f6d5195d68a1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_resource_interfaces/15.0.9-1"]
+commit = "c511a9c465cc26d6e3674ade87896b2607af509a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/14.4.4-2"]
+commit = "b53b80907c2f42eb1c1ee7e4f3c09a586407a7df"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.0-1"]
+commit = "aab03a7775ce72ae29874463b99e45e31ce2f2a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.1-1"]
+commit = "6a174cd241cd77b02111c96eb5b0c88c2aaefd3d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.10-1"]
+commit = "8c1c5cb3612580966055544a7b7948e13dfbc890"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.11-1"]
+commit = "de3ebe5d5d63920248adbbe5b48e27708b74191e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.12-1"]
+commit = "71417846c8c26497b8d8b0ac8ba1958b9e04be1e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.13-1"]
+commit = "19c23b354bad3243ab13c95bcd273cffca6f6d7d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.14-1"]
+commit = "db865804264492ed0c2b921f286945878d54557b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.15-1"]
+commit = "4bf774f015c6fced5d342cd611515a24dc532fb7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.16-1"]
+commit = "ed54708070a3d77a1f21a0f291302f62dfa0b2bf"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.17-1"]
+commit = "141e7101ca8da671f7b39481f586ce03eb6e4a21"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.2-1"]
+commit = "e62020579f5bd3c051987036cd774646801ab2d1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.3-1"]
+commit = "135b6702e0256f11cb3f8f543f7d87a8bd076d0d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.4-1"]
+commit = "7f69185bf63708521b8ec1526cc99b9a060bc449"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.5-1"]
+commit = "807e4c84c9bf069e3571b33d7d4212418dd50238"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.6-1"]
+commit = "a3c1c33aa16a094b2856ded2270bf9fd61022a6b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.7-1"]
+commit = "3a6c7766dead8ac16494594b7a80dc5478dd021e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.8-1"]
+commit = "15d348bbd5e25b937d64e7ecb243e73194ffc0a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rviz_visual_testing_framework/15.0.9-1"]
+commit = "7a411110e7adbd1ce75fbe5ec5c84db40c7d6cfb"
+seen = "2026-12-20"

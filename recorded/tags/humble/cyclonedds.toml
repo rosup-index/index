@@ -1,0 +1,29 @@
+url = "https://github.com/ros2-gbp/cyclonedds-release.git"
+
+[tags."release/humble/cyclonedds/0.10.3-1"]
+commit = "389c865b92e0d6189dff672397b3d7bf27ab9590"
+seen = "2026-12-20"
+
+[tags."release/humble/cyclonedds/0.10.4-1"]
+commit = "6c277bc4f0ff5e8052d7d587b90dfc5d5b000f15"
+seen = "2026-12-20"
+
+[tags."release/humble/cyclonedds/0.10.5-1"]
+commit = "85b4afebf52cbc955b8c224d14aa4597093bc586"
+seen = "2026-12-20"
+
+[tags."release/humble/cyclonedds/0.10.5-2"]
+commit = "9cbe0b0131559d67699e33aa909aad979accdf92"
+seen = "2026-12-20"
+
+[tags."release/humble/cyclonedds/0.9.0-1"]
+commit = "4f518fb27f1adfcad5a724a5333a749bfc14d49e"
+seen = "2026-12-20"
+
+[tags."release/humble/cyclonedds/0.9.0-2"]
+commit = "9feb1d2cc65bf96014cc6f00453583e66ddb6655"
+seen = "2026-12-20"
+
+[tags."release/humble/cyclonedds/0.9.1-1"]
+commit = "c93d793b3df0b2db57ccd0c8d8bf4b8b8776ac98"
+seen = "2026-12-20"

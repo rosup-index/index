@@ -1,0 +1,209 @@
+url = "https://github.com/ros2-gbp/omni_base_robot-release.git"
+
+[tags."release/humble/omni_base_bringup/2.0.18-1"]
+commit = "5d907ded56a207e439ba0a9be577e1a4ec263b9c"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.0.19-1"]
+commit = "415deea0b9d6a6a47c9357c7eaaffc365ec6f750"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.0.9-1"]
+commit = "35028ac73763d25db2f85c66dbea4a26d6e6b1c0"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.10.1-1"]
+commit = "4b5f1bdcef6a7c5287840d02b836e5728052949a"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.12.0-1"]
+commit = "e2d01a47ff22761693991cdd09771ee63f8f0890"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.14.1-1"]
+commit = "a7d591e8aaa4153d7b28a3d6c9fb211660b30028"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.15.1-1"]
+commit = "5616de9bea74b74e239c12718c3d1d64a9bf787e"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.17.0-1"]
+commit = "d7f894c1d18afaab01665aa62fd8da5740648755"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.18.0-1"]
+commit = "da85cc9a4b3e19e98a9e629da856b42888cd533e"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.2.0-1"]
+commit = "d38253902c157c8aecf35daa886d56bf621db81b"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.4.0-1"]
+commit = "cae040ee872bcdac38672155b5b1aaf56101130a"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.4.1-1"]
+commit = "e13d850aabed46375a9f6b37ae4af8adee00cdb1"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_bringup/2.9.0-1"]
+commit = "5b22e7b05ce9b48dcecafb0918eb911720e09c6d"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.0.18-1"]
+commit = "65d80485afe0bc496b0b02e392cda87be1ab7b39"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.0.19-1"]
+commit = "a3c90a28e11a9dc1e3ceb0602c0c2b527014b28c"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.0.9-1"]
+commit = "c6addb740d20c7a17a5831cd620e762703310848"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.10.1-1"]
+commit = "5344cc5bcfa9f8fed475c8549c875193c75a1cae"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.12.0-1"]
+commit = "aa70f72bd17e1440006ab070cabe7b2729879ef8"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.14.1-1"]
+commit = "2d835c1845fdfffb27ad103331eeebd44c9b9ac7"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.15.1-1"]
+commit = "aa36cacb213e90d4d11d950924f922da91b6c7f6"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.17.0-1"]
+commit = "4850eacd5d76314f3dbd065db906a8e9d8e9e80c"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.18.0-1"]
+commit = "8bed8a58d66ae33490f3a944cda6f85b64141040"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.2.0-1"]
+commit = "490c973e29e6fc517429a8ea4deefa0039286221"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.4.0-1"]
+commit = "ea68b4c79170eb30d52c2b93504d1c6edf9a719b"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.4.1-1"]
+commit = "cf9d7a301781c5bdddbd9b2aaecbee2a1bb47056"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_controller_configuration/2.9.0-1"]
+commit = "aac27a067afc6e537fde3a09884ca826d7e2baf7"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.0.18-1"]
+commit = "1abe68a5ed0bcfb97daa27ae4624976695b39a69"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.0.19-1"]
+commit = "af8635ef30cebd0cdaadcdbd56b23e5e35f5257f"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.0.9-1"]
+commit = "24a1538bcbb148d1d92d9f48a692145851e4d102"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.10.1-1"]
+commit = "d674ccf4581c3d9242e1eae9d5eee31d90a7be43"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.12.0-1"]
+commit = "a4ade132924739df977dc8b400739fa41c60a1d5"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.14.1-1"]
+commit = "2c925d36708c27037ea921993368b3c3d706d288"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.15.1-1"]
+commit = "2726776f9d6b0caddc60822efe4f7296bf53c258"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.17.0-1"]
+commit = "9eb1831c1559355a10bbbb43a26c4279d3810bb8"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.18.0-1"]
+commit = "afa65a34b693eb92119ce83bbe26b69114384d96"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.2.0-1"]
+commit = "5dbed618f878130702fa1a3c31ca3a7b0e98880b"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.4.0-1"]
+commit = "efc47bac806fb20be00c1add7ed19e7f75e1e03c"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.4.1-1"]
+commit = "53dd13dc69535326e0a21014cd463d599d2d8cc7"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_description/2.9.0-1"]
+commit = "95ae14682e661a0d3c44935979827fa4b77ac610"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.0.18-1"]
+commit = "6ce535d25ce6c60584157efaed8787e3a96b08e4"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.0.19-1"]
+commit = "f61c9e8cb57131c52d8d311102e7f1d7830b481e"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.0.9-1"]
+commit = "8decb058f41bba0c6b84f66861c66215ea6420e4"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.10.1-1"]
+commit = "c66d3db9b1f527bf6d899a05b303147d02ef39da"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.12.0-1"]
+commit = "6c901f3b4982206f13cdc5234180a2d7d4b71d27"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.14.1-1"]
+commit = "a97d41df9d15417d85e32aa7e8c6f9ddef376fe5"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.15.1-1"]
+commit = "0b9ad5364914614d4eb1f65fcaf0e48cb7c1bda3"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.17.0-1"]
+commit = "bd8e5cb41191455de850cc5ad36720d90b4a5e76"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.18.0-1"]
+commit = "48194f72daec64b05a881d543792806d8e9a64a7"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.2.0-1"]
+commit = "0e10bec49b0f8615168647fd95c42f5a898e239f"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.4.0-1"]
+commit = "c540a00c154116c62dff75bbf95a5783308edb71"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.4.1-1"]
+commit = "0520355bcc274640cfb590d912c2e151c22cec4e"
+seen = "2026-12-20"
+
+[tags."release/humble/omni_base_robot/2.9.0-1"]
+commit = "9768281acb6e358b69b999a77a10dd071f37f6b9"
+seen = "2026-12-20"

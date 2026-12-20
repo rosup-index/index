@@ -1,0 +1,253 @@
+url = "https://github.com/ros2-gbp/rosbridge_suite-release.git"
+
+[tags."release/kilted/rosapi/2.2.0-2"]
+commit = "6a3ede339a406ea7f55542556451d48812b05f51"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi/2.3.0-1"]
+commit = "fe01bf00b01aeb0fdc5bd11ea15a33643cf191e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi/3.0.0-1"]
+commit = "d555c24a7c22ad7a83acc666365491b71ae7bbd7"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi/3.0.1-1"]
+commit = "79714d8516a746b1fcd49aa05f8aedda100c46cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi/3.0.2-1"]
+commit = "a43adf71a32296c1cdf7acf9f32614b70e0259bd"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi/3.1.0-1"]
+commit = "5e4aa67b757d6c8d01bc906ee924bdf4239c4a65"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi/3.2.0-1"]
+commit = "f96a1455590f1e0e1ef2732eb0f9d9e4684de47e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi/3.3.0-1"]
+commit = "c25a3220f5578b25f7390b3e660135ecbd4513ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi/3.3.1-1"]
+commit = "40e09cf6480ccd5621e8188791cd7ba5cf8b8ce4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi_msgs/2.2.0-2"]
+commit = "f6ed5c1145721d363fc27fbfd7c5da64d532f705"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi_msgs/2.3.0-1"]
+commit = "a6d3fa73c5b72047a0d826eff145a3cbfbcd121d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi_msgs/3.0.0-1"]
+commit = "4133b5facdaf6fa86fa7c7258854a455ecc03092"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi_msgs/3.0.1-1"]
+commit = "364bf7a7d906bc9481b4fd9435e4f91b24221f62"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi_msgs/3.0.2-1"]
+commit = "2e9585c421648de86b7016d005eac32498f226b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi_msgs/3.1.0-1"]
+commit = "49efb1f1ddb3642600d029337d8b32a0bed80b29"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi_msgs/3.2.0-1"]
+commit = "1ee5f1473cd2b71e2ff41bd4b657c55958193299"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi_msgs/3.3.0-1"]
+commit = "af2f99037d34b60ea187b879a93886923bad7cbe"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosapi_msgs/3.3.1-1"]
+commit = "9b360913e52baa72f2c72c61d77ec98d8831e10e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_library/2.2.0-2"]
+commit = "39e34610623e7e2dd64fb7893b18c6b9b18423cf"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_library/2.3.0-1"]
+commit = "0bc9cec2eac3e218c7f0693847f064e79566a65f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_library/3.0.0-1"]
+commit = "a8ac99a2dccf044366134ec3b0e3edcfcf6b686c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_library/3.0.1-1"]
+commit = "943575959fccbe315398f673cec487f4c151fa6f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_library/3.0.2-1"]
+commit = "186a3ae159472cbce8d45f0d26a788b105e41863"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_library/3.1.0-1"]
+commit = "e8f4ed15ff5b94c214a09990bb4ca942ceb46e9f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_library/3.2.0-1"]
+commit = "af0dfc01be9626fcb4e7d0ad0bc90dec206d725d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_library/3.3.0-1"]
+commit = "5e8bbd3ba3a4f52f9d1114a2b7d32b55a8e7af1d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_library/3.3.1-1"]
+commit = "81d540cf187acf75bb71d25d79b19b3afaaa971b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_msgs/2.2.0-2"]
+commit = "c92355927e933afd6b04cb2d4c3dabbc37d3f184"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_msgs/2.3.0-1"]
+commit = "500535484a47cb8aa20ea6851b1cc7deddc08028"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_msgs/3.0.0-1"]
+commit = "862bf89877e7e3166a585869ad6bc36560a13d41"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_msgs/3.0.1-1"]
+commit = "8b6f6582f6de9bbe57b50124a333c890010ad7fd"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_msgs/3.0.2-1"]
+commit = "d352f4624ee5633696881d1e73bd3b64cb0f1a82"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_msgs/3.1.0-1"]
+commit = "746a4cc884947cef45932a69d60d28f135169ed9"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_msgs/3.2.0-1"]
+commit = "9784763f6292993edef32811fcc7707ff4e3081d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_msgs/3.3.0-1"]
+commit = "ab4e9b49c5d0e892b0a7dc44ce11623dadeba03e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_msgs/3.3.1-1"]
+commit = "ce45a1c1a424b22144b2636dec7a3373e2833331"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_server/2.2.0-2"]
+commit = "d2da01b1913ad65bcdcf8ffdce112a148b8dd3f8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_server/2.3.0-1"]
+commit = "c3692fb9421dc9b457c6d1fb0b52b55613ec8336"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_server/3.0.0-1"]
+commit = "959d00edbcd507776802b5c6b6774a2aa1eaf04f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_server/3.0.1-1"]
+commit = "21e37f81acc9182828e05d73f2629b2de89d80a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_server/3.0.2-1"]
+commit = "3ddd3a869b5ac4cfee7e1fabf75ea8eeb7f76c45"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_server/3.1.0-1"]
+commit = "ada3d8fa43d7fefbc267e16ce3a6c607274732db"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_server/3.2.0-1"]
+commit = "c5e9d25cc9829512b88ac45dcee1152b5fcadaa5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_server/3.3.0-1"]
+commit = "07dbf40dc5c964e347b5f8eff10beeb4039cc224"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_server/3.3.1-1"]
+commit = "a42dbb4af482a42dd740ef68b8e81602b2a394fe"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_suite/2.2.0-2"]
+commit = "f7348f9539e54f9b405c8f6e320a5a827c196f2d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_suite/2.3.0-1"]
+commit = "6465860eb61db34e759ea1068ede94a4f7c48a61"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_suite/3.0.0-1"]
+commit = "5fbcb792225170d41cfa79f66c1db5affb4f3097"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_suite/3.0.1-1"]
+commit = "5aadac2164b614cf2a274efcca4c880928942a4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_suite/3.0.2-1"]
+commit = "70fbc60a9499e886f652126c9063f992dd7d1f68"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_suite/3.1.0-1"]
+commit = "85393d5f7a1e3380d7477ca87fa51296ffbf88f6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_suite/3.2.0-1"]
+commit = "4526f277c5b739f1ea3027babd0c7d46c7714a23"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_suite/3.3.0-1"]
+commit = "ae71e81f87d57c4e4a18edb7f03479275dc9e7f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_suite/3.3.1-1"]
+commit = "6584d77a1a16dc281234f875136fb531eed68f82"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_test_msgs/2.2.0-2"]
+commit = "bfb3e66445361faabaeb655d684dae2dec00c329"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_test_msgs/2.3.0-1"]
+commit = "29e51d55563543231a764393a2e839e48b0a72ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_test_msgs/3.0.0-1"]
+commit = "912cdb0393bb6c03debe40bf753098cd2ded7c9c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_test_msgs/3.0.1-1"]
+commit = "2d9d4c15952df1c42fdb8d058b4368043d8a8247"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_test_msgs/3.0.2-1"]
+commit = "9ec320539f9841b2a6516e4b399ac17ae8592672"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_test_msgs/3.1.0-1"]
+commit = "e332f17c04be46907a0d3f80ae0fe30e0204da89"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_test_msgs/3.2.0-1"]
+commit = "9f02cd1d859dc120551a391a81dd0e4c580d7191"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_test_msgs/3.3.0-1"]
+commit = "45b7b5e95f4847d5b8f2d4c698021f8eca446db3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosbridge_test_msgs/3.3.1-1"]
+commit = "f50274cbdc196b20e2b57548d577d4255c494560"
+seen = "2026-12-20"

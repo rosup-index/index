@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/picknik_controllers-release.git"
+
+[tags."release/kilted/picknik_reset_fault_controller/0.0.4-3"]
+commit = "359058d991a2b8ff437ad397380c9dea60400b48"
+seen = "2026-12-20"
+
+[tags."release/kilted/picknik_twist_controller/0.0.4-3"]
+commit = "185ce52c2618300abb068d15d844e7ffb9189c48"
+seen = "2026-12-20"

@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/compass-release.git"
+
+[tags."release/jazzy/compass_conversions/3.0.1-1"]
+commit = "0ec093631ecbe8f65212e82874fcd58c6574107b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/compass_conversions/3.0.2-1"]
+commit = "48cfd7638b93ab38997970f96482c177d3575894"
+seen = "2026-12-20"
+
+[tags."release/jazzy/compass_conversions/4.0.1-1"]
+commit = "09a8498039dd5612a0d7d91c314087dff9a0c60a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/compass_interfaces/3.0.1-1"]
+commit = "14c6260173d56aef101a00672f57f47b6975653c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/compass_interfaces/3.0.2-1"]
+commit = "8da2ce51c6227816f5b372bc60fe702f6650ce4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/compass_interfaces/4.0.1-1"]
+commit = "eba6644e8076f7a346dad1832fb6a7e772b0bf04"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetic_model/3.0.1-1"]
+commit = "5d480f085fe2a4f2a4c46101924612919088a5f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetic_model/3.0.2-1"]
+commit = "5e1b0d8a0da64dc230f2f347ac6cc027c8293494"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetic_model/4.0.1-1"]
+commit = "008b86cb062d5dce8197e0857db974347c3357e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_compass/3.0.1-1"]
+commit = "4253c3eaf6e1be94cfe63b3f04ab599d1b8a3260"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_compass/3.0.2-1"]
+commit = "79d2c79ae5140480d1da01f04f99c54631ef644f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_compass/4.0.1-1"]
+commit = "f669f40f401a7c6f247e9377413d06966b0979e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_pipeline/3.0.1-1"]
+commit = "9d4103f44500194117de000f9f0e56d4fbe7f7c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_pipeline/3.0.2-1"]
+commit = "53b66b3c804ff02b34204cd607aba5a21ab12a06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/magnetometer_pipeline/4.0.1-1"]
+commit = "df0f35075ae5ecaa4f0a1cc5574c14a0a07d0eb6"
+seen = "2026-12-20"

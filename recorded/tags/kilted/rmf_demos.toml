@@ -1,0 +1,29 @@
+url = "https://github.com/ros2-gbp/rmf_demos-release.git"
+
+[tags."release/kilted/rmf_demos/2.5.0-3"]
+commit = "7d92f958356f9994b79f0e869cfcb2685405775d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_demos_assets/2.5.0-3"]
+commit = "70adc839b88f7fc205ee97ab55eda8f1c1bfbfef"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_demos_bridges/2.5.0-3"]
+commit = "41f0b0e2391eb9360335a3f45cad1d9deaa7ac08"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_demos_fleet_adapter/2.5.0-3"]
+commit = "83381a93d86491ec32db57e6327426e6723a61c4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_demos_gz/2.5.0-3"]
+commit = "0aed60c0e1ea4aef6bc714bef5dfcc0ed7d7e587"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_demos_maps/2.5.0-3"]
+commit = "4becff64bcad8fd0c5759ae077a8d283d48bfacc"
+seen = "2026-12-20"
+
+[tags."release/kilted/rmf_demos_tasks/2.5.0-3"]
+commit = "55a1e1bbab04335149cd46de088ef92d6aeb912d"
+seen = "2026-12-20"

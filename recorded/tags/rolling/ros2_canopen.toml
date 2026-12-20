@@ -1,0 +1,1093 @@
+url = "https://github.com/ros2-gbp/ros2_canopen-release.git"
+
+[tags."release/rolling/canopen/0.2.0-1"]
+commit = "10e620d6d6fee3f1813125a642c20e7474e96f99"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.1-1"]
+commit = "88c27d39be0606fbb38046c7dfc7282f0b2b0d84"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.12-1"]
+commit = "001b704cd9333e5ce3d709296ccfa702767413d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.12-2"]
+commit = "2295c5b5328ef7bb5ac8f10f956390d9fd405e80"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.2-1"]
+commit = "acf04e360d862d98bdbd5e97e491144b1da663f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.3-1"]
+commit = "2eb4870933790eea3d4789e72eb7e04e3e95e8b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.4-1"]
+commit = "15d3a68ed99a039dd943bc8c8231795b3d05b61c"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.5-1"]
+commit = "a70bde3420420bb5f2adb300f27d17418e07ff31"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.6-1"]
+commit = "b6341ba2c0036840a379b590b1a7962265bd72c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.7-1"]
+commit = "843750c215eb517aa3ed2be8fdbac15f3c8113e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.8-1"]
+commit = "1909a1e2ec55283f83fc1643386229384707510e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.8-2"]
+commit = "6de700c9eae1f72f15f790cd4b7318e900827e64"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.2.9-1"]
+commit = "cf3978abdaa45a2c7f6c322d06c507acd44ec40e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.3.0-1"]
+commit = "c584a46edb4b22bf27ead5e7ab70afe66cb81ed1"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.3.1-1"]
+commit = "e9fc57a7d66e576f682e533a5645a1eec4251ee8"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.3.2-1"]
+commit = "b32ec900344fd16e6d6844fe69e74360c59ba6d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.3.2-2"]
+commit = "90c6cb315748a556756a8d11bad38228f423a151"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.3.3-1"]
+commit = "5df810eacdd4243d60576a0477ac99572444ee63"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.3.3-2"]
+commit = "7d4d3382fbff6817217ef472a76554da65496a6e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.3.3-3"]
+commit = "6e518c4b42c7a56c0c6c93c790dde65ef22c6974"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen/0.3.4-1"]
+commit = "8c24890cf205c34da368555dd13de2c216cf697b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.0-1"]
+commit = "46b14c262c32e8bd8c4a2b0ba7e3d1daf79074e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.1-1"]
+commit = "ea16c07c7d430cc0d61c72f00ab96c1b8073b946"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.12-1"]
+commit = "61a16f060ed48f0866cd76b166a69ec1a1e810f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.12-2"]
+commit = "31f116fdfffe916d3a85196d90bd00a602ce0fc3"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.2-1"]
+commit = "2773f060cfbd3eec9ad275439a72a7e19c29ef0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.3-1"]
+commit = "e3aa29ec513f6185bd1a632661ecec6c25a854f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.4-1"]
+commit = "054591c5916516aa328d0b8cfdd5f40ac3820813"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.5-1"]
+commit = "2c11fd81374d146d53a9df0682ec88a25ee4d0f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.6-1"]
+commit = "28f24b73d28470ca38073eee623e955a5ccdf2cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.7-1"]
+commit = "be1f20990a7444b23748f8c3c485c78d8afc68e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.8-1"]
+commit = "4a4d2caf35eef1ee95a46e2ba84046d5f9cbfc86"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.8-2"]
+commit = "b0e5cb54d76e1f14d7817962307de07b9c7d98ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.2.9-1"]
+commit = "3ac5ef909a748b95eb6278add8dad85b6bf0d685"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.3.0-1"]
+commit = "35b01ebc29eec402baf7dd48d60bb278f2872e03"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.3.1-1"]
+commit = "2abbf6623d1f502ac46b872307c975b532259220"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.3.2-1"]
+commit = "aad863d78adc3a725a3e77f1b37e494581f14e26"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.3.2-2"]
+commit = "345d7c4821afa08341be2ae8cc2cae4953cd1d0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.3.3-1"]
+commit = "94fb9a8fcfa59d30a4937b2e8c68e4327c4831b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.3.3-2"]
+commit = "c813053aade9caa6fd5cb297d054082fd7035fc5"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.3.3-3"]
+commit = "ee6230e14147aef5a5c66f7a85114e2ae0ca83c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_402_driver/0.3.4-1"]
+commit = "f544276909c025cce94c0ccacf51bc85947f8161"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.0-1"]
+commit = "c7fce09c8169b76bb3db417bdb629026e512a354"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.1-1"]
+commit = "b1b5acf7c51749686f6b2cdd62c38009f502a06f"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.12-1"]
+commit = "0267c45ea9f314d9f4ba7ff6327fdabc5facef71"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.12-2"]
+commit = "9859a879293e50482671abe2f2ff1a00b0583b3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.2-1"]
+commit = "e9bfad10679330f9b531db41ff29441486909853"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.3-1"]
+commit = "5f14d54e7e0cebcfde9f7d4756e74a3713ac86f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.4-1"]
+commit = "ec2456f08810dbc3c9086b9182d565b235731cc3"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.5-1"]
+commit = "3395faa5d3d07e9c7afc242a556bdcef0c5608b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.6-1"]
+commit = "2b7f72e4ff96ecf0cfa8eafdad1ef2d7dd04ddae"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.7-1"]
+commit = "c096bc0593927908f7ffd76f144c16bf4197f79e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.8-1"]
+commit = "0375aeabef4de9ac1c2e9dde9801945cd28c73d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.8-2"]
+commit = "e4e0a47cf93234a2871f0c724be3070a5875a975"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.2.9-1"]
+commit = "6766d7bf9ab03ebf4530fcd90344b506d14eb2da"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.3.0-1"]
+commit = "9d87fd0673293dfe86365ccf255e60eff12df854"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.3.1-1"]
+commit = "6ffde3e0de4b92b6c88553a08136852747d9341d"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.3.2-1"]
+commit = "f36379f00d6e0578adce2c4e482d52ff3cc699bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.3.2-2"]
+commit = "16adbf7db613cf864087e95763e332b05c3b4837"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.3.3-1"]
+commit = "44f96b1c3c94d88e438948507f6e9b9a83baeda4"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.3.3-2"]
+commit = "8a754e1ffd6d0d84bfb3b64236ddd1ba70f65579"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.3.3-3"]
+commit = "a100a74bf2d51fe52dee90799cf7a908a7b75c59"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_base_driver/0.3.4-1"]
+commit = "9913dd958133ee5a93400989c835b80846d63c6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.0-1"]
+commit = "708a638da9e03f89d41271afe946f56ccf322472"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.1-1"]
+commit = "ccf7fd5e144ee5154aa5bf5f0734cb456baaaf00"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.12-1"]
+commit = "1cf0e4e718e3a03bd5703f975f947fd484ebac49"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.12-2"]
+commit = "23063f5f0371cb8c8d997c7a00cb5a1b2a6e6303"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.2-1"]
+commit = "399474c9c02a7fb501dc55c4f8aa8eb92d1ff359"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.3-1"]
+commit = "00b9e17509d4ef091b7c0cca84a3f81a07ef0d98"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.4-1"]
+commit = "0507ba8917b2df7e8ac349486c6779c2aa0d8389"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.5-1"]
+commit = "7be758ff32ce8a042cc5d28e403d107199befebb"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.6-1"]
+commit = "bc1f8b215b7a79268faa5b3f227edc8f70d1f77b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.7-1"]
+commit = "924259383198039fe42233ef04510bd215c10855"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.8-1"]
+commit = "a0e5dccb00be03af391e7313797cf54feed8bf8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.8-2"]
+commit = "0f7c9cfa96fa98f072349d9e2f5b1a423b326577"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.2.9-1"]
+commit = "80eda47047b9d8d0cfa515c63cdcb726f6f12f2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.3.0-1"]
+commit = "6653824efb139894b190c13d00ac995868f1eb0e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.3.1-1"]
+commit = "c20165416b795f742bf52b7ad1fb540f8ca5fada"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.3.2-1"]
+commit = "8f0c93d19177dda57c705f0c1c5943683d74ae2f"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.3.2-2"]
+commit = "d7d136f72e968caa0039688cf5552a5187b5d784"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.3.3-1"]
+commit = "438180b94581f6818000debe22c57836ac2d7c2e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.3.3-2"]
+commit = "baa0d09675a3a005b49e431df2ea25e884016627"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.3.3-3"]
+commit = "9d0f1033e4de982c2ec55a492110326b10c7942c"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_core/0.3.4-1"]
+commit = "4b61dbd823d38702990d708862f425072735cf0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.0-1"]
+commit = "5284e128ffd27ec012f0fb55b2a7792d968d5fce"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.1-1"]
+commit = "47eab43dfb523eed4c2833024d1cfde3b22ff395"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.12-1"]
+commit = "273add7d538d7e5e674a5c14a6c7418e4e3c8357"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.12-2"]
+commit = "324d9e21e9293dc8c655cc39455cae88d5448fe4"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.2-1"]
+commit = "3e06be35e7a16c7648fd6266c840419ae84c7dc8"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.3-1"]
+commit = "5b29a9904f6ae1e58c2cbae2acb29f5315e9ccd7"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.4-1"]
+commit = "40494c8fe72bac949cdde65437a2eac16f33be99"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.5-1"]
+commit = "1fc8bcc3cab0d0c167dc5de36b34458757dd194a"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.6-1"]
+commit = "a826cb91fd3dc5a8acd1ac9b7a3577426e051dc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.7-1"]
+commit = "6dc151dfd003afa793260f7e721012cdadcfaaf3"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.8-1"]
+commit = "612231540d392c722679bb192aea5248c81d0da5"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.8-2"]
+commit = "7f39d0ea82a335604505b4d5781521950ccfe7c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.2.9-1"]
+commit = "80b76b22edc80bbd40a30f4e07e476a92b0fffb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.3.0-1"]
+commit = "350e3979017e41c401f132b951c8d2b3f93da979"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.3.1-1"]
+commit = "de2c6cab3fc7cee5ac67d7a60f5d297c001b6265"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.3.2-1"]
+commit = "6196574c408b696bf7900d6e16009a2c1840408f"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.3.2-2"]
+commit = "e7b448bd07cff646bc54a01b55068005287cb810"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.3.3-1"]
+commit = "67e4644f574430c7d7af9f02d43db79fc21f024b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.3.3-2"]
+commit = "7dc7a341e8fa17d00409fdfa74cac1b8c22e0600"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.3.3-3"]
+commit = "e73881c9c80f9659bd3035dea92a4f2b0611f419"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_fake_slaves/0.3.4-1"]
+commit = "6a67fa26ef080d2f030fe9cd624a026dad0b703e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.0-1"]
+commit = "7cf86b9c4ae95cc50631bba3ae93ef63c9ba9912"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.1-1"]
+commit = "3b182d31d4e1ff5095210f101e4c605c6acd0368"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.12-1"]
+commit = "a4c1ecd2500ea7405993411a4c3a5dabb2ad5829"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.12-2"]
+commit = "babcc793df4cd98b33de0306400c9324ca1b759d"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.2-1"]
+commit = "d0a76ad7d0a39958325e1c563cf00c5fa7d1056e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.3-1"]
+commit = "1a06fc20a5b2f89a0908538fb24d2e6d7626f216"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.4-1"]
+commit = "d8b5258847b9f0a2413c3f5676e533c4bf105915"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.5-1"]
+commit = "f53d926579ed6e3b7f27d8e38a43e2e55caff7e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.6-1"]
+commit = "bc60b5df89e793ef3d26dacfe1e474a573f83a69"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.7-1"]
+commit = "d3f257c76a0ee655ebaa63b675645fe397a7c944"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.8-1"]
+commit = "d7324b32de69e9545a9d5fb141105bd19dcb580f"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.8-2"]
+commit = "f4c71ae74f86f0b76108125a20001b8a64f5b657"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.2.9-1"]
+commit = "1f206d3f9ae099a831f83e5bdfbdecf9cf70164c"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.3.0-1"]
+commit = "22c60ffc0464ce630504aee2945f8f03fad8ecb8"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.3.1-1"]
+commit = "dbaee247187233d505a5996ac5177d5017dfc3a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.3.2-1"]
+commit = "38c9e4be1855703251250451a2f2dfb423162dd9"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.3.2-2"]
+commit = "46c129a8c33244a08da1d973490f6edd65319c70"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.3.3-1"]
+commit = "b85d7aa109ddd389c7858a9336666b9a6c7b8c5f"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.3.3-2"]
+commit = "32c316793ea03c16f9157fccdd4dc57ec2f3e80e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.3.3-3"]
+commit = "cb9cd59a349650682502a2367b87289eddfce46a"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_interfaces/0.3.4-1"]
+commit = "238b16b41e22ef2d571e10d688ada8f44e607d09"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.0-1"]
+commit = "164c7084dfb52fce276adf728f25ea9e7aee5d2f"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.1-1"]
+commit = "1e67f45198838ed2e49fb9a9007dfee977539110"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.12-1"]
+commit = "4f12b7cc58986fbfa4ee045577eed404e94fba62"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.12-2"]
+commit = "0b313a48a078e56621e7a0e48243d06317dd55ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.2-1"]
+commit = "4da5bb9779aedbc5f70cdefdae84f293c02f97b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.3-1"]
+commit = "11bd59244fda85ef761729402608b95ba4b53d68"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.4-1"]
+commit = "289f05d5a59005827490f6ac9ddadaa9b9f394e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.5-1"]
+commit = "20f0313ac68455b0ce79a9e46ccb5f52af387d97"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.6-1"]
+commit = "e2b1e72b4dc9e6b2dba716f8e7397fa15c692714"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.7-1"]
+commit = "e1e13402ec6bb1b3670f840aced44451852dc3ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.8-1"]
+commit = "8db61ddea1379a699c45f051f333f5e1cbb185ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.8-2"]
+commit = "6fa484e0d8c36b6b80242f27e711e329a6aa0516"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.2.9-1"]
+commit = "4a51c16c875808d9dba00d1874103595828be52d"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.3.0-1"]
+commit = "139c4b52ce978ae3cdfd7141184eb6179393d68b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.3.1-1"]
+commit = "b2ce52db6650b85585f1feba6d33a31bad0bfd6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.3.2-1"]
+commit = "ff04c289c25dfdec8bda77ba6c0d9f2f5b6c7087"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.3.2-2"]
+commit = "02ed0268b2ac651493579cdecba7482b0a1fd9c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.3.3-1"]
+commit = "e77e1ce3476e49b90ccc9888abd037f8e842f403"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.3.3-2"]
+commit = "b75ef29ab5a4943958a05fb496717d64618d50bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.3.3-3"]
+commit = "409af58165579b0c13a4fd2bf5208507b7c6da39"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_master_driver/0.3.4-1"]
+commit = "44520c098ede6f105090e234e16835eeaeaf48dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.0-1"]
+commit = "83ab7f290bdfac034db348aad7eca18c79bb5bbf"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.1-1"]
+commit = "304d1a626dbffefd38429ca02174af0ccd086be8"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.12-1"]
+commit = "0de8d64735725d8537358b1ac8ca54783c405c0d"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.12-2"]
+commit = "d3130ee628e1deb37ae6b3e2f273d2f56e59dc9f"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.2-1"]
+commit = "af06a575d97f73ef4076f20fa286d08d34140dbb"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.3-1"]
+commit = "01a1c0c6ad1f566e781e608fc7a524c25f824d2b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.4-1"]
+commit = "141020bf1f0d6e851e1c64966b5ec73a195ec4e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.5-1"]
+commit = "d6d308cc68fc8e70f15ed199fcbbb7705a6616bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.6-1"]
+commit = "400addaee56ee39bfe5dd4b698f4928b5e9fcb19"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.7-1"]
+commit = "1861022243074812dd0a19b060b67e1b9ea7b46e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.8-1"]
+commit = "8ff97c3f8f85dfdf3b285e353228b651d7ca0e73"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.8-2"]
+commit = "c6704cc9a1504b340e0619e101ddc538d7a5a62d"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.2.9-1"]
+commit = "dc71677effd01a030f1af38abaf2da527478ee77"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.3.0-1"]
+commit = "8672a55b521328249c854783c0440c06800ec089"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.3.1-1"]
+commit = "b8493834796b6eff99a94594b37074f62a0d2c03"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.3.2-1"]
+commit = "cd1f14b1c9170007cf0c89ee35dd540f92040347"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.3.2-2"]
+commit = "b39da1e39589cf3c9e8300ad6a3d9210a66fe8e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.3.3-1"]
+commit = "ac0ce30f1d99abab1ba2676374ce2de396d908f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.3.3-2"]
+commit = "8adeda99c4da1dd2fa4c53cfdbbe70e0e9e7d8ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.3.3-3"]
+commit = "f6507f99f655ad81f4ebc399a0096169a8e2d039"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_proxy_driver/0.3.4-1"]
+commit = "fadd37ef7640e3b8ae03201e136f7a305d4102ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.0-1"]
+commit = "eaac83d5ecb7a244447340fa13869e2cf413490c"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.1-1"]
+commit = "19d662f63bca705e7430a58f49d180da384597f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.12-1"]
+commit = "9d43745d2680d3dea56aeb43914c8d93e7ec61f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.12-2"]
+commit = "2341a0ae43725aa0a67b7ab391caa1d7157af8fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.2-1"]
+commit = "a09c72414f3b6116bdb6bf7410a9fd5aca777812"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.3-1"]
+commit = "2d248ab68f60206a4ab4c07f84a572e4783b91ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.4-1"]
+commit = "d41cd95819b54c0a4eb4a4fa8311392136ee0de8"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.5-1"]
+commit = "54ab206a62ed97ebedb91eb39c22ab3c0525940d"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.6-1"]
+commit = "2b5ff0f119dd13b4d92c61b5a8eb8fc40516a717"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.7-1"]
+commit = "b486f01b617ee02c74b90f609e8e7607d71a4b91"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.8-1"]
+commit = "5367620a8d07886d4c092943c9aa5064d4a5ed23"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.8-2"]
+commit = "a088b174d748973650cfec98f2a7cbc5063ce48f"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.2.9-1"]
+commit = "d8a1f299b79fe3ef7a9187e17bc001133ddbe4da"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.3.0-1"]
+commit = "29d696560d474f5092ad5080d76a2c566691893b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.3.1-1"]
+commit = "0b56bd49bb3b148931d6e6b2bf1e485c146885a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.3.2-1"]
+commit = "d140c5168acec8fc08e33e9c9860a4daf470cf43"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.3.2-2"]
+commit = "fe51ed9934124e0f443f02403e1cb053b86371ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.3.3-1"]
+commit = "01222ef6d71161a53600e42817d3cbf89836dadd"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.3.3-2"]
+commit = "cce2bfe6e800badacb5f0d00f5452eb138120e78"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.3.3-3"]
+commit = "03b591d98ff445bb267c0a8dd8a2f4e89568dc22"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_control/0.3.4-1"]
+commit = "5c68e9b4166d42b76042afe7ed278562513dd325"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.0-1"]
+commit = "5d90cd258b267e86b552d081d22beb812ee43b22"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.1-1"]
+commit = "a0d5bb69c8e18f2951ef3ee75325089960ac798a"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.12-1"]
+commit = "3290677f28f2bb3ffda2d55da1e0144aad05d7bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.12-2"]
+commit = "6d54a85e5ba27d48ce477bfed1f7ea3e8d562c71"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.2-1"]
+commit = "924814d8fda384a29a4b83ad859ac8b808b7d74a"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.3-1"]
+commit = "0da1d30d73bf2b101ac2e333943402bd82d6f32c"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.4-1"]
+commit = "435933fb71ff614fa22b4219d7c666b26121608a"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.5-1"]
+commit = "eab3e9868373c3a9f26a9ab67df28f4615ec83a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.6-1"]
+commit = "2e5272822e482b842f555d8bccb74e46b7d04daf"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.7-1"]
+commit = "46fb41689b66fded01d02213e5114d0f9fd15e3b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.8-1"]
+commit = "d1f47ebc3aa0e7357294b8535c9357d529547308"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.8-2"]
+commit = "5d73e9bcbfaf3f0501ea9ad258064fd1c33573f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.2.9-1"]
+commit = "0ff211f546e2227f3e6a1fd900bce9d762931d13"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.3.0-1"]
+commit = "868a224d319b6cc663308ccfbe6d7515eb7d41cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.3.1-1"]
+commit = "d631f2023f50d8dedb8a1f9264de61c84e2b6ed1"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.3.2-1"]
+commit = "d970d274f88fc5f3a67767df3b9f50011d1a4bd7"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.3.2-2"]
+commit = "4b3b7d69207d80a9be3fc7c976ae14a62275a496"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.3.3-1"]
+commit = "7f07d1689b99d54fe37f93c2982eb94edb046910"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.3.3-2"]
+commit = "238ab09631c3432326d3c0b68fea50e6ef209422"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.3.3-3"]
+commit = "a96975bc5c7bd1d978a380f9e926b73fa6466337"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_ros2_controllers/0.3.4-1"]
+commit = "cc1dd6bc23cdb3b3d5e9203112f951909e05aaa7"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.0-1"]
+commit = "79e4a9fddb84aee911ebff98f551b231f7397603"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.1-1"]
+commit = "2af8766109396af817900434594fcab43010ffce"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.12-1"]
+commit = "36a27d45a1814400e481cd902f0891f1d20ade5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.12-2"]
+commit = "78c9872e36b6324e4b7205c26514913a080e7457"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.2-1"]
+commit = "c92e6c00ec456114394786c5b4b7ecbb64c7d9d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.3-1"]
+commit = "c2cfc6ea37bebbe4734b61a1e6f2b5b32829c97d"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.4-1"]
+commit = "30a7b53be4cc5bdd41568f4b7d062d3035fe94bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.5-1"]
+commit = "cf9791d0c8247da73a5fd4d9144eb4dbb8f36a43"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.6-1"]
+commit = "a84bc664b691f5118ca9845f4cd410667704e0ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.7-1"]
+commit = "9cf06714a7e236f9483885625ab5d381c09e808b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.8-1"]
+commit = "b524d94d40c50b0e18b9bff96fdfe80cad7abc75"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.8-2"]
+commit = "f877a1464c33289e135e53287daf3cc6257c4be4"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.2.9-1"]
+commit = "bafcab4e964d4df03673795916b23eda3947e5c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.3.0-1"]
+commit = "5b386d574abe5a169deb8e8d53d1144d2a3ac0a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.3.1-1"]
+commit = "2a81e73b373e8141fe0a0af42923325e730b085c"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.3.2-1"]
+commit = "4a9abc6430c07e3879bdbef3a73e63a0d35c7c5a"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.3.2-2"]
+commit = "809524f96759ee5c964c42cbe5d3e1182c881a0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.3.3-1"]
+commit = "a2712a75234ef63465ece7ce81cf85c1e4c887e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.3.3-2"]
+commit = "caf0ebd11a78476d58ff463707a8ec395b18f79e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.3.3-3"]
+commit = "4ebdc716b475b85a1948e04f89c45c2e7cdf1eb8"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_tests/0.3.4-1"]
+commit = "d10b041368d83206d3e7732a20235ab544291357"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.0-1"]
+commit = "b89d8d91a059574c600e1d07d19dc48372097a6e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.1-1"]
+commit = "2a43807d5924e7f5a62aec67b32bdaa124ba6cbe"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.12-1"]
+commit = "6c4e4ecb2916c69227e722186763728e5992e432"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.12-2"]
+commit = "c38bf3af55d34689708018eef16f7292184343a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.2-1"]
+commit = "fae30390000c8222bfa47d95b8a81c70a5dadd53"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.3-1"]
+commit = "7ff71ee939ceee9ad5c412c15047dbeda9cf5103"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.4-1"]
+commit = "255fa5738f509241fa6afa5d9e6ce75e8bfb20ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.5-1"]
+commit = "06c39363878805659f366b584426118e82a9b9c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.6-1"]
+commit = "e2401e494def36ae2c90191df247be142351696b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.7-1"]
+commit = "e9d888e5d09486859e2f4c44bffc476913211288"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.8-1"]
+commit = "465ac646c264cb4c60a90c30e8683cd2f7c1e30e"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.8-2"]
+commit = "f157c574bf1d55d26c971fa10de14d952e3c6f19"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.2.9-1"]
+commit = "5c6eddb1dffbdf754631ed45db7455916e46aab4"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.3.0-1"]
+commit = "6ef114dac2b79a9215af81c3878d7d60820ef9d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.3.1-1"]
+commit = "e694cb4e19cbb9f66db49747ca8d3811e41e83ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.3.2-1"]
+commit = "97d16655e52116c8f424138d8c8e87197573920b"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.3.2-2"]
+commit = "0e620dcb61e8b10bbba8be41dd10953fea8f5975"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.3.3-1"]
+commit = "b033bea3fb46e36cfb5a1edb30cb9bf9353a1ba1"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.3.3-2"]
+commit = "a0f75a6a03da1b524801dc0845f6caeea6f98977"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.3.3-3"]
+commit = "6537e224b438e91e5288f4676c1695a6dbee0996"
+seen = "2026-12-20"
+
+[tags."release/rolling/canopen_utils/0.3.4-1"]
+commit = "f698935ee1f203f5fb344ab71732c0495f769c37"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.0-1"]
+commit = "b1c9ede8364b5905dec176ee96419d0f3ade9114"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.1-1"]
+commit = "bf98ba12bfe1fde0a79f2cf62f59be076c23ebec"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.12-1"]
+commit = "5105bb12feeba571275213e24250e7b5d96880b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.12-2"]
+commit = "e22a243a74dbede44dc6a6d4dba99998f73e5962"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.2-1"]
+commit = "e90c6d983f3dc877f60b6e158a8832865261b13f"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.3-1"]
+commit = "054c0df7f0f3a750234826d78098d24f5f56ff23"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.4-1"]
+commit = "b8fdc96c1b832d1ceadd414640db686a580162e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.5-1"]
+commit = "b5f7eaafbb8ecac1748710ef26f7a7df086e3a1c"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.6-1"]
+commit = "a1d2f461574bec3f11bb5f46ee564d552b21f35a"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.7-1"]
+commit = "cf801068e46e6145395ab1c9c7d29e51ea940211"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.8-1"]
+commit = "0e1ee55faa7a5066172467f24fbd9d0a2ced1c70"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.8-2"]
+commit = "7b82048c9287565d5abc8b0fbf5d1b564b5603ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.2.9-1"]
+commit = "945601288a808fe4d5d2624e5aeda17543aee318"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.3.0-1"]
+commit = "4aa6e8744fe9be1cd22b384a6db0937e379a3530"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.3.1-1"]
+commit = "72808a132bc2c97c054e4cf5004747518efc9a78"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.3.2-1"]
+commit = "d08ef6c886a3b91d0b9b0bf90cf9934930c22e1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.3.2-2"]
+commit = "faf55b7898d9892c41e6c67dbace24554ece03b3"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.3.3-1"]
+commit = "e7cdedd295678d9253751c17cc8c76770279368a"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.3.3-2"]
+commit = "a915fc3df95491ea476595bbac8b0c22c9089378"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.3.3-3"]
+commit = "79fc9d4464b03b5561be26aac44dc8b75b03c7b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/lely_core_libraries/0.3.4-1"]
+commit = "457dae8246071b251e0641f859abfc445709c867"
+seen = "2026-12-20"

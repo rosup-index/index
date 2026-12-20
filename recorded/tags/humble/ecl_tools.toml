@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/ecl_tools-release.git"
+
+[tags."release/humble/ecl_build/1.0.3-1"]
+commit = "f505b9a6a5b04df92c3fa0270d9748b6fa0aab77"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_build/1.0.3-2"]
+commit = "245c9b25b4a085042efd400eaec7c1c751785294"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_license/1.0.3-1"]
+commit = "7e4dfac17d18f4c1868ef04a843e737b223a7a71"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_license/1.0.3-2"]
+commit = "9035ca0ee4fe6e0c98c3569574f200b37127153f"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_tools/1.0.3-1"]
+commit = "d9bb5b141354b6171065fc5578c4eef2d74724b3"
+seen = "2026-12-20"
+
+[tags."release/humble/ecl_tools/1.0.3-2"]
+commit = "c07caa3fa15c18ecbeda6798c0041669949e6de3"
+seen = "2026-12-20"

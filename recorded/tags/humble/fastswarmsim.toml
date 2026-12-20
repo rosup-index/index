@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/fastswarmsim-release.git"
+
+[tags."release/humble/fss_bringup/0.1.2-1"]
+commit = "209886c76ac4f73be952a81e61a130d6b294cb9c"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_bringup/0.1.3-1"]
+commit = "76e95653fc6b6e4969bf579622eb8e490c160bdc"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_bringup/0.1.4-1"]
+commit = "b6b9e105ecc75f7ff4dcc592405bf03ae040ab5b"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_px4_sim/0.1.2-1"]
+commit = "3f037b2bd16b5ec43c6235dbde6e71efad1a4485"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_px4_sim/0.1.3-1"]
+commit = "530f406e71ee7e6fa6f56b3761ede6b698da33b9"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_px4_sim/0.1.4-1"]
+commit = "41c4be13175a0f0a7b4c729deb799a7b6d170608"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_sensing/0.1.2-1"]
+commit = "2b3b9cf18fa2c171b6da16f4c58f26e06331e0bf"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_sensing/0.1.3-1"]
+commit = "9f20cff1af630ce9f8324b3b41c621786cf6d4fa"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_sensing/0.1.4-1"]
+commit = "3aa0fba365da4951556b7559c212ba8fa64e6311"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_time/0.1.2-1"]
+commit = "fee69427c64c53d169ac0ef9f36734acf23759cb"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_time/0.1.3-1"]
+commit = "ddd6edeaccc12e9e441b6e870d36a9816ac59d12"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_time/0.1.4-1"]
+commit = "4cc0ce1c28dddd5a61e4563241b7902319d18b8a"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_time_interfaces/0.1.2-1"]
+commit = "d15701f871431c835f5a85cec154d10fd64c28aa"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_time_interfaces/0.1.3-1"]
+commit = "3357cf97e7bedca5fdd28e0a9248138a2bcccc3b"
+seen = "2026-12-20"
+
+[tags."release/humble/fss_time_interfaces/0.1.4-1"]
+commit = "d7edc42833a6e5c9d95b1efe4b956e7f58b311f5"
+seen = "2026-12-20"

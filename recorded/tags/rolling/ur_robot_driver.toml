@@ -1,0 +1,1161 @@
+url = "https://github.com/ros2-gbp/Universal_Robots_ROS2_Driver-release.git"
+
+[tags."release/rolling/ur/2.2.0-1"]
+commit = "676c71434b8798a8765fd0e324a909f1708d8c3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.2.1-1"]
+commit = "9825be7e53ecfd0b464bc0e6822994974268d4c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.2.2-1"]
+commit = "f512ced77000940912fe22dde88ebebc6650fc66"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.2.3-1"]
+commit = "a21ff24ff47a5a0955e8d218da57b7d0afbef424"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.2.4-1"]
+commit = "a2e83a5fcc512df1c63fcfd809b7a6fd7a5ae395"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.3.0-1"]
+commit = "54db65629f33d7372ccc188dfff4c0ed51625f67"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.3.1-1"]
+commit = "b27aa14ca1021b7b5c4170aa5311e8783572d597"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.3.1-2"]
+commit = "d0d620339498689828f724d54b8caca389b99618"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.3.2-1"]
+commit = "556595b46f18563bf927903963f0bd697d17162e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.0-1"]
+commit = "ac9c2a09cab39dae7176c0ca42ca1c230e1b8638"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.1-1"]
+commit = "1025da25906177b45a710759357b3c67bb204950"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.10-1"]
+commit = "b29702700d71334cf74727cd2b35a73e0bd89c80"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.11-1"]
+commit = "75b05dabe4f6dd1736b8cd5d50b9262629b28be2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.12-1"]
+commit = "39bdf71cba498e6a093a6fbd8aaa7c36e4fe089a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.13-1"]
+commit = "bbf8446ef92146b40e8e74a3f2375cb2d4274f47"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.2-1"]
+commit = "c851df04adbcdef1b32d9c4786ade5a96e9385ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.3-1"]
+commit = "14c067cc18aecff0f5e3c53510795b2e33e3ae45"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.3-2"]
+commit = "966a8cb548e0f9fad57da2eb88969f349c9a120f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.4-1"]
+commit = "6b299c375ad572c074a6f5e5d786544939a70b56"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.5-1"]
+commit = "a719fc08ebe90dc0c735b5fff34aba6eda8411e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.6-1"]
+commit = "f2be9dbfdd93ab1d4bec8b09252a6ff59b12d026"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.7-1"]
+commit = "c1fb9ac75a4aeefdc2e7d7a7befb18fc7ba6c040"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.8-1"]
+commit = "6c419480b07e869fe5bb389e5c4e6c6b79314fde"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/2.4.9-1"]
+commit = "2294151491d69d168516772a72c7e772c860aa9f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/3.0.0-1"]
+commit = "209a90be9fc213cd62493eca2344235f1f90f200"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/3.0.1-1"]
+commit = "543500677ef3e1d5ba504e2712e7eb5f6ad3ac65"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/3.0.2-1"]
+commit = "dde4de63cd6fa7ae681791598228e4b662bc63f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/3.1.0-1"]
+commit = "b34312be6ec7ce41815f8f7c9efdbb5e754d874a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/3.1.1-1"]
+commit = "d6c22e13a1225f6ceaa2d266bf38c9472d130d02"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/3.2.0-1"]
+commit = "19e1e605a0c068fe500d27a275d63bcd93eff2d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/3.2.1-1"]
+commit = "b2ecab5c576de0b073f54eab5861625d01da1afa"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/4.0.0-1"]
+commit = "e90fef2c2e03ce7e22d28988c905045ddc24679f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/4.0.1-1"]
+commit = "070f662dc8da1623ad76987a7642414671afeda4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/4.0.2-1"]
+commit = "395f45c84288e434fa3cb83640438675a061c64c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/4.0.3-1"]
+commit = "bc0dbf79d3cc601cd32c103530ecfe8e849f2648"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/4.1.0-1"]
+commit = "9f24b4985c320d9b5e7e551dd291169052bea357"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/4.2.0-1"]
+commit = "180d1f404cdb7a864054bee0680de06085eac919"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/4.3.0-1"]
+commit = "741f7a3c6f1480128b113952d7ce889ed005aa60"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/4.4.0-1"]
+commit = "a45e66328afb5a5456f44f4bad7333eb6337284a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/4.5.0-1"]
+commit = "7c10a3876910fb633a9132f0a8698becd441526c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/5.0.0-1"]
+commit = "bf10d992813c29ef132ab42ec414e686f81572c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/5.0.0-2"]
+commit = "4fe10605c674c3e1c10dad9548ca3f3cc7649f05"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/6.0.0-1"]
+commit = "650188a04baf93395cd590a00a74e778e64a4118"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/7.0.0-1"]
+commit = "4a1013ee5d16973dbca584a9836e954f09a4fc97"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/7.1.0-1"]
+commit = "7cc1ffedb47865ab24cc1ce03fa4a4e54a16d5fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/7.2.0-1"]
+commit = "2503b1a045beab683bb02b412a57decc5deb60e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur/7.3.0-1"]
+commit = "4eac53d9965c67f61f478c0caa0865c59ee7a368"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_bringup/2.2.0-1"]
+commit = "081670aae4984a953a376d4c4ab9ce4294996dc2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_bringup/2.2.1-1"]
+commit = "0a8f7aa3d6455a7b2ffa1dce3aeb3e6b855c075e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_bringup/2.2.2-1"]
+commit = "616b8e7952c9ab8950a8bd74538d7b189af704c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_bringup/2.2.3-1"]
+commit = "8e1d009f51cbd89660709aa2d4cf9243acbdc090"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_bringup/2.2.4-1"]
+commit = "205d0aeec8937eafa72dc0776ec8ef254cb6b615"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_bringup/2.3.0-1"]
+commit = "b31d929007b67f2e34bb929ab3e9da387d2b7670"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_bringup/2.3.1-1"]
+commit = "bd1038b5451d8953aa8e0ea3a844aea1c2f6989b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_bringup/2.3.1-2"]
+commit = "15fcdd1267705d95ea95cd68f836fd72576c593b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.2.0-1"]
+commit = "418426665734d5f7a91b98ffe687497aa7363c08"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.2.1-1"]
+commit = "6885556bd7c9f13da6fd08493755b9d4879f36e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.2.2-1"]
+commit = "a503a8c86782632fa162d95f33e8a64235c8b643"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.2.3-1"]
+commit = "f0e3cf27a97e27ba1537cc2a74597bae707bf208"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.2.4-1"]
+commit = "3097bae9bf00ee1ff9cc727086b217f4a6739e96"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.3.0-1"]
+commit = "3e0ee0217bd5892c2d095d296b017acc3aa5700d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.3.1-1"]
+commit = "5aea657c413f181d9c9b7ddd1a6b88626afe6b65"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.3.1-2"]
+commit = "79296f625e13b49fb3d215f6e88db5b34689c4df"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.3.2-1"]
+commit = "95760eb4701e06c34e3b067320ec0c9b3d89a8c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.0-1"]
+commit = "2d361769194d2ef1daf3edefd0aca6612625e6f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.1-1"]
+commit = "c7b2062440535e8e281e6936c5cfa495012a8953"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.10-1"]
+commit = "a23d84713f106d68070df1ab8147d83bc4e52773"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.11-1"]
+commit = "da8d1c55917df9ec47acbefe61fb6493c6d5288c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.12-1"]
+commit = "882f0a549bd92234f218dca3096d18025c1aa713"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.13-1"]
+commit = "05bbc4fa4765982c5b11a6492ac950300fb4c73a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.2-1"]
+commit = "5dcaad4f852173e0bfff1429182b97d0ba7be405"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.3-1"]
+commit = "0ed9e90e38ef5b76044bc7c53eee227bf1eb85d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.3-2"]
+commit = "c7a6f15b2087a4fe587c4496475453adbc9808dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.4-1"]
+commit = "717935b54137e299444aabb79325e65a00991cbf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.5-1"]
+commit = "6c9227f98d991da7387ee308fe393a9ce3334f1d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.6-1"]
+commit = "d9f43bf7b1b7f65c99d86a41fd5e3b2c8be99791"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.7-1"]
+commit = "86482c64517f3604d6cbebafc3a0fe07f2cda52d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.8-1"]
+commit = "412a3fd3a666636d1eec9586805e5c89a33a718f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/2.4.9-1"]
+commit = "a785e4a4880ba558aad0d0e93e9229fb316d6ae4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/3.0.0-1"]
+commit = "8b84f31efd12241a16f2e42d252f7f01fe6f6f30"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/3.0.1-1"]
+commit = "761107d4ebc86c5521845febe1a3360814780d7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/3.0.2-1"]
+commit = "3a47c75f79994fc54c32b5e8bc2419161a1499ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/3.1.0-1"]
+commit = "98644cce31ce40fcdf0ec730a2de9a4667ca23ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/3.1.1-1"]
+commit = "135feca7b65992479382d95e88c932bc15133cb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/3.2.0-1"]
+commit = "2b804c3b3f533746e4debb428cc68ff39a02d42e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/3.2.1-1"]
+commit = "054bdbddcb7d8656119abef441dc8869ac24d0ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/4.0.0-1"]
+commit = "7ee186a5581b9a491cb9fac40976719f1d8d710c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/4.0.1-1"]
+commit = "04a956679a5b0337da00c70e13cccdc9c3fa9529"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/4.0.2-1"]
+commit = "9ab315829247849b378a511d851204e6fd2e4648"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/4.0.3-1"]
+commit = "5c8456dbb663eb7edeb76a9e757fca02e03c337b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/4.1.0-1"]
+commit = "3fd2d5664d27b203f2d540292e5e12132dab4f3a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/4.2.0-1"]
+commit = "ad12baf374b234aa5f8e8f2b8c0c77f412074364"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/4.3.0-1"]
+commit = "b5ada1a6f34c5b18a3c951ead8481cb1d1fee511"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/4.4.0-1"]
+commit = "717b672da0e9a0704b8bd809270d1cb573d56ce8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/4.5.0-1"]
+commit = "7382d69e1248777a9030d0b4abe1d98ffcb0111a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/5.0.0-1"]
+commit = "092226627002a65d7fc161249241dc503c270f67"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/5.0.0-2"]
+commit = "731a94346fd147157253559287065dee577a014a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/6.0.0-1"]
+commit = "97cb7afc7a04e45880da812befadaa8e53be7f92"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/7.0.0-1"]
+commit = "048f4649e8c3f0c43468f7c3df2681311cff2b25"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/7.1.0-1"]
+commit = "5b5941ddc08d48fa73da970fa978436d2f5589f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/7.2.0-1"]
+commit = "74a3816a1497b43207014e540c958a523c0f6279"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_calibration/7.3.0-1"]
+commit = "554a1916c86123e1cc3fa05aa40d6f621d1d6b1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.2.0-1"]
+commit = "ccb7892d534c28c915884e645880f8c04a3c7584"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.2.1-1"]
+commit = "2e0b8643c7ac133cc57ed74bfa17891ed5a58211"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.2.2-1"]
+commit = "af0614bf41ce0641ef5ccb4cf4024f5248272c96"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.2.3-1"]
+commit = "dc873653bdda5510cc274b819529d687ccbf53be"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.2.4-1"]
+commit = "54292dea3e2b99808e9e2b5707f7056f35171423"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.3.0-1"]
+commit = "6af112448ca81bdb3381df06e7e0d9e6d6c2dbd0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.3.1-1"]
+commit = "7ea6aaafa85a465b9e95702505672b6e77bc6c94"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.3.1-2"]
+commit = "f894d481b3494e6a53678409d1ffd82898a1bbfe"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.3.2-1"]
+commit = "499f1a002f91cfbb8bcd4eb2891d4788d71c8a9a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.0-1"]
+commit = "8bb06635132b1ee7b30aaff3af48d495b70102d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.1-1"]
+commit = "931e2d9d4f0f8a82e935b0ba1acdc7c430476b81"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.10-1"]
+commit = "5129ac53e25b6ab3d3f73314eb6c0644206c186f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.11-1"]
+commit = "ba10dcc84ea2dae116327300a702f4caa09f1cd4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.12-1"]
+commit = "16ee4aff90d3a9f03f1eea333d5c705bdccea8d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.13-1"]
+commit = "dc9693fde3f2b35f352c934d6607ee71bd6f1dfe"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.2-1"]
+commit = "8fad0017a1bb6aa70466194004493ce032c2d173"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.3-1"]
+commit = "eccbde62bd52dfc3617c8b64430a27bd82e47103"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.3-2"]
+commit = "5f282c72af860d123c0fb6c32bbe6fbecae872a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.4-1"]
+commit = "ceaaf41d847e7a2bdc063395e1ee6fbf89e0634d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.5-1"]
+commit = "b8f599a7c1c023c7f9c719816b031839d13fa609"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.6-1"]
+commit = "15bb02498ca0f702dd4c420aa586bd0ada2a2bcd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.7-1"]
+commit = "e3f02d1301429a1415400a1b9c8873473fc96cbf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.8-1"]
+commit = "32fffdba93eee710a486c0353aa2a5dae60e66ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/2.4.9-1"]
+commit = "3a61fe9257382491c94d804710d8da7e01d11a9e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/3.0.0-1"]
+commit = "ac19e407d20af771d6af8c9aa568c034754b11b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/3.0.1-1"]
+commit = "20d2519c3bb837ffcf907d9b913cac28283b3a75"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/3.0.2-1"]
+commit = "da904f579821d6ed16c0e435d61c6b43de8dfec7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/3.1.0-1"]
+commit = "efa2027c7c38855b513dec2df1778b6e947ac4ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/3.1.1-1"]
+commit = "9fd6d82d86b53b9cd7a3983968a49283e52db3fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/3.2.0-1"]
+commit = "4bfb588cddf788f94ca5094a09497a69808c19b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/3.2.1-1"]
+commit = "40cb3fdbda9f9aaa0fff2a9dd66ee4452292d104"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/4.0.0-1"]
+commit = "3e7df8e6e9e3cefb4be47eeedce858f9e258637e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/4.0.1-1"]
+commit = "77a732562c99262d64855960103e551c9ba323a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/4.0.2-1"]
+commit = "3f76e40426531f9306a93571111f27ef663e1b2d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/4.0.3-1"]
+commit = "4a3aa6b4f0b7a4a48b6ae214fed870cfb852a2a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/4.1.0-1"]
+commit = "6f167a67d27e62a7b8b9ff1e9d3af90163a44da4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/4.2.0-1"]
+commit = "dab0006d7b2e83104de63580588ad39a06793baa"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/4.3.0-1"]
+commit = "076c1a5d76ad12a5cdc6f1c21e1acf438a05c7ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/4.4.0-1"]
+commit = "79e18d8214ad4dc1fcd23574e71d9d9b1271a210"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/4.5.0-1"]
+commit = "e69bd5dbac1f6237e9286f286556bfaeedf39379"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/5.0.0-1"]
+commit = "6f9ff18a2eb52e9bd4a89364a7f21774af040e11"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/5.0.0-2"]
+commit = "b8185863193caf172930b320b318c6b3c7147134"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/6.0.0-1"]
+commit = "a51b007f7d78f3eff0e85b55c17e677481cf6789"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/7.0.0-1"]
+commit = "47b30d32c4457b2806e9d8ae97500623f72e84f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/7.1.0-1"]
+commit = "9e0e94ce0fbb28102639565a5ba90025a47ca0eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/7.2.0-1"]
+commit = "abaed86822b318b13ec0f7cd60ec4c849e5c80bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_controllers/7.3.0-1"]
+commit = "a9d58f6fe4c9073b064815164c76427b849901e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.2.0-1"]
+commit = "d11fea71ebbd1b5d5d48a74794b9ff563c02b7e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.2.1-1"]
+commit = "78b4826d7cd148ef7c430d0f22274c068603cfe1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.2.2-1"]
+commit = "2bc6a3c6c3bfe6d62e1d764f1b0a12ce91d2185a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.2.3-1"]
+commit = "d0028f117da34ae5336a042e268fe650238c9413"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.2.4-1"]
+commit = "9c93c0f6e2d0ad729d0582246e2b95dc69f84f3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.3.0-1"]
+commit = "10e4fbc70c5bc2ac5213b192ca4236622dc114ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.3.1-1"]
+commit = "12979a5fb9b23dfc663d18b0c1dc8496a79967f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.3.1-2"]
+commit = "06265eac2cbc820d83b61533d035c438312e4900"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.3.2-1"]
+commit = "2e676efbd1ed7f1ce21b76f9eaa7f3fc26616fda"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.0-1"]
+commit = "d94b801d5ee68b25d85354a95fd77b4002494a8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.1-1"]
+commit = "e78324ffda8e0a76088e55f1548a3f30a6fe9bdd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.10-1"]
+commit = "dbe0c7a3b7f74f9423edc2382c544432b02bd94f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.11-1"]
+commit = "59d07e32280a17e3747e14a0efe9ce0407f81d03"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.12-1"]
+commit = "4f8f21366e531024917239e9ba1fc94311596672"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.13-1"]
+commit = "a65f2a3280dd5a1412c015ebfb82e6fc78ea1ed6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.2-1"]
+commit = "cbc32488ba8e9e218d0c7c4b53269b201a8b6622"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.3-1"]
+commit = "89ab074abcbae324d2453bcc405d8c226d5e9fdd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.3-2"]
+commit = "9f3dd329fe1bcad7d9753e9287f08572cab7477e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.4-1"]
+commit = "37019b10c1e2a99d490c5b77d180dba7e5d6c821"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.5-1"]
+commit = "750d9c65568f601c5f8a3af155df7650933008ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.6-1"]
+commit = "7b55f988025e02a8201735b1eface96e7da3d8a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.7-1"]
+commit = "9c97e250d82454de0e79b57439de735ef8f0f57b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.8-1"]
+commit = "8d7bf401f8148d10a5a1521ded327178323fd081"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/2.4.9-1"]
+commit = "ab23148c62b1ca12be229f67226f7feac7dd45a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/3.0.0-1"]
+commit = "5a86c88fd95523a59a5c548c911c928325ee195a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/3.0.1-1"]
+commit = "d32f2747aa560358f425c3bada087939ad47fe82"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/3.0.2-1"]
+commit = "bd7363f5a2394174459aa8a8c39a85630d749c78"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/3.1.0-1"]
+commit = "bf0c994f2109b491a8121d3ee3eb6847a89c31d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/3.1.1-1"]
+commit = "84a3e87f805e7f3c2a371729b3fd70b0ba2f332d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/3.2.0-1"]
+commit = "b23d7d5460be2273d6c489ba0e3876e5f9415731"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/3.2.1-1"]
+commit = "b1e5cd51df2c397e1e1f92c7f1b2d0f05d18fa91"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/4.0.0-1"]
+commit = "7db2b40504421fabca1a755e16c938dfa8bd07f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/4.0.1-1"]
+commit = "559c1191fbc5fe4a5946f58dc873bcb7beee5e18"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/4.0.2-1"]
+commit = "7431efe4bf2c8b9827274f8b00b38c4cf16b568b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/4.0.3-1"]
+commit = "a1cfafaa5c77333974648931069ae66c2832a574"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/4.1.0-1"]
+commit = "d50a49b8a01764ebf2aa5482760579a626e87417"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/4.2.0-1"]
+commit = "ffa262e58b241c79e456077d567cf3bb86d2c96f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/4.3.0-1"]
+commit = "d32a9a9f11839bf428be7d897841bd99fb606507"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/4.4.0-1"]
+commit = "66e705bc29e022e666554e9fb0afc44d2f750079"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/4.5.0-1"]
+commit = "106d009bd24ce7ba561ffb1e0e9330164923ef86"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/5.0.0-1"]
+commit = "489665bf5523cd5452320c969e97acb7c639f28e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/5.0.0-2"]
+commit = "4727be8654d004bcdc52d9c402487dd089526c57"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/6.0.0-1"]
+commit = "d1c77ab2ce160859560ee2885cf7f4b880c96016"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/7.0.0-1"]
+commit = "33c0e0d705b0ce0331078c76d2e1e05b4e3e8e61"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/7.1.0-1"]
+commit = "a94eae6b0836e4e622eb464db9c9412d32fd732a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/7.2.0-1"]
+commit = "66d84adf28ef0027a13af16806ea82e70533b8ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_dashboard_msgs/7.3.0-1"]
+commit = "aecd6079baf1052a93aeb462f5f4cf7d4d8679e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.2.0-1"]
+commit = "85664e14c9298d95b68a8c2a02811c359f55659c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.2.1-1"]
+commit = "1dbdb06a53c091e72c4d1bce740773b53dbe1054"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.2.2-1"]
+commit = "85196420a461d68035fcfa8dba89bc1f1d3fe103"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.2.3-1"]
+commit = "f969e9f81105001dd2fd63bbbcd96b39829368cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.2.4-1"]
+commit = "c004fe34b7e58e0d5712bd07006f834430b7c149"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.3.0-1"]
+commit = "641166b8538ec9ad0d43cc20efa4ec9635b6979e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.3.1-1"]
+commit = "aab5e14b5b952db80763c0098cf52aefc25bb418"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.3.1-2"]
+commit = "b816d85378dc40aa51c90610bf6aea7079f31467"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.3.2-1"]
+commit = "0c7a14a557f65803c392756f06ebaa9d8d1232a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.0-1"]
+commit = "b861c00cff05f662a860373e0aed5a8887324809"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.1-1"]
+commit = "56fbc51e17b84b7ce912df697f83dde1286afa8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.10-1"]
+commit = "af515f6ffb35935685452ca72d0758b0fbe64a86"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.11-1"]
+commit = "4869927f32a00b3ba002ba23202396e4bac04670"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.12-1"]
+commit = "cab7db0590e7b54e2ff115d3004eeb6c7362dce3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.13-1"]
+commit = "43eff56be4cd0ada49d11b24c721b19cb4f8fbc8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.2-1"]
+commit = "68394cafefac390f7d6a93e9c00bcff8fb811179"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.3-1"]
+commit = "06c7838abfef842d41ef7630e0f778708f51c5a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.3-2"]
+commit = "7191fd04acc96748821a05f4607a6952316efda1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.4-1"]
+commit = "46b355c53d521d40877e8e6254dcfe7e739ff1ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.5-1"]
+commit = "eba2150bdcad7af6fcbc2effa854e2043b11c9b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.6-1"]
+commit = "69789624eed563919629b54df4f67fddee387517"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.7-1"]
+commit = "46b9709b22422f4552524b27539931448d32876a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.8-1"]
+commit = "4692aa1716d6122d138b887cb6b9c5adf7ab8028"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/2.4.9-1"]
+commit = "d0f45ff8f22f0af438356650e25476299f63bda7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/3.0.0-1"]
+commit = "524f70bc5b0203338c1729c376bac7632cad7a03"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/3.0.1-1"]
+commit = "6ce3fdcf94d3eeb314a91db9f3b248d536faa1a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/3.0.2-1"]
+commit = "9d2680af59ba7c13aecbcf470ac897bd483971bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/3.1.0-1"]
+commit = "23ad1155ce45e7896036b8016402c6bb0b054fb5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/3.1.1-1"]
+commit = "dddcfffe881f117b8045d32bab61306b71ec1092"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/3.2.0-1"]
+commit = "9890fdb6d9b2c68f7f504e8a97d2cf5cf2c6a330"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/3.2.1-1"]
+commit = "6674ea65b675e4d33b95de54fa212ea10a8543bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/4.0.0-1"]
+commit = "c2ff916093ad6e4655ecd27021db1f71dfcf271e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/4.0.1-1"]
+commit = "b18a95750647b1e5d73b6d7f829cf36a348f5b56"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/4.0.2-1"]
+commit = "fb896dbe28d38d7a6d2b13ba9c0f167f55c890ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/4.0.3-1"]
+commit = "878b3054738f7fff982b60d83d861d8024c7d2fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/4.1.0-1"]
+commit = "7e940cd8efb6cdeeefa458f145e3dba8351dad6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/4.2.0-1"]
+commit = "2eb22fefa7bd03f3a4f3b031ff7dd992b0bc8b26"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/4.3.0-1"]
+commit = "12b078c2b318f73156be2b57b37a7db9da05e433"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/4.4.0-1"]
+commit = "d6c29f61e464bf2ed33ef3d480419b2914e23c27"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/4.5.0-1"]
+commit = "2797f8ecb8cf89244406b69787947516dc0286a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/5.0.0-1"]
+commit = "c21aa30868e2d4d515d7951d6ec51ff5ac04d436"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/5.0.0-2"]
+commit = "f4fdc074ff5579cba03528fe1282b17d016bb70f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/6.0.0-1"]
+commit = "2f0a4bef859ca324b1b5536169eb9a25473cd95e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/7.0.0-1"]
+commit = "b2a34c0d064175387b8cc6a47e7b5955f888f57e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/7.1.0-1"]
+commit = "40f1248a4d7d3ce3d5a031d8ba8ecce461b41d20"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/7.2.0-1"]
+commit = "319e2c5251de5784a3df8e368438323d63c48445"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_moveit_config/7.3.0-1"]
+commit = "e907bc8eb4ed240a979da0071ef0942e5a7c0a80"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.2.0-1"]
+commit = "8a17dfa9a53d02cca11e4017318213d1e1d18804"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.2.1-1"]
+commit = "439b05bf867c9af6f02d478f72b0b94be6919b79"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.2.2-1"]
+commit = "aa460906dd7c9d61dc132de1f073569845eed3f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.2.3-1"]
+commit = "d922ce781201054e251e7a3762c2ac141b022d58"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.2.4-1"]
+commit = "69a029cf5f6537d22e6339ee7efd6b89aa43a624"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.3.0-1"]
+commit = "0454d43d09e1605fff665ccaf976ec77a041436a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.3.1-1"]
+commit = "954538b1a1a22dd05241f14d33ad6f4f240da357"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.3.1-2"]
+commit = "9e902e7a4d5cebb455e7bb11f81623ed7241591f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.3.2-1"]
+commit = "78e63128e24632c0009a8ff734c2b540406ad01a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.0-1"]
+commit = "745cfde2914e2b5b5816e310f7b9e139b0237c1d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.1-1"]
+commit = "188dfcf72b13d7de2eb93a1846a9ce954b29ec7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.10-1"]
+commit = "5c31d89e863723bf053585b210f4ac31cfb55a59"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.11-1"]
+commit = "46c178e9947bdcb3d50b1e267714990da016c55f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.12-1"]
+commit = "a5bde1c532d97c1dc2930b4829c1ec403d58196d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.13-1"]
+commit = "903231f759dcb6196ff9e2e66ab8f4b2ca459bd0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.2-1"]
+commit = "737d6f48f02dead51c97c6c75651637d6d763de4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.3-1"]
+commit = "7b874c708caaf032bf1a460a8eb0a5afe7fb7238"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.3-2"]
+commit = "f55948d3d58c0580a62b0117b6ff99418f3b8978"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.4-1"]
+commit = "277f4b6d4b96ed61355602c8e122c7814dd7e8a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.5-1"]
+commit = "da641bdb877df2ccd7b4dbe1db8dfe6118f08da4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.6-1"]
+commit = "767bb1c6d8072df77cc29df7ba885e5c57dea1f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.7-1"]
+commit = "9930bb46204d4eb1407b6a18d248689a001e414e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.8-1"]
+commit = "1fd1440c5c51ea2aebdc7614d2adabc672a44560"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/2.4.9-1"]
+commit = "99343d40cdcd904cb295e8f46e7ec3417120b727"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/3.0.0-1"]
+commit = "3e0165ea19e06d0a5675649db135a8ec5bf35e53"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/3.0.1-1"]
+commit = "4cde779077bf288925c352413fdcabddeadce56b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/3.0.2-1"]
+commit = "c5a2a8d4023594e53cf060db569c5e7af2c83bbb"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/3.1.0-1"]
+commit = "41ae0323255a7de9d038985d0d708c8080e682a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/3.1.1-1"]
+commit = "94e11d9b24e5b0c7421413bd2a758b972be314c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/3.2.0-1"]
+commit = "804e6a5ffea358df42cca3e5ad8b26f33eab41fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/3.2.1-1"]
+commit = "5757ebabdbda03187d804b2e61e54632a31e2bbd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/4.0.0-1"]
+commit = "9958a87b1994dce871fb69efa71c94002ba57cea"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/4.0.1-1"]
+commit = "1c7b83f278b6d5d4d72a70ac5d4250e7b1c3b21c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/4.0.2-1"]
+commit = "5adbc68ab37b4dd52ddb39ad9658234bc90d6f13"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/4.0.3-1"]
+commit = "3868d78db7968505a8739c01341838de93b2e52c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/4.1.0-1"]
+commit = "b1d612dc263da265a5f16921242dfc82b8ef631a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/4.2.0-1"]
+commit = "e023cbe03664966139a08c5fd00c35f13d2d0e94"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/4.3.0-1"]
+commit = "c2954984ad2502e4425279e7f01c9a08e1d26af5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/4.4.0-1"]
+commit = "970943bf839c0b3c8f996c68ff394ec184197f40"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/4.5.0-1"]
+commit = "d1635f474f8c0ec484f5d7dc62db724bb118ce3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/5.0.0-1"]
+commit = "3ac370b35568eea137db43aa1eff52068fb3cea2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/5.0.0-2"]
+commit = "9a2b119879711f291969ec4dafaa8b3d2950835f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/6.0.0-1"]
+commit = "b5e2c81f91ef3f35e6e2dbf73b08fbaad271a1f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/7.0.0-1"]
+commit = "52df73e2d79b84be699c3f5ffacbd1dcc3e55be2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/7.1.0-1"]
+commit = "b892a4ccec66ba689209418fdf8f3257bd869c17"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/7.2.0-1"]
+commit = "245317025ecf61a3ae9cebd6dcf74dd816cd5701"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur_robot_driver/7.3.0-1"]
+commit = "41cd692678deaad11d79e32fa3b141040e5c8579"
+seen = "2026-12-20"

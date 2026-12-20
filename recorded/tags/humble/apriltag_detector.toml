@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/apriltag_detector-release.git"
+
+[tags."release/humble/apriltag_detector/1.1.0-1"]
+commit = "470dd45efe59a5d3bd816b43719bb767f9815797"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector/1.1.1-1"]
+commit = "268f8e03bdd1b9341537456d2b2aaa5185f67242"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector/2.1.0-1"]
+commit = "799468c6634f2e0675803cfb853081d70c822bfe"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector/2.1.0-2"]
+commit = "78859e571e6547c60d14bbbdb428ee3882030248"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector/3.0.1-1"]
+commit = "c83da36da43cf52b7a8048738e0fd20c560c4068"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector/3.0.2-1"]
+commit = "16e1136418e6d8cdd32fe588766bf456a3f3e50f"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector/3.0.3-1"]
+commit = "1510a3e39522cbad3d952e69dd13e77e65aefec3"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector/3.1.0-1"]
+commit = "022d5259dd30ae14f280656ab23313967ee16dd5"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_mit/2.1.0-1"]
+commit = "e41c4745aac52df5dd8cff88ce85b37a0acb0141"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_mit/2.1.0-2"]
+commit = "6afb4fe0caa980b47f4bda843217a71df7e2ffb3"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_mit/3.0.1-1"]
+commit = "8277d599ca2ce18efc2600bb9fbbacc605cce8e0"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_mit/3.0.2-1"]
+commit = "2df9306bcd26e7a7058af30e81b20ed778484c8d"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_mit/3.0.3-1"]
+commit = "95972bc5590e3085cda6aedb78e2505b1a92b6c5"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_mit/3.1.0-1"]
+commit = "89475355f270dbe1e965592de179fb87883dbffc"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_umich/2.1.0-1"]
+commit = "73beca1e0489c855c4a2025feb086bf84394067d"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_umich/2.1.0-2"]
+commit = "4e83d17d287920136dbbfc9e9ef66347579cb116"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_umich/3.0.1-1"]
+commit = "ed01a76479c0ed60f2bbe18fa8517764bd7e1ef1"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_umich/3.0.2-1"]
+commit = "8fcdd2d5fb10f7d989414d8bb8bae4b24fcbb620"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_umich/3.0.3-1"]
+commit = "6f2de738d2f0556982e513d2ae128a1d3af0f3c3"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_detector_umich/3.1.0-1"]
+commit = "17762a2607d41e47d552118f90fbad2359c54672"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_draw/2.1.0-1"]
+commit = "52a5a7c1a02e3c4857b83107c4433b78c3cf4785"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_draw/2.1.0-2"]
+commit = "a0b3f135e02ca483d3d7e1084193a61786b6df7a"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_draw/3.0.1-1"]
+commit = "ccdeedfaf0e1417b5c68c26c03ab5cc83454f2c9"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_draw/3.0.2-1"]
+commit = "792c550aa166304d8c9e38c5cbc215151815c936"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_draw/3.0.3-1"]
+commit = "87c56b43574116b4b42143125b52ccf229b072a4"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_draw/3.1.0-1"]
+commit = "47a9779ceb8a0dcf9f9ab9eb188389614b8ee345"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_tools/3.0.1-1"]
+commit = "b23e4c9c32eed2f88227389c912b289c86827c2b"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_tools/3.0.2-1"]
+commit = "6a0a63eccd451992d830ccb217876213b3435556"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_tools/3.0.3-1"]
+commit = "8046ca391066e0c8cfee84727bfd3926d04e3157"
+seen = "2026-12-20"
+
+[tags."release/humble/apriltag_tools/3.1.0-1"]
+commit = "a476f7d669f627b9db1428e725cede0406bd5440"
+seen = "2026-12-20"

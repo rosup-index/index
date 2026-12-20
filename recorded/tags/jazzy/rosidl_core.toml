@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/rosidl_core-release.git"
+
+[tags."release/jazzy/rosidl_core_generators/0.2.0-3"]
+commit = "70703ed098d9fe0db994524204401121c3c4886c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_core_generators/0.2.1-1"]
+commit = "cac1f0fe16ae19599848e73247bdb099ac213979"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_core_runtime/0.2.0-3"]
+commit = "c188af0ac3b90cc867086c53c7401cd8aafa7fab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosidl_core_runtime/0.2.1-1"]
+commit = "e071119f79b3cf1a29b5a1c32ffd8ef04eef92dd"
+seen = "2026-12-20"

@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/dynamixel_sdk-release.git"
+
+[tags."release/kilted/dynamixel_sdk/3.8.3-2"]
+commit = "6593bd399622bb9f0a4db29a170f9c6c66c8fd83"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamixel_sdk/4.0.3-1"]
+commit = "efd2ff856448f1137f3726cf71f36d477f8163b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamixel_sdk/4.1.0-1"]
+commit = "ac8415914929e3e1c1c9e0990113b3425ec07b94"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamixel_sdk_custom_interfaces/3.8.3-2"]
+commit = "e15d360bef114b7ffd422b8e12b00f95f5cf5cae"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamixel_sdk_custom_interfaces/4.0.3-1"]
+commit = "53e0e78fd110b66191b3927feb68881d98b2cf2f"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamixel_sdk_custom_interfaces/4.1.0-1"]
+commit = "df2b54c205b912ee67e6f10487d3f0421b026e8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamixel_sdk_examples/3.8.3-2"]
+commit = "c8634d861c06b5537445e06510fbd86a956e4df6"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamixel_sdk_examples/4.0.3-1"]
+commit = "8f70163bdef9095daa24e69daa8b74bbcb35321d"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamixel_sdk_examples/4.1.0-1"]
+commit = "c0cd051e4e15df31c460d3d6ce4652e3bf6ae99b"
+seen = "2026-12-20"

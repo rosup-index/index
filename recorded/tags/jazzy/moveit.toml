@@ -1,0 +1,1137 @@
+url = "https://github.com/ros2-gbp/moveit2-release.git"
+
+[tags."release/jazzy/chomp_motion_planner/2.10.0-1"]
+commit = "8d2072a1cdb79eae16ddf9a6a52a91049fce8851"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chomp_motion_planner/2.12.0-1"]
+commit = "54165dae5cb4797dc2c22381f31cecb07e2166ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chomp_motion_planner/2.12.1-1"]
+commit = "21e3978b590c61be81458d3296719a64ff3d4677"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chomp_motion_planner/2.12.2-1"]
+commit = "6e4282e9908343e05151e8cdc93e4630d55ededc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chomp_motion_planner/2.12.3-1"]
+commit = "adc3e64565b029c8c11ab2ffec9f45f4d410dfd8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chomp_motion_planner/2.12.4-1"]
+commit = "5ffa0298f8b1451dbc6c5ea1efe5e5fad7da345a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/chomp_motion_planner/2.9.0-1"]
+commit = "43fe8f11fb9fbbd64783f2deae50ec052d110c95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit/2.10.0-1"]
+commit = "893aaf222051de5478b6f8bd9077f974cbf8c132"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit/2.12.0-1"]
+commit = "bb0420ef17b47d3378946d514dfceee3d6d08dbb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit/2.12.1-1"]
+commit = "9ddecca681cd446130a470f163f3fdba1ac75111"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit/2.12.2-1"]
+commit = "0eb159de7128b4494ee61dc2de77851d0631e4a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit/2.12.3-1"]
+commit = "ba0ee82d9cdefd1dd97a7fcf83ac993418861cdd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit/2.12.4-1"]
+commit = "3e353f0257928fe59d133a031395dfeb0fd3bc0d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit/2.9.0-1"]
+commit = "b91347c3a45e810e3dba89068409d64fa5ef4fa4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_common/2.10.0-1"]
+commit = "f940ec341fab3a1a9e1134ef6765630ee5b2d4b1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_common/2.12.0-1"]
+commit = "79de717031f6417de45df194598c5f8ec3ed8d55"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_common/2.12.1-1"]
+commit = "b5ab8929a34fdf4f9427f9b6e6fda2ec81617173"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_common/2.12.2-1"]
+commit = "09f6d0f9596d0d4c5cb4b8cab50f57fa42df57d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_common/2.12.3-1"]
+commit = "6da0f543dd64f02bd4cedeeb9f9b9ab5dbb7618d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_common/2.12.4-1"]
+commit = "260bcd094495039b89e6deee83daa1e69653252a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_common/2.9.0-1"]
+commit = "82592f9612d3bec0f4cf184dc7a61044ef82121a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_configs_utils/2.10.0-1"]
+commit = "5b1a56d796279057a36d9738191655ecf616b024"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_configs_utils/2.12.0-1"]
+commit = "15f4795b2bcbc2fcfd48ea276ad478301cd176de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_configs_utils/2.12.1-1"]
+commit = "437dfe9b924e24cbf9aa8a2ad6f2bc48f7d735b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_configs_utils/2.12.2-1"]
+commit = "8532217581dfdab68e3a56d8e4759f2765a85ecd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_configs_utils/2.12.3-1"]
+commit = "8f60f9ab36f879ff2ebd828d0599dfd48f700e95"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_configs_utils/2.12.4-1"]
+commit = "0d4b9371eeb8cd1f785d2176a914592b9b0ec59c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_configs_utils/2.9.0-1"]
+commit = "ba40f603c30636873eaaf454f963c99dc06e1474"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_core/2.10.0-1"]
+commit = "4ddbf0913eeb711c68b916e71d92c144500892da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_core/2.12.0-1"]
+commit = "6d9279e78d8d06c072ad0617555f2855375c9c5b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_core/2.12.1-1"]
+commit = "e5f532dc3bb98d93fd26035bb144b55c43e50c14"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_core/2.12.2-1"]
+commit = "9da26eb4113b5fa1e515c22718296ec3ba245def"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_core/2.12.3-1"]
+commit = "ac47f0bbdf1c7c4eebc4d9c40f69a466ae0256f8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_core/2.12.4-1"]
+commit = "b6eeeb62310ada4fb5388fc5907cc238eaa6c75a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_core/2.9.0-1"]
+commit = "836bd935be115850b10bffef7ab9ac38fb3c77bd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_hybrid_planning/2.10.0-1"]
+commit = "85a5b5c67eb522f7730ee025c2e603c36e4acaeb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_hybrid_planning/2.12.0-1"]
+commit = "66f5b4e95908323cec1c7ff955e4a18b0c976360"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_hybrid_planning/2.12.1-1"]
+commit = "2035457d7e7136b29cb0202f067df506ae6f6d67"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_hybrid_planning/2.12.2-1"]
+commit = "3d575bfcf22e6f1a6cb23aa237fe1b977dce7206"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_hybrid_planning/2.12.3-1"]
+commit = "e878b2e0d1abbd890c5831a93bfd3370010427b0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_hybrid_planning/2.12.4-1"]
+commit = "3be6f52b38c610324b71d2f49ab5aec06589fab2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_hybrid_planning/2.9.0-1"]
+commit = "8c8edaae9da07db6d53ecf947457621d552b3037"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_kinematics/2.10.0-1"]
+commit = "e6bac77b77b63caf01dda902c3d3c38b8de6cc18"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_kinematics/2.12.0-1"]
+commit = "1ca9b7d73f8773dabee428564abcbc8680b8cceb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_kinematics/2.12.1-1"]
+commit = "f3f4c97f953f52956bb2e0415570193e6cd90fc5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_kinematics/2.12.2-1"]
+commit = "34c006dbee52be174ffd003f65685ce6634aaa49"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_kinematics/2.12.3-1"]
+commit = "a6a3d4a8b38dc0495299c588913bff74cc13787a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_kinematics/2.12.4-1"]
+commit = "d5b08c80ae7d27d4482b6294687f572547d8ca12"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_kinematics/2.9.0-1"]
+commit = "b1c63c07fc629296fb256919a690f87ed45c134a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners/2.10.0-1"]
+commit = "52849597ee1e7579bd26f4d857e96fd813815e1e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners/2.12.0-1"]
+commit = "0bb3142f9289428b6f7f9218956d6073f02950d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners/2.12.1-1"]
+commit = "0f09bdcf77ac31ea6bfd5e34d258bd3f892c61e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners/2.12.2-1"]
+commit = "c30fb256d7b84f94f0cd144d56e1d71d26c15bfa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners/2.12.3-1"]
+commit = "2f0a678c1b9d34754db63f83097d02f416db6432"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners/2.12.4-1"]
+commit = "052aa40c9e1323ba902ffc527778fd785ec8edba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners/2.9.0-1"]
+commit = "11216faa5217664ffde72e3fa9be8db90284f3c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_chomp/2.10.0-1"]
+commit = "21ee9a088ae8b104c1719b7e15353681ba2ee853"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_chomp/2.12.0-1"]
+commit = "c7ac1dd87502ac0624a2eff6e28fb4aae468cd35"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_chomp/2.12.1-1"]
+commit = "19202c3b191ee8909ac62873798c6358392f04d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_chomp/2.12.2-1"]
+commit = "57ae14457dcdea85d3a334711ad98700c91107db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_chomp/2.12.3-1"]
+commit = "afcb62c81c819b9aeae877b720991a442264c8dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_chomp/2.12.4-1"]
+commit = "c6770d59571caeb54f43209c097ef10155458fe8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_chomp/2.9.0-1"]
+commit = "d85ec352e5f1d322b50993ce69433ca9b2137fec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_ompl/2.10.0-1"]
+commit = "e1c5a7257b73f495419808e94652fae0b0782afc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_ompl/2.12.0-1"]
+commit = "31c68aa6f1362ee10507f68195f08334da07bb4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_ompl/2.12.1-1"]
+commit = "9030caefb48b94b2905a7f85d25f3a31063897f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_ompl/2.12.2-1"]
+commit = "ca831bc2f88a8a4dd19b213f95ebf50659a9fc09"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_ompl/2.12.3-1"]
+commit = "3b6f4ed5ec22c8999693156da086685fc302257a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_ompl/2.12.4-1"]
+commit = "72477167d69af7dac3d85f5eaee6833332e9e4a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_ompl/2.9.0-1"]
+commit = "e716cceccf83ad54f9e2760196070b65006427f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_stomp/2.10.0-1"]
+commit = "7a1d93e2b0eacdf13cb8e2dfaf76e4211c17422b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_stomp/2.12.0-1"]
+commit = "1729de14214d43e1cd0b1f57804566f318c1736c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_stomp/2.12.1-1"]
+commit = "b0b3503300e83b7792d34539fcb3d29eb85138ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_stomp/2.12.2-1"]
+commit = "f1d22a61f2482b29189f9566c375e8cfc656624e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_stomp/2.12.3-1"]
+commit = "59175d518c63a5b161d25dd9df04c328a7941759"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_stomp/2.12.4-1"]
+commit = "e93b781496a09687e349f79eccae6a42d37f6854"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_planners_stomp/2.9.0-1"]
+commit = "3b9cb59dbd23d833308a60bbbda17f261501652f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_plugins/2.10.0-1"]
+commit = "5141fa4cd1dcf35e61f772376dba2c30930168db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_plugins/2.12.0-1"]
+commit = "29f2ec24af8e2f61622eec039dd7107b82a9683a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_plugins/2.12.1-1"]
+commit = "3a4f2829779f333cf75ac440294149f00e8e481a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_plugins/2.12.2-1"]
+commit = "b8faab4e544060a45927ded3ff2e6c6b0149e8a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_plugins/2.12.3-1"]
+commit = "7d38e0ceda360f3759e6c864f0a2206da7e0b49c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_plugins/2.12.4-1"]
+commit = "60987a4d0570f886e06e591b3c1f6ea2b8497378"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_plugins/2.9.0-1"]
+commit = "2e56c0cc7c431e9514c9f08ed352fb628cd67d17"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_py/2.10.0-1"]
+commit = "1a2ca49341be3d3cfdda1883cf49118ccdf47c62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_py/2.12.0-1"]
+commit = "11640429d8c96e0a576b69567df6cda68059a212"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_py/2.12.1-1"]
+commit = "396fce70ae363b8b74b020752c84e06cfcd40144"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_py/2.12.2-1"]
+commit = "fbb73ec876515704ddbda503e62491662db9c08b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_py/2.12.3-1"]
+commit = "9d0e748f9a45eebd3213f8626c22cb74edf20a9e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_py/2.12.4-1"]
+commit = "21b061b4c8680f782fb8e90d8b3cecea54f03113"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_py/2.9.0-1"]
+commit = "f55161819fa2eaaf7d7f80b269ef6fe9df70772d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_ikfast_manipulator_plugin/2.10.0-1"]
+commit = "b15cc6b1a54aa61aed6476ae3d8484ead2d20e7c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_ikfast_manipulator_plugin/2.12.0-1"]
+commit = "555347002268580e6efce766ac0a85b55ff4cc4d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_ikfast_manipulator_plugin/2.12.1-1"]
+commit = "a89acee0560c3bf2ec786aa93455187bd4ed5021"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_ikfast_manipulator_plugin/2.12.2-1"]
+commit = "a5a0446f9b514f2ba03b887ca3356488c0677772"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_ikfast_manipulator_plugin/2.12.3-1"]
+commit = "f838d511b965377177c385415e969c2b58ae0b06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_ikfast_manipulator_plugin/2.12.4-1"]
+commit = "871c936f43c0915e207644f9e2d08936d318e386"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_ikfast_manipulator_plugin/2.9.0-1"]
+commit = "86da268bf31dd94ef5a366e91ddb5caec7f9f457"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_moveit_config/2.10.0-1"]
+commit = "9d3d55c82237a47583441415d0f69748ffa0ccf3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_moveit_config/2.12.0-1"]
+commit = "72546af3b26a87d436f1510c3a8a352859961e38"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_moveit_config/2.12.1-1"]
+commit = "5db4d3a50fb78855c30c45d890fc1e55913e8742"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_moveit_config/2.12.2-1"]
+commit = "2dc616d96afb8985ad63b43e30abd746072cd3d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_moveit_config/2.12.3-1"]
+commit = "e54bc5fc1316fa197116115acd6e1f93719194c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_moveit_config/2.12.4-1"]
+commit = "c2e21d49508041b269b3c9d6be8987b0cf7b0ae4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_moveit_config/2.9.0-1"]
+commit = "3083435d21c6f07ce65008ccb0d90f231afb018e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_pg70_support/2.10.0-1"]
+commit = "5321b978d890fdf94c055b8bf35f0d53b756c188"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_pg70_support/2.12.0-1"]
+commit = "0d7dc65a520a6a646c7de1e456c3b0ccef29c7ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_pg70_support/2.12.1-1"]
+commit = "8547782a1bb72ef54066ea67349c97949078c25d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_pg70_support/2.12.2-1"]
+commit = "dfa99c0805a5ac159279177bcd51cde288646fa5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_pg70_support/2.12.3-1"]
+commit = "6eb67e196b10ed16145d4d6271dc20a189ab7062"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_pg70_support/2.12.4-1"]
+commit = "d56fb70518c3ab2c066ae4bd6cd8402996ca9d0a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_pg70_support/2.9.0-1"]
+commit = "771be95469401295c8e1ed80f39d74a0003f14df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_support/2.10.0-1"]
+commit = "6e0d73e81e61b35524cb3fd7348318881affb6ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_support/2.12.0-1"]
+commit = "11c1cb5c64335b6fd2a5fef0b4f3a196536f323f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_support/2.12.1-1"]
+commit = "62e7030c2afa2a2bdb16de65a3085ba6e307bb81"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_support/2.12.2-1"]
+commit = "2d0018935a449463dbe32024b4187d85732bc6eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_support/2.12.3-1"]
+commit = "a86a325743b97c4b33e53384a47f34131c7baec2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_support/2.12.4-1"]
+commit = "1d4639bf76258a2a1ee58a2d370829e4783c6277"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_resources_prbt_support/2.9.0-1"]
+commit = "24afbb2e7d78c070d926bcc3a87a970190c7348c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros/2.10.0-1"]
+commit = "892a548c79100fe246e5230d1a4319cc0b1222a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros/2.12.0-1"]
+commit = "909365a0575a8fb5d0cca3a746571ee7143a96d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros/2.12.1-1"]
+commit = "512fa727d26ff8ee3cc5963fc913621ab05d8b56"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros/2.12.2-1"]
+commit = "a190011cf59addfc45b25a939d9e50276c1c277f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros/2.12.3-1"]
+commit = "871ac8f99c4168f05716700c2289ca9aba3f6deb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros/2.12.4-1"]
+commit = "6f5ed6db454f803576fcd6df05bb1f18fcde9f6b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros/2.9.0-1"]
+commit = "c6fe4d5a35d0dcdbe14e6ae90eb7d1dea50d0c14"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_benchmarks/2.10.0-1"]
+commit = "93bf8852d4435dfccab9055a267af6c5111f9934"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_benchmarks/2.12.0-1"]
+commit = "74c8e5cd562817451e8e29a5c4dd9ce7f0b87b7b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_benchmarks/2.12.1-1"]
+commit = "d70ba7c040c149009c81c1415aed9b8eb1335af4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_benchmarks/2.12.2-1"]
+commit = "78bb196cece4e566355a7b4a6700a935642fed25"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_benchmarks/2.12.3-1"]
+commit = "af6f677a490f16516d3ca131979697472700adbd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_benchmarks/2.12.4-1"]
+commit = "065ccb069a02b26122eb5f6cebcca2c103cbef8c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_benchmarks/2.9.0-1"]
+commit = "2163fd36319478cb167ebc9f83163c4bf32c6c36"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_control_interface/2.10.0-1"]
+commit = "5795f623592a04d8002e48ee67f9cb5775818429"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_control_interface/2.12.0-1"]
+commit = "95eeee3f9b890ae47d8c4e5a4ec7074357f89a0d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_control_interface/2.12.1-1"]
+commit = "6b05cbba407d17c7327e2fdab7b30bebf65d93d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_control_interface/2.12.2-1"]
+commit = "0174214a8f5495aae36e0a73d96d658e5720728b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_control_interface/2.12.3-1"]
+commit = "8131fb6547baabdb5b678fb5837dd7822bc56c15"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_control_interface/2.12.4-1"]
+commit = "def954774afc4f18fc1e0f5e810b1928d382cd29"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_control_interface/2.9.0-1"]
+commit = "58dd1e4a721d9255afa68e2b6d282ab7481dcd71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_move_group/2.10.0-1"]
+commit = "088e184c434cc45da5c81fe0bcfb7c9546764c70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_move_group/2.12.0-1"]
+commit = "8f5c8087d58c9c231999e920bf7eac2653eda38d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_move_group/2.12.1-1"]
+commit = "d53b94d02c97b5173d5ddf823a3c6fabad0622c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_move_group/2.12.2-1"]
+commit = "c5ed886bdd543e58ac5051fae142b1f6eab5273f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_move_group/2.12.3-1"]
+commit = "1a1276481be708094767b7ee05c708afac68edd5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_move_group/2.12.4-1"]
+commit = "e2ce300eb069e23bdac3f0a2d0bd962b2cb9ebf7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_move_group/2.9.0-1"]
+commit = "39ceb6a8d9db121b5eb1ba8381bfef433f9230a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_occupancy_map_monitor/2.10.0-1"]
+commit = "6ab5e07eb5f5945162f845d32c84b7c8ce827ab4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_occupancy_map_monitor/2.12.0-1"]
+commit = "37606dc1a194eb7b7d63747304e7ff6e707f7f71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_occupancy_map_monitor/2.12.1-1"]
+commit = "eb9f83a2501d4d12477d1b3e9f83d7bf824cdefc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_occupancy_map_monitor/2.12.2-1"]
+commit = "e4a7d407235b4190fe38ff6e83b2c53da16e95ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_occupancy_map_monitor/2.12.3-1"]
+commit = "bd07597e03be48d5443ea786476285768490fe63"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_occupancy_map_monitor/2.12.4-1"]
+commit = "f9ada243771f620f37203142fbeb35e7fe41261c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_occupancy_map_monitor/2.9.0-1"]
+commit = "7b387c0590d3537a31e1f3f2d486bec164f87173"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_perception/2.10.0-1"]
+commit = "5a4fd053525dfaaa338cf73cb2d1956f089d83f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_perception/2.12.0-1"]
+commit = "459404103c0bef2566a44afa48697a51a0172405"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_perception/2.12.1-1"]
+commit = "ee3aa056bfc8078b650a6d946ab18a37c0d25ff5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_perception/2.12.2-1"]
+commit = "1b4d245a163abf2a13519fa8516c7e0e145237dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_perception/2.12.3-1"]
+commit = "e5d34187691ebf534b7941523214c9b89ff986f5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_perception/2.12.4-1"]
+commit = "1b5d4334751edd6cd9ff4068039a4f541115d9a5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_perception/2.9.0-1"]
+commit = "63ba8f5878ae9790b56bc81f7783403ed7a273f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning/2.10.0-1"]
+commit = "0b3b7b2e01ccc67f01a6214a468ef407440b27a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning/2.12.0-1"]
+commit = "cd8561ca4a9e56a6ff954f6f1a3337db697a13f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning/2.12.1-1"]
+commit = "a113c51af2d78a8e90b8b2ece9d4894bd7525ab1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning/2.12.2-1"]
+commit = "217934d0417452368f99df1af01b1256c1b9e4b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning/2.12.3-1"]
+commit = "ba74cffe73b021eaae2116c10a14880eea491687"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning/2.12.4-1"]
+commit = "0740c7a9e6d4642c916436d6256cb25e04d71b09"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning/2.9.0-1"]
+commit = "81f6c7910a7055320ffd98e5fab8ea3d44e440e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning_interface/2.10.0-1"]
+commit = "651babb8c7c8f6def4d0b32851564b07c6fc413f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning_interface/2.12.0-1"]
+commit = "398fb7128c5d7d88f0f21a604035762ab30fc68e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning_interface/2.12.1-1"]
+commit = "531dd24f066e15fcd70b2957c6c18401fd118f9e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning_interface/2.12.2-1"]
+commit = "1c962f758e710f62a754597b98b7bb5c72cd4426"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning_interface/2.12.3-1"]
+commit = "7a944cfe56771db5bf2fd1b9919aad8b2d787fd4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning_interface/2.12.4-1"]
+commit = "e936708f0e48b88265b1cc5ae851233e9d8470f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_planning_interface/2.9.0-1"]
+commit = "35c51631f74115669db34fb47dbbb6df60cb6dc4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_robot_interaction/2.10.0-1"]
+commit = "ddb05e33043712ce2b4d9f1fd8baaf8fbf7e494f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_robot_interaction/2.12.0-1"]
+commit = "9b01ba971a34dfe0b48c65f74dfadf622ad5a5c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_robot_interaction/2.12.1-1"]
+commit = "5943007987d0765114ff295da4480cf0f6f8d970"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_robot_interaction/2.12.2-1"]
+commit = "9668b0f065736c574d67695b6025c262b447527e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_robot_interaction/2.12.3-1"]
+commit = "b73f8c73371d07e054cf946d196a489d0e445e9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_robot_interaction/2.12.4-1"]
+commit = "8fd2391cbc9d68c9c86a6e433a2668b2ba63878c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_robot_interaction/2.9.0-1"]
+commit = "44c2a7470fe0c537e9b4c58102914e8914e0459c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_tests/2.10.0-1"]
+commit = "0ab7f4dac1d6d69e2d07e83f7f6cd732d42fcee4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_tests/2.12.0-1"]
+commit = "f73f3bd18a7d49b540f95167a3dbf420a3749704"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_tests/2.12.1-1"]
+commit = "d207af52945930e2cba4eec88ed5e94f7c703c56"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_tests/2.12.2-1"]
+commit = "8626dc7d92c1dcd087d155a9a32f44ff0fa9d6e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_tests/2.12.3-1"]
+commit = "350ae144f7ae2df495835a99dd1a3c9678a56d52"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_tests/2.12.4-1"]
+commit = "2557f811ebf00cec4cd9d78b14139048aa9c0e67"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_trajectory_cache/2.12.0-1"]
+commit = "2bb28d9e02007d24ce3d9a9c34ff1a026e7c2fb6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_trajectory_cache/2.12.1-1"]
+commit = "a7942ba42aaca24dc776a788b5a9bbfd5462b8d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_trajectory_cache/2.12.2-1"]
+commit = "ef6b3b74c36a61d85d25b27bf842e02502c6348f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_trajectory_cache/2.12.3-1"]
+commit = "290747507bb3bd9d7790bc4f597580636b507524"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_trajectory_cache/2.12.4-1"]
+commit = "c0e3f60ca97de8020de1c00c6290d16380b18432"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_visualization/2.10.0-1"]
+commit = "2ff04821cc1ca95f85ab9e1149e77387453c11a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_visualization/2.12.0-1"]
+commit = "00c0ba818ae604afcf62e062b4566f28a68d025f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_visualization/2.12.1-1"]
+commit = "98c440d6098e0cae392eb061b60d763ebb143204"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_visualization/2.12.2-1"]
+commit = "5da6d9045593f871ff803a64cd16e43646cfbd07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_visualization/2.12.3-1"]
+commit = "bcb46836f87f5c39b041ff15581d1fc3a2f9240c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_visualization/2.12.4-1"]
+commit = "4008b3e0e54991665ef7cfa58262ade73b8dbb3b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_visualization/2.9.0-1"]
+commit = "5e352462e6a0111037163bacf103eb5ddba2d00c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_warehouse/2.10.0-1"]
+commit = "c2a61092f73916e5537581377247478d8ca410d6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_warehouse/2.12.0-1"]
+commit = "73cd855e9a2530ff51c89db9d67a7ce83bae3cc4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_warehouse/2.12.1-1"]
+commit = "8f9b5a70114989c26aed2bd362d2c2a7c043a348"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_warehouse/2.12.2-1"]
+commit = "bcf5daef7e2904eb27ea515fe876d7d9f9eb49bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_warehouse/2.12.3-1"]
+commit = "bc2bce734b92d59413b377626879a3fd8f0e0b85"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_warehouse/2.12.4-1"]
+commit = "0adc241c4afa04ceec1bd911fb2a520b0a389808"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_ros_warehouse/2.9.0-1"]
+commit = "db787314f93f819fdf1c68718c595f5991aece62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_runtime/2.10.0-1"]
+commit = "2ddde4274e5e80ea818897525648caaf6cdd54ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_runtime/2.12.0-1"]
+commit = "772277069a92b04beb91d3c46c4cb22fe1f48c8b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_runtime/2.12.1-1"]
+commit = "a3dc942b90bcf7fbc407be4c70eeda9d6637a612"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_runtime/2.12.2-1"]
+commit = "b150c6fedfca04cc87fbd1917422f3d63dfc8ada"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_runtime/2.12.3-1"]
+commit = "bdc71cfd53bea85eb338f63a4cfcd93833813dc6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_runtime/2.12.4-1"]
+commit = "39e13a2319c30bb438e5ea0ad4ac11da4e3e9b16"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_runtime/2.9.0-1"]
+commit = "63c1b1018b3ed55f2e73e480848a6069342d041a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_servo/2.10.0-1"]
+commit = "cb66905f35b3d028d549fedb54280842822adbe6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_servo/2.12.0-1"]
+commit = "92dc043ef68794efe73cca9ebd7f4f9af6be3225"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_servo/2.12.1-1"]
+commit = "e9e3823c6ef62588637d829a5c2b236924b56f1e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_servo/2.12.2-1"]
+commit = "af9648078fd0cbfb5e13508b4929d45e3939ea00"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_servo/2.12.3-1"]
+commit = "ff2f4c44d35beea1679a107479621c88d70eba08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_servo/2.12.4-1"]
+commit = "517bafc0d687bd0863fb82ca53fdf792ecd3fc28"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_servo/2.9.0-1"]
+commit = "daf8913519cf8f2bde9277b947cf7c788f80d5a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_app_plugins/2.10.0-1"]
+commit = "621950b42f943bddfebe7be7a13e56c73f6a8a13"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_app_plugins/2.12.0-1"]
+commit = "995c2ca254e80a784a15bb6988d149a6119fcd57"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_app_plugins/2.12.1-1"]
+commit = "f329447ee49d50357ab25ce15371e698fce337a9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_app_plugins/2.12.2-1"]
+commit = "5fb301cb013e7de66009b0a851549950a34b91f3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_app_plugins/2.12.3-1"]
+commit = "d74bc3af9e09388152db94a76a8b0d326c9dd95f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_app_plugins/2.12.4-1"]
+commit = "ce3f26b94fb9d394cf5c05089fe171e6d3f3956d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_app_plugins/2.9.0-1"]
+commit = "ffd0ccd494163ac0a0be43cb35c7f96782fc554e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_assistant/2.10.0-1"]
+commit = "7237ec22571e5e59ca619e26270d7bb0ffc38446"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_assistant/2.12.0-1"]
+commit = "974f9fd392728634a3a58e9c13771bdde8a54e68"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_assistant/2.12.1-1"]
+commit = "8e86ec500f2d02749f95201e3d28c417f8d24d28"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_assistant/2.12.2-1"]
+commit = "0407be6c8668b531774778ba2108d41c0ade71d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_assistant/2.12.3-1"]
+commit = "cfeb4da24a6ba90cf3511084a801905851412efd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_assistant/2.12.4-1"]
+commit = "fe52e38b23412168d709e12b3e2d4d8d64e69ea4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_assistant/2.9.0-1"]
+commit = "1ec3988538d8431c00d4b02b42d65cff414e1725"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_controllers/2.10.0-1"]
+commit = "ebab99912374cff2100a3f9efc20fdd3ae1ba654"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_controllers/2.12.0-1"]
+commit = "fa781de5254a5a3b4befaf5beb090d9430ba349d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_controllers/2.12.1-1"]
+commit = "8bdd3f6e38a855f6337c4e01cfd3f3297333281a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_controllers/2.12.2-1"]
+commit = "2f98b634c005133763f2ca0904555e9e22a65851"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_controllers/2.12.3-1"]
+commit = "5a5111c8a77bfd1b40626823ccac01327952b7e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_controllers/2.12.4-1"]
+commit = "53134947c681dd79b23bf4e6b9b6fe3ab6e0b6c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_controllers/2.9.0-1"]
+commit = "ff1307611032f5f7c2f4902c2d95581a60e1589f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_core_plugins/2.10.0-1"]
+commit = "46f3e46b144520f8f6ffa72521ed718e7eaff8b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_core_plugins/2.12.0-1"]
+commit = "7344b3885b3755d4e0a003b197b4dac4aff4ec96"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_core_plugins/2.12.1-1"]
+commit = "d3258f65ee07f85bf63770759d747488652e85f8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_core_plugins/2.12.2-1"]
+commit = "e13c0a405af24ec0d28855f3190f130da30281ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_core_plugins/2.12.3-1"]
+commit = "4618c8aac2680864b7aac27360e97236468cc8f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_core_plugins/2.12.4-1"]
+commit = "55b1ff2d005164eb162987ec949cc5c2a04c1dbe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_core_plugins/2.9.0-1"]
+commit = "39389d0fa22e0ccb8bd393c5c4f8b00d72c705de"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_framework/2.10.0-1"]
+commit = "376bde171f1210b2bdf29dbc2324eea288f02bbf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_framework/2.12.0-1"]
+commit = "e965479a9d8f2776ff481bf647529cb10a133395"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_framework/2.12.1-1"]
+commit = "416ced003896b855aa4b63628101cdd2ab0b0ebb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_framework/2.12.2-1"]
+commit = "9faa754ec8b40384b5a7e8ad96fbf9eb68e06f3e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_framework/2.12.3-1"]
+commit = "76aec736ce1de232c41a5a242336c15ba553ed3b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_framework/2.12.4-1"]
+commit = "6e6240709a4bbb3b355d8c7a489604f97b16c913"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_framework/2.9.0-1"]
+commit = "4f21c8242b15aadc0f2dee7760e06896902dbac5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_srdf_plugins/2.10.0-1"]
+commit = "966f9f9255ac91a2abea818c45aeebeb6b7c433d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_srdf_plugins/2.12.0-1"]
+commit = "f1d6c573fc0c4f31e83e7f331ea6acd2b4d3540f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_srdf_plugins/2.12.1-1"]
+commit = "67efff39733cea221fb32eae7d3178595c243337"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_srdf_plugins/2.12.2-1"]
+commit = "6ada93aa5b81bd35b6bdbf5466ff2e08e2a417a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_srdf_plugins/2.12.3-1"]
+commit = "d6635c87580a9d944f13e84c12a00b1a32034023"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_srdf_plugins/2.12.4-1"]
+commit = "bef196ef545fc003b9568749dd4f3ffc0aac4531"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_setup_srdf_plugins/2.9.0-1"]
+commit = "91eee65f592d9a3ee9f8ec44bce00c7ecf2832d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_simple_controller_manager/2.10.0-1"]
+commit = "876f7bb5cef97fc88176ae77dd1015afb7a50fdb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_simple_controller_manager/2.12.0-1"]
+commit = "30c27394e0aa837b1ad341d9186a1d2fe5dd7b94"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_simple_controller_manager/2.12.1-1"]
+commit = "0f87727c40e0b4018b9cbc503642484ebd91337c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_simple_controller_manager/2.12.2-1"]
+commit = "c699191b3c21315037ec976d510ff79388d7586e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_simple_controller_manager/2.12.3-1"]
+commit = "cbccc7686edd704930ac5bf59b43e874e59e6d1b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_simple_controller_manager/2.12.4-1"]
+commit = "7d7e1b92b9f5e4b47309872e1d03a6a8aac5ce65"
+seen = "2026-12-20"
+
+[tags."release/jazzy/moveit_simple_controller_manager/2.9.0-1"]
+commit = "a5bb5868ba7c659f120e2aad5968ca7e0fac0b04"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner/2.10.0-1"]
+commit = "7f54e1e6587ec32e9130546eb9863c38abfbf155"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner/2.12.0-1"]
+commit = "3209f731c5f4e1d974389e417355ae0d352628e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner/2.12.1-1"]
+commit = "70f9d1b0c8d22b923440ec51a4d5da7ad928c953"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner/2.12.2-1"]
+commit = "f63dcf176a2138eea323bd2bd82b7697111e2c9b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner/2.12.3-1"]
+commit = "cafa1d8b05019e82e21aaad1c8d6ac8d9cd36f14"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner/2.12.4-1"]
+commit = "9acb65de43fd0a16dbb74d5e07cbf2260456fc16"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner/2.9.0-1"]
+commit = "33fd19ed682a87511fa53d53685b311df53c191e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner_testutils/2.10.0-1"]
+commit = "e37a5de225970f5c0d697690238624890d61eade"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner_testutils/2.12.0-1"]
+commit = "5149a38ea955e00826e9620ee8c1742c845fe3f2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner_testutils/2.12.1-1"]
+commit = "d938ea6e7196df986838f50570b2917e3a051def"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner_testutils/2.12.2-1"]
+commit = "a2c4a928d78977d211f79839e6feb7d92da444e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner_testutils/2.12.3-1"]
+commit = "0fe427fada7aa9d8039ae39ea8a2b8fcd0bac0a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner_testutils/2.12.4-1"]
+commit = "afc35341912ace7e58d04ea68a3a7dfb63e894ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pilz_industrial_motion_planner_testutils/2.9.0-1"]
+commit = "683ff0ce3ad4d9c36bfbcc921edc7cad3b6af263"
+seen = "2026-12-20"

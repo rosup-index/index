@@ -1,0 +1,181 @@
+url = "https://github.com/ros2-gbp/nao_lola-release.git"
+
+[tags."release/rolling/nao_lola/0.0.4-1"]
+commit = "f5cd00d8b3e92fe9fc1ca1c766011d07500017af"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/0.0.4-2"]
+commit = "3677cca0135506340c27b79974092e2d167165b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/0.0.4-3"]
+commit = "4860d20654450269bc573040b7363f1f11456670"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/0.2.0-1"]
+commit = "c6a7bd11dbd0092d99df45e31b9c1e79cd891a29"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/0.2.0-2"]
+commit = "004dc51243f4c5884f0f1a09b6d73c3be6eb4d5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/0.2.1-1"]
+commit = "2baf8c2f44ff9e1bafc7911bc35858908a8c629b"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/0.3.0-1"]
+commit = "f46ca0cfabaad4e9c98722af6df770e715d690d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/0.3.0-2"]
+commit = "cef43772a3cb064a45005d1320dad95d27c6fa6f"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/0.3.1-1"]
+commit = "606773de10e3e5571f1dcc7661f7b53d41baf5d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/1.0.0-1"]
+commit = "5654f3f88abb824f7680c31f9d205ec8f0cc1bd1"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/1.1.0-1"]
+commit = "2fff12b43d5e1973d7ddee3e8ff0a61a1fc0ff54"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/1.1.0-2"]
+commit = "9bc805e9f14e7bdccf8e5ca93c042053a1e43d97"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/1.1.1-1"]
+commit = "0e791d7fd6b6a04abb976ad171679eb16caffbf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/1.2.0-1"]
+commit = "c6f595a1888ee8d340c599895c1c2330293289af"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/1.2.0-2"]
+commit = "5ed04961f6d19d4c21a349ce3f39ba5c48f78aa7"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/1.3.0-1"]
+commit = "118cf9006f0df881ecfd36e5d42c76f15c8b2637"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola/1.3.0-2"]
+commit = "22350fa323a0535c36014cc53e5430eacc0903eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_client/1.0.0-1"]
+commit = "2af0b81557b851d1e03cba4b5f5218fd2db81db8"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_client/1.1.0-1"]
+commit = "d2038c8d7b45c09e931d0683016c0e1d049efa74"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_client/1.1.0-2"]
+commit = "652fbc674de5d54e974ad6c355b484b3c2800299"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_client/1.1.1-1"]
+commit = "3670b618c5d81d9a74eecb5ee9b6fb894a24e953"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_client/1.2.0-1"]
+commit = "61ffbebd891bc68cd3b21b34de0b45f44fa5a4d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_client/1.2.0-2"]
+commit = "94ed0d8714bad6cb9ad2a7fa9ad2008ad65eadd6"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_client/1.3.0-1"]
+commit = "4be01ae3cd50032105f32732f29481e574c9c1ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_client/1.3.0-2"]
+commit = "8483cbadce43629d032f232122dfe7ef36570100"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_command_msgs/1.0.0-1"]
+commit = "383eee6edb198962566d55edc9ef8f3650f12435"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_command_msgs/1.1.0-1"]
+commit = "ca7257824f5da040ba82c711c34aeaa4ab145453"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_command_msgs/1.1.0-2"]
+commit = "6de62498a4d9bdea15df500b91edb4882aa16905"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_command_msgs/1.1.1-1"]
+commit = "bd4f2126a0bd58bea29de7c41de3eae5340d4203"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_command_msgs/1.2.0-1"]
+commit = "6bc6b78f4330503caab27bd8ab477d29a7ff24de"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_command_msgs/1.2.0-2"]
+commit = "f1d8e78b779500545d544f03c99da6495acb069f"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_command_msgs/1.3.0-1"]
+commit = "5b8562298bce0b0a607fa4df2833d91c3ef3ed61"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_command_msgs/1.3.0-2"]
+commit = "57847510d3e4212da713dac0b43ce5aa2c27f13a"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_conversion/1.0.0-1"]
+commit = "91cdfd0ad1eac3fb556fa9bf7cf4f03b04b111c7"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_conversion/1.1.0-1"]
+commit = "8bba2546bb8ead884ee5761e0195903c4f98a888"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_conversion/1.1.0-2"]
+commit = "3cb9923b149fa19eef550c11469b86be60dcdfa4"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_conversion/1.1.1-1"]
+commit = "bc2c29868239a270e08821b96841cc129dc08575"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_sensor_msgs/1.0.0-1"]
+commit = "f54ce25ad48f441d040fd60aedbb59e79765c1f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_sensor_msgs/1.1.0-1"]
+commit = "317bd52bc450895ae2d29e8f1b73b4f56c7b0193"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_sensor_msgs/1.1.0-2"]
+commit = "7cec1bd952c59e434848c98849bf013362301468"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_sensor_msgs/1.1.1-1"]
+commit = "45539a344cff947a90647725372f97aaa9d3f58d"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_sensor_msgs/1.2.0-1"]
+commit = "91e7814dc9f2709c51f5d2fd4176e90f3bd045b3"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_sensor_msgs/1.2.0-2"]
+commit = "bdb6933f8883d36a3a605bf1a1bf9d5f10d04cc3"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_sensor_msgs/1.3.0-1"]
+commit = "5b22506892455f9a1903d28f19bfc11be1725c68"
+seen = "2026-12-20"
+
+[tags."release/rolling/nao_lola_sensor_msgs/1.3.0-2"]
+commit = "834f6ab0e3c7bcdd04b93d857b1cb8ed7913dc65"
+seen = "2026-12-20"

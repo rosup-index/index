@@ -1,0 +1,65 @@
+url = "https://github.com/ros2-gbp/inverse_dynamics_solver-release.git"
+
+[tags."release/rolling/franka_inria_inverse_dynamics_solver/6.0.1-1"]
+commit = "19bc77d5ca95c5d0ba072a0b0ee1fa9e75ee95e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/franka_inria_inverse_dynamics_solver/6.0.1-2"]
+commit = "d6388bedd7404b57bf4baecc68f373433c69d6bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/franka_inria_inverse_dynamics_solver/6.0.1-3"]
+commit = "2e68596683ee7cff16b91defd85a289f4a94e889"
+seen = "2026-12-20"
+
+[tags."release/rolling/franka_inria_inverse_dynamics_solver/6.0.1-4"]
+commit = "80e4156c12f482381b150de93b12964b613bc40f"
+seen = "2026-12-20"
+
+[tags."release/rolling/inverse_dynamics_solver/6.0.1-1"]
+commit = "dc18345891fdaaaf83f0a6d9fda7372a5f5b836b"
+seen = "2026-12-20"
+
+[tags."release/rolling/inverse_dynamics_solver/6.0.1-2"]
+commit = "b0fb204d502afa33951f3c45f21fe167f89999b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/inverse_dynamics_solver/6.0.1-3"]
+commit = "905bdc645c0cab864398ad48d4652ab94d5b5c72"
+seen = "2026-12-20"
+
+[tags."release/rolling/inverse_dynamics_solver/6.0.1-4"]
+commit = "a4ea303d89a2cf6f8e26d437c96ae32687a99f1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/kdl_inverse_dynamics_solver/6.0.1-1"]
+commit = "71a713aeffb937476e3d7600f9906fd42bbee1fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/kdl_inverse_dynamics_solver/6.0.1-2"]
+commit = "88fb9f654004d15e3f063d915d76d4c8dcd254a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/kdl_inverse_dynamics_solver/6.0.1-3"]
+commit = "fdb1a1143a6a08bdad36adf4c5e324442a01afd1"
+seen = "2026-12-20"
+
+[tags."release/rolling/kdl_inverse_dynamics_solver/6.0.1-4"]
+commit = "1913f9a14917259a251c682421418e9f8cab30df"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur10_inverse_dynamics_solver/6.0.1-1"]
+commit = "9c4261bfeeeac7ae901ae79f072bd5f8a2291a4a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur10_inverse_dynamics_solver/6.0.1-2"]
+commit = "e6bb99ed3cdac6c9574334bb259b376639509abf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur10_inverse_dynamics_solver/6.0.1-3"]
+commit = "4e680b280ac22b5613c4b03f85b8cf25dd352c02"
+seen = "2026-12-20"
+
+[tags."release/rolling/ur10_inverse_dynamics_solver/6.0.1-4"]
+commit = "4c30b1f6ac0c5b6eebb32fe9a1146a23fb877af7"
+seen = "2026-12-20"

@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/grid_map-release.git"
+
+[tags."release/kilted/grid_map/2.4.0-1"]
+commit = "ec5658b3868c56e6aafe257f2cc6ebc063c0f7de"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_cmake_helpers/2.4.0-1"]
+commit = "2e92e337caedf716bdc4aa6d53d0319332724506"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_core/2.4.0-1"]
+commit = "ae38516d9c273e82e26bf79e1790f5feb33a857c"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_costmap_2d/2.4.0-1"]
+commit = "b916852482369065e3cfe37f6cae16b95e7de90f"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_cv/2.4.0-1"]
+commit = "1c814bd4cee60e3946f1c5f6995fe0c90b51b74a"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_demos/2.4.0-1"]
+commit = "3ea9c214bdfb0245f6b2f2127dbbbc119f9a0915"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_filters/2.4.0-1"]
+commit = "ee5caf862d7d286a278aa52f67b5b96421c8d141"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_loader/2.4.0-1"]
+commit = "715a491c446d16bcbdb4fc320086655809508f0b"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_msgs/2.4.0-1"]
+commit = "cc10df26dc084af869272ae4a3a05823c23c21d8"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_octomap/2.4.0-1"]
+commit = "20fde23bdad753f078f6b78b1f5a53b14bd8a904"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_pcl/2.4.0-1"]
+commit = "c366d79e44fc81ab6edf9a726c40e9da20dbc758"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_ros/2.4.0-1"]
+commit = "4e9c32faa03d1db7ca43b3f77492c05f10a74ddc"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_rviz_plugin/2.4.0-1"]
+commit = "1c6107246e7f69741ca6e5e2238e6e43f7832f01"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_sdf/2.4.0-1"]
+commit = "96b23012e01ef7823275461b15d19a91d865018d"
+seen = "2026-12-20"
+
+[tags."release/kilted/grid_map_visualization/2.4.0-1"]
+commit = "ad6f36d2201f468c851b43c760b230425a1f4d75"
+seen = "2026-12-20"

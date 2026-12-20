@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/turtlebot3_autorace-release.git"
+
+[tags."release/humble/turtlebot3_autorace/1.2.2-1"]
+commit = "6a082a73d9bfa77cfa25bd6b330e6f83226f5732"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_autorace_camera/1.2.2-1"]
+commit = "07b001c02f73f631e4a779405ece61381b1be3a1"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_autorace_detect/1.2.2-1"]
+commit = "3bb0833283b97b8ba2b4f8f0b7097baf3fcc3289"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_autorace_mission/1.2.2-1"]
+commit = "9738d9a1dc353712f4334d3a4cf418dc2593ea77"
+seen = "2026-12-20"

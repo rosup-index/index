@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/perception_pcl-release.git"
+
+[tags."release/lyrical/pcl_conversions/2.10.0-1"]
+commit = "2a8ac05d75be47155a71e712abc1774c109f8762"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pcl_conversions/2.11.0-1"]
+commit = "3dcdd93c7819bc1e865f27966914a9220e723623"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pcl_conversions/2.8.0-3"]
+commit = "3c982c85699cf7e819b3bb64a0903c8cc4034408"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pcl_conversions/2.9.0-1"]
+commit = "55a56310eea6484398220c28964b5f4e61dae3ea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pcl_ros/2.10.0-1"]
+commit = "ab3011a9804ea15a05fc7e0a4321a4efa9bf81a3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pcl_ros/2.11.0-1"]
+commit = "2e46e8174efd7cccd6e3c9e633ad4ae9310234a0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pcl_ros/2.8.0-3"]
+commit = "d173788989f6966f344fb1b39860445998e8570f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pcl_ros/2.9.0-1"]
+commit = "f0bad0d9bf90bf7b48c33148cab148e0fdd025e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/perception_pcl/2.10.0-1"]
+commit = "f25958b9e05809169d7a1e2083d6d086c08e8657"
+seen = "2026-12-20"
+
+[tags."release/lyrical/perception_pcl/2.11.0-1"]
+commit = "789d565e213edb0db33305495eec00505e961910"
+seen = "2026-12-20"
+
+[tags."release/lyrical/perception_pcl/2.8.0-3"]
+commit = "07753cb6816bedb2aab510b7489529716b1e197e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/perception_pcl/2.9.0-1"]
+commit = "9647f01c118c0602f1defbdcd3a81284b7f99fd9"
+seen = "2026-12-20"

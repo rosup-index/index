@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/compass-release.git"
+
+[tags."release/kilted/compass_conversions/3.0.1-1"]
+commit = "2f2902afdc73debc22b2b6f8211c060eaecfd7c1"
+seen = "2026-12-20"
+
+[tags."release/kilted/compass_conversions/3.0.2-1"]
+commit = "1ef81bdc919d290f4f325d7cf39dd9ab565367ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/compass_conversions/4.0.1-1"]
+commit = "96332ec9868f89426fc841d92be018f0f2ce4765"
+seen = "2026-12-20"
+
+[tags."release/kilted/compass_interfaces/3.0.1-1"]
+commit = "59c0e91ed77b2e7130cf8d5fdec8b4cc329b56ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/compass_interfaces/3.0.2-1"]
+commit = "fc4faa5b56c3bfa70ee0e3b4efdc072b9d36216d"
+seen = "2026-12-20"
+
+[tags."release/kilted/compass_interfaces/4.0.1-1"]
+commit = "ff6d061d3e7755b94f7d1d09d432eac547dd57ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/magnetic_model/3.0.1-1"]
+commit = "0201b35f9283bd18119289d06ae517fa8deed214"
+seen = "2026-12-20"
+
+[tags."release/kilted/magnetic_model/3.0.2-1"]
+commit = "2e71ce51b500e6f912e55f4122aae4c70798fd0a"
+seen = "2026-12-20"
+
+[tags."release/kilted/magnetic_model/4.0.1-1"]
+commit = "366e4258ae41ce6517c877e0427e0afcdea3f96e"
+seen = "2026-12-20"
+
+[tags."release/kilted/magnetometer_compass/3.0.1-1"]
+commit = "bca8546bca4b8b1546539c5976a6f0c9b97a1b82"
+seen = "2026-12-20"
+
+[tags."release/kilted/magnetometer_compass/3.0.2-1"]
+commit = "e471d5a67a5785ae54f601ae44dba2e89ea62a87"
+seen = "2026-12-20"
+
+[tags."release/kilted/magnetometer_compass/4.0.1-1"]
+commit = "f2e57dd17dd2f47865e41386caa59d778820d66c"
+seen = "2026-12-20"
+
+[tags."release/kilted/magnetometer_pipeline/3.0.1-1"]
+commit = "e3e7d01541cfd43ef9a50bb055cdeb1a2e3c7bd9"
+seen = "2026-12-20"
+
+[tags."release/kilted/magnetometer_pipeline/3.0.2-1"]
+commit = "51b184a296d2013f4ad20a9932f22a35d923d87f"
+seen = "2026-12-20"
+
+[tags."release/kilted/magnetometer_pipeline/4.0.1-1"]
+commit = "10489521014c6aaf2e0c4ff2d12156552ad23a4e"
+seen = "2026-12-20"

@@ -1,0 +1,289 @@
+url = "https://github.com/ros2-gbp/move_base_flex-release.git"
+
+[tags."release/humble/mbf_abstract_core/1.0.1-1"]
+commit = "8605b3ec28f40ada01a5396b845c9ca0770b9c07"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_core/1.0.1-2"]
+commit = "9f9d02b818a1860010f7fe22f68c7ed63f345c09"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_core/1.0.2-1"]
+commit = "725506597b54a342a30685d85ff756b53a7537d5"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_core/1.0.3-1"]
+commit = "b6bf63e666650f1f221cd91d3b854854769c7636"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_core/1.0.4-1"]
+commit = "7cfc9a59099096bc6b52535c83e40e36a19d21da"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_core/1.0.5-1"]
+commit = "780c2a75587d42fc679bacb310e8f4c5062a2b83"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_core/1.2.0-1"]
+commit = "d6ccd94401dac5343ef44445cb23296661b517a8"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_core/1.2.1-1"]
+commit = "2970088dfbc57542812045884d283766169d9e3e"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_nav/1.0.1-1"]
+commit = "7656a28622a19fdec8761a6520934e123df34cea"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_nav/1.0.1-2"]
+commit = "015f34a1fb34872b212baec892f49de02e99f8ec"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_nav/1.0.2-1"]
+commit = "37e9cf27014d092110b44d8b0278bec1a80baf7e"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_nav/1.0.3-1"]
+commit = "beb3a2016a8c6371ad5ac835eb0afb872c390374"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_nav/1.0.4-1"]
+commit = "404535df3147e9b556e167fc17f615cae0a391a9"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_nav/1.0.5-1"]
+commit = "af5e4fdf5599f6f6a4cc1d4d08234d63220ed749"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_nav/1.2.0-1"]
+commit = "31ccf333cb18dcbe0ecf91d6e755b64fe78d072e"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_abstract_nav/1.2.1-1"]
+commit = "f1dfe845475abc81837b8b25c15153d2c471bf67"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_msgs/1.0.1-1"]
+commit = "135de1c14be38edec2ee2a7093d32dc86d6b94ff"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_msgs/1.0.1-2"]
+commit = "b721bcfcff61b89e55ae972f3576f15d1bc74f4c"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_msgs/1.0.2-1"]
+commit = "876e10a0caaae2f18623f247774df099c9025c38"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_msgs/1.0.3-1"]
+commit = "d2b0e509cd1df489247dcc1f5a102e682768b2f9"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_msgs/1.0.4-1"]
+commit = "724640013bc6cae62eef49bb6890a3c22684aaa6"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_msgs/1.0.5-1"]
+commit = "b447438227e5a95d10dbb3b91e27ee9fa8e37337"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_msgs/1.2.0-1"]
+commit = "7e713f357bb0878bfb56f2063f1a999afeee6fd0"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_msgs/1.2.1-1"]
+commit = "3b0c938b92d0924fbbbbdfda71bc0e962a7a63e5"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_core/1.0.1-1"]
+commit = "a357bdba4f75a9f6fd722f51eb2b2805d3d22cfa"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_core/1.0.1-2"]
+commit = "9c9dbd5a53e99be9fd1b038c95c8e6093c6a6dd8"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_core/1.0.2-1"]
+commit = "495af0e0b962626b3034f8142796b40ffd10bdbb"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_core/1.0.3-1"]
+commit = "e657b5b416c91dcf2aebba4f69286063bfce0dc5"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_core/1.0.4-1"]
+commit = "2b677307ee991c285b674b84d19b5c5aaee88eda"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_core/1.0.5-1"]
+commit = "1e72d5ab7c913525918573ee172cac8e31eb0d62"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_core/1.2.0-1"]
+commit = "a3573e12f00a7aa5d79163d3226f0caae9cd2bb0"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_core/1.2.1-1"]
+commit = "022f29130903a304667805383aaa165ebdf75584"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_nav/1.0.1-1"]
+commit = "d3986c9918059df84166443f671640046ac86e94"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_nav/1.0.1-2"]
+commit = "cbb7969ce03dfa73062f26f4f817f489d6f5e0c8"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_nav/1.0.2-1"]
+commit = "62adc9b116093a7f3a1c1883bd6395019c81c95d"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_nav/1.0.3-1"]
+commit = "39812e2beeff23af257f44ba56b5d2ae39fc1839"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_nav/1.0.4-1"]
+commit = "b36626f1171f25a034cc35d1db1a3d73f98bb628"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_nav/1.0.5-1"]
+commit = "973f579c4e5bcc3fafe743cb5139d594a002c1ef"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_nav/1.2.0-1"]
+commit = "bdb394e890a138e1e1649b442b6e88fa7892b0a1"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_simple_nav/1.2.1-1"]
+commit = "ea593b26f82f269a0d5ddd2b068162c960d3aae1"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_test_utility/1.0.1-1"]
+commit = "6274a6fdd572db2499c57cbf094f72a267b3f143"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_test_utility/1.0.1-2"]
+commit = "85a22d5669eea28d8b297819eb787fa7b96962a2"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_test_utility/1.0.2-1"]
+commit = "29ff7d6a4fe97a1acdf949334c1b4d2339f33403"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_test_utility/1.0.3-1"]
+commit = "de51d1e2c61853c93447ab651577d7d54af18fc8"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_test_utility/1.0.4-1"]
+commit = "e962acbcf36ee6bd6ab3514b7e9dff0f9472ca24"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_test_utility/1.0.5-1"]
+commit = "d28ebb52bc649ffbb321a225dabe4afc070c5c41"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_test_utility/1.2.0-1"]
+commit = "8eada3edc7147e30dee914b60b04d9ca2dcea66f"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_test_utility/1.2.1-1"]
+commit = "bb7b1e48d135e3e8d9a7a6702d5bba84311235b1"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_utility/1.0.1-1"]
+commit = "2e0ca7783de248394352746daf258406560a5908"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_utility/1.0.1-2"]
+commit = "9f21a1d0ecc6674fa29a7067d8ee2214961895c5"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_utility/1.0.2-1"]
+commit = "66abdbe1b1233847adef5f3a7a4f6a74e9a9e1e5"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_utility/1.0.3-1"]
+commit = "4ee35cfc5dea811c89d95322a4957eff1c548853"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_utility/1.0.4-1"]
+commit = "bdaa813cba2f50c43103f5c32455967844cc4afe"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_utility/1.0.5-1"]
+commit = "d9c4d9630834a7d8e1fa09f23cf1e0f5fd4a1ea5"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_utility/1.2.0-1"]
+commit = "57819141b5b4123471fb293d2ce7452184e64e2a"
+seen = "2026-12-20"
+
+[tags."release/humble/mbf_utility/1.2.1-1"]
+commit = "78f7bf9b813a44f33924ce7e09d3828883e42729"
+seen = "2026-12-20"
+
+[tags."release/humble/move_base_flex/1.0.1-1"]
+commit = "b8f05380ae49c5964851366ba7eb6c9f5057e376"
+seen = "2026-12-20"
+
+[tags."release/humble/move_base_flex/1.0.1-2"]
+commit = "1c89d8ff35d957a908e00791dbdd10dd03e8ea93"
+seen = "2026-12-20"
+
+[tags."release/humble/move_base_flex/1.0.2-1"]
+commit = "0d6e260f67b5b19fbd7f329fd4084b29f7c46b77"
+seen = "2026-12-20"
+
+[tags."release/humble/move_base_flex/1.0.3-1"]
+commit = "2d866cdd0cebfb96c94ebf34242fbbd5d757e44c"
+seen = "2026-12-20"
+
+[tags."release/humble/move_base_flex/1.0.4-1"]
+commit = "2a002ba722e442bef3811c1625bb7ac7d0846f01"
+seen = "2026-12-20"
+
+[tags."release/humble/move_base_flex/1.0.5-1"]
+commit = "8150c93416bd58092962ade73d4eda2d792282a7"
+seen = "2026-12-20"
+
+[tags."release/humble/move_base_flex/1.2.0-1"]
+commit = "0ba7c33d9c4b9bcbb1a22554516e97f4f08ce639"
+seen = "2026-12-20"
+
+[tags."release/humble/move_base_flex/1.2.1-1"]
+commit = "e4a91fd1cb5af61b1c3f662a15b107df9c585db8"
+seen = "2026-12-20"
+
+[tags."release/humble/rviz_mbf_plugins/1.0.1-1"]
+commit = "c598fa6bdc15d0229094ea5e0d16d53c582d0236"
+seen = "2026-12-20"
+
+[tags."release/humble/rviz_mbf_plugins/1.0.1-2"]
+commit = "cbf4512c69e05908e6162c19410fe9610e72bdb1"
+seen = "2026-12-20"
+
+[tags."release/humble/rviz_mbf_plugins/1.0.2-1"]
+commit = "eac3e5055d0c0054ccc5c048f831f28e14757501"
+seen = "2026-12-20"
+
+[tags."release/humble/rviz_mbf_plugins/1.0.3-1"]
+commit = "5e69baf64b1a7492f2594f7d9522b3d354078874"
+seen = "2026-12-20"
+
+[tags."release/humble/rviz_mbf_plugins/1.0.4-1"]
+commit = "0a3442739b68f4df72537f1539ddd4a9914a61e0"
+seen = "2026-12-20"
+
+[tags."release/humble/rviz_mbf_plugins/1.0.5-1"]
+commit = "4c670149d2528a63440447c15a63a398c0cbea8f"
+seen = "2026-12-20"
+
+[tags."release/humble/rviz_mbf_plugins/1.2.0-1"]
+commit = "c4d502276eea8383508e580dc133b0918af77273"
+seen = "2026-12-20"
+
+[tags."release/humble/rviz_mbf_plugins/1.2.1-1"]
+commit = "74618fab7fb17bc7dd8e6930e8fba37bece3677f"
+seen = "2026-12-20"

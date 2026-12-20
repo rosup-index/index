@@ -1,0 +1,113 @@
+url = "https://github.com/ros2-gbp/rosbridge_suite-release.git"
+
+[tags."release/lyrical/rosapi/4.1.0-3"]
+commit = "c11d5517519764dc858c59c398f9c22d0f6949e7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosapi/4.2.0-1"]
+commit = "c3403eb0c8c5ca70eb2cae8e408b1f8495e2211a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosapi/4.2.1-1"]
+commit = "0a95d89db44dd9b736cb0e9dab14f20ee598c25b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosapi/4.3.0-1"]
+commit = "c2207cc41a25af49a602a6172a4e15f72dc5ea65"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosapi_msgs/4.1.0-3"]
+commit = "159bb7f40ed6046c06cc7aaf66bef09dc42f5b08"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosapi_msgs/4.2.0-1"]
+commit = "8045ddad3a086ad3b97a4af3130880a826cfc585"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosapi_msgs/4.2.1-1"]
+commit = "25a6b80fb92eccd96d418e1e98784484c67c7f0b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosapi_msgs/4.3.0-1"]
+commit = "e8777d90097e65402c8f6fbb84c51c19b14200f8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_library/4.1.0-3"]
+commit = "bc09f9297c0a5be5b16057bc40b0ca427d09bef8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_library/4.2.0-1"]
+commit = "2c457789e411e64a91666cca7beef8dc773d9d54"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_library/4.2.1-1"]
+commit = "56d8e01e025cd520a24c066f9d6b7678d7f51ae7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_library/4.3.0-1"]
+commit = "a9505fd8550d91d09ddbe82d6ba753e5a7101a98"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_msgs/4.1.0-3"]
+commit = "5b6cb7ffdc23090cd717b3916a8dd4568fefa518"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_msgs/4.2.0-1"]
+commit = "0f25072900723c61513e26cf6c8a0642b35f8965"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_msgs/4.2.1-1"]
+commit = "49723d888bfde97746f83b656ba3bb343f57a787"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_msgs/4.3.0-1"]
+commit = "6e33341f238698331351414feaa2a52b18d9c2a9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_server/4.1.0-3"]
+commit = "54a88b339cccbe24cc502912a69f82b66c4f212c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_server/4.2.0-1"]
+commit = "7fcb62f7266f1b4e350114737fa3fabd0c64e9d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_server/4.2.1-1"]
+commit = "cf5b55d9b20320c6b27172bb52c790c7eaf8b468"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_server/4.3.0-1"]
+commit = "08d174c1a4b043c7fc8cc3408cf851e67211c267"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_suite/4.1.0-3"]
+commit = "0c86d0faa4bab7f7ee4079f76caa734c7bbe0ce4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_suite/4.2.0-1"]
+commit = "f23f8ad36a8ca503d464526e6d98274fe294e1ae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_suite/4.2.1-1"]
+commit = "71020d7221ed1887e45048bba2b1dac26d7e7547"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_suite/4.3.0-1"]
+commit = "e8b830bcbc479bc8eb615d3efa5182f7df2a599d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_test_msgs/4.1.0-3"]
+commit = "17685c30d4e7e2af802112a24a95faeeaaffb952"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_test_msgs/4.2.0-1"]
+commit = "21188cb9b84d015ae3a595037fd61b2cfbe1f496"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_test_msgs/4.2.1-1"]
+commit = "46e0db2d370dfd69f192a05591f5c35af80abe44"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbridge_test_msgs/4.3.0-1"]
+commit = "13990bfa373c427f0298df19bbba640d5b7d4bee"
+seen = "2026-12-20"

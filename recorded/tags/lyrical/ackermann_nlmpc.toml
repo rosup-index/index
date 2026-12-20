@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/ackmerann_nlmpc-release.git"
+
+[tags."release/lyrical/ackermann_nlmpc/1.0.3-3"]
+commit = "f3c1afc478b9e0cb5e2dff109d1d68753ed89ed8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ackermann_nlmpc_msgs/1.0.3-3"]
+commit = "faa96bc66cd6c663b633b6ed7e17aaf6a1fc04c4"
+seen = "2026-12-20"

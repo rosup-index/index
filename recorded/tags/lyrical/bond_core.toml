@@ -1,0 +1,21 @@
+url = "https://github.com/ros2-gbp/bond_core-release.git"
+
+[tags."release/lyrical/bond/4.4.0-3"]
+commit = "ea560b7060f3d0e15c2ffbafb1eedaec562da751"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bond_core/4.4.0-3"]
+commit = "49f8910ab8a32d16e2cb77b56f92098017442d23"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bondcpp/4.4.0-3"]
+commit = "cd8ff8dcf023f289eed1284aee10319b509daab5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/bondpy/4.4.0-3"]
+commit = "b614f679eb5fb51967bdffd36267ac50f7161cb2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/smclib/4.4.0-3"]
+commit = "bc2db84527cf0ba67fb4f7960d8f03603e28cd85"
+seen = "2026-12-20"

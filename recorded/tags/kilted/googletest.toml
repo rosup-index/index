@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/googletest-release.git"
+
+[tags."release/kilted/gmock_vendor/1.15.1-2"]
+commit = "db29c69c20d339a90d8c026095030ba0c6111c4f"
+seen = "2026-12-20"
+
+[tags."release/kilted/gtest_vendor/1.15.1-2"]
+commit = "476402cf5c65d7d09c78021b2ea0055a8a7684de"
+seen = "2026-12-20"

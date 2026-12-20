@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/turtlebot3_simulations-release.git"
+
+[tags."release/lyrical/turtlebot3_fake_node/2.3.7-3"]
+commit = "975c28e84185f4bb7476b9c51136170af22ef2e5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_gazebo/2.3.7-3"]
+commit = "2a051e93357d0d7e3d07aabf2e51f70425cb51ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/turtlebot3_simulations/2.3.7-3"]
+commit = "ebb7a68e8fd4b80bdc0b069b1774fe52dcf133d1"
+seen = "2026-12-20"

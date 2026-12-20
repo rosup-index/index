@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/vision_msgs-release.git"
+
+[tags."release/lyrical/vision_msgs/4.2.0-3"]
+commit = "884d57b1414caafb89666d4e825a5c0f62f10ff3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/vision_msgs/4.3.0-1"]
+commit = "f4a825e78541d41613dc2774317e3fbee4d5aa9b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/vision_msgs_rviz_plugins/4.2.0-3"]
+commit = "1117aa690ddd7e158d10e3a38e7f4841e7be80e6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/vision_msgs_rviz_plugins/4.3.0-1"]
+commit = "b1b31d7b42a1eb62b5e98c7bb039e1393ca2127b"
+seen = "2026-12-20"

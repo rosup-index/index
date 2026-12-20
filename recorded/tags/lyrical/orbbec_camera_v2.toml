@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/orbbec_camera_v2-release.git"
+
+[tags."release/lyrical/orbbec_camera/2.10.6-1"]
+commit = "0546733694e1234c9827346eaf2c8480528a08f5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/orbbec_camera/2.10.7-1"]
+commit = "afd9b5b2c0298548384da43a1feb5ce5469d2d55"
+seen = "2026-12-20"
+
+[tags."release/lyrical/orbbec_camera_msgs/2.10.6-1"]
+commit = "11b2c600b7a17f6d4935df0c324af131053773ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/orbbec_camera_msgs/2.10.7-1"]
+commit = "e60d6476d12fe586499dd5adefb99c357e39ae4e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/orbbec_description/2.10.6-1"]
+commit = "02c3833dfc18695a8b89bf19a7120e3280d1e226"
+seen = "2026-12-20"
+
+[tags."release/lyrical/orbbec_description/2.10.7-1"]
+commit = "4462a77429e63968f6d72d0442e13c491299c460"
+seen = "2026-12-20"

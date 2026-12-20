@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/dynamixel_workbench-release.git"
+
+[tags."release/kilted/dynamixel_workbench/2.2.4-2"]
+commit = "a31d1ea2a695b125d0495eb29b17d108577b3431"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynamixel_workbench_toolbox/2.2.4-2"]
+commit = "424bff9e24b66243022ce17014ae85d18ddd856e"
+seen = "2026-12-20"

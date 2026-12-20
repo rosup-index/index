@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-425j-4pc4-9rf5",
+  "modified": "2026-11-25T08:10:36Z",
+  "published": "2026-11-25T08:10:36Z",
+  "summary": "Out-of-bounds read and write in multi-dimensional `memory` members and array copies",
+  "details": "Notes: The vulnerable code is in the core library's multi-dimensional memory request handling and array copy\nfunctions, used by every binding's multi-dimensional memory service and client support. Part of it is a C++ template\nin the public header `DataTypes.h`, so C++ applications must be **rebuilt** against the 1.3.0 headers; updating only\nthe shared library is not enough. The Debian/Ubuntu packages `robotraconteur` and `python3-robotraconteur` are built\nfrom the same source and are affected. The affected code was confirmed in every release tag checked, back to v0.9.0\n(2019).\n\n## Severity\n\n**Critical, CVSS 3.1 9.8** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H`\n\n- PR:N: a service without user authentication accepts a client session from any peer that can connect. For a service\n  that requires authentication the score is 8.8 (`PR:L`).\n- C/I/A:H: a crafted request makes the service copy outside its buffers: heap memory can be read back by the client,\n  heap memory is overwritten, or the service crashes.\n- The service must expose a multi-dimensional `memory` member. That is a property of the target, so AC is L.\n\n## Weaknesses\n\n- CWE-190: Integer Overflow or Wraparound\n- CWE-787: Out-of-bounds Write\n- CWE-125: Out-of-bounds Read\n\n## Description\n\nMulti-dimensional `memory` members (`MultiDimArrayMemory<T>` and its pod and namedarray variants) take a start\nposition and count per dimension from the client, and for writes a multi-dimensional array (dimensions plus data).\nThree checks were missing or could wrap:\n\n- the per-dimension range check `pos + count > dims` was computed in 32 bits and could wrap;\n- the service computed the number of elements to allocate for a read as an unchecked 32-bit product of the counts,\n  so a very large request could produce a 1-element buffer labeled with huge dimensions;\n- nothing checked that a received array's data length matched its declared dimensions before the sub-array copy\n  functions (`RetrieveSubArray`, `AssignSubArray`) used them.\n\nA crafted read made the service read outside its array and write past the 1-element buffer (crash or heap\ncorruption). A crafted write with dimensions larger than its data made the service read past the received data and\nstore that heap memory into the memory, where the client could read it back. In the other direction, a malicious\nservice can return a read result whose data is shorter than its dimensions; a client copying it into its buffer\nthen reads past the end of the received array.\n\nWho can trigger it: any client that can open a session to a service with a multi-dimensional `memory` member; or a\nservice that a client reads multi-dimensional memory from.\n\n## Workarounds\n\n- Do not expose services with `memory` members to untrusted networks; restrict access with a firewall.\n- Require user authentication on the service. This limits who can attack but does not fix the bug.\n- Only connect clients to trusted services.\n\n## Fix\n\n1.3.0 computes the range checks and element counts in 64 bits, rejects dimensions whose element count does not fit\nin 32 bits, and checks an array's data length against its dimensions before every sub-array copy. Invalid requests\nare answered with an invalid-argument error.\n\nFix commit:\n\n- [`45e5b778bb`](https://github.com/robotraconteur/robotraconteur/commit/45e5b778bbaaf0610d8a0da2a799c06912a1d265) \"Check MultiDimArray memory copy ranges with 64-bit arithmetic\"\n\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-425j-4pc4-9rf5"
+    }
+  ]
+}

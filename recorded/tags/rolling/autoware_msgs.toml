@@ -1,0 +1,425 @@
+url = "https://github.com/ros2-gbp/autoware_msgs-release.git"
+
+[tags."release/rolling/autoware_common_msgs/1.1.0-1"]
+commit = "26f428821af86bf4de7dbf5e49be473068407741"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_common_msgs/1.11.0-1"]
+commit = "f7d1e2128f428e33224caa838199d9594929a3db"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_common_msgs/1.11.0-2"]
+commit = "72f859b7f3b345403cf8355c710b9ee2165e0867"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_common_msgs/1.12.0-1"]
+commit = "b6865c280d3ba475d054d1980accae45059b1d30"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_common_msgs/1.2.0-1"]
+commit = "a56633cf986a0448c503d5060e3a5ee036330417"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_common_msgs/1.3.0-1"]
+commit = "3201e60af2163aefa0bf0e43042995efc9fdacf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_common_msgs/1.4.0-1"]
+commit = "cf8aaaa7956ca044c216981fccd973d17bf171bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_common_msgs/1.6.0-1"]
+commit = "7e791eefc9cd56b5ffb32eb5d92a4c8d48636cf6"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_common_msgs/1.7.0-1"]
+commit = "7438f1bc5db04aa2737d0b78eff0dba813f7ec24"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_common_msgs/1.8.0-1"]
+commit = "443ff99d6b84d08ab249d53c1f7aaf1777420c3c"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_control_msgs/1.1.0-1"]
+commit = "3e93b73ae267aadd681c6b290c207c713648a02f"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_control_msgs/1.11.0-1"]
+commit = "49e93117bc96e1a89d6f34bdefad64cb39b12e65"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_control_msgs/1.11.0-2"]
+commit = "da1a6b26b39ee49b8e6aad031dd918b12071f11b"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_control_msgs/1.12.0-1"]
+commit = "8630f4f2e85b966726c4293b0646347b82d70b4c"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_control_msgs/1.2.0-1"]
+commit = "92e0232aa6283fe88e6110fcf13b42b6ddbac394"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_control_msgs/1.3.0-1"]
+commit = "ae650c663e62d6ef0054f9da4877b3624abe1f19"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_control_msgs/1.4.0-1"]
+commit = "7f65a99a3b03a81cc56cd7d45b30429b51a7c554"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_control_msgs/1.6.0-1"]
+commit = "0817ed3ec465521ddf394c11042f391feaf8e06b"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_control_msgs/1.7.0-1"]
+commit = "c4201922a0cd514ed261eb6c7104bbff1d2674d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_control_msgs/1.8.0-1"]
+commit = "f948c6c49a527dad778ec1ca5242ac7ce5d3ed10"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_localization_msgs/1.1.0-1"]
+commit = "9eab6e7e04ec04f6fef6a4a6c15e87baad8e8591"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_localization_msgs/1.11.0-1"]
+commit = "28495ae7516833b501c88f22f090b71cc84b320f"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_localization_msgs/1.11.0-2"]
+commit = "86910a74468091c34b4296e67f39dc070cd40669"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_localization_msgs/1.12.0-1"]
+commit = "b89f11b67850dd9fb5736c422c4c8731df8156c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_localization_msgs/1.2.0-1"]
+commit = "9b8ffb53dab7bc5194ce33b78be56667c90aa15e"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_localization_msgs/1.3.0-1"]
+commit = "96924f1a579ce103ef9e74a7a42c4eb26b388ee2"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_localization_msgs/1.4.0-1"]
+commit = "e191c602fc05c44e3ec3b665d86f9052071c49a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_localization_msgs/1.6.0-1"]
+commit = "485b27e9fc87f0132d788a6e6cb0fa501ae68762"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_localization_msgs/1.7.0-1"]
+commit = "a2817f3ac2d104b0f26d8b2eaa8060a360d3ddaf"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_localization_msgs/1.8.0-1"]
+commit = "d94aeca71bc3845dea0399b27f1e0e9304eb2007"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_map_msgs/1.1.0-1"]
+commit = "aab0e768daeef2164960cbca7277b82fca2d7d84"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_map_msgs/1.11.0-1"]
+commit = "492c0bd1f40ebfee31ddbd4bd41ed8785c5ee852"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_map_msgs/1.11.0-2"]
+commit = "5a0e8f7e86067a9d54f51fcca18517cb92bdaa79"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_map_msgs/1.12.0-1"]
+commit = "0cd9d7b1ac34484985f813dd34221f94af46e439"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_map_msgs/1.2.0-1"]
+commit = "0a0e2d0f021a5a0164ce01826a45f16e24fb4ae8"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_map_msgs/1.3.0-1"]
+commit = "d895beb451c589e01bb7a0be9815d9830f7b2748"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_map_msgs/1.4.0-1"]
+commit = "1aca8ef2a645eeabeb958c1ac9b579a1097f393b"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_map_msgs/1.6.0-1"]
+commit = "8c4a44565c917280f5b2640c5ff50479929351b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_map_msgs/1.7.0-1"]
+commit = "5c6d66e6055688a8eda8545c8c50d00d9f66b4ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_map_msgs/1.8.0-1"]
+commit = "c793f6e0a80f137a6671527df8fec96acc6b9a38"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_msgs/1.11.0-1"]
+commit = "19851630361fc4dcf64442eb192700d4068c690b"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_msgs/1.11.0-2"]
+commit = "944f7c985e10d3760af6ffb6ef56c0d50b8930e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_msgs/1.12.0-1"]
+commit = "47deafb7f6cafebaacf6f57b33e94714b7b40a21"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_msgs/1.6.0-1"]
+commit = "169929011c6db7799400e2e8ce9b98f53b4b859a"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_msgs/1.7.0-1"]
+commit = "fddc1e564adee63ba632efa683a5eb61d50e6d7a"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_msgs/1.8.0-1"]
+commit = "5599697b4d2e4c3daf82e7c4a0bd3ac70cced510"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_perception_msgs/1.1.0-1"]
+commit = "ca4c5775fb6c55b5bb1257c38c8a53af6e2ffb0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_perception_msgs/1.11.0-1"]
+commit = "fa295c616ca7ee19ef059b9a33646d6196061bac"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_perception_msgs/1.11.0-2"]
+commit = "895b21efeab851a4da2e2871b89ce4fe8b8edda6"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_perception_msgs/1.12.0-1"]
+commit = "a89313841227b445d6448b908dcfe9de63b0adf1"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_perception_msgs/1.2.0-1"]
+commit = "fa4488eb9a4633fb5f8496698a5d61f2989645bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_perception_msgs/1.3.0-1"]
+commit = "29e3d91b73d6af2c6f6c9533b3185cf63d1a87ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_perception_msgs/1.4.0-1"]
+commit = "10877dd346ab5408ae6317e522882b4d0b993601"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_perception_msgs/1.6.0-1"]
+commit = "79f0dbdc958af3aa3fc658b72ea5ec8bca727a7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_perception_msgs/1.7.0-1"]
+commit = "68a9717e7ed26be08debd1a2ca87f7342eec2ce1"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_perception_msgs/1.8.0-1"]
+commit = "4607e8243f866c5829e53a0bd327c8825d7037e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_planning_msgs/1.1.0-1"]
+commit = "eb99e473620f479a307c633624ee01a7705a7390"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_planning_msgs/1.11.0-1"]
+commit = "3d049284b0d71fa0c52679dc567a615a450ef088"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_planning_msgs/1.11.0-2"]
+commit = "9bc28013cde44b57f3653ffd27fc50418419d9d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_planning_msgs/1.12.0-1"]
+commit = "eca56353a20234c52895d25473c0acf07a064b85"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_planning_msgs/1.2.0-1"]
+commit = "f4b4678558c4847c87a9571becb76561071820f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_planning_msgs/1.3.0-1"]
+commit = "3c2fbe91d05c320d9b9e5a060127878c8aa1294c"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_planning_msgs/1.4.0-1"]
+commit = "d3a311e1bb76222fa627b227a644dc264b787126"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_planning_msgs/1.6.0-1"]
+commit = "fba222d2eede4ae49cd93a5133b72ea2e4c8ca3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_planning_msgs/1.7.0-1"]
+commit = "23bc701b5b2411f2760847602c14d8a044b1e9c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_planning_msgs/1.8.0-1"]
+commit = "d95636c45ce15cdd518850fea897a70883933adb"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_sensing_msgs/1.1.0-1"]
+commit = "788d2f03f7032f1acc81b4ada0cdf7c99436ae3b"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_sensing_msgs/1.11.0-1"]
+commit = "c64e4b72de1af08c05bd8b8fe5334321f1955788"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_sensing_msgs/1.11.0-2"]
+commit = "82dedb7056a9e0f19480f300aa37bf14db7e963f"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_sensing_msgs/1.12.0-1"]
+commit = "1a9921926f499d9d4c3d6b2ed12400ada6bf22ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_sensing_msgs/1.2.0-1"]
+commit = "07d7896ae16b87900b84a4d2275451aa6c0fd974"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_sensing_msgs/1.3.0-1"]
+commit = "f83a3384554720cf94f888585a0774b29f39fc43"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_sensing_msgs/1.4.0-1"]
+commit = "9102ad381a16d2f8b9ed9b8bda61163e47f4999b"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_sensing_msgs/1.6.0-1"]
+commit = "13b8122f6983ce83c2aeb8c1f37c47853b4c2369"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_sensing_msgs/1.7.0-1"]
+commit = "50bc5705fff6dd46f7ab4a8595a60138574ed100"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_sensing_msgs/1.8.0-1"]
+commit = "ac8e4e0cd4bd27f8648a8b133d3d19f91c2fb9c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_simulation_msgs/1.12.0-1"]
+commit = "aa93e8728f2293698088af2d49e6d0656134d9f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_system_msgs/1.1.0-1"]
+commit = "0c21e87cb893949350ab5663f97ebfe7a4529850"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_system_msgs/1.11.0-1"]
+commit = "ca3b3675451ea46913873fccb9d7b91fef2050a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_system_msgs/1.11.0-2"]
+commit = "ad417e591363314144ee9b5525ac0a405d30ae1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_system_msgs/1.12.0-1"]
+commit = "56ce31c9367d6ed842eea9f6e3d97e0c482099a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_system_msgs/1.2.0-1"]
+commit = "0bd28ce7ab702bf09924dc33cd4c558f4dd6ce0f"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_system_msgs/1.3.0-1"]
+commit = "53289d622ada0aff50b42b333609d36214c2d937"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_system_msgs/1.4.0-1"]
+commit = "2c2c8da8f380c80d1a806f8d7fa46418e865d0c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_system_msgs/1.6.0-1"]
+commit = "6caa28845111b10bae58a887fce96a8d5e9c01da"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_system_msgs/1.7.0-1"]
+commit = "0e65825cdb0d5708e24dfc4bc128b045d9d725f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_system_msgs/1.8.0-1"]
+commit = "8c4119d0e4859f5110ef5a72835a43d01c7e7dcd"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_v2x_msgs/1.11.0-1"]
+commit = "19fd9b1f0486ffc26ee40e2ebb2d8045e39481d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_v2x_msgs/1.11.0-2"]
+commit = "6e8c26ab1373a4c361470df1237c7c40b6794ede"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_v2x_msgs/1.12.0-1"]
+commit = "db9cf1cc50d43875b1532e21081d06f6dc91d088"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_v2x_msgs/1.2.0-1"]
+commit = "15ffb69d8a61244ec9c37e4a18963dab7dd421ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_v2x_msgs/1.3.0-1"]
+commit = "4a1feca5f3caa96561b2f8a14e39eef0e6e67339"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_v2x_msgs/1.4.0-1"]
+commit = "f2fbb697536962033378af2f1a4560aeb00299a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_v2x_msgs/1.6.0-1"]
+commit = "5bbd9e3b9b40671909f495612f4ec165be7ba199"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_v2x_msgs/1.7.0-1"]
+commit = "2e97e8d8b9673b13f02329a27bbb9a0f3b3b1c89"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_v2x_msgs/1.8.0-1"]
+commit = "08eeefdac0fe4c4cf5936ccd9ad8929962bb6ef4"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_vehicle_msgs/1.1.0-1"]
+commit = "13cec2fa837684eb0dec0135cbbf8f3a6e808cd8"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_vehicle_msgs/1.11.0-1"]
+commit = "ecc4bdf9498d55bd278651f3c4d1e80441ad8611"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_vehicle_msgs/1.11.0-2"]
+commit = "22d65824a3254e8998bfe8081aa88bc5fc3e4cb7"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_vehicle_msgs/1.12.0-1"]
+commit = "cc60d3733ab854dfdbc57a1dde7fa9a304cf0be7"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_vehicle_msgs/1.2.0-1"]
+commit = "4cf299b4cf687e86190073ca0c99b7f63968f430"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_vehicle_msgs/1.3.0-1"]
+commit = "1569126322629695e6642648ff3995bdee9c0c67"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_vehicle_msgs/1.4.0-1"]
+commit = "b50e5433af87183ff4a49d99832f408ccd9034e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_vehicle_msgs/1.6.0-1"]
+commit = "e93458d3fd24251d7959bcbda553539332462b0a"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_vehicle_msgs/1.7.0-1"]
+commit = "196eaa60810827b8fb65bc786978f1a1c3e381c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/autoware_vehicle_msgs/1.8.0-1"]
+commit = "89c6dc541a5a2094efb3ac668fc51779d5fa6afd"
+seen = "2026-12-20"

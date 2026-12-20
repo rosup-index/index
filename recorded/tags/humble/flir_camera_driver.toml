@@ -1,0 +1,345 @@
+url = "https://github.com/ros-drivers-gbp/flir_camera_driver-release.git"
+
+[tags."release/humble/flir_camera_description/2.0.0-1"]
+commit = "78e26f26440dbba0d67a6b0a9952414a178622fb"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.1-1"]
+commit = "cb5d8e8b80affb778b54528c78d3e6580ddd46af"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.2-1"]
+commit = "0cc3d926b0ba8e7aa893515b9729d430dc860678"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.2-2"]
+commit = "e0be7eba5ce394e5e38c22ea4a8f9914a1b308a2"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.2-3"]
+commit = "ff54f48ea8c2d857c3d44a381d63a06722dfa3fc"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.3-1"]
+commit = "7005c576d31127cc5d62c750f24662b08504a8a3"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.4-1"]
+commit = "76bda8bdb9c82eaf1a681b3c27bb389949af39e2"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.5-1"]
+commit = "035be3695539b756b203ae08aea09f2eb298927c"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.6-1"]
+commit = "18a0ab9fe9cfd4079db48ab46c3fc16253f54689"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.7-1"]
+commit = "5231c1a2b2b884687519812da21eefe749932057"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.7-2"]
+commit = "42de5d76a8118e73c6a327fe05349745cdd50155"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.8-1"]
+commit = "f766f394d1efcd16ef85b9e513cdc318fcaa3e39"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.8-2"]
+commit = "112be6166117ce0008ef17bae3c48959d648ebd4"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.0.8-3"]
+commit = "4c53f8be2cd69e46b3255769040b88d50b6fbbf7"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.1.13-1"]
+commit = "71ed9ffab05fccaeedea141b219ce5baba097536"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.1.14-1"]
+commit = "130270d33e00f6d4662fb22f52cb8e2d34930ec6"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.1.15-1"]
+commit = "c34a660862f4d16bc99c8be3a420760ce5c7d254"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.1.16-1"]
+commit = "9d9b2df8fb3dba33f0b60dec144da94474adff34"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/2.1.17-1"]
+commit = "bee35988da7a9d8e57bf07bb36203b83ec2bed53"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/3.0.0-1"]
+commit = "fbc3cb88789a3fa20960c285e607a6357c8e9725"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/3.0.1-1"]
+commit = "fb3ff8bb2119de6faf6c073f3dc46df7d82b7cfa"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/3.0.2-1"]
+commit = "3db6d7c2b867478773e77bc098f4703bd336ab58"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/3.0.3-1"]
+commit = "14bd2aa2acadf9b6ed3bdd70f75059743a32b789"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/3.0.4-1"]
+commit = "2befa144f78b6b4cefcfe07c9f2ffb0afd4c77f1"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_description/3.0.5-1"]
+commit = "a4c6395ebe3232355c297b7fc95836af6a84e6f3"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.0-1"]
+commit = "a8937abe0cfee2a47ff207197323b9522f268d89"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.1-1"]
+commit = "79fd713ca13b293d8b471ef5e17a87b28ffedbc2"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.2-1"]
+commit = "6d680cbb69800808f84f03a79649d4d221e83905"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.2-2"]
+commit = "fb3c3f1f6154bb80c166cd160749f65e8c885e36"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.2-3"]
+commit = "fc4a39289d4be83a3cfc6a7b39285ab8ae8b868b"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.3-1"]
+commit = "175dc020cd5373cc3a929570c8a76b1cdd653c89"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.4-1"]
+commit = "6486ced1d779fdb00f02c213139eae759b42adaf"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.5-1"]
+commit = "18be9f5341c1820d3fc86097c972cfdcfd92f52b"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.6-1"]
+commit = "85ac27c712b4cd83c004736d7842ab6f149ef8d0"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.7-1"]
+commit = "caf841f0140ecce5fbf3e8ac33591a5b039af562"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.7-2"]
+commit = "821ba6470691a4313c130177e19140d337bba567"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.8-1"]
+commit = "000aa0b5faeb03c7d59c05a488ec57e13b82ea29"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.8-2"]
+commit = "ea46232e0bcc3cbe0957a7d2d185dcf31260288d"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.0.8-3"]
+commit = "345ec2d0ef804c0844bc234d561053f78199980a"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.1.13-1"]
+commit = "4d360575238905bf1ded0e72c506f6164477eca4"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.1.14-1"]
+commit = "660763ce22d2a306720078710c405fe612a8c3da"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.1.15-1"]
+commit = "2379b57e61fc5402fd8f9957364afe06d58bd910"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.1.16-1"]
+commit = "a0d5b6b40b0bc4e25f8d412d2dc3616d1729713b"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/2.1.17-1"]
+commit = "89325a885063ecd4d1c05af39c0ba78d104a9a6e"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/3.0.0-1"]
+commit = "b002aab83c3b54ac4a1845951166ca1139b3ffe2"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/3.0.1-1"]
+commit = "e65c16a03b736d8f01688e46d60a7983f8b55231"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/3.0.2-1"]
+commit = "16616e0a29b38c69d14d481e8231cafc4707b0bc"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/3.0.3-1"]
+commit = "a43fcbd5efdaad4e736347c5961780d5d45fe15d"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/3.0.4-1"]
+commit = "ec6c467bfee393b5f3b0778f7e014b4e0a5eb88a"
+seen = "2026-12-20"
+
+[tags."release/humble/flir_camera_msgs/3.0.5-1"]
+commit = "026c56c0ebfb91d25f61ea85c00d60b960933b66"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.0-1"]
+commit = "90b7dd7f37524c00ae648bfd893db59ff8491564"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.1-1"]
+commit = "79d7eec7e0acb56f4eeb9f6d8bc3b930c67449d1"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.2-1"]
+commit = "e4d78a503d1eddc0aa49781a23500539dc17c935"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.2-2"]
+commit = "d60fb130e8340bc82ec86bed60dd35d82158cbf4"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.2-3"]
+commit = "dfcbdbfabe6c8535428eb69fb8977f5adf0d4efa"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.3-1"]
+commit = "78cc51ef97eb282a66830da1cc712a22dee1701a"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.4-1"]
+commit = "b33feb12f7dcf937deca79799a87037e30298540"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.5-1"]
+commit = "d45ccb3e737845cb043e76e5fa6f7e823d9afdd1"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.6-1"]
+commit = "f7f822ccd06cebb5f8b1a4623734407a5d0ad03b"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.7-1"]
+commit = "07d12abf2dbc189e57b2164b660bfd8c2c7a8793"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.7-2"]
+commit = "5eeb9b7a5807d570f6a68cecada6e386bca144b5"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.8-1"]
+commit = "d8768bbd8981130bd9e7413ab7eb81b06a6d334b"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.8-2"]
+commit = "b973b09d76b8a359f4931e9f35f7e39c1a2a5c5b"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.0.8-3"]
+commit = "33d9cfab319386186311626ecf6dfef7e428f9d5"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.1.13-1"]
+commit = "0a89ae2906f136b6d9e2d7d36ede2007960630f7"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.1.14-1"]
+commit = "6c4f406387d8a70f4f0df80e11f4493ff2fb9e93"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.1.15-1"]
+commit = "8a867b239235de4de41861fc57c068e6478eb423"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.1.16-1"]
+commit = "63d1c27cc9e6afe1e1bdc8c61b48f0cb83b47bdb"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/2.1.17-1"]
+commit = "eef1b8978b2501d5f059d769c52e50209e8342a1"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/3.0.0-1"]
+commit = "a91f706328f72f853df0abf38eeeee28ae536e9d"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/3.0.1-1"]
+commit = "f340d9672f4f5d40325d7eec8fde4a74bc98faf7"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/3.0.2-1"]
+commit = "004a0e0b941ccd88ddc42a93283274acd00f4bba"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/3.0.3-1"]
+commit = "a8a9a804097a395690f77755143e569eaaca328e"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/3.0.4-1"]
+commit = "55a026abf20d6bee7e66d10fb97b1a3dffcef735"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_camera_driver/3.0.5-1"]
+commit = "264847075fb500ed6e4a39ff56f206b38a632116"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/2.1.13-1"]
+commit = "f10365d93665286e4145cbefd12f0697b6edc23a"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/2.1.14-1"]
+commit = "d357d6bbcd9f9daa6e9c273eff0578778cca85b1"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/2.1.15-1"]
+commit = "2376db2b293ce8ce555a03e9c989450d1eb6fa6a"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/2.1.16-1"]
+commit = "d4eda83b8d4c3ced4f99bd85a35e43a32622cbe7"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/2.1.17-1"]
+commit = "ca3698d5e550a1c6cc5e010ef9f22df9c7c69a89"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/3.0.0-1"]
+commit = "0d8a1bbae6e4934703eab58b42da215b17d13570"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/3.0.1-1"]
+commit = "48108dc31f36663c09a71b8b62e81465751f7193"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/3.0.2-1"]
+commit = "e6129db201b97e13002756d39f06f687fe3aef59"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/3.0.3-1"]
+commit = "11bdcadbec8f1949fdd7cec357916e3a23c3f784"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/3.0.4-1"]
+commit = "e7d018a1a7d14215597113d77981a0ff44bbc374"
+seen = "2026-12-20"
+
+[tags."release/humble/spinnaker_synchronized_camera_driver/3.0.5-1"]
+commit = "7743df30532b39feaecbbb03e206e5c52c51c86f"
+seen = "2026-12-20"

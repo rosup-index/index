@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/autoware_utils-release.git"
+
+[tags."release/lyrical/autoware_utils/1.4.2-4"]
+commit = "ffda5b184bb35b3a4a8a42b46f670465240f61ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_debug/1.4.2-4"]
+commit = "0af7b19ce83f554683fa03fc19d703c0f7755b5b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_diagnostics/1.4.2-4"]
+commit = "2380fe9532403ea6442d9102a8f3727227f72f76"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_geometry/1.4.2-4"]
+commit = "2ee6f6e48b08a2fae3abc44fd6d0ae79a992a4e4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_logging/1.4.2-4"]
+commit = "dc5ebc5581987e805a7b51d096dcbae7924ef05c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_math/1.4.2-4"]
+commit = "045cb14dd8eefa6a8191bc82b1332b7b2d168763"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_pcl/1.4.2-4"]
+commit = "b632b14ccf9dc94d6e08ba7f2612e347442ba8e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_rclcpp/1.4.2-4"]
+commit = "5daed85b832d5330d91efe9dc2474e1ef10dfb9d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_system/1.4.2-4"]
+commit = "9afddb3c01df6cc8c647afe68d0fa1314cc454fc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_tf/1.4.2-4"]
+commit = "5c546853c49ec24bce81763b626c4c6424b99585"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_uuid/1.4.2-4"]
+commit = "66c65860e878067283c52e95c0d4389ad03b6b03"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_utils_visualization/1.4.2-4"]
+commit = "57438dce5c49714a256a19e80666016a57522cda"
+seen = "2026-12-20"

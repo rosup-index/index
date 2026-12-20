@@ -1,0 +1,133 @@
+url = "https://github.com/ros2-gbp/clips_executive-release.git"
+
+[tags."release/kilted/clips_executive/0.1.1-1"]
+commit = "15544085df851d81e4900d3188f28e308dba87b7"
+seen = "2026-12-20"
+
+[tags."release/kilted/clips_executive/0.1.3-1"]
+commit = "32610dc453ad617a4c812a977b8290a9827b80d6"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_ament_index_plugin/0.1.1-1"]
+commit = "2306c64b8abc5a5329ce6213fd1846049c4befb3"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_ament_index_plugin/0.1.3-1"]
+commit = "d09421b6b5da2afcf734ae8a0da707ceb4426ebb"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_bringup/0.1.1-1"]
+commit = "9af160e6e4fdf134c272c20044ce45880ff1a0e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_bringup/0.1.3-1"]
+commit = "46d543e402976c27eb7e6340626202142bb6ce00"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_clips_env_manager/0.1.1-1"]
+commit = "9455dd911edb07257f1379b9c4eb77a271bb27ef"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_clips_env_manager/0.1.3-1"]
+commit = "13a8787e3c6323b95d9445369a41c2efbd144b85"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_config_plugin/0.1.1-1"]
+commit = "58ee3fc8b4a9c7159547503cbef53319bdca8516"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_config_plugin/0.1.3-1"]
+commit = "1f47e93635032cc89e4468993a246bbf47d11a7f"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_example_plugin/0.1.1-1"]
+commit = "7c36758fcf93aaf433051eeeba94b4547adddb06"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_example_plugin/0.1.3-1"]
+commit = "664da2201b9f685c2099da0a3d7b987f49f32d7e"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_executive_plugin/0.1.1-1"]
+commit = "655930c68c56777dda0820631ca3015cb4a585f8"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_executive_plugin/0.1.3-1"]
+commit = "f3972a2962ff097fbccdd30c97fc19d79f160e29"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_file_load_plugin/0.1.1-1"]
+commit = "7d24dc225e257909359853b48e105fc0d0af40e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_file_load_plugin/0.1.3-1"]
+commit = "95954a948c5445ae489fa799e956da7df29df6b2"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_msgs/0.1.1-1"]
+commit = "5f7ec764937601ba73a943d79dde528043c56eb2"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_msgs/0.1.3-1"]
+commit = "64d9ce2277f26104238283ce5c95cd49b566eef1"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_plugin/0.1.1-1"]
+commit = "ae7b4cd636ae6dfb7968c62ba1763edd82ff2e8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_plugin/0.1.3-1"]
+commit = "1c94fb10891ffd65201252694f3a82b3c3a3a33b"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_protobuf_plugin/0.1.1-1"]
+commit = "371a992ea2d66b0e08323e77a8d847f23a0f7b6d"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_protobuf_plugin/0.1.3-1"]
+commit = "c22f5c81177d8f86e8a1b7facf3174ca693d4802"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_ros_comm_gen/0.1.1-1"]
+commit = "72dd9dcacb343a52fe6c7eab1a082cbb1498621b"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_ros_comm_gen/0.1.3-1"]
+commit = "9378eab39b961009398734b00431505d7f9f0e35"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_ros_msgs_plugin/0.1.1-1"]
+commit = "987a7400020bebf1f9170d3dbceedb98fbed37c2"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_ros_msgs_plugin/0.1.3-1"]
+commit = "1defc58414abfa8feb9111a11fdbd0a52636d957"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_ros_param_plugin/0.1.3-1"]
+commit = "c492d09e26204981a40b0f302572bbe12f39edb9"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_tf2_pose_tracker_plugin/0.1.1-1"]
+commit = "18d3f9eb01edb3afa88a1279e753decce6f78b0b"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_tf2_pose_tracker_plugin/0.1.3-1"]
+commit = "76a93cb9875870c3c6f16556527d60de2de99ee8"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_tutorial_agents/0.1.1-1"]
+commit = "0ad8cf2b65e3ca089a631ac184c5bc2ef779d339"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_tutorial_agents/0.1.3-1"]
+commit = "c05adea4b040713d8480ea2093756bb572c5256f"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_utils/0.1.1-1"]
+commit = "04336b7d22daeb5284e1800dffa801d14d9f7514"
+seen = "2026-12-20"
+
+[tags."release/kilted/cx_utils/0.1.3-1"]
+commit = "d12239014f55990d16628c767dfc86ffc1a3f6ae"
+seen = "2026-12-20"

@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/inverse_dynamics_solver-release.git"
+
+[tags."release/lyrical/franka_inria_inverse_dynamics_solver/3.0.0-1"]
+commit = "0a565d707200fb5f674f2d2aeb9b3d2afce71e77"
+seen = "2026-12-20"
+
+[tags."release/lyrical/inverse_dynamics_solver/3.0.0-1"]
+commit = "a1b141d4e69e2573d20103de045183e80deacd7e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kdl_inverse_dynamics_solver/3.0.0-1"]
+commit = "3fd4b0e347b9a89a12257a601df5a8a1ea9c3fc7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ur10_inverse_dynamics_solver/3.0.0-1"]
+commit = "1643306ef8575aa736f860d1b187a386eb7f62d0"
+seen = "2026-12-20"

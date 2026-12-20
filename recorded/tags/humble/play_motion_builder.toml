@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/play_motion_builder-release.git"
+
+[tags."release/humble/play_motion_builder/1.4.0-1"]
+commit = "766ff7c14a4a2f9499333b1b935a4f79087400b0"
+seen = "2026-12-20"
+
+[tags."release/humble/play_motion_builder/1.4.1-1"]
+commit = "5f30d9f8e55e141d7d2c71e4c6cae16928872322"
+seen = "2026-12-20"
+
+[tags."release/humble/play_motion_builder_msgs/1.4.0-1"]
+commit = "1c27778edc87d28dc58f4f01b2b475be721c77f2"
+seen = "2026-12-20"
+
+[tags."release/humble/play_motion_builder_msgs/1.4.1-1"]
+commit = "47f4b95cd026e5bb2bfb699f4d992fbfd49faba7"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_play_motion_builder/1.4.0-1"]
+commit = "a89d0332fab62df7fc76793ea9bc263a59bcad33"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_play_motion_builder/1.4.1-1"]
+commit = "d827a2023105de4508702a9893eb86d35152f513"
+seen = "2026-12-20"

@@ -1,0 +1,153 @@
+url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release.git"
+
+[tags."release/humble/mrpt_libros_bridge/3.0.0-1"]
+commit = "77bd627dd97c7d48395cd7b4b9d7c7707e647002"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.0.1-1"]
+commit = "64f62536e07d83fe31a45c0c4d76389a369f8fe4"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.0.2-1"]
+commit = "2172c2311be119111ce608c3e9135b996fada90e"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.1.0-1"]
+commit = "244710c845f5bd5d43a5265721d74cce8bb89817"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.1.1-1"]
+commit = "c57771da3add98c92d5470461fd526710782833c"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.2.0-1"]
+commit = "22a30df925134d08a779cbdd544d93e249d56320"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.3.0-1"]
+commit = "ac8d1f1e6df31cdac27ad68eed59acb0985ba524"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.4.0-1"]
+commit = "1a7dbeaaa2db3dca33ba028dd56d2d33475bc60b"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.5.0-1"]
+commit = "361cea157c47e401dffee041588464c738fece11"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.5.1-1"]
+commit = "4cfdff9d7e3e95497f0aac58a3f6e732455f6898"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.5.2-1"]
+commit = "581265921c256f4487c934d25f291c2f055f5574"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.5.3-1"]
+commit = "101ca02a6d2d60d9b211d0f85fd1e3082e07213c"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/3.5.3-2"]
+commit = "4b182c07ce8856153a0df244bbaf20e23d4aec63"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/4.0.0-1"]
+commit = "4e0a12844b459d10dd9305953f1554c1383ef378"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/4.0.1-1"]
+commit = "7bab4918755298dca095a1d19d2e0123cd828754"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/4.1.0-1"]
+commit = "d1695307e7549444ec86df40af6b718865591323"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/4.2.0-1"]
+commit = "c053350d0401b5fd3307686fae3c0ed7ae0a673c"
+seen = "2026-12-20"
+
+[tags."release/humble/mrpt_libros_bridge/4.3.0-1"]
+commit = "8c368e1f2c9e5ce44f0d40b7b22de29e6c04cae2"
+seen = "2026-12-20"
+
+[tags."release/humble/rawlog2rosbag/4.2.0-1"]
+commit = "2a4243af65b6df26a873c4d3df92a4e22b0db274"
+seen = "2026-12-20"
+
+[tags."release/humble/rawlog2rosbag/4.3.0-1"]
+commit = "884a59e6013e1ca60712c224eac73dbc408386df"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.0.0-1"]
+commit = "04c8b21196a10e48a63cc77cd281973c962c234b"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.0.1-1"]
+commit = "ef1d281db4c44249e9cecd5c747ab657458d3809"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.0.2-1"]
+commit = "29f5286f92105df4e3a61b7d3329273ef7e0d71a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.1.0-1"]
+commit = "82f35d754863393c7b873b403c79c54b7ab17be7"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.1.1-1"]
+commit = "dabf30d5ac2109713b443bf6c6aa9c77c1aeb920"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.2.0-1"]
+commit = "798b0b4c25fbd00c8c0668fa72bc07e51ee027bf"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.3.0-1"]
+commit = "c9682881cbf3a5f37e10593a0d8dfe4a3422f236"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.4.0-1"]
+commit = "54b5b941273a53bc1389c02b4b4b19bb58583760"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.5.0-1"]
+commit = "a9650219af8b1fe7f27d97d808b84c5fa84c4cfc"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.5.1-1"]
+commit = "723037b9f5ae3379405b41a1c065276575324830"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.5.2-1"]
+commit = "955f6f22218a867a9805c07bca03b634d3f23d25"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.5.3-1"]
+commit = "65563f32355286156d6276b29cd03bb170614eb9"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/3.5.3-2"]
+commit = "318374aa7ad8ae84a46dbe61eeea66b28064d1c2"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/4.0.0-1"]
+commit = "9f7ac16d056e1ea4f986f0df3c12734a8bc1283b"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/4.0.1-1"]
+commit = "f6926eca4281b10621efec5d006cecbd9d78506a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/4.1.0-1"]
+commit = "a749ae6da0b3fd7d4cebff7024b9a3cf18b6f60c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/4.2.0-1"]
+commit = "14ac5e2e2f7b036c8ba784848c6275469f2fb24a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosbag2rawlog/4.3.0-1"]
+commit = "82ed42f4020349763948cdfd7fc3aad8f4721456"
+seen = "2026-12-20"

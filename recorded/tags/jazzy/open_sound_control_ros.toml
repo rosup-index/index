@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/open_sound_control-release.git"
+
+[tags."release/jazzy/open_sound_control/0.0.2-1"]
+commit = "5f94cdcf7df48f8835f0633388cf648b9ad32b84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_sound_control_bridge/0.0.2-1"]
+commit = "efc1ab2726c0b114f3d39143a913b0746071f573"
+seen = "2026-12-20"
+
+[tags."release/jazzy/open_sound_control_msgs/0.0.2-1"]
+commit = "c6cdc8f1fc1aabd4d78179a888bbd47ebeed397a"
+seen = "2026-12-20"

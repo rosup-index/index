@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/wato_monorepo-release.git"
+
+[tags."release/jazzy/eidos/0.1.0-1"]
+commit = "63b53641a575cb4027bba42fccdaea83466d3b72"
+seen = "2026-12-20"
+
+[tags."release/jazzy/eidos_msgs/0.1.0-1"]
+commit = "2700369fd20d7a1171a8701c577aa0e49abb695d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/eidos_tools/0.1.0-1"]
+commit = "dbd1b704db768fa4d2bdaea2f497b0371c6078cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/eidos_transform/0.1.0-1"]
+commit = "1d70a455f4b74098a648514f7a742fdb97f9886d"
+seen = "2026-12-20"

@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/metrics_msgs-release.git"
+
+[tags."release/humble/benchmark_msgs/0.1.0-1"]
+commit = "f60b5061bd3d0d6c004e6e0ebd3a8a768ad8ba60"
+seen = "2026-12-20"
+
+[tags."release/humble/benchmark_utils/0.1.0-1"]
+commit = "2c9d00e2c068d8df7c803213860a76f618a54898"
+seen = "2026-12-20"
+
+[tags."release/humble/collision_log_msgs/0.1.1-1"]
+commit = "0df00e7cad19dac73cfbcaa07a7cea3770cc0a9a"
+seen = "2026-12-20"
+
+[tags."release/humble/collision_msgs/0.1.0-1"]
+commit = "52835653f9472e79c4ff69ae9cb156f63504af90"
+seen = "2026-12-20"
+
+[tags."release/humble/metro_benchmark_msgs/0.1.1-1"]
+commit = "ab126a1fbe5a0b1144a3d9c4876efdf79c2da310"
+seen = "2026-12-20"
+
+[tags."release/humble/metro_benchmark_pub/0.1.1-1"]
+commit = "04cd3175c635d6e077a25d9aae3e1c5773e79272"
+seen = "2026-12-20"

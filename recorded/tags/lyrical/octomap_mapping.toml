@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/octomap_mapping-release.git"
+
+[tags."release/lyrical/octomap_mapping/2.3.1-3"]
+commit = "ec9f6743d867b19cd0187180c380f2ef3539d9ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/octomap_server/2.3.1-3"]
+commit = "409a88633fd415af93d3346b3319a82a7c949639"
+seen = "2026-12-20"

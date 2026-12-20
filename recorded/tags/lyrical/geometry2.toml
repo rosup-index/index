@@ -1,0 +1,337 @@
+url = "https://github.com/ros2-gbp/geometry2-release.git"
+
+[tags."release/lyrical/examples_tf2_py/0.45.10-1"]
+commit = "3184f9fd15d3167874cae888498b1459acaef62c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_tf2_py/0.45.11-1"]
+commit = "d11baa5f7a0e971e65f6fca36cb03982bb0ac8ae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_tf2_py/0.45.12-1"]
+commit = "b28f12434d1540ce28be086329289eb6e35c28d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_tf2_py/0.45.7-3"]
+commit = "c97494f82225771c964d4095e4e53550bb3e9ca0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_tf2_py/0.45.8-1"]
+commit = "24f8f2dc937869541bc3c70ccadad5ed3bb0150a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/examples_tf2_py/0.45.9-1"]
+commit = "b6f981f102ec6fb892fc7befe56d75f40764f5fb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geometry2/0.45.10-1"]
+commit = "3d1c0abe486a46184077a1d3ffa3ee48e8dbaf86"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geometry2/0.45.11-1"]
+commit = "f8708200ce415239d4bb9af26f6043eb3e764c37"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geometry2/0.45.12-1"]
+commit = "740692d93b0a660a842851cc656f9995fced1114"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geometry2/0.45.7-3"]
+commit = "b454fe6d18629934540b94d13cc5b21809226579"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geometry2/0.45.8-1"]
+commit = "59cb7e6b180782d977fed3ae699b8a59dac3b7fc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geometry2/0.45.9-1"]
+commit = "1fd4897b55490316b8645de24127e1c8f0d726d5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2/0.45.10-1"]
+commit = "b5f6a80113d2151e299918652c3799a49e9a20a9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2/0.45.11-1"]
+commit = "1a6779602dcb62e43e9d1e3c58b9f503395ce2c9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2/0.45.12-1"]
+commit = "78e862500aab5388662d5c24a5d39980be42443a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2/0.45.7-3"]
+commit = "3e89c993f97156f0ff2e7f775c55cd7f1f86267f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2/0.45.8-1"]
+commit = "bc804570db058ff4c7b95f81cdeace4b78bf982f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2/0.45.9-1"]
+commit = "be2fab4fadd1224b27a885d5ca4f4af50b99007d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_bullet/0.45.10-1"]
+commit = "f5e0552766e6f6fc76b8ea440d37556bbefb5e5e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_bullet/0.45.11-1"]
+commit = "e68acccdf9bae442530b7171dc2449e436235138"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_bullet/0.45.12-1"]
+commit = "94b4bcd66b8a8303ee0704ea0a7ab43bb8f03267"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_bullet/0.45.7-3"]
+commit = "b0aeb0516c5d6db3638f1caf3ec497a7c39cd584"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_bullet/0.45.8-1"]
+commit = "b0c7035296da61a2dc644d0fd516b35f47dc52cb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_bullet/0.45.9-1"]
+commit = "c857bc8d03a6c39b9f40dc703d17a2bc0bcd1977"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen/0.45.10-1"]
+commit = "9efd8dd0b3e88c6e67db8b46e9ff5668133dcb31"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen/0.45.11-1"]
+commit = "7078fc6bc2eb4e5633c5823659cd0e03d833bcbb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen/0.45.12-1"]
+commit = "7f47702e6b5a901bef8e60868d4f545be46244e5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen/0.45.7-3"]
+commit = "16377f83a23d58cd8a27cea72721b6c612edd453"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen/0.45.8-1"]
+commit = "9f2153e65c4bf289d76f37f7dcdee1460e247edd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen/0.45.9-1"]
+commit = "2c0fe28d9b7b7f96931f5ce605d1568831f4b62f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen_kdl/0.45.10-1"]
+commit = "faabc802eaccce0f41ff638baaeb8e5da2be815c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen_kdl/0.45.11-1"]
+commit = "24e724d786dea2155101245ef7aefca40de368cb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen_kdl/0.45.12-1"]
+commit = "f7e0c98d141c12cbef6061467c0a4561fc5e7b2b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen_kdl/0.45.7-3"]
+commit = "795a78f522b6b8d2b14a997084299e52aec47f5b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen_kdl/0.45.8-1"]
+commit = "ca2ef9572617f8b7c16208798241c162a08ae86b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_eigen_kdl/0.45.9-1"]
+commit = "6eaca8000c671a8deddfae6d5d66df9b5d9e6d27"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_geometry_msgs/0.45.10-1"]
+commit = "d4cf769747614a4a6b1123ff098da75291a36ea8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_geometry_msgs/0.45.11-1"]
+commit = "dfbf0bae0feb00d1575f7ee99f69e5ca45924711"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_geometry_msgs/0.45.12-1"]
+commit = "28d130237ca17e5eb496845e085cb77a80ad2f2d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_geometry_msgs/0.45.7-3"]
+commit = "8fda229b7c7cd1fce93bdb3b72df005ea5fc41ea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_geometry_msgs/0.45.8-1"]
+commit = "94503e1d5f3a995c8b659b15f5a28c684e8a0bde"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_geometry_msgs/0.45.9-1"]
+commit = "7220e2875941da29a1ec280e0669c5f353288ba3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_kdl/0.45.10-1"]
+commit = "cf47e4d6eb36736312f14ec1834d48e9e1eefc24"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_kdl/0.45.11-1"]
+commit = "cc054d73e925363ede6202f4e2b43b9de1819c55"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_kdl/0.45.12-1"]
+commit = "1e51f510287740f91c4f5885a522965a7122d02f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_kdl/0.45.7-3"]
+commit = "f760238096399638e4568d8a20c9ae5415b4774d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_kdl/0.45.8-1"]
+commit = "095b0e5b2d817a5d3f5aff366ab100b3adccaf37"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_kdl/0.45.9-1"]
+commit = "beb7abd9bf9c29be946ae2124da52514041965c5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_msgs/0.45.10-1"]
+commit = "3eef35c1c96eed1b4e6a9e84892730e7946e6216"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_msgs/0.45.11-1"]
+commit = "1aa9289d1d433aa716aca60624eae9c7e1719ffc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_msgs/0.45.12-1"]
+commit = "8949700b247fb69bb1ded5cd5377c9e91796e19f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_msgs/0.45.7-3"]
+commit = "7d1653eda2e20493a04afde5dd7e9a00e4350b6d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_msgs/0.45.8-1"]
+commit = "8c99b364fa7b64ee7973e776f4d6b5a913998b90"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_msgs/0.45.9-1"]
+commit = "127f9aa8aebcdbe9f921a832a27918ccc0f4e6f4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_py/0.45.10-1"]
+commit = "6e87b530d6741d5ded0b619c0d24af3ea18054ee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_py/0.45.11-1"]
+commit = "5aeee4d31624d388a3a56fc6e8146b358d12542e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_py/0.45.12-1"]
+commit = "50cc9618bb6ee85173a589bf8ea53964b27a644f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_py/0.45.7-3"]
+commit = "fc5fd5eece832662fd9f1a7822caa537cc41025a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_py/0.45.8-1"]
+commit = "2045e37e809ac75e009d63051e81a9ce0c946772"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_py/0.45.9-1"]
+commit = "aaddcb2b321f66e466fa5eba1d62b6e8fe961c4a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros/0.45.10-1"]
+commit = "4948b304bfd39e170aaa898faf39fc6359e9767b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros/0.45.11-1"]
+commit = "baaa4e05cad1c3e52dd5a7257088bb5f786322ae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros/0.45.12-1"]
+commit = "46e583ec2fad0f23581cca8cee465a8f5dafed13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros/0.45.7-3"]
+commit = "a1ecb659b9161654e89c2e7966bea685ccf1ae57"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros/0.45.8-1"]
+commit = "ae72f4737d44a1f27e82a5da95bec2eedcc6524c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros/0.45.9-1"]
+commit = "50d007eefa915f98f9a124a5e1908cc210efdda3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros_py/0.45.10-1"]
+commit = "ea7a24b767b966e1ed338f8f63764e9c5fdc6073"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros_py/0.45.11-1"]
+commit = "8f3c40d400f26ca132066c6673989344d3393ad0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros_py/0.45.12-1"]
+commit = "d8df5b1a2bb4e470d39efb485a8f5b5849d498fa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros_py/0.45.7-3"]
+commit = "3c6d5bc3736ffa76068be658b0f9392654be9319"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros_py/0.45.8-1"]
+commit = "ba9630a7659fac12bcfd1db36ccc27eb2e8e85bc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_ros_py/0.45.9-1"]
+commit = "0d07c03b7a0e0e825c80722a81ed4ad014f2244f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_sensor_msgs/0.45.10-1"]
+commit = "580007d5e8b13ebc63cd31a9cdce309794ca6b7c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_sensor_msgs/0.45.11-1"]
+commit = "059d236905182c1a927aa9bf819418a29f59a4a0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_sensor_msgs/0.45.12-1"]
+commit = "6d577b105f41977f9f06c5b247f31423539b44d2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_sensor_msgs/0.45.7-3"]
+commit = "329537d0fb01ad24b5e657a16d93ce805530e0a0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_sensor_msgs/0.45.8-1"]
+commit = "127164dccbf3af3fb8fa538b2703334e35ff06e0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_sensor_msgs/0.45.9-1"]
+commit = "438632edf56c79098769ee8542fc824f7c7feb0d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_tools/0.45.10-1"]
+commit = "61d159a5e98e546ff21cb256f5b085923b841f4d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_tools/0.45.11-1"]
+commit = "13011f3baf3b016e26ed82556a4fcf9591d8df41"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_tools/0.45.12-1"]
+commit = "b1baeafd14093b9473117ca32630183b5392d9c6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_tools/0.45.7-3"]
+commit = "ebc12755fe73d7282dfe7617afe3c22a9a50b604"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_tools/0.45.8-1"]
+commit = "65d447fe51d150367f5b4cf9e2ec24a32dc74b65"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tf2_tools/0.45.9-1"]
+commit = "ffff783a97c06727cec78d223a491fe54e83ddda"
+seen = "2026-12-20"

@@ -1,0 +1,313 @@
+url = "https://github.com/ros2-gbp/ublox_dgnss-release.git"
+
+[tags."release/jazzy/ntrip_client_node/0.5.3-2"]
+commit = "153c7bdbaf4ecee8decb754480f2443f2fd6b90a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.5.4-1"]
+commit = "cefdfb15ff653e965c4fd37f736f5ab6a4388016"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.5.5-1"]
+commit = "dc37572b0a7df9f23e175b0eacfd2cf23e56a2e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.5.5-2"]
+commit = "a007f322c0c0f0a720f16c302933b5149ebc2cfd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.5.5-3"]
+commit = "cd2d686bbb4dbdf0c45a59d24aad5a212c2c0d0e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.5.6-1"]
+commit = "23bf2ddb6da0c6fe5ef81ce2f3e94d58ff28efaa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.5.7-1"]
+commit = "c487138f5c6e79b96961a4b61da2b99ec4b2df79"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.6.1-1"]
+commit = "ef878f7ed3a76ee7ec07f82f038bb2ed6e19fc3d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.7.0-1"]
+commit = "502f9e0610a2165326a2058a365ed838e6d4f306"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.7.1-1"]
+commit = "abd1973e273d845869b45bcadaee94f616018858"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.7.2-1"]
+commit = "fa6043fa57c04738c7a47ca62590e14f81114cb2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.7.3-1"]
+commit = "05f04d93ccd5f68a849108deeb0650963ae8822b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ntrip_client_node/0.7.4-1"]
+commit = "58460d95e4df83b51797d08e5fe72534f368279d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.5.3-2"]
+commit = "060b0794d0fd88f9254604e252f6a729729409c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.5.4-1"]
+commit = "31c8bcabbd5ef36ffa1f54b50915a6fd71e91fa7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.5.5-1"]
+commit = "1f457413378160897aa4792fb7c31259a8b453a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.5.5-2"]
+commit = "ee3f47ace3b56df9ca69af3a05d4e0199c5e4be0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.5.5-3"]
+commit = "adeba8c25908bb81f799ac38b2732a43d5255d5b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.5.6-1"]
+commit = "c6c769113a109653e08f4af4240a40964b27b9d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.5.7-1"]
+commit = "377431b25de315a32a58dcbb9f9cf13eb142d58f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.6.1-1"]
+commit = "21c599a9708e879c07edf48730754610d14dc67f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.7.0-1"]
+commit = "a8a32a23d3f37934d016e3e23b1d5fbf8cdf98c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.7.1-1"]
+commit = "4d6a6b3693c6f5950a4930b66740fb4ede8ed24e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.7.2-1"]
+commit = "acfed74a60eb10fcb4758e62698a52e0606164d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.7.3-1"]
+commit = "aaa41859188c7a0206b99efbf2810d655a6807ef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss/0.7.4-1"]
+commit = "8f6e74654fac872c0aab0c81b9746f2d4669101e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.5.3-2"]
+commit = "001b92b813abaee8702d11500b13c69e25056c54"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.5.4-1"]
+commit = "37a9bc03f2af76f60817ce275efb4c0efc32ea87"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.5.5-1"]
+commit = "fdb66c87577a2ff1dca6175a635248e91d620707"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.5.5-2"]
+commit = "470427ba551f51fb3237e6b3e7e3e52db609b74b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.5.5-3"]
+commit = "15939c7f69f5742237ef77d96d8dd3359cca07c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.5.6-1"]
+commit = "c7ca747df38a6158bc1ec9665e808adb17632584"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.5.7-1"]
+commit = "7bc769fa587323da27a0d3a37818874ea8978bbc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.6.1-1"]
+commit = "3a3e0cab6d67937762411a876067945119a2343e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.7.0-1"]
+commit = "a447bfa53cf449d15dd88cf336f43d73206fe048"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.7.1-1"]
+commit = "c76fb46f06d94c176a2fa17ad4d20e73e7d3ac3b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.7.2-1"]
+commit = "a58240a7601f7a993697aaa996cfa3ff4d5d9718"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.7.3-1"]
+commit = "043fe0dd3b9da2073fbcaadc5614b60ed62e9e0d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_dgnss_node/0.7.4-1"]
+commit = "7b001d5a0a63b50f5533d7d5da35512ab57f09b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.5.3-2"]
+commit = "742d0d6b4ce9ad0d27ef86a0a88e48b9875d9430"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.5.4-1"]
+commit = "8f5f42b6c89e35647fa1252aa043e29af6b73825"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.5.5-1"]
+commit = "af2fb52487a33bc28789e9b2542e9240d615494f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.5.5-2"]
+commit = "c7c8c52bca2f050eb7881eda5f55ed8a032adabd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.5.5-3"]
+commit = "68cbdaadc7e9812e6276ac02faa88ddee840f135"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.5.6-1"]
+commit = "ce48e0da72cb45ccb00bff9ba50808288f2edce5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.5.7-1"]
+commit = "382003b4bccfbed869bef51c7541d55d1ab91e23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.6.1-1"]
+commit = "fade03680e121177ce7cfe0d358efb30e8914331"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.7.0-1"]
+commit = "35f2b5a6cb02fc25347c6006afdaf0dbe20bebd9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.7.1-1"]
+commit = "1352829a86011ac13f5d4e349115a343ae171c70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.7.2-1"]
+commit = "21b71466695c9e4266aa6e11527b4835c53bb2d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.7.3-1"]
+commit = "970cbcdb500cf94a268d4036bf06a94e3d5a82da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_nav_sat_fix_hp_node/0.7.4-1"]
+commit = "4a2fed821c5c053aa21fc7d2492358d3c66bea7d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.5.3-2"]
+commit = "8888b0296db01863fed2e91a5337cf367fbb1b4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.5.4-1"]
+commit = "71d117fd6627a5e821fde12a12cd14c0007725d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.5.5-1"]
+commit = "1be5d23d55243866a0767966d48ed027ba3ad4e2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.5.5-2"]
+commit = "3091b2930c32acb3b48f853df776d950699a144d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.5.5-3"]
+commit = "b24467380d21d17c86bf080db4f255333dfa5193"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.5.6-1"]
+commit = "85088adb8b620bd0fedec44d8076295477590b99"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.5.7-1"]
+commit = "c1642716d56e9eb27d3b543e6d218c872cd34478"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.6.1-1"]
+commit = "01e926696bdba3190e7080590abec30856745b30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.7.0-1"]
+commit = "761d9d417716a332c90f5b1d299f3ba9fbf60da9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.7.1-1"]
+commit = "8c12c9bdd703fa29aa84217fa0a209388c9460b0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.7.2-1"]
+commit = "a3987a5d8ad3dbe014cf6400480a4d4159e558e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.7.3-1"]
+commit = "ebeb54f885485ed82932eac893a46b61e84a6b34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_interfaces/0.7.4-1"]
+commit = "96848cbc3a0056939cd526ca2ba4e11701d861af"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.5.3-2"]
+commit = "ab4207257e0bd9e858866e33b108aa90ba412e5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.5.4-1"]
+commit = "8bc1f80c8d3337f370f9b975c1b877e03b8e8ece"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.5.5-1"]
+commit = "6ffb510712963241c94a3077f52905011f37f75d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.5.5-2"]
+commit = "d4142c8341ce4a1f2ec6eda66478e42339cf752f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.5.5-3"]
+commit = "48545b909dff3e1ce077dde30f22f912e9df64d8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.5.6-1"]
+commit = "496db51fba94218a199c286308be8dfdeae5e30b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.5.7-1"]
+commit = "0bc4682db8e4e79b1ee6e2a6535dcd700cb744c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.6.1-1"]
+commit = "83c6650e349726f642488f148727a01ab33b549e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.7.0-1"]
+commit = "d48f96f1c3b12b0e023bc2038314d6a5a135b1a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.7.1-1"]
+commit = "3c8e02a918df701143f0192425d40edeff4c683a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.7.2-1"]
+commit = "a97a973e8ad2516d191ab6f2a6c38b17b0d56d8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.7.3-1"]
+commit = "4cf89969565a6185c4d23e417e2b3f129d3f1aac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ublox_ubx_msgs/0.7.4-1"]
+commit = "5a600cea46f04ed69dfd1dc815dd52b82ca3e568"
+seen = "2026-12-20"

@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/variants-release.git"
+
+[tags."release/kilted/desktop/0.12.0-2"]
+commit = "121178d419ffa9abc7a1fb442f0cf7a1f6059185"
+seen = "2026-12-20"
+
+[tags."release/kilted/desktop_full/0.12.0-2"]
+commit = "6a0682436bf73f996267329cc0334f0b9005c6d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/perception/0.12.0-2"]
+commit = "ba41a7ac032f4a41c98be40ad8ade1eae79fee06"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros_base/0.12.0-2"]
+commit = "c61d1816472da7fa57dce1c936b5ebbf89fdea0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros_core/0.12.0-2"]
+commit = "53a3e61559b7f34a4e394c8ecc9df7f35f60ed9f"
+seen = "2026-12-20"
+
+[tags."release/kilted/simulation/0.12.0-2"]
+commit = "8e5871b945cfc9af5512ce7fd14d589192825a90"
+seen = "2026-12-20"

@@ -1,0 +1,65 @@
+url = "https://github.com/ros2-gbp/robstride_ros2-release.git"
+
+[tags."release/humble/robstride_driver/0.1.0-1"]
+commit = "55f5d8c7dc5c173c01b0f236dfbc3c7e8da3f4bb"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_driver/0.1.2-1"]
+commit = "746505c492a8f6b31d9ada435b6c5b2614011817"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_driver/0.2.0-1"]
+commit = "1f8450e56966a97dc69f7db80ad0829a549189dd"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_driver/0.3.0-1"]
+commit = "463f312ebfb2ab9644e2ed524094fb7204bff32f"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_examples/0.1.0-1"]
+commit = "d64f1d949bfb2752896163573fdde775e6929e3c"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_examples/0.1.2-1"]
+commit = "d5b9c9d774fb3d722cc8150377ea7b32fa383d85"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_examples/0.2.0-1"]
+commit = "a7555408eb8a8694b449fa5fb204ff0306c2acbf"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_examples/0.3.0-1"]
+commit = "214afd26e02d43aa613d48d6325c4c301c20fb66"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_ros2/0.1.0-1"]
+commit = "7fa5f2c95420bb3f47b0c8a035ac62baf8a34fb9"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_ros2/0.1.2-1"]
+commit = "63a45620bfaa772ba61fe6543d8e0a4bc68a3069"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_ros2/0.2.0-1"]
+commit = "5c3eb02c675a3b19b05576679a68426a59d82e53"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_ros2/0.3.0-1"]
+commit = "898f77641f14c2844e0efc4511dac541118f7603"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_ros2_control/0.1.0-1"]
+commit = "190836962c8131b796db84dc6a5bb66f2a41f5b5"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_ros2_control/0.1.2-1"]
+commit = "d0248142b5191d385d4363a84c7216fc23291f8d"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_ros2_control/0.2.0-1"]
+commit = "ea62adcc18631526025fd7d8085cd9dc91927baa"
+seen = "2026-12-20"
+
+[tags."release/humble/robstride_ros2_control/0.3.0-1"]
+commit = "a151f75d31a37da5dcaa52d858dd37bf976a127c"
+seen = "2026-12-20"

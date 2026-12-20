@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/aruco_ros-release.git"
+
+[tags."release/jazzy/aruco/5.0.5-1"]
+commit = "1420fb9dbc4427826b9ba9b29c78d8a9905d0397"
+seen = "2026-12-20"
+
+[tags."release/jazzy/aruco/5.0.6-1"]
+commit = "5cf38696a0c7c6fab07cb0741b2015be2b0d5ca2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/aruco_msgs/5.0.5-1"]
+commit = "dd365b8b0a63b154ef602fb3405829342398996f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/aruco_msgs/5.0.6-1"]
+commit = "6f7e08b90e6048956d4c0971a6b0c4d38ba7992b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/aruco_ros/5.0.5-1"]
+commit = "6a254acadd05ba78a14ddb800009dd556ab09508"
+seen = "2026-12-20"
+
+[tags."release/jazzy/aruco_ros/5.0.6-1"]
+commit = "51d2a991b39ec0446ebc693d97a83339d029f527"
+seen = "2026-12-20"

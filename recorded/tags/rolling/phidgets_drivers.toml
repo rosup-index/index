@@ -1,0 +1,945 @@
+url = "https://github.com/ros2-gbp/phidgets_drivers-release.git"
+
+[tags."release/rolling/libphidget22/2.0.2-2"]
+commit = "efd172fd416d97501f2ab0dbd780cd0cf0e90131"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.0.2-3"]
+commit = "1fae269cc62e0fdc8f7f35dd4dd091ba4aafbb36"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.1.0-1"]
+commit = "e30fd4889d74070fe1af050150734424bf0c27de"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.2.1-1"]
+commit = "74c979f4c1a11f2f65880a6cf15e55da9e7d5a1f"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.2.1-2"]
+commit = "fd72991b6903903efa54ddc428b09a81f1c5e2ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.2.2-1"]
+commit = "675de8c00657ddcef4f73dcd59f26533eb5b77cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.3.0-1"]
+commit = "d3b4bf5810bf8e8a3e6a6d0006587cb60767c76b"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.3.1-1"]
+commit = "07f205fd974c6ab0814c0418973109b53732d474"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.3.1-2"]
+commit = "c28e16199e2b379b097867d7aa17b68cdc115c72"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.3.2-1"]
+commit = "5f5ebcc3aa29f17b5662ebd10a4f31cca5af0179"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.3.2-2"]
+commit = "9c947184e9a3fc7743fe2e059d82d7ef25340dd5"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.3.3-1"]
+commit = "7a80edfd8ff3c11bd58427f7e5cdac6853d48f7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.3.4-1"]
+commit = "a880e32c93ab4f18b1328db05eaa085b44d213ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.4.0-1"]
+commit = "97ee85c48321fea36bd8685ac2c7f29ff290743f"
+seen = "2026-12-20"
+
+[tags."release/rolling/libphidget22/2.4.0-2"]
+commit = "90048692d68f73850f294e8bbb2da63c905d1d60"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.0.2-2"]
+commit = "2ea64e0150fa51a7e0e30791d64c0b1505aac08d"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.0.2-3"]
+commit = "8d3cbf39775a96f96821e11f6a254e53cd91ce65"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.1.0-1"]
+commit = "1f6fd8b4a2cc36ed1458ebb7d40acbeb2aa6a76f"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.2.1-1"]
+commit = "1e6d81867eaa87a70534caa450c93ed6ad3da9ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.2.1-2"]
+commit = "44d183ea59e3bd1b9f7a7b28ce0c63f136e4355a"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.2.2-1"]
+commit = "be923d9fc97ffeaf8639841f84d66389a58d2b3b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.3.0-1"]
+commit = "001d5e0905fb1a8d154085c22d0dbf10bffa1f2c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.3.1-1"]
+commit = "2fe5e1a56b1da4fa8bec42fbb48aa5a524bb4f31"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.3.1-2"]
+commit = "f1440a1a7e283f7b884bca87e11e68ccaf4e2e94"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.3.2-1"]
+commit = "64222a01c3dd100cb9f9387bbc66c1a2a96047fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.3.2-2"]
+commit = "d0b9ccb22e0c13d1e9a37cfa1ecf95e8c688081f"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.3.3-1"]
+commit = "41572a3eb0859146b94a1a6b8d00568a6f6c3238"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.3.4-1"]
+commit = "5b2d03f15048da628a9c5d0c31c2888d49af9d3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.4.0-1"]
+commit = "48ed4d220c394d33f33b5b7312d96d6f8bed4e2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_accelerometer/2.4.0-2"]
+commit = "79efa997b2afffa53bb2c991bc65182455de198b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.0.2-2"]
+commit = "71441bc74d05c428096dd01c5b6ad056697b900a"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.0.2-3"]
+commit = "c7ea4003e991e53d4b8a4b8cf733602e9d7d34cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.1.0-1"]
+commit = "ae049d95b18ed13e86b0fec10d017d55568759ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.2.1-1"]
+commit = "9c014124a317d971f3a6095a3efd662e88462490"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.2.1-2"]
+commit = "7fb003229eed2cf174318ce2954eef7f8cb592fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.2.2-1"]
+commit = "445e96af45f23d46e1af99557a1db05c050f4b7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.3.0-1"]
+commit = "a5b8025e092fe14656893afbbae4e7e15df18f0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.3.1-1"]
+commit = "fd7dfec5fd996310862f41b2108f8505fa44c68b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.3.1-2"]
+commit = "df096704f48169e4d81764991c40334dddc6a66c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.3.2-1"]
+commit = "e267157e858832740b3419358f07f78fb8717698"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.3.2-2"]
+commit = "7f8d2f6b811335640305337ac43ef31ae125b970"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.3.3-1"]
+commit = "e83537b1619e4244245f28a30904086fc5e5661d"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.3.4-1"]
+commit = "128c58f7d2cf2ba842190b990f8e27ad71f7ccf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.4.0-1"]
+commit = "bcaa8ca3e57c5ea0f231e047b7e2dd1d32bb9a80"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_inputs/2.4.0-2"]
+commit = "07178f392d08bce46ad0c78e84728279f0779e6a"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_outputs/2.3.1-1"]
+commit = "606fe6a08c353d33b734104b7f9e3670dcff99b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_outputs/2.3.1-2"]
+commit = "3415e3064e36cc5653c598c266efd9cc9fdebae2"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_outputs/2.3.2-1"]
+commit = "4869ef02a47807286670ec14f010f12434440691"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_outputs/2.3.2-2"]
+commit = "a863e801272df66af1cdd69b67b11363b409be00"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_outputs/2.3.3-1"]
+commit = "59e5913311216077f491d0545d7633bc6d19d107"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_outputs/2.3.4-1"]
+commit = "e899604f7edc02cf8bfee3008b3aedd206be520c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_outputs/2.4.0-1"]
+commit = "a926a20557660b42be2d8534fe7d9cfd1d2c6e1c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_analog_outputs/2.4.0-2"]
+commit = "374da93e4d4585ba588bc8843e0333088c1095f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.0.2-2"]
+commit = "a02b72fe1503649ab31e0222471eb40101d15821"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.0.2-3"]
+commit = "b779e7960bf5df0e6353669270f40e2366d9fb43"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.1.0-1"]
+commit = "6a2173ba644d8a304ba8018fc6cc0a91aa927157"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.2.1-1"]
+commit = "e47f8d9e4678d0d5f74eecc7b03f6c753a3f8627"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.2.1-2"]
+commit = "0d67be01e649410ea72b862eacaa2899b2027994"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.2.2-1"]
+commit = "345d4e86c83ca97ed99bdea566e7d852bf9619cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.3.0-1"]
+commit = "76e90e2dc28acbccb0ae1137955e5c7a97e8b3d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.3.1-1"]
+commit = "ac91a845baf81c1af549486a597372a2c9d535d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.3.1-2"]
+commit = "370316a5e55f9eafad7a6883f0c08b9134562ae9"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.3.2-1"]
+commit = "4e0f6de1f818ed0b3f4ec347e5f4b1fb1f7eb8ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.3.2-2"]
+commit = "75772f4b88c3762433a78cfeaa3493f4dd28d2fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.3.3-1"]
+commit = "5eb18fb60ce31a04ee0263b59aee64a66a321521"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.3.4-1"]
+commit = "066222aa97a40a77394d22313f40b68ca0cc9fc2"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.4.0-1"]
+commit = "f88525f8ededae43beaf33e9aa82aea10a722d01"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_api/2.4.0-2"]
+commit = "00c200cb84d70a1b2bd5058073af2dd13b1865c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.0.2-2"]
+commit = "05ab8be7adc2f12b82c9e012094c7d2cfe4b7903"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.0.2-3"]
+commit = "792ff9d5161c79cdf7fdca2d6bd12e42b33c8b76"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.1.0-1"]
+commit = "ffba776d0547034a8ba9a73a2fb580f14bd1573c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.2.1-1"]
+commit = "e853eada4474f41db9210db7a477d727fb965e49"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.2.1-2"]
+commit = "3a0a02c4cb69645404ac9556070dfe8e346120c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.2.2-1"]
+commit = "c2e23899ad2606763f2cd61787e43754ea578f82"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.3.0-1"]
+commit = "9f73a0daea77efb2cf34995e3d0d23a18fb20f00"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.3.1-1"]
+commit = "22ebcc4fa4e99a122cdd920915d3b5eaa356a024"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.3.1-2"]
+commit = "900b3e8f54a8ca3e6987a3103da46622d5bea531"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.3.2-1"]
+commit = "f900d899a04118b33acafc6c6cd99aa2cf8272e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.3.2-2"]
+commit = "3ccb6c4743c73840da8f263ec6eaad8445e9bc5f"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.3.3-1"]
+commit = "4e0bff5c3ff7cda09615ff7e1e110b3a5bb52fac"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.3.4-1"]
+commit = "d101577da564c0249896493f259bc58663546422"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.4.0-1"]
+commit = "acd0a1dfaaa826b5a51a0fd0aff694bde20f1601"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_inputs/2.4.0-2"]
+commit = "7670543d12c81cca27da61137fa34520e4894255"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.0.2-2"]
+commit = "68eee688b914fcf94e6effb314ea8e815c0c354d"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.0.2-3"]
+commit = "089d317971466e9d9dd662f1d2af1365f09c982c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.1.0-1"]
+commit = "fd44dd40c904a0391683858c3a0dea67a1139f15"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.2.1-1"]
+commit = "ea59e9104ff787bc7450d82d40be336d1a4ffba1"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.2.1-2"]
+commit = "ec89d6c75102ab51dc1fca9aa7f7a3e7ba83b860"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.2.2-1"]
+commit = "476fc152e4fa4e8d70cb1b8192675701ecf019fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.3.0-1"]
+commit = "09c0578a13dd5fbc1925d0c8572d81745a0f4a0a"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.3.1-1"]
+commit = "12be2a2b5e11350ec268929e857016d6873fefd9"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.3.1-2"]
+commit = "845e7bbb21c9a98d9fdbd50ecc29c31f109f582a"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.3.2-1"]
+commit = "cdbf758568d3e6992e9720dd8c7d022980e385d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.3.2-2"]
+commit = "08a5df5039b6d53822271ffa52936e7c05ca3127"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.3.3-1"]
+commit = "19a417adb7755b9c791486703491c84a77a2e5af"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.3.4-1"]
+commit = "0c03b06fba7014282c2ca35564969192b9528bb7"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.4.0-1"]
+commit = "9d0f54904dcd27fa59931355b082a87c71900ae8"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_digital_outputs/2.4.0-2"]
+commit = "ccb0b501253ab78358ec0e329bb5a2454ca3b943"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.0.2-2"]
+commit = "6f08fccf199841592b686acd0139ff19a8a7b127"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.0.2-3"]
+commit = "e30077c785961f2cd209d0aee35c8a30dd52a704"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.1.0-1"]
+commit = "d9d048f3ae182ad9f746f03523fd43de390f068b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.2.1-1"]
+commit = "12ff56dda54db96a8f26ec109f6f06643978d5fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.2.1-2"]
+commit = "f11066b925dc4ea074f6989218fd488ffefc8d05"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.2.2-1"]
+commit = "a33e18ce96cdd1f1a021b1f1de883cc9e105b2a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.3.0-1"]
+commit = "278d1bc72d43b1c1550920d466a0d8f760fd2f87"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.3.1-1"]
+commit = "35fddda54139dae7fab375338a66f3ccc3d70f03"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.3.1-2"]
+commit = "ab53e250e140c7d7953e24fb5d40f4e56bc454bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.3.2-1"]
+commit = "e1b3f3d911039ecdf3f94854041bd5026a18f8ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.3.2-2"]
+commit = "58f272cffe90bb69ebcf78f2bfa80d596bd6a6dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.3.3-1"]
+commit = "3231607f27d8c0a22d67494134978dac7e27b9bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.3.4-1"]
+commit = "d99b6173118568523904b4470c44d727d5f384c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.4.0-1"]
+commit = "ec8b298adaa90d8f31785347e0b1cd6539b6c477"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_drivers/2.4.0-2"]
+commit = "d0f32b66df0c12d47811ae01342024ab2142e366"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.0.2-2"]
+commit = "4ccf8e5fab7486adaa12971efa7a3ce597c7db81"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.0.2-3"]
+commit = "9c2bdeac8de7b647806e35409c565e3b903c8fe6"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.1.0-1"]
+commit = "347e417a3fd7c2bc18980caecc7d4090fbe61d48"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.2.1-1"]
+commit = "5f7d9cefac5a62df55f40b0ca40bf75d2fbe9321"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.2.1-2"]
+commit = "4033c3fa9145f8065ac43e38df67bb0f5f498128"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.2.2-1"]
+commit = "64fa4b6ffa819f8dfedcc86bfd85d4e6dd664242"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.3.0-1"]
+commit = "6035a535e863a3a607ad714440f66667170b4bce"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.3.1-1"]
+commit = "3b273387465baa236f797f9f7cf82f1c63e10459"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.3.1-2"]
+commit = "d033219155e06709ac3b52c089fa42fe0db6fdb7"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.3.2-1"]
+commit = "2e3fdbe493312df6c68e790a934a332db23ee66a"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.3.2-2"]
+commit = "775efe294918dc73699a4cb39a4a6b227da24118"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.3.3-1"]
+commit = "9a124bf6171fd1ac6d42166fad230f4d9b88c0d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.3.4-1"]
+commit = "c99502cae445ac67e33a4be58c092c59c2652786"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.4.0-1"]
+commit = "0c864214f3fc9c09f1cd5051bd81b8afd13ba063"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_gyroscope/2.4.0-2"]
+commit = "846cbb838b4591e33dde2fd85a9bd08aeea0782c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.0.2-2"]
+commit = "aae8463081bcead1d544adb398473e3b85c4d345"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.0.2-3"]
+commit = "5c967c3323c1e1c4bfe24502ed53ac4e2105ef8d"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.1.0-1"]
+commit = "f338e55f33866e5180c1743097f019a7e9d99b8d"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.2.1-1"]
+commit = "35f1df9ed13b0815b001cd2b4b0dd8fc2157858f"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.2.1-2"]
+commit = "078ff0e50f5b077ef3afa8d498f0ed3c8832f9d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.2.2-1"]
+commit = "3d14efdb76f2bcaff6562b3043caf6cbebfe8188"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.3.0-1"]
+commit = "a3f1d4d159993648a1a4e58cbaa82ad945eb6846"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.3.1-1"]
+commit = "82a5300b3ac2c4deb582e737a26058c4b1c50ece"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.3.1-2"]
+commit = "b81bce4faabab7d719a50e8fc4fd7e97b795fabd"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.3.2-1"]
+commit = "7ed8d7bbad4bca29e38ad7165eb12aa98d3a07b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.3.2-2"]
+commit = "aa80c28bd23738babfe3baea6b1fc6a6bf3ef0f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.3.3-1"]
+commit = "d15cb831059418291e61ba4877bbef999cc57107"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.3.4-1"]
+commit = "734d1755e8f2f93854276b492e4f059044f57011"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.4.0-1"]
+commit = "79181c2e437de5a427309f91eb38bc22e3b7224f"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_high_speed_encoder/2.4.0-2"]
+commit = "965e9a5b2ef232958893a55bb4807c1eea9a1bfb"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.0.2-2"]
+commit = "19e8aaec9114cdea3f0bd66688adcf0071e6bbe5"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.0.2-3"]
+commit = "acca7892307d3c23eb5c14bbf1541e581e335b86"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.1.0-1"]
+commit = "f16b7128f5ea1364834c274bc2acc98022fd72ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.2.1-1"]
+commit = "28574444a753c3a093a0df4194b6f1c724309a85"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.2.1-2"]
+commit = "405b85ea80059207f85aaf0579d3f51f749fc1b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.2.2-1"]
+commit = "6f4f98e5ea46f26532810fe15b17d8972a7b8fda"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.3.0-1"]
+commit = "3cb308b9eced740223650045ffed0b66c0b32bca"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.3.1-1"]
+commit = "19715ffaf6e46d06e65724bb9d53ff31cfe4437c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.3.1-2"]
+commit = "56169d83c6fcb506e95fe59e5d247ff2f54d953f"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.3.2-1"]
+commit = "b1bd24c75421bfb85915093821d8e456b7cac4ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.3.2-2"]
+commit = "73c23b6a0fd69230f6668fd1bc48931ec7fc1e88"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.3.3-1"]
+commit = "4b7d15946d7e8093ad678c95a57397b94e663031"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.3.4-1"]
+commit = "8878c3026886fa33ad025849ed6478f8be5a8b9f"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.4.0-1"]
+commit = "42874af6c2f4e4b2b3793b46769ef8343177cbee"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_ik/2.4.0-2"]
+commit = "b798d34c01a3e54a351605b5465b4e9a05bdf387"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.0.2-2"]
+commit = "61441fc50f0ea8e6340f082d1e807906603c5d2d"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.0.2-3"]
+commit = "befdd7603429c2e77a23999585fb942fd6fd021c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.1.0-1"]
+commit = "1c51acdc1f32668f0c9e0cebee476783f768d324"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.2.1-1"]
+commit = "7d53bdb75e66feab7ae2ac3b8d9c5acc2942a81d"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.2.1-2"]
+commit = "6dd7bf09c9e117e44dee226c3b5adaf48fb536f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.2.2-1"]
+commit = "a4bb904ccf157f94fa59237f56747ae4665b22e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.3.0-1"]
+commit = "b881f58055a56c250cd1c206cbb082311a00eb8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.3.1-1"]
+commit = "e042bd5c8204355e52b00f1cb35bcd6bedc70acd"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.3.1-2"]
+commit = "3a07a6bafb91b0d0347176f9c29f8b98f4ee952e"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.3.2-1"]
+commit = "0b5f50920e7c497dd3eabe80e990ca2548135356"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.3.2-2"]
+commit = "76a68b8c8ad88767734eb9cd4656d3e78379f892"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.3.3-1"]
+commit = "8e83bb7b78c9b6b9125857a2d323bfa178ac0c4e"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.3.4-1"]
+commit = "6de8490be4217b0ff86d48a7b823c2ceb149327e"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.4.0-1"]
+commit = "713de4948a1b7f236e0f4fa18b3b83d770363fd8"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_magnetometer/2.4.0-2"]
+commit = "58c92ead7b8d85c3e4e5bcbfb9f2010a95ef3337"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.0.2-2"]
+commit = "2de6663a761d047a5caf1b519ae8b1d76a7231db"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.0.2-3"]
+commit = "55df80388581a1f2d0f59d0b172ed66bcdbf6851"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.1.0-1"]
+commit = "c06b9437230c8a8444ea905c13e1d836e8f1eb90"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.2.1-1"]
+commit = "b90fcc78d6d9583fd6afdbdbe45ed5b3ac7a1d2b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.2.1-2"]
+commit = "f89296326e67ba900d015059b32c964ffed7dc7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.2.2-1"]
+commit = "98862505fa4ced6663a3eca8abdb16c8a6320c95"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.3.0-1"]
+commit = "fb71ffa58c9d9e52fff5f7bd511d3c05a4acb42b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.3.1-1"]
+commit = "ff634ee2811afe08f664c26154e1ac36b56f2542"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.3.1-2"]
+commit = "2a1561e5f765aad685a66f79890aab858c7be273"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.3.2-1"]
+commit = "cd6b5cb84dc126b564cf48e6be7685ce354aba6f"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.3.2-2"]
+commit = "737f9f63b764529b5e133db45c4a25e48619a171"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.3.3-1"]
+commit = "a679daf1723f0fefecb6df4fe79c07d862351c8e"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.3.4-1"]
+commit = "d47f6b247e8afe92806924f0501a05d6a96d37ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.4.0-1"]
+commit = "b79da5ee77dd43818fdab50b7c9d7b2b81eb077f"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_motors/2.4.0-2"]
+commit = "e0c9a188d2abb84a498dbde94ec0416bc526809a"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.0.2-2"]
+commit = "43782c1b0932337a6fed87165cfda76a3639122e"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.0.2-3"]
+commit = "e16f7e961d6462d87fd65142e3920605d11005f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.1.0-1"]
+commit = "238034fd32a37f532288e126fdadf845c336a5e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.2.1-1"]
+commit = "4ed8cdb15919d72ac25b0d1ffd492c14dc0ba335"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.2.1-2"]
+commit = "d96896a33b662da31f1123b4ec5b7995aea25cf3"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.2.2-1"]
+commit = "c7824a5af973b7911c806c47a0a7da13eb5e06a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.3.0-1"]
+commit = "1e4bd1c521fb08613854440ed7370361fe5c6e54"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.3.1-1"]
+commit = "9afb253147414cb1135c2b11eaeb3804333fb06b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.3.1-2"]
+commit = "53e31df4c84106b8ae5c2268d5c9309ed65b3101"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.3.2-1"]
+commit = "69c380383b767acd9c30af9166a336f69f2b2d07"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.3.2-2"]
+commit = "46ee57a5373be9c86b2f8e33114286c5864e963c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.3.3-1"]
+commit = "c44be5c46e76ad890399c4d473cbbe1aeed297ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.3.4-1"]
+commit = "c38905aa693db14befe44094102871325e83264d"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.4.0-1"]
+commit = "1f1f9dbc21cd757b633286d60b8891a550a835b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_msgs/2.4.0-2"]
+commit = "12da2b2fa0de5f9dc0c84dce70dd00d5f9332599"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.0.2-2"]
+commit = "736f1d8eded7a147f5f0027d3b98110c169269a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.0.2-3"]
+commit = "7638582a4f1dd4fdb9fd5abe531cf789bc2da8e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.1.0-1"]
+commit = "7b3205780d39f05f5f3d14f4b6904df3a2ae072c"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.2.1-1"]
+commit = "122c83bbef5a4e66634cf719c23a9b8bc70ca4a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.2.1-2"]
+commit = "736a7d1958249905f4b2798aebfb1963370f8939"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.2.2-1"]
+commit = "23058edaf4df31433359d4250746e9439f059eca"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.3.0-1"]
+commit = "66e142f733af10aca5ddcdc55e0079f8823ffee4"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.3.1-1"]
+commit = "d4f9e16a5f1d9f8f0f32e75435278a36e9989988"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.3.1-2"]
+commit = "1fccc5d89d5fef8cb2e529363c2327fed8f798f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.3.2-1"]
+commit = "47e2e608a38334005c3f9403781e0e8ec1822691"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.3.2-2"]
+commit = "ab8346d8054d6a3556bd920d6c2282b8da8d1959"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.3.3-1"]
+commit = "5d15528ce95e1cb59abb2919a5bec0b1b8647562"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.3.4-1"]
+commit = "3d74240bc114467b791cbaef72ca33fcb0755a8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.4.0-1"]
+commit = "03174c9a49780a188ef7f234222f1b566a783bf0"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_spatial/2.4.0-2"]
+commit = "db98619cf89a8c9f1c907b7ac5400c78e30f2b19"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_stepper/2.3.4-1"]
+commit = "ca77580738d8c9ea4949833db36e262295359a46"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_stepper/2.4.0-1"]
+commit = "9722f1d2086eedfe702b76cb9a72a66c52a093ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_stepper/2.4.0-2"]
+commit = "b1a55bf6423041af9e41503b54094bce9af88aab"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.0.2-2"]
+commit = "610b31ba24afd139f2d39aa22ffabc0de4509e00"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.0.2-3"]
+commit = "0057b149495fabf99e71c2ef71615758a1a1adab"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.1.0-1"]
+commit = "aa9ab079c2a2fb03a0f61db4f80d6b4e15d64c13"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.2.1-1"]
+commit = "89a6496e3437853247103ee0ff2e2d02073eec1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.2.1-2"]
+commit = "5a772beecea607ccf47ac60976b5e5eabf347e92"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.2.2-1"]
+commit = "f9eaeb39630b54db9d734d5e281dd505c1521f3b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.3.0-1"]
+commit = "822d3bad64fe20e22caa10454ff56336f59bea0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.3.1-1"]
+commit = "cac5df6122095a4c3a8b3fe1b2c375b3fc4866f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.3.1-2"]
+commit = "d2f7e0841364dc931eb3b3bdc786463677726249"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.3.2-1"]
+commit = "42fbbcb95154552b8959273c59cc8bde9f4d3a16"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.3.2-2"]
+commit = "b7a3f8fa4f58b0a2dd04ae08c70bf3feca50698b"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.3.3-1"]
+commit = "0d528bffa077cfd054f76adf15e1481258f3b906"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.3.4-1"]
+commit = "ffc47a9e55a375c6d432d6b760947f6fc11dbaff"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.4.0-1"]
+commit = "9e009eef228ba36dade0813988ccc6d49b83429f"
+seen = "2026-12-20"
+
+[tags."release/rolling/phidgets_temperature/2.4.0-2"]
+commit = "0e5c65b2cee17349a5dc92b68e95744672c5d4d2"
+seen = "2026-12-20"

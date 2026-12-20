@@ -1,0 +1,705 @@
+url = "https://github.com/ros2-gbp/yasmin-release.git"
+
+[tags."release/rolling/yasmin/3.0.2-1"]
+commit = "735625284022b8ec9a04aa55c88cc7e972370df7"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/3.0.3-1"]
+commit = "6705d3cbda800898d7791cbd90f5f34100ffc2a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/3.1.0-1"]
+commit = "8f5d5713fd965a95c6ddafe2014b535c248d8187"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/3.2.0-1"]
+commit = "78f12312a787a2bd8f3c0c7bfd184f76354f00d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/3.3.0-1"]
+commit = "97f62141066988b8c6bf8782925bb34d33ceb49b"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/3.4.0-1"]
+commit = "c9803f6ae7c9316f7976104a9a71c0777a522dec"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/3.5.0-1"]
+commit = "e088d260b17072dbd68e2c9efdc858e55814944e"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/3.5.1-1"]
+commit = "df234f53af1edad6edb86efd8c17c70cc28d605f"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/4.0.0-1"]
+commit = "29eb561a14c8333c10500e4b859a34daf18ee6ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/4.0.1-1"]
+commit = "a2dedb14e6cba9812090ba7dfa8a8164d7018a7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/4.0.2-1"]
+commit = "0c4b848f1feb3e9882f24112c93652328eeafed6"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/4.1.0-1"]
+commit = "4ef38c1da1a7fa17bd4bd544e089e9c5d1be9582"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/4.2.1-2"]
+commit = "b5bc2aa74cfe365250a14eac83fdc35e0fca336d"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/4.2.2-1"]
+commit = "a1855b2af047d85eb000e961eaad056d79076a8c"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/4.2.3-1"]
+commit = "9d6d86dbf5c664270b451734c6a1738b2245befe"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/4.2.4-1"]
+commit = "6d08e3f69ae44400ef07e11e8c871962782888b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/5.0.0-1"]
+commit = "8fadcf17c4e0e03c390c850bc9775194d95fb904"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/5.0.0-2"]
+commit = "3c5a2ec30888ef2ea48f9957e6b00f799f037370"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/6.0.0-1"]
+commit = "f732bea238fce3d08193a0fb57df156af3e2f53a"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/6.1.0-1"]
+commit = "0784ba545a3b49388990ade42f76e97bc531ba26"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/6.1.0-2"]
+commit = "a5f1bb41685475cf8085d0e13e8aefbd41e7ca5a"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/6.1.1-1"]
+commit = "53ddaf18ed0a0e29a56847a17316036aa237c196"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/6.1.2-1"]
+commit = "434294019ae48536aef30b17a9f81f6b67363c7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin/6.1.4-1"]
+commit = "37bf7463f8ffe838ab7f225563bc82dd11192903"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_cli/5.0.0-1"]
+commit = "4c0d047fdd45dbed64470c09f294e97a2809bc63"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_cli/5.0.0-2"]
+commit = "fba6ae4567045583bcb974c59a706c1972407a8e"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_cli/6.0.0-1"]
+commit = "8ab04a6c2e4055b035e056f8dd7a9f4e71112639"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_cli/6.1.0-1"]
+commit = "19cead9675747ebd5208ae33c140e8107b07f698"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_cli/6.1.0-2"]
+commit = "4fdd03e8720c4667ceaddd87430235632f7d3fc0"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_cli/6.1.1-1"]
+commit = "21255b3560ba402050be12a3e2565570c94e2768"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_cli/6.1.2-1"]
+commit = "1f19a17bb31574143497bcc68a4abac98454b010"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_cli/6.1.4-1"]
+commit = "a598b7ae8a6402ebd25c5ab5f223bf4e42cf4033"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/3.0.2-1"]
+commit = "0cf8901d03d618d79d34ea08efd48aa0144cdc8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/3.0.3-1"]
+commit = "0f1b41d53232d6b725e4323ea96ec779b5fef65d"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/3.1.0-1"]
+commit = "7e8e7b150dbbafcc7b3f56c629f9cb5b05d9e6d3"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/3.2.0-1"]
+commit = "fbd575937b94a738a99df7785daed65b587ae83c"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/3.3.0-1"]
+commit = "f9f824dad4b02b7b9aee2a64224b612066b035f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/3.4.0-1"]
+commit = "32b4aec047c1fef9dddf045dbce011df8aa4f5de"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/3.5.0-1"]
+commit = "8b6e372c8f1da9f64fec79de19b1f55ff8b55b93"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/3.5.1-1"]
+commit = "9111af68a3c16dda80e734eefa3dcb90709cc581"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/4.0.0-1"]
+commit = "d92afa6f3b882405db2aa28a88d3ab7239d11b4b"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/4.0.1-1"]
+commit = "f91083abbdcc5b4084e90acda2a7b1326b19c439"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/4.0.2-1"]
+commit = "f1f9acdee9af431333ac97c5cfcb645198e94efe"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/4.1.0-1"]
+commit = "1c007ec35981cc8881e538bc64907888976a0cdc"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/4.2.1-2"]
+commit = "f56a282e403462a6d8f68eb2702eecf3eeb2b491"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/4.2.2-1"]
+commit = "7f16ed362fe3ad5fdbc49fe8a05ab1de204f523d"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/4.2.3-1"]
+commit = "21cbdca9c3038dbbba2fd2a0a05fc28cfeba6395"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/4.2.4-1"]
+commit = "25b3c94d405f51abf611854a4cde1fbc3109c28e"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/5.0.0-1"]
+commit = "14d09c99b4e386750d56066a8273e8abc1fc5fa7"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/5.0.0-2"]
+commit = "0e6c41390430723c9656b6aee4a92ef96877a54b"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/6.0.0-1"]
+commit = "f2106a2090b069691efb2488f990621e78964988"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/6.1.0-1"]
+commit = "880e9aa25d29dcfcaa676d27d9af1d75f55d0aa5"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/6.1.0-2"]
+commit = "7cccd79f8f58a55f837a103f9ef1f96604156cd3"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/6.1.1-1"]
+commit = "2cfe6e7a106d231ea0bc8007b8303db23e35dc17"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/6.1.2-1"]
+commit = "90cec51389b22067365bbd8e79fbc0df9ee116c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_demos/6.1.4-1"]
+commit = "f59d4a18d9cceaabaf10ae36313d35a1681c997d"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/4.0.0-1"]
+commit = "d1d53996d33bba0aeb9a6c209eed649bfebd95fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/4.0.1-1"]
+commit = "abde8adfc319c4e0b6a610091ae0f2a29034f2fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/4.0.2-1"]
+commit = "3e807dca2b38e96f0577c090dbaa96546b72bd0f"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/4.1.0-1"]
+commit = "7d340da358778dbdfa76c8dc13a4eec031b5b840"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/4.2.1-2"]
+commit = "b854e011390aecebfa41bf6b925a3e600d3a2c2b"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/4.2.2-1"]
+commit = "7d88336e874d2c5f3fc72b3dbcc3e09428c1524e"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/4.2.3-1"]
+commit = "964f5eb016d6cb5d248d92dba00a85787ba78fc4"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/4.2.4-1"]
+commit = "f2681668e6f3f466b932457adc93421b686e7bae"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/5.0.0-1"]
+commit = "a45a048e619f025c1a7df5cfcf6d31a019c51663"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/5.0.0-2"]
+commit = "45925c18d22da646491c257d13b557c6299a89e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/6.0.0-1"]
+commit = "0d9b7e0b8d7a244eace9786620ebeb5d06776ed1"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/6.1.0-1"]
+commit = "238bb8ba9c127aa6b45af9d85cb598ce9d42bde2"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/6.1.0-2"]
+commit = "23e5a90e3b475af724deeb714cebb8ee9e5aa087"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/6.1.1-1"]
+commit = "a3ec4647ca035eca17e23a5d795dc220b3f80da7"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/6.1.2-1"]
+commit = "58db87711eb6210dca9a02089d1b024cbf26425f"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_editor/6.1.4-1"]
+commit = "4a4f09a0e04de3771fe9a484d9a092aa0b60d422"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/4.0.0-1"]
+commit = "d45693090382ce143e56584c3231bf82f5f3526c"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/4.0.1-1"]
+commit = "e537701f6a8adfdde45e650a40a498239acc203c"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/4.0.2-1"]
+commit = "ea21f35ad5f5a8ba46af9e08f9a4f2c8c15648e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/4.1.0-1"]
+commit = "b59b654806371fc91e88385d02cabf08b6ffab9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/4.2.1-2"]
+commit = "ea0d6e1e31ee02e9db6edf4321a183db1b30ba7d"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/4.2.2-1"]
+commit = "91f2ff2657fd354eb0cbbba699c617a496e6787c"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/4.2.3-1"]
+commit = "601962d6fadedd82c9acb887de6867f954942035"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/4.2.4-1"]
+commit = "58274de68696623672ba59fd0e7f67cb85d0c95e"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/5.0.0-1"]
+commit = "8f1614384f802d455aba092b6831425b4da02495"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/5.0.0-2"]
+commit = "5341ec3fbabc3a7191128c90feec1c41a9cd4379"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/6.0.0-1"]
+commit = "425a9803f36e1856c7467c956bd60a076b2c09ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/6.1.0-1"]
+commit = "38dff47893d160d0eb50a02996fb596aa1b2af1f"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/6.1.0-2"]
+commit = "1364ea6d13b13604d15160779bb2238c830f0c04"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/6.1.1-1"]
+commit = "0019fdb4eceef9f3a40abfbb28dfe76f421e4b44"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/6.1.2-1"]
+commit = "b5723c7249291179acf8542109a2590c84851c18"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_factory/6.1.4-1"]
+commit = "8d29e99693cad91ad53424b76e63a4c0c1981183"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/3.0.2-1"]
+commit = "7f7d635fb6b0b951670896e9a9565cf5668aa7fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/3.0.3-1"]
+commit = "e22b0d0d0c7efcca6ed35a16589dabc7375c4723"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/3.1.0-1"]
+commit = "f5f53e20a0993dca67eb5a4956310175d52469f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/3.2.0-1"]
+commit = "98dfae6e8e4a4f483700673bd52e6e405f83ae3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/3.3.0-1"]
+commit = "6f77a2f1af71ab7d12a26090a0b0c61663ccca72"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/3.4.0-1"]
+commit = "0099ba8de9fe2c57e9cd4bb1da5d08f803b4ac19"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/3.5.0-1"]
+commit = "ceead178f51e7d1088f945164889ee247ddee212"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/3.5.1-1"]
+commit = "a91025d2f79e1535e09366344dde7ed457b1d4e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/4.0.0-1"]
+commit = "9759405f47338013b731ce3b9f6649eb026118da"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/4.0.1-1"]
+commit = "a1aa7f42dbb7c017dd25cb13c68cdfaea512c7b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/4.0.2-1"]
+commit = "5f0dd2aeba3137ba49e73a305e9689af85044a4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/4.1.0-1"]
+commit = "71873f5efbd8edc33df11fa11917cdbc769df504"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/4.2.1-2"]
+commit = "ec62a2cb5e7307cf3e67c04a683cedeebb118ad3"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/4.2.2-1"]
+commit = "fa5860ca9a8ec744902cf948cf6f2b6d1be7b704"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/4.2.3-1"]
+commit = "64805d643c215dbdeb2f758546489011c6c705c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/4.2.4-1"]
+commit = "86b76689d02e35a370f0b4f534d1dfd298dcbfb7"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/5.0.0-1"]
+commit = "51c785dc15364adcba3f4b97541971340d5b2c69"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/5.0.0-2"]
+commit = "ae67bb4d6e24c77f31b6ecc7717f8c39f0d40c69"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/6.0.0-1"]
+commit = "413ec4a947d0c74f9532dca99788f37e396473d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/6.1.0-1"]
+commit = "3a963a5f243661e5b90ab6f95d70f3e512fded8d"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/6.1.0-2"]
+commit = "0f76f58ed251f5d9986f5ee1182def8eee70b5aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/6.1.1-1"]
+commit = "ef7c7ef06f47b7aea7fdffff78500dcb9f02a56f"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/6.1.2-1"]
+commit = "85d5a042c469b3c92dd58327c557f99d51ee37ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_msgs/6.1.4-1"]
+commit = "1fe5473cf044db15630b92318fad625d343d057a"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_pcl/5.0.0-1"]
+commit = "6e1752980532bbe4ac9d9db5a65a9a3478cd955d"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_pcl/5.0.0-2"]
+commit = "a48cd2f01d367925e72109a335d94c3e94bde4ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_pcl/6.0.0-1"]
+commit = "183b32dfb7f42c1f80fd7352598b8fbd758f5771"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_pcl/6.1.0-1"]
+commit = "9662b7c7d63d5b7afd6375ad424099948b313640"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_pcl/6.1.0-2"]
+commit = "83a24095d8bd23e906153ee40f1c5bcfd7fb0c33"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_pcl/6.1.1-1"]
+commit = "5cbc2a39abf7c05478e9833673081c9c03f60238"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_pcl/6.1.2-1"]
+commit = "6f7bd85a9e07bffac0f307db7db20ea50f8c482b"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_pcl/6.1.4-1"]
+commit = "4b23ad49f5fc52c20ff4426f930e3252f722e56c"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_plugins_manager/5.0.0-1"]
+commit = "641ce940c9f9637519b637333c6d243af6fddfbc"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_plugins_manager/5.0.0-2"]
+commit = "5645c3f3eea5d7fc194bee420cbe387391b609c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_plugins_manager/6.0.0-1"]
+commit = "6408aee805212fb0d98a0695da3107e738754e07"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_plugins_manager/6.1.0-1"]
+commit = "1967569aa320a9e9bedd584fbc122b116992dc78"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_plugins_manager/6.1.0-2"]
+commit = "160d101d3a7078ae60400938511846fcbd79e59d"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_plugins_manager/6.1.1-1"]
+commit = "886c6eb3ccb4f807114a01506f2d275ac5050c82"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_plugins_manager/6.1.2-1"]
+commit = "21f088c1a49a4b4f8942b675843942598bb65c59"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_plugins_manager/6.1.4-1"]
+commit = "3461c823cb92aafdf14d179eb5ac48d65ad0543d"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/3.0.2-1"]
+commit = "49b5316030a884fb199162e8c4fdd66cf942b4c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/3.0.3-1"]
+commit = "19ec80e6872b1dde1a32a927b299a949fe14c368"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/3.1.0-1"]
+commit = "9f7bae13367a0d62e624b77af12f0d490651027e"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/3.2.0-1"]
+commit = "6a26275efd1ab996eb0190d7cc7083d887972e9c"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/3.3.0-1"]
+commit = "2cb30e8182322cf79652682300b24933aef0df52"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/3.4.0-1"]
+commit = "40ea07ef72889f9e8372f1e8e1a0ca73250734c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/3.5.0-1"]
+commit = "1dc230ef3ae0a8c9b9ee68d1c71d62a0bec40858"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/3.5.1-1"]
+commit = "d614d697f914e60fb130146b3ea11bc5786797bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/4.0.0-1"]
+commit = "5b85b393a0b4dfd045d32b5f5bf569083276e9a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/4.0.1-1"]
+commit = "89f6a5b899173c5fadd2c7ba63724e79e6cf17e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/4.0.2-1"]
+commit = "55b727ca39b700732c0d8715b1c8b1fb04b0baeb"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/4.1.0-1"]
+commit = "c1f2bc80e6f30a3df1735831a8ee5b1d3c20357c"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/4.2.1-2"]
+commit = "feaebe87f1d0e0a41f42f398167d256f6fc02a20"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/4.2.2-1"]
+commit = "31653edafb0fcb3567bbb8bc0927e02a35e37223"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/4.2.3-1"]
+commit = "56e7b4c9cdb1b59236124433ea2a335c4ccc9ae8"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/4.2.4-1"]
+commit = "87f2429951cb1643a5614142eca5926986b520bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/5.0.0-1"]
+commit = "9ac9a94b12a7c145bff3ca64c9ba717e1f5928e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/5.0.0-2"]
+commit = "29ff08bdd7751bc97a79e9efd4523a6dc8614fc0"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/6.0.0-1"]
+commit = "a8d6ab10ae8f9f2e2e14d8f9e09c379129520460"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/6.1.0-1"]
+commit = "f3a97c681ea52c1976e7cc30cbcc3a44b56d0a5b"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/6.1.0-2"]
+commit = "8d64a52d5cbe0ca44f279525c6cbda2b227541c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/6.1.1-1"]
+commit = "d94dc4decfb91ff11c3e76119613e993b3295f21"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/6.1.2-1"]
+commit = "be7fc313835539b18c597c185c0b993096c614e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_ros/6.1.4-1"]
+commit = "dbb46289aa94bc1b867185ddf6fc8acf3fa22581"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/3.0.2-1"]
+commit = "e0c2783441dba9ac3c69969cabe1e8fa33bfe49a"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/3.0.3-1"]
+commit = "afe6281cf8d292a7538035d95bce9571e71dd7cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/3.1.0-1"]
+commit = "95b6767bbb5689afae2ec113dd00bb0bca9c665d"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/3.2.0-1"]
+commit = "ea9f31a65cc78c90a29a088977834ada2f7e0acb"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/3.3.0-1"]
+commit = "d5d41def93146422233213cf557f08d7defde432"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/3.4.0-1"]
+commit = "c93154388634e6b39eceb48c7419a6f88f8d91f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/3.5.0-1"]
+commit = "7d652c84892ca2a19e72d729d28df37c1add2ba7"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/3.5.1-1"]
+commit = "8079ff45bb24b499c21db93c3352bdbdcbdaf3ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/4.0.0-1"]
+commit = "fcaf2998d595c9aeb39633837881e8d02b06f8ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/4.0.1-1"]
+commit = "679281bb10433824be11d02fb96f7da24c71f646"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/4.0.2-1"]
+commit = "835471d40b9f92937df1d91f86d71c69cade536a"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/4.1.0-1"]
+commit = "855231381ed2a145ae1492883bc82f392a423f0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/4.2.1-2"]
+commit = "e23c47dd66b7d9e774a26eaf9ffe499027274814"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/4.2.2-1"]
+commit = "f1b896d891794d45f84105dc95d9de8da90442c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/4.2.3-1"]
+commit = "a51c02229258c11c67a61e2e6217ae0362eb442f"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/4.2.4-1"]
+commit = "1f38cf84b40ca608229062d18b3fa5b06ba9e974"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/5.0.0-1"]
+commit = "92221573d404b1465caf4bfabb5b441917adc1b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/5.0.0-2"]
+commit = "01ca1ec804e42daec267c6df5a7ae6bee9023372"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/6.0.0-1"]
+commit = "1807b933f306770b530d3ba33fc4f65f8c3795c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/6.1.0-1"]
+commit = "8db9854eec8776394f2ba6fb32d8c094ad6a6fcd"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/6.1.0-2"]
+commit = "cc031f0a0a07ba5844020e0bae354fb18ace43c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/6.1.1-1"]
+commit = "eb10bb374455f14024ee70d4de3cc8e378f1f198"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/6.1.2-1"]
+commit = "aa227610bd07cb9ffb88202ab4e158a38e382ab6"
+seen = "2026-12-20"
+
+[tags."release/rolling/yasmin_viewer/6.1.4-1"]
+commit = "c0bf97d8e6800ab593f37863e80fe2d377efd02d"
+seen = "2026-12-20"

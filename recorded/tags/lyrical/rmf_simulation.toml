@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/rmf_simulation-release.git"
+
+[tags."release/lyrical/rmf_building_sim_gz_plugins/2.6.1-3"]
+commit = "18479e57fadb88e816794279c3099b2897167ab0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_building_sim_gz_plugins/2.7.0-1"]
+commit = "55ee20f2ad06a926e10e22e220f03ceafbc20f57"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_robot_sim_common/2.6.1-3"]
+commit = "2f84532a524d207f3ab6c12cd8214113d000bb4f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_robot_sim_common/2.7.0-1"]
+commit = "ca802eec9143f483ca3b28d3bed5a6a04f239d0d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_robot_sim_gz_plugins/2.6.1-3"]
+commit = "5213dcb24de33d8002c5ee16baac9e4e88cd84be"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmf_robot_sim_gz_plugins/2.7.0-1"]
+commit = "759acd328cd18ec0f9631c33be05aaa0d7cad7ce"
+seen = "2026-12-20"

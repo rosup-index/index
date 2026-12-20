@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/ros_ign-release.git"
+
+[tags."release/lyrical/ros_gz/3.0.10-1"]
+commit = "5f40f5f1e4695f9b0cb930013d35f575768e3a2a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz/3.0.11-1"]
+commit = "250c17e7875e7b140614b177e86ceb83a510378b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz/3.0.12-1"]
+commit = "404004f557fa098efabeeb03aaa23868ba071586"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz/3.0.8-3"]
+commit = "740f6faec598886fb1ffce409e5a96800cd4e264"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz/3.0.9-1"]
+commit = "b836925aaa18651c75879cef593ba8ef64f9b18f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_bridge/3.0.10-1"]
+commit = "1bafad4241b4be347d9dde603d413d5e96591a85"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_bridge/3.0.11-1"]
+commit = "7b2ef4453436197f73d2d1be55ce16cc467634ff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_bridge/3.0.12-1"]
+commit = "b1ff6e3bd9065ded23536dc1de7b7bb642a7e7ba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_bridge/3.0.8-3"]
+commit = "42ee574019d7d3ec503b73603de8e0330a4c2355"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_bridge/3.0.9-1"]
+commit = "8e8fb61bf801c1af4d013be82159cc6705500ed8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_image/3.0.10-1"]
+commit = "b2d82a65ab52eb3b473b749b84e8555bed6afcca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_image/3.0.11-1"]
+commit = "c68e829848012dd7dab29a02fb28754526fb2177"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_image/3.0.12-1"]
+commit = "e3e3212681d339a76d868491bf6ced81a1001d52"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_image/3.0.8-3"]
+commit = "35887b6c134f5533008b76be45f64c3278e500a6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_image/3.0.9-1"]
+commit = "231c64924c5ed42493d736db56b6eeacd1c32d42"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_interfaces/3.0.10-1"]
+commit = "e982438cd8d5252f23425a50778579b889acfbae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_interfaces/3.0.11-1"]
+commit = "22073432b801354f44b0b16c78615347ba88d5b8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_interfaces/3.0.12-1"]
+commit = "b96ffcece8ee3eae91f27919a963ddc088034cb7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_interfaces/3.0.8-3"]
+commit = "68fd4731c90d21e35088d226aaf63762b3fd287d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_interfaces/3.0.9-1"]
+commit = "0fce1828de27e3ad481f0254920da7dca42ac020"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_sim/3.0.10-1"]
+commit = "44af776312b2c8b0ee8fc9f6857bd448fc9f33ec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_sim/3.0.11-1"]
+commit = "8880f8a740ad69f5053927225887d10de3367ce1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_sim/3.0.12-1"]
+commit = "e691d111dc4446b1f6765882f55a5c41a109fcc7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_sim/3.0.8-3"]
+commit = "796d76ad2ece61f1f12aa3a194506bd05930bb08"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_sim/3.0.9-1"]
+commit = "ef07b44f5d80ad70318fadf7eac4d4a7a5badfe4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_sim_demos/3.0.10-1"]
+commit = "33402222b6cb5efafb7cc5029893438bb656e466"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_sim_demos/3.0.11-1"]
+commit = "8b5a3e55e7c3dc4b987ddb49cf261a912279c9f2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_sim_demos/3.0.12-1"]
+commit = "ab32c42d5fe7649b4b654eb0e604820d7a1ab2ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_sim_demos/3.0.8-3"]
+commit = "f3d6ae408c5c8e7e77f9702d2f4bece222a416a9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros_gz_sim_demos/3.0.9-1"]
+commit = "1eccd48bd9b02ebad6715826d0e4d6028aad8103"
+seen = "2026-12-20"

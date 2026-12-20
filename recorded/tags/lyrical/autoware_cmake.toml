@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/autoware_cmake-release.git"
+
+[tags."release/lyrical/autoware_cmake/1.1.0-3"]
+commit = "e411f557ad52118795739d84476c03fca140320a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_cmake/1.5.0-1"]
+commit = "febfebac7da0bf1884d64dc02a17c10e90444adc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_lint_common/1.1.0-3"]
+commit = "44644ac76a2f7e5a6640c456c54a95a26d96ab31"
+seen = "2026-12-20"
+
+[tags."release/lyrical/autoware_lint_common/1.5.0-1"]
+commit = "4f516e15f8e6416c18792219f8a7a084a726f9dd"
+seen = "2026-12-20"

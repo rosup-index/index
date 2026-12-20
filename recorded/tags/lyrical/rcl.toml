@@ -1,0 +1,65 @@
+url = "https://github.com/ros2-gbp/rcl-release.git"
+
+[tags."release/lyrical/rcl/10.4.3-3"]
+commit = "f092420cf22d74bb5cc009f7d8028003e5266af0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl/10.4.4-1"]
+commit = "b1cb3c1d69f6f20c39ad94f5f5852dcf916938b0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl/10.4.5-1"]
+commit = "333c0adbbebe05c1033187f4344e4743e64b47a5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl/10.4.6-1"]
+commit = "7de7c78b61610076b31cd6837335d29e901eaf60"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_action/10.4.3-3"]
+commit = "0ad59551c0a0fd9611b7f3c102ab5467488843a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_action/10.4.4-1"]
+commit = "f5cf3a1dac450b24356827d8b9b29ee5ab0c0b58"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_action/10.4.5-1"]
+commit = "3c9f04682c8d50f321801a1c0383bc2cf23de3de"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_action/10.4.6-1"]
+commit = "1f193a315358d6bf5a9db4b47801b10474123d87"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_lifecycle/10.4.3-3"]
+commit = "c064a080b50afa34d3336e050ae27e696dc5295d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_lifecycle/10.4.4-1"]
+commit = "094d4cec4062ced567f851be10e5bb1f08f9be0a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_lifecycle/10.4.5-1"]
+commit = "088b75c04ffdad9217f1e126c9ea0ea6e38595ce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_lifecycle/10.4.6-1"]
+commit = "82ae346d17d9e02fd7efeadb0a88980dd02c9c7d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_yaml_param_parser/10.4.3-3"]
+commit = "f96677d0ac785a14673251ce51201597ec91483f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_yaml_param_parser/10.4.4-1"]
+commit = "2affe26552392d9227e26868df63aa92536273b7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_yaml_param_parser/10.4.5-1"]
+commit = "f4f82c5c50f888edee96523f3582660292bfcf55"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_yaml_param_parser/10.4.6-1"]
+commit = "f3091797362e977eefe2e11a651645e2661f5162"
+seen = "2026-12-20"

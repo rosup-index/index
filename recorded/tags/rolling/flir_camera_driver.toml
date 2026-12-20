@@ -1,0 +1,225 @@
+url = "https://github.com/ros2-gbp/flir_camera_driver-release.git"
+
+[tags."release/rolling/flir_camera_description/2.0.11-1"]
+commit = "5e25855af77628f5fd7a6573d9c62a7638a371a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/2.0.15-1"]
+commit = "e44726d8201e9495e743adf1a950a9ae07a37f5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/2.0.16-1"]
+commit = "77b84e49dbfee81c6d1d91c10f1eae530481d3c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/2.0.17-1"]
+commit = "12d6d9f7766aec04dce5a31cb33cedd4f7a4e131"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/2.0.18-1"]
+commit = "3f200324ab20c9398398b03c05aeeed76401b59a"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/2.0.19-1"]
+commit = "f5aa12213e4c44347274f999884ecd98f66b8021"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/2.0.20-1"]
+commit = "c95f5f228611318d905943bb465df57ce9a0a6cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/3.0.0-1"]
+commit = "79fedf0bfc9249f83f55835b85ec35594999a770"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/3.0.1-1"]
+commit = "818c5320a087c135c8f1d201e2d7c68e22eaf84c"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/3.0.2-1"]
+commit = "672f459bdf3a0a7ebc575dfcbbe2ee0ee57ec732"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/3.0.3-1"]
+commit = "67145a2ba669b6de2a191c275dac345122c3ee06"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/3.0.4-1"]
+commit = "104b094c32bbc5e141dda891cc88719f773290f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/3.0.4-2"]
+commit = "6920a9a6ece3a9bb3dfc56697f9066407efad1eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_description/3.0.5-1"]
+commit = "77522f342fc9c0886ab24f51b100353c0c9263af"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/2.0.11-1"]
+commit = "4a3323dff9429fd0ab6538770ef0e105dcaeacb4"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/2.0.15-1"]
+commit = "f6a876467ebdb6b497c7024073b70c6447da215f"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/2.0.16-1"]
+commit = "125c244b7a36adde0d4f4a77c2a7c4a25254cbec"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/2.0.17-1"]
+commit = "c2b9ff7dcf50f2f696aa5e305c10d3afdb4675b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/2.0.18-1"]
+commit = "882605d5e6a46dbe3b14db73d008c1ab2c6d9992"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/2.0.19-1"]
+commit = "88cc797de4fded38b01c0668cc96e253084f82b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/2.0.20-1"]
+commit = "716e1850eae27dcd28e9ee98a2b5149e23f20353"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/3.0.0-1"]
+commit = "87f5a3dc73e04bf81ed93cf669453d8aaf13a325"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/3.0.1-1"]
+commit = "a1227c5a87164f51673231aea38bc0118585cdf6"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/3.0.2-1"]
+commit = "895563f54fb0106d9e251df7fad8db9ce1b5dd26"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/3.0.3-1"]
+commit = "d9051e46fcd5b0644c270ddd944b94c6e3b9bc21"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/3.0.4-1"]
+commit = "8fe7519a7674f8a6cf2d3e66701550b9ab5e3c43"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/3.0.4-2"]
+commit = "07f4bdbefa141d8f464b90a38e4ea9bd5e8963bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/flir_camera_msgs/3.0.5-1"]
+commit = "5478c0086476554faa92577d320799e3308cf415"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/2.0.11-1"]
+commit = "292f19254a1783600b2e07d2c7c92f6f314fcc13"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/2.0.15-1"]
+commit = "33ee45413838ac84be62d6d622019f27e4afd95f"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/2.0.16-1"]
+commit = "206d939eee8535d4e8658d1941ad58dbaa7c222e"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/2.0.17-1"]
+commit = "a271cbe339a61986d881ac9a2681d3eed2d92fc6"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/2.0.18-1"]
+commit = "dba0a004663976a75dea681c6568a9348e13e91d"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/2.0.19-1"]
+commit = "aca0d45cde378b8765e5aaceb0ac1250cd219b43"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/2.0.20-1"]
+commit = "d20097a76ba1542f0040176a9ec50755c8788835"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/3.0.0-1"]
+commit = "5d9aedb11eb453d79898041a3136b22cb66118ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/3.0.1-1"]
+commit = "252d1092dd28e018acde744f6050edd9f4e9ef18"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/3.0.2-1"]
+commit = "7dcea3941ddcfadf6da6a3f27e8b419ff0e602ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/3.0.3-1"]
+commit = "c0f4986c0d3aa97eb2632ed615428a9bee8f5849"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/3.0.4-1"]
+commit = "a66b97be0b885fad65052f0b6bfb01fc34df08f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/3.0.4-2"]
+commit = "376cc1cc3eb9abe5b7fcbcff0ee9b2162e7faa9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_camera_driver/3.0.5-1"]
+commit = "2e71689c8a657f13ee8fa12342e7efa3cf50e479"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/2.0.11-1"]
+commit = "9fdd012b9f86da883738ebf29bfbeebb8c24126e"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/2.0.15-1"]
+commit = "96b896b1d7434892511c7c60dc7316f67f7598ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/2.0.16-1"]
+commit = "b475f28cb00943a1ed2a8af7ad35df648785c558"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/2.0.17-1"]
+commit = "be875ce63eaec54d09746cb1130a66a523a695ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/2.0.18-1"]
+commit = "3db7a0fe462c902fe86bc74a7705190131e10361"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/2.0.19-1"]
+commit = "2d1c83b37051f62130a5c8c3ca272e36ffb97933"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/2.0.20-1"]
+commit = "7e6e393730d404731707617d6729da35ee03d1a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/3.0.0-1"]
+commit = "ba9e9f0356f64dca6d0837bdb9b6677d7a6fb43e"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/3.0.1-1"]
+commit = "7586e148606f6cefbf8816a921c395ca9b6fb1ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/3.0.2-1"]
+commit = "272f871145b67bd2e0cae358a202d35c16d16fba"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/3.0.3-1"]
+commit = "93d5e0dabb3b3746559f71d85c39b058dcf0a336"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/3.0.4-1"]
+commit = "eedd8627c13f508c75058f116d20c9052e1c417e"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/3.0.4-2"]
+commit = "12c3f4e89ea1aadddd5ad03c3b759f099b51404a"
+seen = "2026-12-20"
+
+[tags."release/rolling/spinnaker_synchronized_camera_driver/3.0.5-1"]
+commit = "d8c832048c4c2b57a26aaaf9bca164c6e69b4582"
+seen = "2026-12-20"

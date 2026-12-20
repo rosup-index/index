@@ -1,0 +1,157 @@
+url = "https://github.com/ros2-gbp/ros2_canopen-release.git"
+
+[tags."release/humble/canopen/0.2.11-1"]
+commit = "41fe2812f68ed14dfdaa435343812e5ae5039305"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen/0.2.11-2"]
+commit = "8cdfb48b9ecdddd383aa44f9cefe37fe01fc188b"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen/0.2.13-1"]
+commit = "e8ec22b92474ed926438f365adacc0c40b4dde22"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_402_driver/0.2.11-1"]
+commit = "f72a4f8f9ef8c1b144b70b71f6ac5f211696e561"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_402_driver/0.2.11-2"]
+commit = "c34ccc16da46a7f48bd264ec62da8888113024dd"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_402_driver/0.2.13-1"]
+commit = "350e787ddc7de00f4c07a41c82b38fe625495ae0"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_base_driver/0.2.11-1"]
+commit = "544bdcc5f023bc60a0f1349647fc69a6ad0b4e67"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_base_driver/0.2.11-2"]
+commit = "a4b93045c32929f1458782cfb4f9a239ebf74028"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_base_driver/0.2.13-1"]
+commit = "cd417e3576cbbcd6e626d4c1f0cfe38aaf737858"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_core/0.2.11-1"]
+commit = "6aa32629a0ca1aedc3ec738e3bdaac31270c4fc4"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_core/0.2.11-2"]
+commit = "b5f8c4a7930ca81683e36f77bdaad08480dd62ba"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_core/0.2.13-1"]
+commit = "0bd37600e916bebd2fa826513475ad0da6c2cc9b"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_fake_slaves/0.2.11-1"]
+commit = "75a562f3f03cbcc7fda69506ffbb50122220639e"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_fake_slaves/0.2.11-2"]
+commit = "401250013ff3a88b8a0ace3e69f49134e1f00ac0"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_fake_slaves/0.2.13-1"]
+commit = "4416b76cc523863a911d1bad4dc7aff7a2c91850"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_interfaces/0.2.11-1"]
+commit = "20a9d8f98d6fb0b32af091d4ff2b3d71681eca01"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_interfaces/0.2.11-2"]
+commit = "42216ecadfb64006cf98b92cb5854e9aa626ab52"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_interfaces/0.2.13-1"]
+commit = "3983403341b51685dda62742e6c4914571395dcf"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_master_driver/0.2.11-1"]
+commit = "ec09238a11560be4f629942def74e2054118d521"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_master_driver/0.2.11-2"]
+commit = "137dde1c9fc998f3eaa5f3d6640f16c8e3aaddde"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_master_driver/0.2.13-1"]
+commit = "2c1b682fde9ee3f3877482c20c875150bfdf8126"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_proxy_driver/0.2.11-1"]
+commit = "5c41cfccfd377c23de16ee0e1272c115497855ae"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_proxy_driver/0.2.11-2"]
+commit = "5696c36653be804db962a4f246ee283035ce510c"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_proxy_driver/0.2.13-1"]
+commit = "1ef6d2afa02a5605542f28f318b3c59b9dbbc5a2"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_ros2_control/0.2.11-1"]
+commit = "b3a079d7798eab49b69ea25b9cb7dbfffd1b2506"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_ros2_control/0.2.11-2"]
+commit = "54b69b6db47799811c5f5c90a975afa8eb0d3173"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_ros2_control/0.2.13-1"]
+commit = "ff853a1e1a57d29dc0620506ae735ebba8c21ed1"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_ros2_controllers/0.2.11-1"]
+commit = "58b899c39008fba732625a6a7f90c73e1d3915aa"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_ros2_controllers/0.2.11-2"]
+commit = "f9b38bd48b28eca1f894e3b38ae213d05b7d2026"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_ros2_controllers/0.2.13-1"]
+commit = "3cc4f5327140015cbfe49155b6ad74d2fba98494"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_tests/0.2.11-1"]
+commit = "da3aa144f08178ab0559f63ac6d22a655cc352d5"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_tests/0.2.11-2"]
+commit = "d7078eab01e0e8b361efb563590483dccc82223b"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_tests/0.2.13-1"]
+commit = "40c2507a3df8272dbb75fb81b6453a8cd671bb10"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_utils/0.2.11-1"]
+commit = "e28a5d89160b057e9836d11d3c2df9c6863412f3"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_utils/0.2.11-2"]
+commit = "206abf40891a213d509cc46a5c573a040814428a"
+seen = "2026-12-20"
+
+[tags."release/humble/canopen_utils/0.2.13-1"]
+commit = "251e20653bf524a7d016b942636e6d1fbb6a02c2"
+seen = "2026-12-20"
+
+[tags."release/humble/lely_core_libraries/0.2.11-1"]
+commit = "8d732940457b1ad12f09056f9e28a1698dab41ab"
+seen = "2026-12-20"
+
+[tags."release/humble/lely_core_libraries/0.2.11-2"]
+commit = "c4a983f9970dd143264c210d0fdc28ab2a446f6d"
+seen = "2026-12-20"
+
+[tags."release/humble/lely_core_libraries/0.2.13-1"]
+commit = "0db366c416f1ed949643b803d6b952efa8376e46"
+seen = "2026-12-20"

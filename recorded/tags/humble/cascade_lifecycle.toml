@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/cascade_lifecycle-release.git"
+
+[tags."release/humble/cascade_lifecycle_msgs/1.0.1-1"]
+commit = "05ca55ff2b5d2a056d75608fae9ffe96310fd177"
+seen = "2026-12-20"
+
+[tags."release/humble/cascade_lifecycle_msgs/1.0.1-2"]
+commit = "8e68a792ad8bee4480d3345ebba520f21a367bc2"
+seen = "2026-12-20"
+
+[tags."release/humble/cascade_lifecycle_msgs/1.0.1-3"]
+commit = "3b5f8ae571d8f376bcef74c1cc6220772c7733da"
+seen = "2026-12-20"
+
+[tags."release/humble/cascade_lifecycle_msgs/1.0.2-1"]
+commit = "d0b4d529b42b0fc9d7ff115b3c47907869cfdfac"
+seen = "2026-12-20"
+
+[tags."release/humble/cascade_lifecycle_msgs/1.0.2-2"]
+commit = "c12f97a6b0cf3d7cdd79d69dfea4c9d2249b4941"
+seen = "2026-12-20"
+
+[tags."release/humble/cascade_lifecycle_msgs/1.1.0-1"]
+commit = "030879a4241d6dedcbcca3b181ddff67daf8da3d"
+seen = "2026-12-20"
+
+[tags."release/humble/cascade_lifecycle_msgs/2.0.7-1"]
+commit = "4e538eeec424b0fc7d74043ed90e2aaadae2deed"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_cascade_lifecycle/1.0.1-1"]
+commit = "fc1eba3fb97eee0175d2698e93560d51303e84d6"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_cascade_lifecycle/1.0.1-2"]
+commit = "2946a43ecd1aeecd556532eb1874b8130a97decf"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_cascade_lifecycle/1.0.1-3"]
+commit = "8e6a20db3b24b565c3b796ad6534659d47ae948c"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_cascade_lifecycle/1.0.2-1"]
+commit = "1987b9516f51fba9912ddb5aae874dfa9b32543d"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_cascade_lifecycle/1.0.2-2"]
+commit = "06f764c05549c7ffcf82f2e578342e459704166a"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_cascade_lifecycle/1.1.0-1"]
+commit = "e72ca05c0e8c334d973d2cb1cde2e2dd9291f406"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_cascade_lifecycle/2.0.7-1"]
+commit = "d2b14dcf410bce8454e900972602f6fe4afd0729"
+seen = "2026-12-20"
+
+[tags."release/humble/rclpy_cascade_lifecycle/2.0.7-1"]
+commit = "5f6a44ff57d4728990a6245e877743aa9aefa62c"
+seen = "2026-12-20"

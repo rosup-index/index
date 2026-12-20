@@ -1,0 +1,541 @@
+url = "https://github.com/ros2-gbp/ros2cli-release.git"
+
+[tags."release/kilted/ros2action/0.37.0-2"]
+commit = "ff3a389d4d9607e5d7a3c78e37812794fff2035d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2action/0.38.0-1"]
+commit = "9afe5db6d9987d6aa023efee5a424e866dc7b64a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2action/0.38.1-1"]
+commit = "0f86dea6a24c6bf5fd8184b95366c76dbd123ffd"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2action/0.38.2-1"]
+commit = "e111579ebe43e0687abd2c61655a3a20d5e28d74"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2action/0.38.3-1"]
+commit = "c5eace52a1aaac3f0f825c4e9658b4a252350302"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2action/0.38.3-2"]
+commit = "113fecfe3eddb8ab4bdac1d81b2c219dad01a12b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2action/0.38.4-1"]
+commit = "f8001c52a66b8cecf130de6b61339194a2bd5111"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2action/0.38.5-1"]
+commit = "b5089454e3b758219e02a7cf16da9fcbd108e170"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2action/0.38.6-1"]
+commit = "3180ec7e5c48cddc0deac4c112c68654bd16ff4c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli/0.37.0-2"]
+commit = "0a092ef76c889d805954b983bafb260a01c21c68"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli/0.38.0-1"]
+commit = "72b0138256772ee6b133ffa0e1596279925d76d2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli/0.38.1-1"]
+commit = "114363c0d1add5e228a081aae1361602b26484fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli/0.38.2-1"]
+commit = "9f5626bbefa64fc3884ae2dc40096e9da45d8a13"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli/0.38.3-1"]
+commit = "e1a172e5209c777ac2c62637446e4b2a4f155980"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli/0.38.3-2"]
+commit = "5a4ac98353b9a512b4b3e1c08a1925f2a1f8a483"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli/0.38.4-1"]
+commit = "e1f030c8b5dac4c5097bdb7ac96cc75c711a3fb6"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli/0.38.5-1"]
+commit = "c6ffef46634a51e9cecb4e078568b15dbf382cd0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli/0.38.6-1"]
+commit = "705ecd7883abbaba0b9f0fd27c33c3667a18046d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli_test_interfaces/0.37.0-2"]
+commit = "1ba0679b3a925adb44d0b134655cb927023dba83"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli_test_interfaces/0.38.0-1"]
+commit = "b336a85da5a2e871b1069d8a0d15cd6650ec59cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli_test_interfaces/0.38.1-1"]
+commit = "8c5155579140d5238b7816104b7c1af9b851a165"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli_test_interfaces/0.38.2-1"]
+commit = "5de626ab97c12739dc1e2d54a4efefbc1279b9a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli_test_interfaces/0.38.3-1"]
+commit = "f7ee145c8bffe7b8e5fc3199894357dc79c972c0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli_test_interfaces/0.38.3-2"]
+commit = "cde0038f1e85b839d479f97d31424e59be176b62"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli_test_interfaces/0.38.4-1"]
+commit = "eb0db50dd5f366ac3c37d0694fabd6095e89bdf1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli_test_interfaces/0.38.5-1"]
+commit = "5a2e7999ed4bac6c7558e051f79a627e4a797537"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2cli_test_interfaces/0.38.6-1"]
+commit = "0a0b69055fd9f90b4e1becc85db79473fa384a82"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2component/0.37.0-2"]
+commit = "4d9cac2e0df6ec56e64487b17ffd8f924cfd5b38"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2component/0.38.0-1"]
+commit = "301c64829cd759f12215ac53a64458a3c9d12b3d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2component/0.38.1-1"]
+commit = "6d6585c3ac143c6bae7380b2d72b2f0fab0e0711"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2component/0.38.2-1"]
+commit = "aa91e67762282b5e892da4ff332cfd694c7cb817"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2component/0.38.3-1"]
+commit = "1122078bace3869b8edaf28d1387f9250b6cfed2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2component/0.38.3-2"]
+commit = "cf4870a3b0e84c1efff9f70e195e4504a3aad004"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2component/0.38.4-1"]
+commit = "7b010908528a678ef589e563e1727b8e9e4bf3b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2component/0.38.5-1"]
+commit = "9e0382c5420150c6916c058d518e361db73d270a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2component/0.38.6-1"]
+commit = "d1600c817e3d00416e9446f49a53e1471a6f9eeb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2doctor/0.37.0-2"]
+commit = "c82bc33064b621b7dc4d56dff43d1e0a9ff8f13f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2doctor/0.38.0-1"]
+commit = "9cf605540cb9cf580d4bc1b0be029f12d55d8ea8"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2doctor/0.38.1-1"]
+commit = "470b253613181b1b0583e1e69ed98cc866aaf3e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2doctor/0.38.2-1"]
+commit = "59ddeed0d1d1687154e5b69bb0bfa23e6742ccf7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2doctor/0.38.3-1"]
+commit = "9ea1b438ad59de8c9c93736c492bb3d0a577c334"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2doctor/0.38.3-2"]
+commit = "3b2b29262fdc33792851086a21d8c8225bb6f31d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2doctor/0.38.4-1"]
+commit = "2f657123c084fd5c23fec4c51e597c67276c4fa6"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2doctor/0.38.5-1"]
+commit = "41b60f1344f185ebb647c04296cdbf05d83f4f5b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2doctor/0.38.6-1"]
+commit = "d53856cb1db1068c803b7bec2322140c8c6e8782"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2interface/0.37.0-2"]
+commit = "60860b43dba83a9faa1409a4c15d1b8798f9fe0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2interface/0.38.0-1"]
+commit = "e4689add4e99cd3c59d8fe5c17581ef9725d804f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2interface/0.38.1-1"]
+commit = "ba3d9b30b62722217d8878116ecc1ee6cf9332be"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2interface/0.38.2-1"]
+commit = "2c6f89480364bad2588ef6c3406c7507451c1704"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2interface/0.38.3-1"]
+commit = "c793a5d8947e5e0d74efbd0f8fe0cc8087cdc2f3"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2interface/0.38.3-2"]
+commit = "c1f126b94f88c6df38cc5d7833c94449dfc7618e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2interface/0.38.4-1"]
+commit = "2e843258f4af5cab82d188ee964031338d151323"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2interface/0.38.5-1"]
+commit = "d76348a7c06db02501c70d842f78a92bdec0620f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2interface/0.38.6-1"]
+commit = "2e0b31888e94c972a9e6080b77af48f4c1edd193"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle/0.37.0-2"]
+commit = "099eeb45bf51e65c93b0122c134f8b251562ebe0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle/0.38.0-1"]
+commit = "b6e040d15bf933b79b3381c18284da51f90e09d1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle/0.38.1-1"]
+commit = "1891e4100510835ab056ebebdd5345d7805d6b85"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle/0.38.2-1"]
+commit = "177d06becbd37b4aad1318f4e888c6c5cec9edc9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle/0.38.3-1"]
+commit = "0b9cdd50a6d9716fdafb346e5b466f6d333061b5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle/0.38.3-2"]
+commit = "df4402e1871fb717fa8277e47c5e1edcf949c3e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle/0.38.4-1"]
+commit = "f7774a9fad5f4bece0c230681f80559b2a659aa4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle/0.38.5-1"]
+commit = "f1c2f4338b4ebabdb946243b35a3aa50b0dc06e5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle/0.38.6-1"]
+commit = "79fb0f1b3765c0bb5fefb4e3cee8255188f84ab3"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle_test_fixtures/0.37.0-2"]
+commit = "5b5b889bb3273ba2f9b34c447497d0c83f375e74"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle_test_fixtures/0.38.0-1"]
+commit = "9686e0ec7c032e0d703992a7764647825aab8905"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle_test_fixtures/0.38.1-1"]
+commit = "b68b810bf968cd93c29d4c45dcc38c695f675c0f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle_test_fixtures/0.38.2-1"]
+commit = "7e9284fcf782351dfea5c15d88843426f9f225f2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle_test_fixtures/0.38.3-1"]
+commit = "5f5738a2fbf093d7603fe2d8d294636550b97aa0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle_test_fixtures/0.38.3-2"]
+commit = "4a2f7d4e42c828ef8088603a68b1d4516db4ba38"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle_test_fixtures/0.38.4-1"]
+commit = "559a2a1f7e513e80c457ed144a6be81c3dd4f1ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle_test_fixtures/0.38.5-1"]
+commit = "8bebd882f48a5759d2c4b7734ed57172015fafde"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2lifecycle_test_fixtures/0.38.6-1"]
+commit = "28d6821313487606c195730a6ba90eaab05ec2b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2multicast/0.37.0-2"]
+commit = "9f9b674b2caf57497a001ca74820dc6f613c5aca"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2multicast/0.38.0-1"]
+commit = "460cd992d9e0e4800b64b8ed7030b1f2c9efc1a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2multicast/0.38.1-1"]
+commit = "c732b6432140ac63363597b6b4f56494cc4f8808"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2multicast/0.38.2-1"]
+commit = "9918023980117d276cde430d885d2a02e43ca6b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2multicast/0.38.3-1"]
+commit = "d58c531ff8fd63bc1b4b47764b7848d649a8dde7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2multicast/0.38.3-2"]
+commit = "02f9fd6042fe2ddf0378412a7d26a538dabc2733"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2multicast/0.38.4-1"]
+commit = "06e738e24c3f9a6b3abbdd52951bf845d1f7b825"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2multicast/0.38.5-1"]
+commit = "c9bef34f3953263e1b2570056a16d06cda71550f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2multicast/0.38.6-1"]
+commit = "66cfff4362cbc1131f2845d3bc595ad612700eb9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2node/0.37.0-2"]
+commit = "6495f9c72f1f2560042a0ffed8daf7dd4ac4bedf"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2node/0.38.0-1"]
+commit = "c4c21ec78fc92f3ad7f9f75f648410cce3e1c26b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2node/0.38.1-1"]
+commit = "5e59ee4fb35b7aa8d5f44f9cb93ce0638c6d0a02"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2node/0.38.2-1"]
+commit = "7351c27a0af8848667a3f927ca0e1b6c5404fd72"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2node/0.38.3-1"]
+commit = "f991f3327a3935ec8c09bb490a03f431dc17da12"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2node/0.38.3-2"]
+commit = "0e6d07cee33fa2d3d052d6252264333c03c284b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2node/0.38.4-1"]
+commit = "70adb1ed040b9e0b4862ef54e75384ce4f219a5a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2node/0.38.5-1"]
+commit = "8d0fd552491392612320c73fca7d15dc95f70f21"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2node/0.38.6-1"]
+commit = "099d577e33d11632b815f62a009ac66e9c711c5a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2param/0.37.0-2"]
+commit = "3f4de4c2640763e8cd686a4f9006086ec6959639"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2param/0.38.0-1"]
+commit = "ac8cc4eff5bb68a699f65ff82510d24b98a69542"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2param/0.38.1-1"]
+commit = "09da601da71c17a1c9a2cf7f2e6de12cc742647d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2param/0.38.2-1"]
+commit = "28dd1aae5b09c07d3078248fa5ee3ef64dbc5ee0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2param/0.38.3-1"]
+commit = "529efd4ef5a337ac0e940fc7b5f0543a3bf35ee2"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2param/0.38.3-2"]
+commit = "7f2ef79d4229589d98f9d1149c6f17109382862a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2param/0.38.4-1"]
+commit = "a11056727c497f4ec6c9d874f1b3af518f4a66f0"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2param/0.38.5-1"]
+commit = "e01a197a63bb5d0f434996f66136efd8aeed4e23"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2param/0.38.6-1"]
+commit = "3b3c2434dc123bf3ab0bae169f61f554720b8bb1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2pkg/0.37.0-2"]
+commit = "dfceec95ed8f9e0dd9954d48cc3e7cf0eceb2c81"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2pkg/0.38.0-1"]
+commit = "86c074233f0d426da27f682147d4fd3e8cc62357"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2pkg/0.38.1-1"]
+commit = "3e01d60af573dd87136ef8596b150e96b89925ac"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2pkg/0.38.2-1"]
+commit = "1fcdb1a72b14524ccb7f48a4a94a148f6513fb27"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2pkg/0.38.3-1"]
+commit = "a5d90d01e723d1acb6e21e799215d263928946ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2pkg/0.38.3-2"]
+commit = "91d9c5fc91904aa5db694cb4b4e1fbd52dd5acd7"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2pkg/0.38.4-1"]
+commit = "6aece89e3f58f5acb2db3ca25365e5597b473d8b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2pkg/0.38.5-1"]
+commit = "f23fff274deacad44e8fec85b6a12847494f00e4"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2pkg/0.38.6-1"]
+commit = "00da860f045c523e0df74b037a7e485efe803cc5"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2run/0.37.0-2"]
+commit = "523f5ed1439dd09e194ac7c8b3d52b93e68788ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2run/0.38.0-1"]
+commit = "420ffe0836e206fbe0d7612c9da71a137858d7e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2run/0.38.1-1"]
+commit = "d683d8934f2541312155439877bc7f94d43d2154"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2run/0.38.2-1"]
+commit = "d88512a7e92da2e37e28b36d418172a9c4a04640"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2run/0.38.3-1"]
+commit = "56ff5e2d92cb00acfd628146367ceb6c00fbb488"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2run/0.38.3-2"]
+commit = "fabf297272b4ae3a3b88812c6263282dbdb350b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2run/0.38.4-1"]
+commit = "3c05ce9743136c7a8d7e9b3a4852d0d6f0c3020c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2run/0.38.5-1"]
+commit = "892216d56b67392b269a9db56bb3a3a01664891f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2run/0.38.6-1"]
+commit = "6c8d0ed68902d926920c11044b82f4721c186906"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2service/0.37.0-2"]
+commit = "ee4d3160c3b16183087388c0e334edc05a748312"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2service/0.38.0-1"]
+commit = "4406eec7cc02f0aae9fb1bdcb8af894d991e8f7f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2service/0.38.1-1"]
+commit = "f83246b28373a8e94274ecd08d06604f2395b550"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2service/0.38.2-1"]
+commit = "6240faed1686eb09a44e8c695301244a3b51a284"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2service/0.38.3-1"]
+commit = "08c786e32714be260d5818213e39eba175544529"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2service/0.38.3-2"]
+commit = "4ad541b59280eb2fcfa18c3f333219b53769e41f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2service/0.38.4-1"]
+commit = "fe1b46c862a28a89040659ccf2fd35f68d6b3b2b"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2service/0.38.5-1"]
+commit = "452a41d1bd05f45aebf5030a8fda2fe744634c01"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2service/0.38.6-1"]
+commit = "3f65092032df7df89d9dc2d3396c3f2b806a2876"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2topic/0.37.0-2"]
+commit = "ae18c00b9b855ab6b5357f59fe4dffa1010de58e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2topic/0.38.0-1"]
+commit = "92c2b157fe9d12593b6c3747f4072c6885dce93d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2topic/0.38.1-1"]
+commit = "7dd8ce244602fd1afccb5c5f60b64cfca35a5ec6"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2topic/0.38.2-1"]
+commit = "1185c3f8215839d0cefe084705016077a364455c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2topic/0.38.3-1"]
+commit = "ed85df40ee474270a437a6fc2adc8bd971124656"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2topic/0.38.3-2"]
+commit = "6d20871025f72062b134f5e2a650982d33f97132"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2topic/0.38.4-1"]
+commit = "5712c6a434037f613af69833d703b911dbb2e1a3"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2topic/0.38.5-1"]
+commit = "f30bc0ce55ac7a7cd2ea3214e8fbf4362380df51"
+seen = "2026-12-20"
+
+[tags."release/kilted/ros2topic/0.38.6-1"]
+commit = "3f9273115d583f4a85ca211c8ef2d2726d1dfdc3"
+seen = "2026-12-20"

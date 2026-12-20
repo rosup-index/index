@@ -1,0 +1,321 @@
+url = "https://github.com/ros2-gbp/teleop_tools-release.git"
+
+[tags."release/rolling/joy_teleop/1.2.0-1"]
+commit = "7002da5b0ee269b34c0115bfed7a1c4c331de0c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.2.1-1"]
+commit = "971a3fcf23ee6db953a5a5d8426a563fb47ba56b"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.2.1-2"]
+commit = "8c61a87aee8edfdfde5383056b66a121b19f2816"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.3.0-1"]
+commit = "c58f8b8ab357138c1356093c0a171de4d723c407"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.3.0-2"]
+commit = "3566c6a1cf3d65073c5e91870dd50827294690ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.3.0-3"]
+commit = "f9dc9912f6465387185fd3d9775069835db1719a"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.4.0-1"]
+commit = "d3ebe76a1f2ba2a9cc94ef17f2faf97e300b2234"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.5.0-1"]
+commit = "2ae842a0b5a1ac46ee2729cafd0ec1657bb1bc98"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.5.0-2"]
+commit = "524725023a18503c34880be481e05100682e5e02"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.5.1-1"]
+commit = "4117d2e06a4292a97ed80671e9908600d8a019bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.6.0-1"]
+commit = "2fed97259ceec7e8ebff3c2dad1cc1d6ff9fbe93"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.7.0-1"]
+commit = "73de7c92d8a10b3adf529c7c17fabb47ee2ae368"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/1.8.0-1"]
+commit = "45aea4ec51c79e89f526e8cb7a895b8cb095bcb1"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/2.0.0-1"]
+commit = "085b41127fde8a7c10c40ecd91567ac4ce22041c"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/2.0.0-2"]
+commit = "0d6d120c3ff4e6e0f1fa873c249f2076a2fc1016"
+seen = "2026-12-20"
+
+[tags."release/rolling/joy_teleop/2.1.0-1"]
+commit = "7baa86a3a0a66dda4a43a62f39c8ff264fa5bf6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.2.0-1"]
+commit = "b551b0a14b29545a324bd49ce37fdf01be73cbe8"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.2.1-1"]
+commit = "3f17814970375b7282f8d9bd1f1632ab29aa2326"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.2.1-2"]
+commit = "a0e74ad758d5796a81da673d064e524337455d73"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.3.0-1"]
+commit = "d97cfa875c0774bfa5e3c75d5bbfb6640c48ff44"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.3.0-2"]
+commit = "ddcac8500d1c23c4b6c3351b9849787bfcda3ddb"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.3.0-3"]
+commit = "7607581e97d1f4420f0fbd8434997b4c100a90bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.4.0-1"]
+commit = "3118b993b577ee30f0796772aad3dad81f189c94"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.5.0-1"]
+commit = "75cb2f761f700c875c175c8c49fd568641ccb8ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.5.0-2"]
+commit = "e49fc60ac28521a2987d71a27967476c5e5127c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.5.1-1"]
+commit = "68910a8a09d20444725bf1d1a8bd40678cd69667"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.6.0-1"]
+commit = "0a067091fecb7c5430bfa05dd861eec04173b394"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.7.0-1"]
+commit = "1e58df485614cc690114ed7e815ef743c73c82f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/1.8.0-1"]
+commit = "dc23ffb9b6a3c2dc7b798611ff7c2fbfcafb6363"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/2.0.0-1"]
+commit = "6b0294992fe6561477994416340ff11b88ebe777"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/2.0.0-2"]
+commit = "b6c6f11ba6f8f727d5967d45de6e7e74f4370f15"
+seen = "2026-12-20"
+
+[tags."release/rolling/key_teleop/2.1.0-1"]
+commit = "dd17e21caf800ac38ccdb4e206ed8a3cfa61f04a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.2.0-1"]
+commit = "52f9cf7acf26209cf810f3e7190c105ba57eadf2"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.2.1-1"]
+commit = "f4571d38e21f182fb73744b4a3edb0fb02562a45"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.2.1-2"]
+commit = "30d5e8400124e6efdf4708abd0b88bc93bb3269d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.3.0-1"]
+commit = "271d647d7dd1edd88b850f99ac81c963551fabaa"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.3.0-2"]
+commit = "74b453e73e3344a625f3da72dc96b25c38597634"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.3.0-3"]
+commit = "791bac8a29badd1dc3f60832cfa87a2276e5a167"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.4.0-1"]
+commit = "2d571470e39acc8dd8913daad70653d91964d71c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.5.0-1"]
+commit = "4bff4053556438dc0de7d5cc5b55c5796236ad4c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.5.0-2"]
+commit = "8762560d3376ef4d0acd8fa9b9d074e6857257e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.5.1-1"]
+commit = "a1b6b5981930da5a0565f81451b8fc95c5ab7892"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.6.0-1"]
+commit = "b6067288ace3c6269991cc2faa6b1c47a075014b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.7.0-1"]
+commit = "f412bd1b699063e52c8b9a3db16763623b7044c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/1.8.0-1"]
+commit = "bc52a369c6ca857ddbec73431ac811af36e747ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/2.0.0-1"]
+commit = "7f93faae4ed2bb495c1e27ba1b086e2ac686ac6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/2.0.0-2"]
+commit = "6fa399b4cc7b08cdf60e67e9273481f8a9c8be5b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mouse_teleop/2.1.0-1"]
+commit = "b87ee8bb67d2a4bb86d6abb59b5ba26512e92ef4"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.2.0-1"]
+commit = "cb973c5b3a040380fc30acecb79ceb25f14c0ecb"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.2.1-1"]
+commit = "f63636743925aee7528bb7e07022a1a72b1b4301"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.2.1-2"]
+commit = "9a5c8e61ba8eb63d8db822c5b95806e8be042169"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.3.0-1"]
+commit = "51008c86b74c658a4cebd0d38c55565d8d846762"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.3.0-2"]
+commit = "7e9b8ce80a569739dac20470be76841f0354205f"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.3.0-3"]
+commit = "963cc7636efc4eeb1f674dc3d0761f8a790391fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.4.0-1"]
+commit = "d2f9e4c7ef2bfd87a4bd25dcbf53d8f56265ac89"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.5.0-1"]
+commit = "2f747ebfd1561c06aee2bfb5ab1e54c8e2e48789"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.5.0-2"]
+commit = "ff6c529420fe415266c08ee778d4ac35ddd192f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.5.1-1"]
+commit = "064ed71017a9c2606d29e98813eb22b1a6c2ad6c"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.6.0-1"]
+commit = "dc8bb98ec0abc3a948fd3495bb1359a1de53693c"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.7.0-1"]
+commit = "8c4793b25cb24c0e9569b7c0c8f9ae273c7a5cdd"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/1.8.0-1"]
+commit = "1674cff4b740837a1dcad7681cf742ed77749962"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/2.0.0-1"]
+commit = "743e6770fa06bc0148125ee4b0cc99c582e0c1c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/2.0.0-2"]
+commit = "6920c5329e061ca4fb991b2af77e2cdd90e33134"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools/2.1.0-1"]
+commit = "f44a0f2a5b89d78e0ad69cb90a4b3d06ec4c6614"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.2.0-1"]
+commit = "d4dd9847f2feb32a425c7c3f7e11c840a676d43e"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.2.1-1"]
+commit = "b5418a5c0c909322f1bc132030fcdaf975b80082"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.2.1-2"]
+commit = "35992335d7f459f7f6e9617096a1c4d65adc9602"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.3.0-1"]
+commit = "a5b754f97fb8b8efb279e7f4f0a620c3d007934d"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.3.0-2"]
+commit = "b9e014d18f4413110b46c66b2896d2781191d151"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.3.0-3"]
+commit = "fd1269e445a72f73bde0ea47e7613943bce572e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.4.0-1"]
+commit = "eedcfc669304955ad51d5092e2923b2a5854e861"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.5.0-1"]
+commit = "2e19ec5b60be2f01f9a1a48996621797adec0723"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.5.0-2"]
+commit = "461839276f49df35040f2039934b50d43caf8b6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.5.1-1"]
+commit = "d85c7f1fded3c91df9274b2f5cc794e2bc3abe13"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.6.0-1"]
+commit = "8f2e3aa4bda49579fa8182312696a5774b0cce04"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.7.0-1"]
+commit = "5751392090ed0daf4c8aa39a1b69e3cc47e5b142"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/1.8.0-1"]
+commit = "47bfd01749dbaebdcf224fa3df83381faeccb774"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/2.0.0-1"]
+commit = "d10d3902bb4fa826294252603aa04159cd049f8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/2.0.0-2"]
+commit = "4cf369cb1e4d1c6964324a81b2b8145fa06a95ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/teleop_tools_msgs/2.1.0-1"]
+commit = "87d7378518df62557577260487433c99b6ed6f18"
+seen = "2026-12-20"

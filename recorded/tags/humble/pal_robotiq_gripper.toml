@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/pal_robotiq_gripper-release.git"
+
+[tags."release/humble/pal_robotiq_controller_configuration/2.0.0-1"]
+commit = "286e13e245efa4657b5aa4984588016b91e3ffa2"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_controller_configuration/2.0.3-1"]
+commit = "ab7ddc642baf6e4c35f20e06f9fda41e4c736274"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_controller_configuration/2.1.0-1"]
+commit = "99e9f098bed7e5b60d8f2cf2b36abfd5aceceaeb"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_controller_configuration/2.2.0-1"]
+commit = "b957ed5f4107df7530293463c384ce85194b3c1d"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_controller_configuration/2.3.0-1"]
+commit = "236b35bfc43569d499b92981009f20c038d40606"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_description/2.0.0-1"]
+commit = "580498b2ba98cff06de7d37e1ed870a9b65d4beb"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_description/2.0.3-1"]
+commit = "4781fa3cd446baf1754751da448d1e2ffb1c2967"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_description/2.1.0-1"]
+commit = "048a54833acab4207dbdd96e3b641592eba2d728"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_description/2.2.0-1"]
+commit = "46c1a1a1b5b37c0d497431874d7eb2978acc357d"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_description/2.3.0-1"]
+commit = "8b23e6d67963b7799057ae244c7103d9be4f6f24"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_gripper/2.0.0-1"]
+commit = "62306288a78fd30400b38eba4dfc8c04c1713e03"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_gripper/2.0.3-1"]
+commit = "038978f2bc5317aa4f8bd17b7f04a695559142f5"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_gripper/2.1.0-1"]
+commit = "71f217345e02da3aa5c4be86e32d58d51af02926"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_gripper/2.2.0-1"]
+commit = "2a572a4e23e76fcacf747555d2d55e2b6d90d505"
+seen = "2026-12-20"
+
+[tags."release/humble/pal_robotiq_gripper/2.3.0-1"]
+commit = "dbb5fe8ea3b9fe1f4939a17b2f02192a9cfe1816"
+seen = "2026-12-20"

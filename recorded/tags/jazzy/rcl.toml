@@ -1,0 +1,209 @@
+url = "https://github.com/ros2-gbp/rcl-release.git"
+
+[tags."release/jazzy/rcl/9.2.1-2"]
+commit = "f93d822abcd3b4a7e2d2a7f6664384e68fa30bbe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.10-1"]
+commit = "c6befd78d07be28887d2c2861068beeb022b5e50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.11-1"]
+commit = "c7ef1c55615ea2175c024eb4c22eae275267e326"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.12-1"]
+commit = "2cc2436362057685f2eb7e36e0a62e15f2e9cdc7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.2-1"]
+commit = "a2905e00f1ed56ba6a26e8c16ed4176d2b0cabdd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.3-1"]
+commit = "05ba0fa95f087ea043099d7f4c04ed051cf55d3a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.4-1"]
+commit = "597ca55510c71abcb3f02844af4b24e8c70889dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.5-1"]
+commit = "46c01374836c4b7721964788b7a0ce17ac1d6031"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.6-1"]
+commit = "ebed92d7556fb7e4d9a75877f838d1573a0ebd8b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.7-1"]
+commit = "eaea0708a6d7b6c7cb34fa18f22aa0131d492db8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.8-1"]
+commit = "3e438ae59bd68fa2609fe544b2a5bdadac6d33b7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.9-1"]
+commit = "15f939c62594054a85c8242417efe02564c1714d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl/9.2.9-2"]
+commit = "13b5c0af20616b09d59711fcc97664d363c166bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.1-2"]
+commit = "d68e8e667967d56bddf54469765055354994dba4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.10-1"]
+commit = "afd91a0fbc68901c6bc69a2d95c47cfa3138ca1c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.11-1"]
+commit = "a22b21aa35b091fceffd9fe147d3fccc00a81b73"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.12-1"]
+commit = "b01c5443cb964432faa37e0428a01b9e4e7437c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.2-1"]
+commit = "fd2bdb5917850bbbb5d8daf69dc7368429b642d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.3-1"]
+commit = "0b1beda4ea6a470b5070f8b82ee6687118cf71f2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.4-1"]
+commit = "868ff9095314171d56b2fd487e1845348d94e4df"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.5-1"]
+commit = "54deefabef7db03b33767c407f7c3a95102fe5d4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.6-1"]
+commit = "f3f523a860b4c37680ae30a560352e7687abd525"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.7-1"]
+commit = "fd4ba30ece397325ebad9ddf5dc431a341d83d03"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.8-1"]
+commit = "2d6a2bc8218033dcd45fcefe0a9ed4a449fb0061"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.9-1"]
+commit = "12c2c0151512a3af5a85ffb08409ef3f061573a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_action/9.2.9-2"]
+commit = "d1d55beba632326b5b607f3e8b0287632e34b525"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.1-2"]
+commit = "84592d385448914d9b16349c884c555e6b622109"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.10-1"]
+commit = "d5754931afe1b0ee6be5245831584d1f0b3e7682"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.11-1"]
+commit = "837ad87e7a2420fb8ad8e0769286a9920341ea3d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.12-1"]
+commit = "744fb83ea4a36df7d4e91d168c7a1f7e4c416046"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.2-1"]
+commit = "db8ad15b993dd074a2c2f004336c5b5f252ee104"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.3-1"]
+commit = "e332623fb648cee51d1e52476fe92c9f8eed3f84"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.4-1"]
+commit = "8cb8586b19d57cd069ab404e5d6da720b3eba370"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.5-1"]
+commit = "9efa34f18169fe6f11fbfb8942aa62b8d7dbc8d3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.6-1"]
+commit = "b9e904331d8b146a69601526f2e470a5ca0b1378"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.7-1"]
+commit = "b97b21fe07d37169159a6d85f59febf0894fa60d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.8-1"]
+commit = "6838f0982033e79a8edf80c0e65ace005187e086"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.9-1"]
+commit = "c26929fd85de91a7d4cd9822d9bb797082b4d6c2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_lifecycle/9.2.9-2"]
+commit = "c5ff1061d9ab205c158090441d5b72b06b2c0d7b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.1-2"]
+commit = "f4413ab74809686f5a95381f4c90881d2f915c47"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.10-1"]
+commit = "41f481e03ab20e37621b2cacd8984b0d809db301"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.11-1"]
+commit = "ee391895e76ac82429d5088214d9a8e400cda4b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.12-1"]
+commit = "2a16d5837ae897b9f73c885ed04906a597e45913"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.2-1"]
+commit = "741176bc7df567674ee1337ed886d266526733f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.3-1"]
+commit = "24461844ed9a5e1772ef5988261c90b0a2bf9493"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.4-1"]
+commit = "879fb6a89c95676bcad0efba2c2113bb76c619ed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.5-1"]
+commit = "3eba0951cbd1eeca9da257483c3cc9b8e97c3db2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.6-1"]
+commit = "18ea27d30c90ca36fb10291f6d6de48564131404"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.7-1"]
+commit = "64c5e82d2e65a01b7fbe312bd078fd841cc36f9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.8-1"]
+commit = "418c9d2fc6203c1793751b6a46e4ff14b510ff68"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.9-1"]
+commit = "ce447a9c3013a6c4eb51009bf42f316dcae8decd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_yaml_param_parser/9.2.9-2"]
+commit = "e4eaf03e8dd70197c6c6c9c73a310034b1c3218c"
+seen = "2026-12-20"

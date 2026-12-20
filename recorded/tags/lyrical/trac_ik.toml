@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/trac_ik-release.git"
+
+[tags."release/lyrical/trac_ik/2.2.0-3"]
+commit = "e1166d402c946bf0189c9a7be676ab3f24479152"
+seen = "2026-12-20"
+
+[tags."release/lyrical/trac_ik_kinematics_plugin/2.2.0-3"]
+commit = "bf161d7681052c69ed521b90d4c52cff67d5195d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/trac_ik_lib/2.2.0-3"]
+commit = "f4aaf23fd823da508613e3b21fcd22e3a177107d"
+seen = "2026-12-20"

@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/ardrone_ros-release.git"
+
+[tags."release/lyrical/ardrone_sdk/2.0.3-3"]
+commit = "e950552edc8f733a871d258d2116fd6463b48123"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ardrone_sumo/2.0.3-3"]
+commit = "a448efd843f05220616c3cfc2817e636b361bdbc"
+seen = "2026-12-20"

@@ -1,0 +1,417 @@
+url = "https://github.com/ros2-gbp/rclcpp-release.git"
+
+[tags."release/humble/rclcpp/16.0.1-2"]
+commit = "fb8d2e04ef0248cfc9c45ce1dec75e6cc1af235b"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.10-1"]
+commit = "18de79007d23010a31210621eed7adc03964855a"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.11-1"]
+commit = "71b8bc5e7d7222ab36ef515a6c7a4d4ac0edf6e1"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.12-1"]
+commit = "f0084f706fd117f0584216df4d7145eec284c607"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.13-1"]
+commit = "9a3b19a6884f3b1dd6376675e537bf931d4f9ae3"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.14-1"]
+commit = "4e22f1f31c7fc2992cf1d80ae698f40dc6391d52"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.15-1"]
+commit = "f82a0c171f0e8ef10e316b2a4b1e13e0b81b21a3"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.16-1"]
+commit = "e26459e86a085582cdce5c8e3f467830fb0c3c26"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.17-1"]
+commit = "dc42bc359b6f6630bf9ef6b5b8fc483018a03b94"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.18-1"]
+commit = "2f5c021d08654518534cb555592d0d68b2e1ae86"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.19-1"]
+commit = "60c45625508bceadbc7df81ca856d7969563dc95"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.2-1"]
+commit = "b533885baa2650ff1cd0c670d6fd2b579b83e8df"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.20-1"]
+commit = "87f12a68ab2f665d5b50ea5f11ba6d821b7439c5"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.21-1"]
+commit = "a942d1f0c949e16e9a5b7114cc191fb42d6d4947"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.22-1"]
+commit = "e5953a4b10aa61265b54ec2cc8edc1249fbf8260"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.22-2"]
+commit = "aa61fbfbd54970e5d6fb2c874928600f5ce1952d"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.23-1"]
+commit = "5be1e326ad56332bed39fdb428fdb05e94853e92"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.3-1"]
+commit = "13865d22b99df4c44bd3a828d2a40d2d10005f73"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.4-1"]
+commit = "203beb6620615c608dfefb86e16daedce0acae73"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.4-2"]
+commit = "88d5e85c795fd0f815a2848bf5bf3ba9cfd9a314"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.5-1"]
+commit = "4f03e11b1dd7ddd97f4f82741e987dd163707923"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.5-2"]
+commit = "3f67549db4128b91e217f106c079070ef4ca5397"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.6-1"]
+commit = "78cbf3d859aad2e0ffe8d5948d50feb9d3c7a59e"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.7-1"]
+commit = "e55e235cd77cd863abe50e1c05bc46da0b3a1acc"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.8-1"]
+commit = "e01bf42a5cace98392da51fc78aff0b4ba1754e5"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp/16.0.9-1"]
+commit = "963f759a7221a2d96a55c5277531f0303d525a8b"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.1-2"]
+commit = "ed318603b8fe2f0140de3da51276a4008c27b207"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.10-1"]
+commit = "7174d2c4939e7c79f117764d914c5f1d7683df1f"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.11-1"]
+commit = "1ed41bb342a82ccdaa324dfa3a63a766b2b4968e"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.12-1"]
+commit = "e90df8f2ba42b5c96cc77df2f3248a0c1c0c9228"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.13-1"]
+commit = "3f7769045a0a71bebba96b7616400c80448199d1"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.14-1"]
+commit = "2e96845746ece5f2e1276a2f2dd00cbbef00c9d8"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.15-1"]
+commit = "1b94d18a8a6aa92a0c1108977677affb3d801186"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.16-1"]
+commit = "de2883d41b61db06f828db3c5a1990d1b24f8cc0"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.17-1"]
+commit = "dd005c9e4cf4287f588f07aea7641e4237378569"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.18-1"]
+commit = "8ff9d190616a7057dae46a396b1ce98810c36b71"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.19-1"]
+commit = "ae453e6f732d6392a8a2da20e10b5122a59f7f19"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.2-1"]
+commit = "4e4befb0e19c4a5a3ec4c156a9d59512ffdee83c"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.20-1"]
+commit = "6d9cfc560e4ab15ade99881079ffa61345e0ef64"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.21-1"]
+commit = "80ddaa50b48373310f7b2a86ca397427d30c4579"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.22-1"]
+commit = "e0aceb6348738e72f92cb330b80bddbfa33abb34"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.22-2"]
+commit = "6bce55d1347125f4ec9a1af0f030acc3ac5dbfc1"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.23-1"]
+commit = "4676b41e1af0f3e63a462d23c7d736e3f87bc411"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.3-1"]
+commit = "56f006440aeaada92a99e704048f7da64aa0a51b"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.4-1"]
+commit = "16194152b950443dbfa62c21decce64689e183fa"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.4-2"]
+commit = "19cb39a0a1abf4445e3e85c500c19efdd01ccae6"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.5-1"]
+commit = "da68a55693b20d2e8476b16cd03bc29e739e6803"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.5-2"]
+commit = "1af18a4b4529189da2a1cba10a0e34a1b50b4dc2"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.6-1"]
+commit = "e7169b7eb640168e1696b268e18c5f4f8dde34d1"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.7-1"]
+commit = "6083f9c9937f30bd4521604266a89dc46e606a31"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.8-1"]
+commit = "9964caddaeb2f75383c1d490c2a92c79954c2ef5"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_action/16.0.9-1"]
+commit = "f708333fd1fdf5946ac5a5def7697b6fc1c5d050"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.1-2"]
+commit = "9b749cf8b1f2ffd11a30780754d0229b713ef0c9"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.10-1"]
+commit = "ac605f0eaa06ccb94e87f4a7c153d5022bb80523"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.11-1"]
+commit = "340dd9e04fe3c562b734b19d8348e1eb89f1d297"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.12-1"]
+commit = "084c90e3ac7e3e74ee0ed48ae726a7058ca52df6"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.13-1"]
+commit = "dfad310dac3b399b642ed65b5bf0be67bfece4e0"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.14-1"]
+commit = "4a1b0ed24f52f1e029c37433fcb7f7cb86ec7e93"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.15-1"]
+commit = "df4cb6408224595da66f2ad679afa6dd795dd11c"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.16-1"]
+commit = "f45b395dc8e951e61780a4665d468c2bb5e25783"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.17-1"]
+commit = "883db98afcea58c865df951321345678d2be1a53"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.18-1"]
+commit = "10a560c4eeb64babe53796fc2945d2a2814bc2e7"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.19-1"]
+commit = "a3cb96f8918fda91a78dd2d564db730f1dcccf74"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.2-1"]
+commit = "bc59df951a6908073bf031bdf6075991e9329847"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.20-1"]
+commit = "3298381f88741b1eec0d93ae21d5a47d6cef3c40"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.21-1"]
+commit = "f56856097e446057c1d1db251e325e63b478921f"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.22-1"]
+commit = "16a75bac09bfa9304489e2b2513eaf1c009532ff"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.22-2"]
+commit = "33e5c3927d2be950f64e052136c8270425cc3067"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.23-1"]
+commit = "58e108441e70130a4a7d46cb643c1d470a787efb"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.3-1"]
+commit = "9d5e4878a124a49e2502b136ea269975cacd05ae"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.4-1"]
+commit = "1746be55b3885a6b47a390802c1c0f1f7e97078e"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.4-2"]
+commit = "9121f16915b063025fbe4257118207bfaf0a2e8d"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.5-1"]
+commit = "5bc433c347837809acde0e6d646713faba30e8d4"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.5-2"]
+commit = "12658ccb7f1734236beb8ddba71d0c24fac8500b"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.6-1"]
+commit = "8b7a1ff88d9413fe2296c2cec4300a2686be8cca"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.7-1"]
+commit = "96fc7f61a9aa5e3a8ddeb6cc6b2117a08ac2db06"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.8-1"]
+commit = "fe29335150686892860d5c21fe697efd5c427064"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_components/16.0.9-1"]
+commit = "0fcaee87bb3cde7af987081168dd0a9a972a36de"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.1-2"]
+commit = "128aeef10e960e767d91f0839f66024ce272a7f4"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.10-1"]
+commit = "6b9f3bea31b60fef46e7e9001f0da9d268710a48"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.11-1"]
+commit = "36c8eaf8387bc4d5be95e69960f585f555f7d261"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.12-1"]
+commit = "4cfca441eb9d6b60d81b341893cf34e5f7d26e61"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.13-1"]
+commit = "1d45853e4f37885e826aa87571e40d5875ce8349"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.14-1"]
+commit = "30b48f16940e2afbf5a03b019a15084b5995c579"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.15-1"]
+commit = "03378d4ee7053184e41f80b3a00fc5184f42be5e"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.16-1"]
+commit = "869e23ad8807470b686154afd4fb9f7818c3fa41"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.17-1"]
+commit = "9dfd5102d52481438e09c60483baafb5c2fe57f9"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.18-1"]
+commit = "8584923e17297e70b7ab0e5ce05fd440167460b5"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.19-1"]
+commit = "d2ddbfaa8b5a7f842609e91496dcb78f0ecf2943"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.2-1"]
+commit = "0be898b0445af5d9b2f58ec9863b0037f5845534"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.20-1"]
+commit = "964a1e97a590806aee85e5561673508a4e945be1"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.21-1"]
+commit = "8ea49003b893f2ac4043640fddd83a236d5b626a"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.22-1"]
+commit = "1651816790f1bfcd4d882d057bd20999c25b6e79"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.22-2"]
+commit = "5b7c84d2ac8336787fe8a92156726d8f3592ca23"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.23-1"]
+commit = "3bda55a048431c10be195f13a2dfe59d2cffddaf"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.3-1"]
+commit = "48894eec05acb77eafcf3a22c07147405e27f982"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.4-1"]
+commit = "d66c7c655d033a9805ff7aa7ef9173502f396c7f"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.4-2"]
+commit = "7509977bd2dfa4e62352a54ad94909a3e0d6fdd7"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.5-1"]
+commit = "93f5de7902fef9658ae9f83d94576b24785c96a2"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.5-2"]
+commit = "9492d38cd102170568e2f508aa16c88c0ac5183b"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.6-1"]
+commit = "4fb5e2f02d56dc58c4dda25cae90ab2be6c673b0"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.7-1"]
+commit = "a36e5ce945715e01d56c3d527f9611c1c383f9a2"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.8-1"]
+commit = "9f9f4df903f383832475ed05fc91b98c1c72e039"
+seen = "2026-12-20"
+
+[tags."release/humble/rclcpp_lifecycle/16.0.9-1"]
+commit = "d8dfb3ff0ecc522ae092054e7d4c18fcb4f51045"
+seen = "2026-12-20"

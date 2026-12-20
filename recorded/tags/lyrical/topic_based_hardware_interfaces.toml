@@ -1,0 +1,29 @@
+url = "https://github.com/ros2-gbp/topic_based_hardware-release.git"
+
+[tags."release/lyrical/cm_topic_hardware_component/1.0.0-3"]
+commit = "70164287531c355b91c4ff65cc87a681d861cfe0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cm_topic_hardware_component/1.1.0-1"]
+commit = "586a28315db78b44db1de37ed1edba84a86cd89c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/cm_topic_hardware_component/1.2.0-1"]
+commit = "7dd2e72cdef751a1509e47f6e74dc73117bab578"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_command_topic_hardware_interface/1.2.0-1"]
+commit = "4f6af5a3e28f65269c81f22f249a68a42b70e074"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_topic_hardware_interface/1.0.0-3"]
+commit = "2444881132799f524ed96fceb95ba21f1167b7a0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_topic_hardware_interface/1.1.0-1"]
+commit = "bd3983d1a71c1a2a311f1b948b4a18e05b36bf72"
+seen = "2026-12-20"
+
+[tags."release/lyrical/joint_state_topic_hardware_interface/1.2.0-1"]
+commit = "e9a00906fe183590f96336aa46b1d2a71ee6b8db"
+seen = "2026-12-20"

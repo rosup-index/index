@@ -1,0 +1,409 @@
+url = "https://github.com/ros2-gbp/launch-release.git"
+
+[tags."release/humble/launch/1.0.1-2"]
+commit = "ec9e9f045fc15642ae17abe12c0647baf9080942"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.10-1"]
+commit = "6e16871741e1871a9caf555da63e9af79bf42586"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.10-2"]
+commit = "17cd082107d49f7aa3e9eca349682a18556ada95"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.11-1"]
+commit = "6e2af53d36302b3d720ca1837fff36deecb64098"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.12-1"]
+commit = "535145491e42a18be3b18c25c0632ef6355b9b70"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.13-1"]
+commit = "1758a64a5b56cf6bc60b2e7f0a1b9f8de1a61cb4"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.14-1"]
+commit = "e738d23fc607396b6641caf5f7a39aa669377c5f"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.15-1"]
+commit = "e97dcf38ec12d91e3d0969c13ac099d5777572a7"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.16-1"]
+commit = "2cc4043d9e84a979c062cc2812e3fef339877eb0"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.2-1"]
+commit = "d2929600b1ce3ab1d7939c50619f3f2a4e9236f2"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.3-1"]
+commit = "500a9de32a7ddfa1fac47d957f2b1f32ad05c090"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.4-1"]
+commit = "0db3d4b9f3caf46aa61e85ae6d62a6b439cc51c6"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.5-1"]
+commit = "4dca0c89b8dd03cc49dddb74836033a2de7a504d"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.6-1"]
+commit = "5adb60c74e2f624781bb0a24e5a109b1dd0b1949"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.7-1"]
+commit = "45e14547e15b7a2936b9c68d22d9bb54d06b60f8"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.8-1"]
+commit = "08d403a24a89ad1129b752816e6fcd0f0cfac6af"
+seen = "2026-12-20"
+
+[tags."release/humble/launch/1.0.9-1"]
+commit = "1b70686370521a6156e7289f8983366b21069093"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.1-2"]
+commit = "24ec6596f31a69f2de78670c21638b3d55a9f111"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.10-1"]
+commit = "c8bd7e6b35a4778fcb4220b8be4bfd1643ceec5a"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.10-2"]
+commit = "70b866346ecfdfa7c629bb5da5cb71eab7d9f745"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.11-1"]
+commit = "f6ee77e2ae710f7d0cadf84b1be64331d433b1eb"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.12-1"]
+commit = "15b1ea2c2c7ad77c1ed210faef32247219149c49"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.13-1"]
+commit = "fd63d34cce4ac3eacf0adc19ddeaaa0b4755a310"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.14-1"]
+commit = "dd96c8e2fe5025977d11aa822ea71e55ae48660f"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.15-1"]
+commit = "7c179dd3614afe2a4902b11b559fbf866f5126f3"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.16-1"]
+commit = "96622ce9cd96146fa5789370b75eef3f7b31a357"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.2-1"]
+commit = "2978fee9456b9b184145f6d5b7678819c4cfcede"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.3-1"]
+commit = "bb02da60590e41ae25bb5824ae174a275052e661"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.4-1"]
+commit = "2a42a712ae959fb6a35003b02eae8f7e405d515d"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.5-1"]
+commit = "c346e7b4dc2f6738443749e008902d13648c02c1"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.6-1"]
+commit = "f94fae450dc678eafa55b077501afddfcc79c336"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.7-1"]
+commit = "7b1885675b42087f3a24f51d44964d888f22360d"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.8-1"]
+commit = "741d98f119f45c26703f6c5e0528ae084c05042f"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_pytest/1.0.9-1"]
+commit = "67617546f0e86f5ec0d1e14c234f23a1d91f4e76"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.1-2"]
+commit = "df3a7e3fe22ab30192fc3b23617d479cc5e618cb"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.10-1"]
+commit = "ec2e46864a2d72ee3a7342941990e0a6e7240e09"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.10-2"]
+commit = "f521609afc19541d64f46f9bf7f00327bcba01dd"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.11-1"]
+commit = "27ab611a26d8958b60f14fd506ba2b32fdfbe5e7"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.12-1"]
+commit = "db11447fa09f811a425eca21e2dcfd3cd0b6b836"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.13-1"]
+commit = "955c74ad348b5fc3e3511224bf6a65cdfe0bf851"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.14-1"]
+commit = "f441854b06232685a287917000ca858e663c7291"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.15-1"]
+commit = "8e3d8cf882c6271518d872f6334dbee4598e50d5"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.16-1"]
+commit = "a33af95cbbfb07edea84f7385803c7c94cb7a013"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.2-1"]
+commit = "b5981382598a3b7a4bad2d412de0c55342d1e817"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.3-1"]
+commit = "785fcc4ed1a818333fd231f68860ee33c9759231"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.4-1"]
+commit = "fd9d2592b9ff2b49444d20f6d22957d10daa3b43"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.5-1"]
+commit = "be1e10d92eb8b061c389a26027842981a68fef70"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.6-1"]
+commit = "8d8896d5a0996f4534dcb4ccb4b933f47184952d"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.7-1"]
+commit = "7150b550fa71e6e0a70904fbbfd3ae7a0925913f"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.8-1"]
+commit = "e9cc811b5364c2d71daad113cb26a8258d3e5c3f"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing/1.0.9-1"]
+commit = "e2847854e14147ea0804f1c82fec5b84d43eef8c"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.1-2"]
+commit = "1ad39a870a0780495706f8df24ba1c5a3b99e485"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.10-1"]
+commit = "3ed7757f87e338ee7b5f18d4dc4514750e95f280"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.10-2"]
+commit = "c38ed5776172560798fa345ce5f4bd45e723c369"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.11-1"]
+commit = "0d4e1c7f469f35ebd3b4e362ce9aaf6879a43721"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.12-1"]
+commit = "2187dbb55b9af4ce38d0d520dfec5108e0926f28"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.13-1"]
+commit = "aa29c9419bea6b67ecabf640f8ba2767be09aff5"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.14-1"]
+commit = "6fef769f304f19333dca6dd94c215a62c9e22e70"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.15-1"]
+commit = "06bc736a3e85e56da3c9b2731f68ddc710433da6"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.16-1"]
+commit = "e198e746ff44fb52821ecdacf5e450ac98617b2f"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.2-1"]
+commit = "f3c145f71b4fa2e37f1143fcbbf8c588e2f1df8b"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.3-1"]
+commit = "467ffa5563a57e847319771b7ef70ddf8d116e9d"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.4-1"]
+commit = "4ac52d6398f0ad9317380e634eb62e04de350784"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.5-1"]
+commit = "7081702efbb7f008a699a645b0a9aa3d34626fce"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.6-1"]
+commit = "18fd05aede8f82f587ce2af385881be2dcf63230"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.7-1"]
+commit = "3171168269250d73ab1fa858687335aa83553568"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.8-1"]
+commit = "3dcea4cd17a5e81b27d53a1f0a250fef014d72ae"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_testing_ament_cmake/1.0.9-1"]
+commit = "0adf5ba55ead099d980a13752707c01641e4deae"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.1-2"]
+commit = "7e0349f630b2930704df84017f2aed0df0365ecf"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.10-1"]
+commit = "3a788b7f6e36f6e2ed72321ff95ed11736641958"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.10-2"]
+commit = "b9d12b0aca3f5c460f78e6948959a4ee15e0d4de"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.11-1"]
+commit = "ec00265e178d35a3da4adfb82363e0fd3315de6a"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.12-1"]
+commit = "e8e5a17e593bbac7457f6dfc3a7256a555500966"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.13-1"]
+commit = "8affb7835ecff2768310d98229e683c8d23eb14d"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.14-1"]
+commit = "da1a217b0add400d8b81448625bd1b8660467820"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.15-1"]
+commit = "d42daf11ab351cfd89442369708b08ff4fd81b0b"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.16-1"]
+commit = "d40332d90c2c464c9c8690244a4b388256f12fc8"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.2-1"]
+commit = "20e703a6909044e824bd86c767490fe734a77616"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.3-1"]
+commit = "9496b05df002bc9e94eec69bfae57fbf99402608"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.4-1"]
+commit = "3a5f13c528a858f87e84e2b38a9c42085fe1c404"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.5-1"]
+commit = "0c00603e868c7baa4c100a91c364c518a8e4465d"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.6-1"]
+commit = "17c11938625d1e0465ff3965fc152f4b2cd227a7"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.7-1"]
+commit = "6644bb882772bdd6e64251f3b040b7ca7cf3ec4f"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.8-1"]
+commit = "6bc534c949ea80363ee6468efd2fdb64a931ce3b"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_xml/1.0.9-1"]
+commit = "d59179dd390d859b5e084fc905b799dccef41fa0"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.1-2"]
+commit = "a1a77808f6ad20e376b497b68ae655c726f63877"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.10-1"]
+commit = "b25e8b8815ab4f42062769547f59a7eaf9ed3f3e"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.10-2"]
+commit = "f1e14549ee04f2bc17aa29e7d997dc128b197466"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.11-1"]
+commit = "40b46591bf46294fc97b056dcf5de20fa4a4f77f"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.12-1"]
+commit = "6f954c8535d3426efb6a5eb4c04218b43538ae83"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.13-1"]
+commit = "a2d94f253d8e43a0f2a79eac9260b418f70912e9"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.14-1"]
+commit = "f8416d38b8c38c36e66500d482a3ca43c5afbfef"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.15-1"]
+commit = "ae4804a3bdd078b490f05bd0f98e67a69adc3f25"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.16-1"]
+commit = "5dcfa8735d2f7c08b887c4404450b09a2349d32c"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.2-1"]
+commit = "c21c9fdada4c4f7e033bf8cf8457c31c7023aec5"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.3-1"]
+commit = "f656e3a2f7045c823a964e579073a435fea86545"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.4-1"]
+commit = "54d7180044f784be350ce89a032ddc3912970c89"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.5-1"]
+commit = "4e44e1216a57182cd311dc3c11b4724eae94190d"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.6-1"]
+commit = "0a42049e3fb294c51f2ed687ccbdf7a4223c5a1b"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.7-1"]
+commit = "49ac310d6f1034640a99e4ac08bf7168000eaf96"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.8-1"]
+commit = "60b9bbb025fbbb7e2e14a9069a3791be347ae038"
+seen = "2026-12-20"
+
+[tags."release/humble/launch_yaml/1.0.9-1"]
+commit = "4b8c0bb73d06d3ec5875856432555ae4d2c6f049"
+seen = "2026-12-20"

@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/turtlebot4_robot-release.git"
+
+[tags."release/jazzy/turtlebot4_base/2.0.0-1"]
+commit = "0ed16058ed144ead0b4775a74bb023064a1ba8bf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_base/2.0.1-2"]
+commit = "9b13f938a554b9202c8e5392ed00678cf1ac4aa4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_bringup/2.0.0-1"]
+commit = "c0cb62cec4ab855db2b9a1c9726baa9834ce95cf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_bringup/2.0.1-2"]
+commit = "1b5bbfe1421d0f8f30dde3e004079813a8e4510a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_diagnostics/2.0.0-1"]
+commit = "3b80d2df0c213c3d2e1a98fb877bc508ab773649"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_diagnostics/2.0.1-2"]
+commit = "32bad70f6d4c90bbaf5a066a8c496dfeae1b4ad5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_robot/2.0.0-1"]
+commit = "3ae6419b6cef6db4ae7e4d9754d2cf2b415a8858"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_robot/2.0.1-2"]
+commit = "94ab12bc4ef6fabb9f79a38720d1dcedca945e5a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_tests/2.0.0-1"]
+commit = "7c51e581f888c7c2d96d449eda39994bda20e246"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot4_tests/2.0.1-2"]
+commit = "9c1a5dfe56e3272bbc44999eb2e9595ca2c081a7"
+seen = "2026-12-20"

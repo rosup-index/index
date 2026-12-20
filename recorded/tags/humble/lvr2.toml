@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/lvr2-release.git"
+
+[tags."release/humble/lvr2/25.2.1-1"]
+commit = "06c657101f0a13ac20d7e1ec68f72d2c27ed28e6"
+seen = "2026-12-20"
+
+[tags."release/humble/lvr2/25.2.2-1"]
+commit = "61968a460cecd677c6dda9b236391dc0f8c6960d"
+seen = "2026-12-20"
+
+[tags."release/humble/lvr2/26.0.0-1"]
+commit = "9cdfdc5dab099c9adc9e1c723eb5518c2e6f1072"
+seen = "2026-12-20"

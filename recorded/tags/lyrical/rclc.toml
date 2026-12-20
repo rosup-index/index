@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/rclc-release.git"
+
+[tags."release/lyrical/rclc/6.3.0-3"]
+commit = "ff83ef690c3ca3dc58d4a081932c6f42d0c3aeed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclc_examples/6.3.0-3"]
+commit = "22dc70463e11e866ebd4e5a52c18763ff7bcd9e0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclc_lifecycle/6.3.0-3"]
+commit = "a6ae35f11bbba31700b90be63e8d6f9548f1c868"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclc_parameter/6.3.0-3"]
+commit = "0979bd578c3cff6cf8e9675f25b40f1cd92f2f3b"
+seen = "2026-12-20"

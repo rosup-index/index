@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/rcl_interfaces-release.git"
+
+[tags."release/jazzy/action_msgs/2.0.2-2"]
+commit = "6e0b31e86079a661e1aa4a13cab22c4c5c6a0c73"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_msgs/2.0.3-1"]
+commit = "af909db0a2b9ea518f68a98fed11a228b47dd5b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/action_msgs/2.0.4-1"]
+commit = "632f6b7f304f8bf30f97e52efd01745e5bd04661"
+seen = "2026-12-20"
+
+[tags."release/jazzy/builtin_interfaces/2.0.2-2"]
+commit = "77d0c5db6fc502b0d44926e2a852b8149eebe704"
+seen = "2026-12-20"
+
+[tags."release/jazzy/builtin_interfaces/2.0.3-1"]
+commit = "667897f4a3779fffd0bda657e9956979e4ef85d9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/builtin_interfaces/2.0.4-1"]
+commit = "b5a58918eea13b1fbd442cf1a8abe9bba36d73d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition_interfaces/2.0.2-2"]
+commit = "7c7e9ce9c33e3d9920ce099ede290d836642e111"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition_interfaces/2.0.3-1"]
+commit = "84bd3be7f4c011ce1b0ade5b930c1f41ba6898c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/composition_interfaces/2.0.4-1"]
+commit = "d865741b276b69c3f74f860e0055979cd6de19cd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_msgs/2.0.2-2"]
+commit = "30b6f421c32024a0d90ba0d026c41a3d4214181a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_msgs/2.0.3-1"]
+commit = "d69ba03b22b1ce9455951ea0d9741175c2350b6d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecycle_msgs/2.0.4-1"]
+commit = "0b1b4b3debeb5e8a97cc606431d8e57da0ee2b16"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_interfaces/2.0.2-2"]
+commit = "9c7b19dc93631608bcd38604143175a5d63e5e51"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_interfaces/2.0.3-1"]
+commit = "0bff04a97f4a4eda4bff3ec3371507504ff5e7e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcl_interfaces/2.0.4-1"]
+commit = "9869ea9d1a1b6332a20981c2d624928594b25a00"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosgraph_msgs/2.0.2-2"]
+commit = "9af86c0d06f950a298f48c4380eb93646a25bd91"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosgraph_msgs/2.0.3-1"]
+commit = "14a9c3a8022e2df5fa9fbcc6c1a6c4f3a31e2b16"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosgraph_msgs/2.0.4-1"]
+commit = "df242ad55917e5e9d4fa4fc046e4bc51dba26ff5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/service_msgs/2.0.2-2"]
+commit = "12ada02c781e18aef01dc69973206662fc87ab4b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/service_msgs/2.0.3-1"]
+commit = "7555e944b9100638d8ff91db20778d7c9170e0e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/service_msgs/2.0.4-1"]
+commit = "2f5c04845143426f87abfec4bf518ca0047c039a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/statistics_msgs/2.0.2-2"]
+commit = "bf5c981ef3868ed225cf3f713e4724c67397ae4c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/statistics_msgs/2.0.3-1"]
+commit = "1c2d38a5fd2e1a374e90e952744bd2e307a6383c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/statistics_msgs/2.0.4-1"]
+commit = "f979cb10ea2becf27b075bf88477b6370a5db58a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_msgs/2.0.2-2"]
+commit = "949ba51a791bdd1fcc9bee93eebad446d617a89d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_msgs/2.0.3-1"]
+commit = "b5fe442e46385a71a7330b6c7097fd7d620b9d50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/test_msgs/2.0.4-1"]
+commit = "99bb63e3b2fa130f3308862cca076df5ab304c2a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/type_description_interfaces/2.0.2-2"]
+commit = "19c6e62afc4dc77010694e911d6f9c64373fa5fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/type_description_interfaces/2.0.3-1"]
+commit = "acdb62c2af4051d4e3f17fa0c35ab30909d806a3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/type_description_interfaces/2.0.4-1"]
+commit = "3547744b860f1e45eccdbc8cfc6408aa23e07d0f"
+seen = "2026-12-20"

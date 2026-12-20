@@ -1,0 +1,125 @@
+url = "https://github.com/ros2-gbp/kinematics_interface-release.git"
+
+[tags."release/jazzy/kinematics_interface/1.0.0-3"]
+commit = "d0d6f8411a6e40e67bee8371071c1966d9fa6f31"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.1.0-1"]
+commit = "abc2ffaf360bde2bca52225ba766fdb598b1af71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.2.0-1"]
+commit = "13c0cd1ab35e6b79ef0709967140588742b593ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.2.1-1"]
+commit = "bcd8cb2a31c69e0b2d11889294773a9a5558bafe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.3.0-1"]
+commit = "2ffed3539f9a98bfcb3639f5e29443e57fb674a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.4.0-1"]
+commit = "22d2fc55f83e45b64ea00f35b0ecae5d79668c3b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.5.0-1"]
+commit = "bbfdfce946dc735b867b56ee556d24aaa2f7bef3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.6.0-1"]
+commit = "c3e33ad6287a085cbf47d4c3a5b6a4d12ff3ca8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.7.0-1"]
+commit = "a7577a1129b8ad7556ed12a91fa9e595e2c5ea4b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.7.1-1"]
+commit = "10c161517f1df3b52ea61c0451f383460cee573d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.7.2-1"]
+commit = "14b9d4d2371adc42a57b8b500a08f7f5ea05e8d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.7.2-2"]
+commit = "3e44abd7dde4298180da79d5b9e92b392426d91d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface/1.7.3-1"]
+commit = "23af05ef73fea24160bf7c3b2ebff0371305ba05"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.0.0-3"]
+commit = "85ceb3a58cfffedb354858e82687e865cba8df5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.1.0-1"]
+commit = "355ba76f768e7c64e57c086fba538d5a7d36cb30"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.2.0-1"]
+commit = "6c72c91dc357239aba7e29d4d8d188a0a16a6ebe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.2.1-1"]
+commit = "cb35367640169410c8f396e8a5fee9c8033c5340"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.3.0-1"]
+commit = "f4c1a5e5f5f1fbdfb892f804b82ec818717e2eb1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.4.0-1"]
+commit = "0a8a0b4ad5aa9717059fc4823654c255efda5efb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.5.0-1"]
+commit = "1ce4d1661e7a3e1fa1375b12a8937797e523579a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.6.0-1"]
+commit = "502e39a99e1bee7a3c5e16a17c43ea6d69677216"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.7.0-1"]
+commit = "258360e1ebacf0245789adbcb758d55f206f1428"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.7.1-1"]
+commit = "ebdc4c574078b2022263242d1e6ad65b51d953c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.7.2-1"]
+commit = "52c4d953d30183ced447e4fc4a2b4bc8d81155d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.7.2-2"]
+commit = "4eea974b0e3288a725d01be137028db8f54a1c92"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_kdl/1.7.3-1"]
+commit = "ea9608a67fce8980508b0ce58cd4e9ea334112e2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_pinocchio/1.7.0-1"]
+commit = "c314c8649864076b3aaf71ab30d3c53514f8213d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_pinocchio/1.7.1-1"]
+commit = "ac08b48debb5bc8496b417db254775ffa251602e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_pinocchio/1.7.2-1"]
+commit = "c2106032173ed8b08b69a905ede61810fcaf36e0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_pinocchio/1.7.2-2"]
+commit = "3f1b7bee484d0334745d9ada46f0e5806311d83f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kinematics_interface_pinocchio/1.7.3-1"]
+commit = "17041e6f7576043f09b3f6c3a6f073b5830bc557"
+seen = "2026-12-20"

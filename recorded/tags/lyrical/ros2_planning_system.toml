@@ -1,0 +1,141 @@
+url = "https://github.com/ros2-gbp/ros2_planning_system-release.git"
+
+[tags."release/lyrical/plansys2/3.1.0-1"]
+commit = "bbc13dcbd92924df311ed54d50212683beb0637c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2/4.0.0-1"]
+commit = "920227424fb6f3a50cca1bbb667a9cf92d4df750"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_bringup/3.1.0-1"]
+commit = "361e6123f30bb1e27297dfac3ac8f3f90c52b974"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_bringup/4.0.0-1"]
+commit = "9c9da6cf93483c04833b83fafbf718ddc397fcc3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_bt_actions/3.1.0-1"]
+commit = "a7689b24408103322f5cd5e9a14a9e6754737c82"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_bt_actions/4.0.0-1"]
+commit = "5bdd6e34dd231b57a2683aa46b4a3d9b9aaa404d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_core/3.1.0-1"]
+commit = "f93e6e8fd07d6424a713f2ebdb83c0cbca0a8186"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_core/4.0.0-1"]
+commit = "b4da70414606390c9bade9680741325ab9713cad"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_domain_expert/3.1.0-1"]
+commit = "d8522eb764999c0034ef9cbb16b51d09b5f80090"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_domain_expert/4.0.0-1"]
+commit = "6131480c69cd802d9eab929b308473654d759b22"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_executor/3.1.0-1"]
+commit = "9b0fa538570364982fdb6484ba62095d2e7eb45c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_executor/4.0.0-1"]
+commit = "ea8a9dee7a63906559fa3b4ccae7ec727dec7393"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_kairos_plan_solver/4.0.0-1"]
+commit = "e7a5fbb711347b34db6c36a7793383a99e504381"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_lifecycle_manager/3.1.0-1"]
+commit = "b2861efedebc34c6599ea50fcbf57bbc2e4724e6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_lifecycle_manager/4.0.0-1"]
+commit = "1e6f68d799dc45e6ee562a57fed51b539403de87"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_msgs/3.1.0-1"]
+commit = "4fd5174ff6e4a57ea5cd1d0f97570b2262bf0a07"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_msgs/4.0.0-1"]
+commit = "91d77c49d573d9d79cb56120c71cfbb5e44ba7d2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_pddl_parser/3.1.0-1"]
+commit = "7cbcd766a776fb151ca3b2e5607a4c619245afa0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_pddl_parser/4.0.0-1"]
+commit = "12b22a25a22c89d1c3cc6b17dc5c0ff83ddc0a8a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_planner/3.1.0-1"]
+commit = "be03ebc202893d38164a3d06639e22db63d90b75"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_planner/4.0.0-1"]
+commit = "c96d1c6e8fca752ee305ce30a8b85eaa6db7ade9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_popf_plan_solver/3.1.0-1"]
+commit = "ae08db8e3ca8435c7b6a2a664f35dbef67947260"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_popf_plan_solver/4.0.0-1"]
+commit = "01146ac19deae28e4aabe65565396cac69bec6b3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_problem_expert/3.1.0-1"]
+commit = "e58be6f80de77c3dbc9320f9f6f5ea8ea44a8c50"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_problem_expert/4.0.0-1"]
+commit = "e7971a795b3b3aab66ced10450035a52a58112ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_support_py/3.1.0-1"]
+commit = "c86765315cb6e426e8a6cfb957240dd2aa1c31a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_support_py/4.0.0-1"]
+commit = "de928dc0652e1e8c0fa18556cc905821a60223e1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_terminal/3.1.0-1"]
+commit = "8336f9cfc9cf89fe4c82996e77aeb91f4388e99e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_terminal/4.0.0-1"]
+commit = "05b66e9d51eb5d8679c0306468d1770b91300ac0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_tests/3.1.0-1"]
+commit = "e76c0143b89c16e67b4cb4ecd26c6116e0491dbe"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_tests/4.0.0-1"]
+commit = "738e3d46845e634f6cf8a36b20934439888516ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_tools/3.1.0-1"]
+commit = "db6ac3762f7484ad1ba2289e4d23b63a9b5a6840"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_tools/4.0.0-1"]
+commit = "8bbe46c8d0e111bcb41463be37deff94ce91cf2f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_tui_cli/3.1.0-1"]
+commit = "b88e085ef336bf1bfffe0959f92da950529107d8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/plansys2_tui_cli/4.0.0-1"]
+commit = "b54054385e8b447a1acd859cdbc1943104fae431"
+seen = "2026-12-20"

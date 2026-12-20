@@ -1,0 +1,197 @@
+url = "https://github.com/ros2-gbp/clips_executive-release.git"
+
+[tags."release/jazzy/clips_executive/0.1.1-1"]
+commit = "c9681a6925d04a892f326ac0ef6c55bd5d2ce568"
+seen = "2026-12-20"
+
+[tags."release/jazzy/clips_executive/0.1.2-1"]
+commit = "d11f9240fcd57543e8aa98b8176b914616c43f56"
+seen = "2026-12-20"
+
+[tags."release/jazzy/clips_executive/0.1.3-1"]
+commit = "a75cfd562f6021edcbdad66af80fe024746e2de6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_ament_index_plugin/0.1.1-1"]
+commit = "fc8b33c33371a6ea5fd08ebf10ec5dbe68017b97"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_ament_index_plugin/0.1.2-1"]
+commit = "516d0548ba4934a402269026995561f8601e6b61"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_ament_index_plugin/0.1.3-1"]
+commit = "aac3f3a750d94208c1236261f6077dace7a114e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_bringup/0.1.1-1"]
+commit = "c635c91489e392fb1d2cca2c36f670d073faa485"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_bringup/0.1.2-1"]
+commit = "2294264316be2ac5618a8b3fe498e81d34850e40"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_bringup/0.1.3-1"]
+commit = "fef517e0e53142af2ec5b0ef81e27e0e45b8184e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_clips_env_manager/0.1.1-1"]
+commit = "a28148ab045ed4c36bc30281ae40283e530e83bb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_clips_env_manager/0.1.2-1"]
+commit = "d0c5be51626e22bb096cfeda53e2056630e1edb6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_clips_env_manager/0.1.3-1"]
+commit = "b8b25d2bb6c710eb4c94b2fdce591b6bb607caf6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_config_plugin/0.1.1-1"]
+commit = "3989a3c0e041572d56b829878630cf41baa483d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_config_plugin/0.1.2-1"]
+commit = "814a02c3faf83701c471443254d63834a6577765"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_config_plugin/0.1.3-1"]
+commit = "fd6aac9ff6eb3706ead9a67a95929d2bd38d8897"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_example_plugin/0.1.1-1"]
+commit = "b5f1586ca02f4e2507b055c05deadabc328d30a2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_example_plugin/0.1.2-1"]
+commit = "c77843642501261d761a1148a88bec8b3fefafd7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_example_plugin/0.1.3-1"]
+commit = "ccd120bc8a40123798787e2f8cd0c701022c6776"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_executive_plugin/0.1.1-1"]
+commit = "63104c75f8e541f32635dd8b1f433b00d7b75c5b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_executive_plugin/0.1.2-1"]
+commit = "0f41f0edd6dffa0239b710961d465f9a327e3690"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_executive_plugin/0.1.3-1"]
+commit = "ac23228158312e6fe0889d7a3509fc16604a468e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_file_load_plugin/0.1.1-1"]
+commit = "3b4196ab320dcd8e0dba8200981270d45272bf8c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_file_load_plugin/0.1.2-1"]
+commit = "3819140289b0e7d300f0bb1b1a96f881d5c2f54b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_file_load_plugin/0.1.3-1"]
+commit = "862a25e633926d5da74828ae97dd2d9d5c4fe9e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_msgs/0.1.1-1"]
+commit = "d0114811673ec1125298e36cb550e12bde4f2433"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_msgs/0.1.2-1"]
+commit = "375e1fbbd98444941bac4e1b86b9ed4f18b7384e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_msgs/0.1.3-1"]
+commit = "2b9045dfd6a5f38bb1a4917a1b96aa24f16d48c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_plugin/0.1.1-1"]
+commit = "35ae619682859f36b3323a2ac85276a6369a3579"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_plugin/0.1.2-1"]
+commit = "adcf42e2357c2c9c2797cfacc07403e19d8d192e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_plugin/0.1.3-1"]
+commit = "24b2dac51b5ce578a00b09ccec9ecbd580ad0278"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_protobuf_plugin/0.1.1-1"]
+commit = "b05a185bdc17a48d3790eca086b1d1096a10a40d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_protobuf_plugin/0.1.2-1"]
+commit = "e21ca0572b13cd94673f380c2ca59cc20bc223bc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_protobuf_plugin/0.1.3-1"]
+commit = "44f46714b469871c8d471e580da98826ccef75a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_ros_comm_gen/0.1.1-1"]
+commit = "65d181096384baf9b4e7f8337fe0763b324ebad6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_ros_comm_gen/0.1.2-1"]
+commit = "cd4a0dac81222f8453433e9c16cb5475c953947f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_ros_comm_gen/0.1.3-1"]
+commit = "f48688722af6e420ed1f9cdb16893aee6018c223"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_ros_msgs_plugin/0.1.1-1"]
+commit = "5830a509548fdabc304df408dd1142508b45b6c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_ros_msgs_plugin/0.1.2-1"]
+commit = "f76a77cdfe1629ff765ee12b6b02e592c96caa06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_ros_msgs_plugin/0.1.3-1"]
+commit = "782dfb32eb437ea6c498b61216c2cf500700bed8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_ros_param_plugin/0.1.3-1"]
+commit = "ec1051eae37b8174a152831223789a499bac06c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_tf2_pose_tracker_plugin/0.1.1-1"]
+commit = "5ec40a5fa93ab3c20033c4f2cf6a8f9e96158bbe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_tf2_pose_tracker_plugin/0.1.2-1"]
+commit = "09d89f6784451e038b0152b5eb524a8aae8a4a2a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_tf2_pose_tracker_plugin/0.1.3-1"]
+commit = "068051dcce30a88f758e0f7acfabccff77db0ae6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_tutorial_agents/0.1.1-1"]
+commit = "cf98e551a6c21d7870ba36ff96c22079ea8238e1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_tutorial_agents/0.1.2-1"]
+commit = "edc224de267ba475cd716c5a787ac099000e2c9c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_tutorial_agents/0.1.3-1"]
+commit = "e129c0b27fe4c4cdaf4ef5d4dc5bbb4a0bbc419d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_utils/0.1.1-1"]
+commit = "0b62817961a2212dff0b4e10150b33084ba80dda"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_utils/0.1.2-1"]
+commit = "2b132f8cd3bddd3d5c0eb05f6a6b3ca32614b25c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cx_utils/0.1.3-1"]
+commit = "ad1454614d2090d54107c24423ae7f608ccfd6bb"
+seen = "2026-12-20"

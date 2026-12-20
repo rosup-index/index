@@ -1,0 +1,49 @@
+url = "https://github.com/inorbit-ai/ros_amr_interop-release.git"
+
+[tags."release/humble/massrobotics_amr_sender/2.0.0-1"]
+commit = "aeb95cd7eee01e62212856919604f98913fec578"
+seen = "2026-12-20"
+
+[tags."release/humble/massrobotics_amr_sender/2.0.1-1"]
+commit = "4922129ceb39a9bf5982b5be2316fb6641c80511"
+seen = "2026-12-20"
+
+[tags."release/humble/massrobotics_amr_sender/2.0.2-1"]
+commit = "61df66e4a18f9769142697510130e6883e2b3cfb"
+seen = "2026-12-20"
+
+[tags."release/humble/vda5050_connector/2.0.0-1"]
+commit = "bd09b9c911e3f2a340b50bb66eaa2391802429bf"
+seen = "2026-12-20"
+
+[tags."release/humble/vda5050_connector/2.0.1-1"]
+commit = "5330c0765b1d8b2758e20a25e8be6f1adec942c0"
+seen = "2026-12-20"
+
+[tags."release/humble/vda5050_connector/2.0.2-1"]
+commit = "b2de4b19291afdeae82f7f6431fb47e7c914d3dd"
+seen = "2026-12-20"
+
+[tags."release/humble/vda5050_msgs/2.0.0-1"]
+commit = "aab403bacd10669f041832d7664a933b916f8112"
+seen = "2026-12-20"
+
+[tags."release/humble/vda5050_msgs/2.0.1-1"]
+commit = "4e447cd34a1ec02d8f8be7552638315d55e2730a"
+seen = "2026-12-20"
+
+[tags."release/humble/vda5050_msgs/2.0.2-1"]
+commit = "0423ca08ce2545dbbdc68d3345549ee4114aa59a"
+seen = "2026-12-20"
+
+[tags."release/humble/vda5050_serializer/2.0.0-1"]
+commit = "2dd89d07b532b41c147c74b2dbd83eb6a97e800c"
+seen = "2026-12-20"
+
+[tags."release/humble/vda5050_serializer/2.0.1-1"]
+commit = "d74924aeab8272b83ceb25b1e5d2e5cc6ec276d2"
+seen = "2026-12-20"
+
+[tags."release/humble/vda5050_serializer/2.0.2-1"]
+commit = "a57e428bec9bf52d4c783401524ee103fda8b434"
+seen = "2026-12-20"

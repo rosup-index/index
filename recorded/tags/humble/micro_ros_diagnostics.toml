@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/micro_ros_diagnostics-release.git"
+
+[tags."release/humble/micro_ros_diagnostic_bridge/0.3.0-4"]
+commit = "732edd31cab38486ec40f73af771fd29b462aee9"
+seen = "2026-12-20"
+
+[tags."release/humble/micro_ros_diagnostic_msgs/0.3.0-4"]
+commit = "ed6f4e7f751c423d16cde9b0e05582117768cfa5"
+seen = "2026-12-20"

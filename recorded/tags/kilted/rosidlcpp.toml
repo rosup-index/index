@@ -1,0 +1,209 @@
+url = "https://github.com/ros2-gbp/rosidlcpp-release.git"
+
+[tags."release/kilted/rosidlcpp/0.2.1-1"]
+commit = "a25d7d2aced3bffa57cef0ada3d68ab34f56d10d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp/0.3.0-1"]
+commit = "d29de62b9e4f4ca39c86190be5bb806f6141c375"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp/0.4.0-1"]
+commit = "440f747005b12c19da288169369e515417c5a967"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp/0.5.0-1"]
+commit = "e1830d474105c5d9b81b4bcb6aa9f6235caf41f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_c/0.2.1-1"]
+commit = "e35810cbdc42ca1c4ba2495501815043674d4e0d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_c/0.3.0-1"]
+commit = "c859e90942df37206330b96ee5725719c178071f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_c/0.4.0-1"]
+commit = "3fd53c791e31ad8d45664303f5f723e55a87935f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_c/0.5.0-1"]
+commit = "136b56b258888b54258885397385f6a3fce78125"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_core/0.2.1-1"]
+commit = "d9dce51c3946a6a170fb01a4ee0faf141ac5d329"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_core/0.3.0-1"]
+commit = "9c456673aa67cfae028da4eafb5986bd5e3ce091"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_core/0.4.0-1"]
+commit = "b8fbc3aa9dd1565baf5402b97f4d898680c3d9b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_core/0.5.0-1"]
+commit = "7ba4790301beb369974134e256bcaaf4140aee62"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_cpp/0.2.1-1"]
+commit = "bb625d1424f2cf5f69cb800b0c71cfd8b03f576e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_cpp/0.3.0-1"]
+commit = "5e38a7555c9370f67b60439273a25f6582c20193"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_cpp/0.4.0-1"]
+commit = "4837de0d850aabe1086c296182453e694cc173d2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_cpp/0.5.0-1"]
+commit = "4c507d2b2abc4f6cbe3cf72c1528639e14ac7262"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_py/0.2.1-1"]
+commit = "d71755a085936fc87ead6fbc0120bc2286240a9d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_py/0.3.0-1"]
+commit = "384c333f3cb5ab1294e1daff7005c7e4baba48e5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_py/0.4.0-1"]
+commit = "b15f07b428b428cb0b8b43699250876efb09d083"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_py/0.5.0-1"]
+commit = "3ef0702a0b913db602af9faf399ed27475882bb8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_type_description/0.2.1-1"]
+commit = "0f0e067918c0254a08b7f2def3d1c9510c1a8d10"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_type_description/0.3.0-1"]
+commit = "58c17b68c61565714ac899b8b67576ce2b400344"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_type_description/0.4.0-1"]
+commit = "f798ec9473e7cba84648e051c11d9bed27a49247"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_generator_type_description/0.5.0-1"]
+commit = "1a485601dfe1ea544c28a763e08a1d3d1fa99c24"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_parser/0.2.1-1"]
+commit = "bc23b72f7b79af78d211ba58689a35ff0ced4e45"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_parser/0.3.0-1"]
+commit = "59e5f92cb10e1858893c71446aad83be07877314"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_parser/0.4.0-1"]
+commit = "8f0c20fdb20f030ad027affbbcabc48aa567cf76"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_parser/0.5.0-1"]
+commit = "91fb33decd0e784c93a5eac52765ec479cf2352e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_c/0.2.1-1"]
+commit = "f3f7922f9a1259292f3cd6a8a386ce6c8e8f3378"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_c/0.3.0-1"]
+commit = "a3bae14a3d95d503d7d9fe906d96105c73c261e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_c/0.4.0-1"]
+commit = "d504eb45059917fa8d31716c8f86c90e53830efe"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_c/0.5.0-1"]
+commit = "819d24ce4b7e73910a8a8fdc6239a44238b2b05f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_cpp/0.2.1-1"]
+commit = "ee5dd04d56cfe6d1f292a0fda2125d451f31a44f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_cpp/0.3.0-1"]
+commit = "dd5ed42f9c67d86b6841c54c68f61575c5684572"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_cpp/0.4.0-1"]
+commit = "0008431c207dd4930698744cd3dedec01bc9eae3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_cpp/0.5.0-1"]
+commit = "9647d8c97a12ff63811dda7570ab955e9a9f0c7b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_fastrtps_c/0.2.1-1"]
+commit = "fc6485e53cb308ef36125fe34a145203946e43bb"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_fastrtps_c/0.3.0-1"]
+commit = "b72a720dc6d055dfe11740b3bcbcabacfc6ca6b4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_fastrtps_c/0.4.0-1"]
+commit = "808a536e670d44c1bfa9f8ad2f98cd6bee5a8b2b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_fastrtps_c/0.5.0-1"]
+commit = "6e5cef3346db34d3fdf7d8ce4027bf3415c86100"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_fastrtps_cpp/0.2.1-1"]
+commit = "1c5ffe7c77544c520942d16d755c7780dab536de"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_fastrtps_cpp/0.3.0-1"]
+commit = "ea4b8aa240197c559427c7466355ca5400ed5f4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_fastrtps_cpp/0.4.0-1"]
+commit = "94211b78519f01dc231d681acf8fc8c6c6f8a55d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_fastrtps_cpp/0.5.0-1"]
+commit = "bc3c04e4b7d4c212fcb0aaac06a394e8912c4692"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_introspection_c/0.2.1-1"]
+commit = "1bb76f552019d59dbfe66dd0cd0b5d2ee5c7e421"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_introspection_c/0.3.0-1"]
+commit = "8a6f4e93cbc0fe06a48a045680d2146b59cccee0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_introspection_c/0.4.0-1"]
+commit = "44f0acc465cb8f37ffe39a49c2ce300c05abad4b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_introspection_c/0.5.0-1"]
+commit = "0c1dc42dc9a1f4e4e0c7747c147870df72761581"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_introspection_cpp/0.2.1-1"]
+commit = "55c61ca7c1c38c8b5423260c9d0657dc01ff90a5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_introspection_cpp/0.3.0-1"]
+commit = "ff35adaf4cb7cd4f49ffe0efd973878431c22033"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_introspection_cpp/0.4.0-1"]
+commit = "7a7fbe7af52b5b8e0f5b87e0caf5a8aae747347f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rosidlcpp_typesupport_introspection_cpp/0.5.0-1"]
+commit = "ca53ecfe47b5224174473d4baaa387231a97c439"
+seen = "2026-12-20"

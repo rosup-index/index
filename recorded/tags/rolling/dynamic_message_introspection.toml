@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/dynamic_message_introspection-release.git"
+
+[tags."release/rolling/dynmsg/1.1.0-1"]
+commit = "2e1003c88651ff9ff811b17db6ebb6ee518f6c83"
+seen = "2026-12-20"
+
+[tags."release/rolling/dynmsg_demo/1.1.0-1"]
+commit = "6da77f58cdc6cac9db9a3a1fcb79f8a347089978"
+seen = "2026-12-20"
+
+[tags."release/rolling/dynmsg_msgs/1.1.0-1"]
+commit = "159f6affb02c1cfcef7561809cdc135456e929ea"
+seen = "2026-12-20"

@@ -1,0 +1,365 @@
+url = "https://github.com/ros2-gbp/mp2p_icp-release.git"
+
+[tags."release/humble/mp2p_icp/0.1.0-1"]
+commit = "11eeba533eecdc113af11eb9aa6f122ca054dc13"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.0.0-1"]
+commit = "1ad959b4c81ad9a90fca9d7e963fcf5e0100cbaf"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.1.0-1"]
+commit = "795d15b3331cda25b30d4698e494e2c731636a65"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.1.1-1"]
+commit = "48b91cf21fb12d82b79b796ced4806c8ed5c7476"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.2.0-1"]
+commit = "dda2298a966d8069f289c624c41710f53b691de9"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.3.0-1"]
+commit = "33cf4b32f96639d69ba73267a961fec76813c621"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.3.1-1"]
+commit = "929fb81844a87a078fda75b86367914e517490a5"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.3.2-1"]
+commit = "050f0243d9d9d67ba145d6ccc83050ca6b825fe6"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.3.3-1"]
+commit = "f27485c4bd48bfbd99cbf0d821bba06e143694b8"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.4.0-1"]
+commit = "3a514282a4ee53d9379c826f116b47745cb46c4a"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.4.1-1"]
+commit = "81d1b30081bb46e7ac4db28bc73564c7943728fb"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.4.2-1"]
+commit = "eda96ccf80cf16305c10b5ae779257cbe9653f4d"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.4.3-1"]
+commit = "d209a92613f7678d1e1857612cdd879ea758991e"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.5.0-1"]
+commit = "aac4d168fe6bcb136ec4367c2b4e59d3a1a219f3"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.5.1-1"]
+commit = "7fb7224a2b0fa563e859a7b9c24536b5e3c2e556"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.5.2-1"]
+commit = "a7ff385a380023db0d440ac480a59d33636005bc"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.5.3-1"]
+commit = "0649b72bc3d3c3718c93197de52c0b3bb4c8244b"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.5.5-1"]
+commit = "74bfad689286cb1e2598b8ec2f13d19f41048672"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.6.0-1"]
+commit = "c5cb3e1b0cef7b7dc5287b075b5d81f323bf07ee"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.6.0-2"]
+commit = "31629b6d6f98c66de35bce35b1bdd9ad769758ff"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.6.2-1"]
+commit = "3991dcf3eed754c4d1c3a2b2d496bdf863ce2d57"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.6.3-1"]
+commit = "ec41d5d56b998322d865eead04924bd2fcc7e86f"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.6.4-1"]
+commit = "9dd64dab53a2337ba182a6659d6f782cf5dd63ce"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.6.5-1"]
+commit = "e788e411ec14f6b77f1f2a6d894979cabaf18769"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.6.6-1"]
+commit = "3438efd07c739c46b6470a3948b77b2cae72f1eb"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.6.7-1"]
+commit = "4ed3bb3979f2a9c054acc443d0f92f35906da579"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.7.0-1"]
+commit = "c2865b42bd9d1d97f4ce9a28d1811fc3d20317f7"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.7.1-1"]
+commit = "fd234d8e2aa72c99801b359d76e1434a4df1c8cb"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/1.8.0-1"]
+commit = "e6df7653946e3e7d12a6b246e4ba4505aa1a7faa"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.0.0-1"]
+commit = "7336712627739fc1ac015a8d55b160cc0e0e2d1b"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.1.0-1"]
+commit = "7e1a41c3306542253026bc16865e215c43f34e8a"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.1.1-1"]
+commit = "6d078380bfcd2e16756334009a281807f4e9ef96"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.1.2-1"]
+commit = "208efaa13e1a7afabefd0d6aae2d07f2889eaf4e"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.10.0-1"]
+commit = "618c7533587176346b1beb12ce820f735197eb0f"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.10.1-1"]
+commit = "1d50d7763f661fbe9d7e3b792afc0bf9b05cce93"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.10.2-1"]
+commit = "2d95b1a65a911af4f1218f174f25d1bc69336c42"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.10.3-1"]
+commit = "e9781decf167c8faeef35540166fec7ef7435fd3"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.11.0-1"]
+commit = "721e9082276b9ffa37251c079627adafcc6d3cd3"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.12.0-1"]
+commit = "db0e7490d08e976d24990e08e33935edc1b9d576"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.13.0-1"]
+commit = "b2f5d403cf8b5dc930e248f0e05045844a6c786b"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.13.1-1"]
+commit = "88785090b3a9d78e3c7a84126d636e86b83b5c61"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.14.0-1"]
+commit = "289b8cc0d0a025e6b8f79ed604e8256363b90d98"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.14.1-1"]
+commit = "8dc00ecbfa950c6ba976c2ead3ad70345a01abfe"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.2.0-1"]
+commit = "376eb0c6159b49491f07326dbb5023601ddea6c5"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.2.1-1"]
+commit = "77c02600a6b7b986f8d6f37c5f6872ae6f0636b3"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.3.0-1"]
+commit = "24ca54e240994c77fe49fea4d34d4fbc34c4acd0"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.3.1-1"]
+commit = "560b11c9a9c4dd334e02371303aac0ed273d54e2"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.4.0-1"]
+commit = "e2f9ec160084fb66d62cf26875264a9a78fa8945"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.4.1-1"]
+commit = "2e7f6ff71e599da038a25a1b0309015c72dc7b0f"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.5.0-1"]
+commit = "73e3b4f1e12e96e6e5742f356f05ac7ebeb3a258"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.6.0-1"]
+commit = "b15b0903d1ff7916baaf5921158e850d6ce262ad"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.7.0-1"]
+commit = "7bcc839c952f0da388a978b8b1a5832bfc04d665"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.7.1-1"]
+commit = "cbbeb7f4362c748acfa31d3f92d7323d854835cf"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.8.0-1"]
+commit = "1b91e299b1274d14615dfbbf0dd8841aeb1abead"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.8.1-1"]
+commit = "9f72791e13d478f49e580bbb253a4999e22c777b"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.9.0-1"]
+commit = "9733829e4d4e22ea3d6784df4826dfa6d25a3105"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/2.9.1-1"]
+commit = "6e429c19fa316a55b8bdfc4daa51317c046d614a"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/3.0.0-1"]
+commit = "1e7928e19e8f14078f5b1d1a9e5397dccb6d5800"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/3.0.1-1"]
+commit = "fd1b1d4861c229899dcb8ab9fb42687faedae307"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/3.0.2-1"]
+commit = "15545f8760cb21fc8e00b43b8c5c364eaa7a8295"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/3.1.0-1"]
+commit = "4e988fe3a8effc1d7f83df025eb99a9fbd358cb9"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/3.2.0-1"]
+commit = "e55d00baf1999f8dfac58d8d94530a488f927d23"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/3.2.1-1"]
+commit = "c1397323561e55615a036100b9e7f52a9e08b3a8"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/3.3.0-1"]
+commit = "264d74ac1c9d5f175fb472f2e8aee714daad1bbe"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp/3.4.0-1"]
+commit = "069c5ca60b896046186379ea8ecf4d20d504ee17"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/2.12.0-1"]
+commit = "a95af4e62c3fcc1d7c18d1c338542699fc029571"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/2.13.0-1"]
+commit = "6561f5751e41db7a0cf1fff021968dd16c7aaebb"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/2.13.1-1"]
+commit = "40bd3cbdfab6802fbbe2db9d7395532442f284c4"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/2.14.0-1"]
+commit = "debc0703fc624977dd92cc8207c433bb0d2b5882"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/2.14.1-1"]
+commit = "e08c2579677d1d39481ab31b0824bb1439a18bc6"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/3.0.0-1"]
+commit = "b39ce69d677393ae70991d68c2c1f3dc3c9c0697"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/3.0.1-1"]
+commit = "a464ee812edefbe9a8978fe8889421ce486eec23"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/3.0.2-1"]
+commit = "6335cde0e53330955481d585798ebe26f9d7e67b"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/3.1.0-1"]
+commit = "73643721210da7e14eadbaa5827df352583f92c0"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/3.2.0-1"]
+commit = "5d537906c0337d16e55f1105e7d322cf264acd8d"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/3.2.1-1"]
+commit = "b6a9bb7de6e3812f5ce24ce0396ddf7b97bdc9e5"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/3.3.0-1"]
+commit = "1c8029506f6fbea20fdba9ab5a939a249d28a6ae"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_core/3.4.0-1"]
+commit = "253c1576b091f8365069dd59d722e5756510870d"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/2.12.0-1"]
+commit = "f6b38832fa05f06c64497f8385dd9b639bf55fcc"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/2.13.0-1"]
+commit = "8e5849ff8a334a0a86fd93e13821260db895c0fc"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/2.13.1-1"]
+commit = "cfc987300cf134e05d6077e86e8946e8bbe79aec"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/2.14.0-1"]
+commit = "99bb6acb57c32b3d8efecd81d8f2f1da11ce3a1b"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/2.14.1-1"]
+commit = "ea49f0a02b9254b8589dedcf7f84e1ad6983a94d"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/3.0.0-1"]
+commit = "ec220dbec55c0f44b5b8b871ac69734e68679ea0"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/3.0.1-1"]
+commit = "0fdb49eba2858915096a99724ced2c9bfbe0b790"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/3.0.2-1"]
+commit = "25a456b8663b065e0d7cd891ba76625bb49db791"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/3.1.0-1"]
+commit = "b08b137bca8f1d8397a4a61964bef89405beb185"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/3.2.0-1"]
+commit = "f19d0ceac5d571b462b8c94c4c1c5eff6e8bf89e"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/3.2.1-1"]
+commit = "d7132d47293cc7640e8965fc17009035a8bbe90b"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/3.3.0-1"]
+commit = "476fa08b4b4454f10a33ae559e36b1bd8524e257"
+seen = "2026-12-20"
+
+[tags."release/humble/mp2p_icp_viz/3.4.0-1"]
+commit = "7e43e95c4ba0337b2938346468e64e917f94685d"
+seen = "2026-12-20"

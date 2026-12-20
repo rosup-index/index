@@ -1,0 +1,73 @@
+url = "https://github.com/ros2-gbp/ros2_tracing-release.git"
+
+[tags."release/humble/ros2trace/4.1.0-2"]
+commit = "28c8ae02ff7fc520b5bafa27e9adc99c12c38f1d"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2trace/4.1.1-1"]
+commit = "6fa3a4551266ed2ef05e862dcd1f392e7847bca2"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2trace/4.1.2-1"]
+commit = "2662d51eb1df5ac056586f3a50de3ff84c249cd4"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools/4.1.0-2"]
+commit = "308be4d1029eb4a2264bc58ba25dd9c65b6b33a2"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools/4.1.1-1"]
+commit = "4deec75ffee6d5cf6fa17406be0850ac35896b04"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools/4.1.2-1"]
+commit = "f873020c9dee9d4e2750aa0752bdf7a7b54f6c4c"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_launch/4.1.0-2"]
+commit = "09ad742a85cc58c931009261063c4d13ffd07d90"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_launch/4.1.1-1"]
+commit = "28cb990d6113f76caef05c24de085419cedd19b4"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_launch/4.1.2-1"]
+commit = "88275fe85beebce34948cc79438e164e30019d34"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_read/4.1.0-2"]
+commit = "472902ac6cb1708f24cf323da036484767303485"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_read/4.1.1-1"]
+commit = "6d88f82433540a3be565cf90cbfd073c54a99d79"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_read/4.1.2-1"]
+commit = "97bf67c2a6a6d2383892e01588a2ec9a022bed51"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_test/4.1.0-2"]
+commit = "cca259d635aecad11477c74e84aace5162d2cc66"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_test/4.1.1-1"]
+commit = "a2e7bdc0708f67a32efaf2e32f069eeb7976d12e"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_test/4.1.2-1"]
+commit = "9c8ee6b4504498936de835b03cde9212d80d012b"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_trace/4.1.0-2"]
+commit = "4cc7f2b8545fe585fffe7a6451cee443c7676f32"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_trace/4.1.1-1"]
+commit = "0be6f43001e3ae2391dd173e30a0a38b32e9292e"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_trace/4.1.2-1"]
+commit = "d68a8b9546a018b43897266fce5106236ba5f504"
+seen = "2026-12-20"

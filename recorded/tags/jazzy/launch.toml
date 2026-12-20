@@ -1,0 +1,289 @@
+url = "https://github.com/ros2-gbp/launch-release.git"
+
+[tags."release/jazzy/launch/3.4.10-1"]
+commit = "971d9a225177b08a643972a1ec1d2b3ae3de05ea"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.11-1"]
+commit = "7585e053f985b56b4eeaa5be9efa5b4aae6f6e3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.12-1"]
+commit = "1d9e63bbc9161d961206141e5eb9c29d99762c2f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.13-1"]
+commit = "a9c86760b8ebe5024c1328165abd959145999975"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.2-2"]
+commit = "196ad94e0bdbb2865e27b660917f7d4a2e15cf72"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.3-1"]
+commit = "ea00a815867bbe9d54700b6ebd14f47d5b88fb27"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.4-1"]
+commit = "02ba92fd214a49134e95ec0a1a3573b5d15c7900"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.5-1"]
+commit = "ebd32256a1cc465b6086231b2026d6669cf0c2c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.6-1"]
+commit = "a0cceeda4ccaa6c91e503a62cf66daf36d6396ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.7-1"]
+commit = "889e8abd0f14986540f9e078d026a0f514063ae1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.8-1"]
+commit = "473bdb5786d4e9345b095a8f661fd477094a62e4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch/3.4.9-1"]
+commit = "c986a9f9148040fae5ac1b5ba6c2df0982d1d2c9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.10-1"]
+commit = "c0d956055dfeb3b6836e0f209b6dcc99a454d22e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.11-1"]
+commit = "d0c8643691b28a73dede424754815df03eff4a5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.12-1"]
+commit = "655d3e37c89019c467ebcf472e8825c6df8ab973"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.13-1"]
+commit = "bcca9e8a5cae53cd78cd4958548e3e1ff3a0b2a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.2-2"]
+commit = "c7496b91e9a9fa581eb4108a4d6f13a377df745b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.3-1"]
+commit = "9db94a91547c9d32eb76813e57da349505386b01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.4-1"]
+commit = "0b7744aa03d49a3c4e5004dc9af047c08958689d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.5-1"]
+commit = "e905f0ca3165398b9c84a546d2ca172fafd23caf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.6-1"]
+commit = "2f0fa7e987b69aa189a372b89181fe9ef702965c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.7-1"]
+commit = "98f93e8f6a88d79d5234e842a58876657d77b650"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.8-1"]
+commit = "81b05da37edc2fb50c005842acbf0be8ff97e451"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_pytest/3.4.9-1"]
+commit = "dbacec1385fea6d9efa19e2be1c41d9b63d38eed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.10-1"]
+commit = "754799be25a581153d332e93fb07d5ab34e231ac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.11-1"]
+commit = "187802a6200d7d550c965dedb695f0b02483bfe6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.12-1"]
+commit = "a1dc972b76e4109251a056ab59141a71a2c5d919"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.13-1"]
+commit = "ca62268b2666a2012c69cca74669df4b09c7df98"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.2-2"]
+commit = "b79367de3cd844ef48059d8e4b91ebe48ec9535d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.3-1"]
+commit = "adf664f74523d9530e2784ef770a4fd1d8653b4b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.4-1"]
+commit = "8ab74035b16ea8a9e5fca70685808fa6315ed031"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.5-1"]
+commit = "4e9d377ec1fcb5f8489a3abe7775385a03fa0ae4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.6-1"]
+commit = "de7380704dfc488c9e9a3c92032204fcf666ff5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.7-1"]
+commit = "2d8dbe8c004ebe9da031d0d0499f0f27a7fb89d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.8-1"]
+commit = "f801657b445181c084ee7b5aa76ebb217c8dc667"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing/3.4.9-1"]
+commit = "7880a6232d4a3d6f05171e3aa0673f8cd0a93b63"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.10-1"]
+commit = "b168464d671c5e68883eb565288a9e95c024fe9f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.11-1"]
+commit = "2d6f2d0cdc3c38809b9b08a1024073a69cf35064"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.12-1"]
+commit = "ae9dae43ae4939d0dc85d05143b18a145131d3dd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.13-1"]
+commit = "d493fa94d5931bf7a9bc4b02bf274f995b87c892"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.2-2"]
+commit = "afe506445d42429c57e0486867d866ab7054a8a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.3-1"]
+commit = "e518df91dddff392ecfe083f680166df61eb3545"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.4-1"]
+commit = "136030b820f500f45b950e62a022c2655343585f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.5-1"]
+commit = "ccf08615e9c5149b5be705ceb2f166a52ec9cc71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.6-1"]
+commit = "f48c87a2141968a842b5e7d8607d7a387da6a300"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.7-1"]
+commit = "f8da83d163af49bea4204e3d377a6927a8a545e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.8-1"]
+commit = "7eb78a682c45e637fe041a5e765787cfa6181114"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_testing_ament_cmake/3.4.9-1"]
+commit = "4ab3a18ac422c2d409c5280e8fd2df8b83893e04"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.10-1"]
+commit = "b387e3a3ba1495fec60a9ad0a19388c54837382c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.11-1"]
+commit = "19ac29defcc4b57c3105a6891505d5a24aed2b89"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.12-1"]
+commit = "619a9bd47a298dba7425b6d4f07ed3620823254d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.13-1"]
+commit = "7d1bdfc6e8ad38e98a9ea351c2962c745320d7ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.2-2"]
+commit = "d38b5e1dff58ba58a94a822846318b0840786023"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.3-1"]
+commit = "099fe0b1376d476af3f6eda2394a74bf614b77b3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.4-1"]
+commit = "59f253b9a9c7f40849a5838d1fe11551beac4aa8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.5-1"]
+commit = "e25740ddd89e8f329d02963dba5c895836a2ab78"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.6-1"]
+commit = "3252f12a7ba671c76d1c2db8f1096e8e62cfc3d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.7-1"]
+commit = "d5299fd504a87ec41f08e267f0d564c89e5bd8e3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.8-1"]
+commit = "88aa42b00c0c91bc358142838fa1b08aca441eed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_xml/3.4.9-1"]
+commit = "768b0a464494124d9dd2a773111d96664748be3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.10-1"]
+commit = "d91ca40eddba9242061f3d65741c44797df549b1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.11-1"]
+commit = "bf3dd367d897737b41e31bb4614396e325c9502b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.12-1"]
+commit = "3e9d8376ba951bca2927a7b3974d6d2272b8d00e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.13-1"]
+commit = "09896b85d61543cd5e329d16ce1ba81c9b794849"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.2-2"]
+commit = "9ec1892e132a4c5eafda96bbdd987781d98551e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.3-1"]
+commit = "d95701fc26c760b714bb0e797e8830ef8078a4ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.4-1"]
+commit = "9755abe0edf592e5eac33d6e9228cbc013afdcd3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.5-1"]
+commit = "dab11627d720e7da55e9f4bf70fe52fbde134ffd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.6-1"]
+commit = "3864374c145b4b074e69bd51b0bee6d9e819ccd2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.7-1"]
+commit = "9cf2ecef2ad4141f35117e0e4521a1e3d4bee46f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.8-1"]
+commit = "1c8e87d8f5979d62eab3f167d7094c9f4f65c5ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/launch_yaml/3.4.9-1"]
+commit = "682dbbd0ee3c2ce9529c42b2abec394e44cec648"
+seen = "2026-12-20"

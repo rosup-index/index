@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-2w2j-6x2p-g7fq",
+  "modified": "2026-11-25T08:12:15Z",
+  "published": "2026-11-25T08:12:15Z",
+  "summary": "Local transport stops accepting connections after an accept error",
+  "details": "Notes: The Debian/Ubuntu packages `robotraconteur` and `python3-robotraconteur` are built from the same source and are\naffected. The behavior was confirmed in every release tag checked, back to v0.9.0 (2019).\n\n## Severity\n\n**Medium, CVSS 3.1 5.5** `CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H`\n\n- AV:L / PR:L: the attacker must be a local user allowed to connect to the node's local socket: the same user, or,\n  for a node started as a public local server, a member of the group with access to the public socket directory.\n- A:H: after one accept error the node accepts no new local connections until the transport or process is\n  restarted. Existing connections keep working.\n\n## Weaknesses\n\n- CWE-755: Improper Handling of Exceptional Conditions\n- CWE-400: Uncontrolled Resource Consumption\n\n## Description\n\nThe local transport (local sockets used for `rr+local` connections between processes on one machine) had the same\ndefect as the TCP transport: when an accept completed with an error, the handler returned without starting the next\naccept. A single failure, for example `EMFILE` when the process is out of file descriptors, stopped the local server\nuntil restart. A local user can cause this by opening many local connections to the node and keeping them open.\n\nWho can trigger it: a local user who can connect to the node's local socket.\n\n## Workarounds\n\n- Do not start nodes as public local servers unless other users need access, and keep the access group small.\n- Raise the process's file descriptor limit (`ulimit -n`); monitor and restart services that stop accepting\n  connections.\n\n## Fix\n\n1.3.0 retries the accept after 100 ms on errors other than cancellation while the acceptor is open, as the TCP\ntransport now does.\n\nFix commit:\n\n- [`b766cbbd9a`](https://github.com/robotraconteur/robotraconteur/commit/b766cbbd9ad3cef30161dd1ae948430e9248c9c8) \"LocalTransport: keep accepting connections after an accept error\"\n\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-2w2j-6x2p-g7fq"
+    }
+  ]
+}

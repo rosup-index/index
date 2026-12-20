@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/ros_battery_monitoring-release.git"
+
+[tags."release/lyrical/battery_state_broadcaster/1.2.0-3"]
+commit = "9b07ea23141f8b02fb4cc79fecfce69ee3d189f7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/battery_state_rviz_overlay/1.2.0-3"]
+commit = "df2809afc1cbfd94810841dbcf3e54cc6457c3ad"
+seen = "2026-12-20"

@@ -1,0 +1,397 @@
+url = "https://github.com/ros2-gbp/rosidl-release.git"
+
+[tags."release/humble/rosidl_adapter/3.1.10-1"]
+commit = "e54917c53932e6e214d239bdc9d2ea9bc3a555ee"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_adapter/3.1.3-2"]
+commit = "9dbc929c447514899cbddcb01d604be4ad668113"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_adapter/3.1.4-1"]
+commit = "178ffc4b724cd71495158a50e305f17e897db7ce"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_adapter/3.1.5-1"]
+commit = "f102b998bbb57680d7319657512f9585dcb9795c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_adapter/3.1.5-2"]
+commit = "ec31813f1ee7890a182342cb48b53bc789e99182"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_adapter/3.1.6-1"]
+commit = "089609ed34027d9388c02f6635c3f8c2f2feb1a4"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_adapter/3.1.7-1"]
+commit = "c9580f088f1758791091c8a4202d7555e9217de9"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_adapter/3.1.8-1"]
+commit = "2c03876e7522e3ebad42a2383d89e927578ce646"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_adapter/3.1.9-1"]
+commit = "e4a9b898978df43ff0f088aeecaf20ed7b625fe6"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cli/3.1.10-1"]
+commit = "ad314036d066948850a4f233151bd1088854dc82"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cli/3.1.3-2"]
+commit = "6ae9c2478b3e7a81207f1aaa39857ebeffd6b8c5"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cli/3.1.4-1"]
+commit = "56cbf8d4f9e4544f80df40ef9d25d2460c2eb5d7"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cli/3.1.5-1"]
+commit = "9670533a328f04b2d056ca59b3494db9ef506788"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cli/3.1.5-2"]
+commit = "19a44c8f325e9fe0e38d0dacafa0e94482caa6ca"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cli/3.1.6-1"]
+commit = "5bfe4ef70a5f0d0d5917790d9cec0bc86e80310f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cli/3.1.7-1"]
+commit = "384b741164fd24c045f09b948141b31355dff7e9"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cli/3.1.8-1"]
+commit = "573ccf52e2644c8cee2152a09212c3bdf86021ba"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cli/3.1.9-1"]
+commit = "295d8cf534173a780ed4ad0db7c5d0614e73b39a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cmake/3.1.10-1"]
+commit = "73f34d89c79b5e9275f02000c47b1677d4b55b12"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cmake/3.1.3-2"]
+commit = "c9e9cebf971af6372f9e977360904dde9f6b380a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cmake/3.1.4-1"]
+commit = "ecba8fe54203102d8e7bd20281bdeea98c46f999"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cmake/3.1.5-1"]
+commit = "201390d2a5bd13d084ff8c9dca4d98ab5e76ace0"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cmake/3.1.5-2"]
+commit = "9e225fe9e32043dbee0e3ef669e5f756c4cb8dc7"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cmake/3.1.6-1"]
+commit = "02d21ee74d21414312b8c8a5c27c6bb3723924e1"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cmake/3.1.7-1"]
+commit = "37f128a41ddb4649b9a661834ffcbdf49e872837"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cmake/3.1.8-1"]
+commit = "f2e4f699ffedf5bbeb1c2c65b60d2d66371fad7a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_cmake/3.1.9-1"]
+commit = "ce611faac1cb820f182a652802726b7a32edf229"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_c/3.1.10-1"]
+commit = "fafc6dca189815d5304d2ab11827e14b7364e353"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_c/3.1.3-2"]
+commit = "7eeeb93e6a7fb9dbc30f7b8ff4d8641ff9fc8048"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_c/3.1.4-1"]
+commit = "32b062c8da811737c540dd36de4db5fcae7e4e9f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_c/3.1.5-1"]
+commit = "9118f16deb3130f4baaa83e33d043b4cfa23d079"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_c/3.1.5-2"]
+commit = "3134dc8bca0f75b8aa719412673d893a255c184b"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_c/3.1.6-1"]
+commit = "97e99c847c61d2c4967bd042be2753506142b6de"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_c/3.1.7-1"]
+commit = "9c1e9e68f632e7605efbe3e8c149fa00f8979e07"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_c/3.1.8-1"]
+commit = "59f0a59e31fc32aebaac66f23db6a1e62e90bc3e"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_c/3.1.9-1"]
+commit = "539e0b96ec5463bb74352dd33967601fda8afb1a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_cpp/3.1.10-1"]
+commit = "21679048b8b5cb2dcc85f7bac4104291dd720d0d"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_cpp/3.1.3-2"]
+commit = "872486c7bc5a8fa10167e5b3526339590ebec3d8"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_cpp/3.1.4-1"]
+commit = "554c2b5c68299f5b97fed93eede8863c7d92b117"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_cpp/3.1.5-1"]
+commit = "d2c23591ba1fbc248d140ae3715e61f6954e5546"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_cpp/3.1.5-2"]
+commit = "69f8913b549dc1df939ab9d8071342cd3781d14a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_cpp/3.1.6-1"]
+commit = "8e8c287f36459d11614c17c6f5fda4ca194d0d38"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_cpp/3.1.7-1"]
+commit = "f22e09e9b157592efe385e590de9cb8b1ba185ac"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_cpp/3.1.8-1"]
+commit = "839056f6a2ba9731daeb6c18feb751ec2a7a2844"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_generator_cpp/3.1.9-1"]
+commit = "bd0d175ee7cc4fa90500d99b75356c7f42e1c292"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_parser/3.1.10-1"]
+commit = "9517678a0a1946672463db7eba1054ff8ccca513"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_parser/3.1.3-2"]
+commit = "97227aff0e0be72070fb18b823f50fe3f4987003"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_parser/3.1.4-1"]
+commit = "ef2c141ef23f834b6e54d88bf64e809fc3d690b2"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_parser/3.1.5-1"]
+commit = "f4e390c77384e5b196e2d56cb0b74c441abb3cdd"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_parser/3.1.5-2"]
+commit = "1053e51a06309d2bed8245ad84f1f32fd5e0111b"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_parser/3.1.6-1"]
+commit = "a096c55f68b85ce447f8fd4ef17d2a34ae8889f3"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_parser/3.1.7-1"]
+commit = "d2a1ba175f638e8ecabe3f44ba1a3227f56f8e1a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_parser/3.1.8-1"]
+commit = "4d084d5def1d9ed2a47e4c580167b785c5e8684f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_parser/3.1.9-1"]
+commit = "5a99669069ab050dc4f1fc0bf8b7f68a5fa2c1f6"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_c/3.1.10-1"]
+commit = "ff9970b9f8d5af0985891d856eba79968c67f55b"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_c/3.1.3-2"]
+commit = "792fed3866d203ea9da8370fff00d43f5c66621a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_c/3.1.4-1"]
+commit = "097eb89cdf675db64fa882c37ef071eaab4f74fd"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_c/3.1.5-1"]
+commit = "1b3e7eb0540108022a618eb4c4bba22ec3582d65"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_c/3.1.5-2"]
+commit = "b2430c8d93a3c8572e5a64b9d28ca6b0f8402a1c"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_c/3.1.6-1"]
+commit = "0fb153fdab970a780c2c9a22349e801e1fd155b1"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_c/3.1.7-1"]
+commit = "c9eb58956bddafb14d6ae425b449ad8e88b0d459"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_c/3.1.8-1"]
+commit = "e7159313e9d0301bf546602b5c4a825da9f503fa"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_c/3.1.9-1"]
+commit = "a00dc67db5365157767b22615304be583d876d87"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_cpp/3.1.10-1"]
+commit = "24a56486eb7c19ed0ff3304b7fe4f93e06a794e3"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_cpp/3.1.3-2"]
+commit = "eef8beb48c37e3c1c8022f22e6efb33d6548c112"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_cpp/3.1.4-1"]
+commit = "796dc2faa34805a386e7619216513912f80cccbd"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_cpp/3.1.5-1"]
+commit = "a918fafa93dabd9f77a95b40120e854b16a2e931"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_cpp/3.1.5-2"]
+commit = "1fa1e1e1447c349a269f09e5e3fca301dfa262fa"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_cpp/3.1.6-1"]
+commit = "4a857fdc270ee98b49d9b096bf67c5532e12b4db"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_cpp/3.1.7-1"]
+commit = "5d139658b6358defe2eeab518f760ed37aac7023"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_cpp/3.1.8-1"]
+commit = "970bae507b897dd5e97b30562791615c60b0f431"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_runtime_cpp/3.1.9-1"]
+commit = "2e0940e65d28cd18236a4774cbf254384e8fae3a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_interface/3.1.10-1"]
+commit = "bc99ee1e69cfa19aab107e3febb089bf4073e9c1"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_interface/3.1.3-2"]
+commit = "c7c2cd97eb050c97ba344709c8604d5f87903f11"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_interface/3.1.4-1"]
+commit = "6dd8bbf8f84846ecd69526e974085ccf656543b7"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_interface/3.1.5-1"]
+commit = "d7e6df458b58cb733dac67ef72874f9455d05593"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_interface/3.1.5-2"]
+commit = "d60b2c5500ce717c60d980b353a2892a1f43a761"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_interface/3.1.6-1"]
+commit = "42db92765719d59f787760461e930d6c0126df8e"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_interface/3.1.7-1"]
+commit = "75be2bb35180d31cf3a1ab3519704f7d3b5e1604"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_interface/3.1.8-1"]
+commit = "84bf709b898b1e75e202d0d81cab4055c6263d52"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_interface/3.1.9-1"]
+commit = "d539285d2144173bb80961becefb26a4d26dc22a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_c/3.1.10-1"]
+commit = "496d16f42f4e0fd30752554a402c1e4bfd1837ae"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_c/3.1.3-2"]
+commit = "edaa63b7e92dbcae7688eb0f51c716d80d2f3646"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_c/3.1.4-1"]
+commit = "21a150d542dc4731fc2394877fbebaea5107b5a4"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_c/3.1.5-1"]
+commit = "d6214f391f060d9dbd2827faffc8a157930c5e7a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_c/3.1.5-2"]
+commit = "482e8b20577b357493e5382fbf1b11f787e12a84"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_c/3.1.6-1"]
+commit = "a07ef9c8b52ab58e8e3b0ddfeefb72ecabfed4e3"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_c/3.1.7-1"]
+commit = "d7ab95987a783ac9342c284f3531f6ea2fbd1193"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_c/3.1.8-1"]
+commit = "48f6124ba5703447c568aefe1093f31567d7732e"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_c/3.1.9-1"]
+commit = "7d48c73a13a24aa2d6bbd4c31accf9358b04ccca"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_cpp/3.1.10-1"]
+commit = "f7c1db93189068d590575e4773bd68c7110625b5"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_cpp/3.1.3-2"]
+commit = "2932af45996b11103855d4d634000a58149bd2e8"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_cpp/3.1.4-1"]
+commit = "6b7f551b028058553fb502ae73751c0452fc89bc"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_cpp/3.1.5-1"]
+commit = "cca551c90d13204b21d1a95cee1c098b7b729700"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_cpp/3.1.5-2"]
+commit = "9bd6385a1e9ea6c5f6cc8540346f6b89e7696be3"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_cpp/3.1.6-1"]
+commit = "cfb959be872e34a577bf79b0745936b33cc7b40f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_cpp/3.1.7-1"]
+commit = "55963880e76df14ec6eaebf40a2403a216603e36"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_cpp/3.1.8-1"]
+commit = "9faf296da449e8837d779b00a1720e7aa7f25d87"
+seen = "2026-12-20"
+
+[tags."release/humble/rosidl_typesupport_introspection_cpp/3.1.9-1"]
+commit = "968f36cf3728e5cb77f62588974dd825cffa5274"
+seen = "2026-12-20"

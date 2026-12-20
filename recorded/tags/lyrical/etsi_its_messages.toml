@@ -1,0 +1,165 @@
+url = "https://github.com/ros2-gbp/etsi_its_messages-release.git"
+
+[tags."release/lyrical/etsi_its_cam_coding/3.6.0-1"]
+commit = "08e5a601df562a2a81f8ca0068523c98eb11bac1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_cam_conversion/3.6.0-1"]
+commit = "4fd495046f3d266949091dbda2bf8c1c622bbb20"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_cam_msgs/3.6.0-1"]
+commit = "68e1e9bb6f5eef38e2b5a12783ca3185c444e382"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_cam_ts_coding/3.6.0-1"]
+commit = "0f3675ed3353872f5c3e81218ed026d88ed7c5a5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_cam_ts_conversion/3.6.0-1"]
+commit = "24ce8e495c135a09722b0f442c034352dbd3d8d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_cam_ts_msgs/3.6.0-1"]
+commit = "91211ba1978344bc975b11915f891f6f85deaace"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_coding/3.6.0-1"]
+commit = "272d5caed5ff084792e1ac4f6abf82b8ba2eb91a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_conversion/3.6.0-1"]
+commit = "6ff1cbf2a279f2703a32b9a0f53d1006cfea576a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_conversion_srvs/3.6.0-1"]
+commit = "e5b3c1125c296178109514d846bff0b598f7a0a6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_cpm_ts_coding/3.6.0-1"]
+commit = "8ab7c06295b0019d112f6d3817abe677c288ec9d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_cpm_ts_conversion/3.6.0-1"]
+commit = "3bc6a05b330233ffa3f98d10347447f339d13626"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_cpm_ts_msgs/3.6.0-1"]
+commit = "5346c239cf94d2e52e9195e32e880820fc130926"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_denm_coding/3.6.0-1"]
+commit = "2e8ab2a4b7499816883358a8f5a5f43ad712aed7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_denm_conversion/3.6.0-1"]
+commit = "0b94a1644e831e8710c2809393207f2de85033e3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_denm_msgs/3.6.0-1"]
+commit = "2720e3aea46410a9e2c93daa2b3b1a41cfd8e876"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_denm_ts_coding/3.6.0-1"]
+commit = "dbbbdb587bf480c3274210eb313e45087dc312c7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_denm_ts_conversion/3.6.0-1"]
+commit = "a6e09a89f55749ee6d5d4fc58e0c026e51d91c94"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_denm_ts_msgs/3.6.0-1"]
+commit = "910ab06bba3cc152ab710b8bfdfa8d05514e2339"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_ivim_ts_coding/3.6.0-1"]
+commit = "d3f44a7c8d7e2be7be2a5a42cb4064a65c7f59ee"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_ivim_ts_conversion/3.6.0-1"]
+commit = "445c76de11e52852b6c3e1fb4713e66cca4f8885"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_ivim_ts_msgs/3.6.0-1"]
+commit = "adcedd6dfe2adfa19c912b144a134f93d94087f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_mapem_ts_coding/3.6.0-1"]
+commit = "68c6b1f87a6125048a381169334a1af2499e45de"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_mapem_ts_conversion/3.6.0-1"]
+commit = "a0bc09d9bcfc190fd83f51c6ab80f78ee0bb7557"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_mapem_ts_msgs/3.6.0-1"]
+commit = "b0cdf9a1291cad84852fe0f9534a14cb2e26c9b8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_mcm_uulm_coding/3.6.0-1"]
+commit = "d2548c4c0c6cc144bd46238f7db2527956e8a51d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_mcm_uulm_conversion/3.6.0-1"]
+commit = "267fe7c89dd3b27429923dcd153ae510280c36ac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_mcm_uulm_msgs/3.6.0-1"]
+commit = "45e23bb04d98a96f45661661481a7f1661a07f5c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_messages/3.6.0-1"]
+commit = "e538d6bcaf27f4c3ae452569119f3b825db9c1a2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_msgs/3.6.0-1"]
+commit = "f2107625ecba81c533597a3c1767dbd39eaa75ad"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_msgs_utils/3.6.0-1"]
+commit = "bbc7645c9ce763766c9f2b6f7030417575ba682c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_primitives_conversion/3.6.0-1"]
+commit = "40cab1146b5cd4acb8483c618984fba0fc615b8b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_rtcmem_ts_coding/3.6.0-1"]
+commit = "4fb0a9ed455808eff687dadb9e1ec8e03c8c01fd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_rtcmem_ts_conversion/3.6.0-1"]
+commit = "48ecef1e1efcf7acf1bc97830b4a17ee0de39cc1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_rtcmem_ts_msgs/3.6.0-1"]
+commit = "462c296b39d68662642467b03b9ddf3fc76f8907"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_rviz_plugins/3.6.0-1"]
+commit = "8475b84f7f3cf20c8580f6a00aa02e0be6b0d106"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_spatem_ts_coding/3.6.0-1"]
+commit = "3456b925764b0f2b46447a465f747f68f74902aa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_spatem_ts_conversion/3.6.0-1"]
+commit = "fb6674357e5d665c848ca42eeb420a16f2280c6a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_spatem_ts_msgs/3.6.0-1"]
+commit = "4f8631782c93a2149156ceb73aaa64887134bc4e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_vam_ts_coding/3.6.0-1"]
+commit = "ee0fcc7fb9a74ffc6672b3c4bd196cd0fff9f86b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_vam_ts_conversion/3.6.0-1"]
+commit = "3bd7a0830cb407eae4193727450fb080e930d33f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/etsi_its_vam_ts_msgs/3.6.0-1"]
+commit = "9c2f93d5926d8173e895ec9fa6af8e19abc28ccb"
+seen = "2026-12-20"

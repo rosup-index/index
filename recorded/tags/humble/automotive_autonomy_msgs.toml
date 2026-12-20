@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/automotive_autonomy_msgs-release.git"
+
+[tags."release/humble/automotive_autonomy_msgs/3.0.4-3"]
+commit = "5880c3cc38021677950701ebac2d2ac0c0b665c1"
+seen = "2026-12-20"
+
+[tags."release/humble/automotive_navigation_msgs/3.0.4-3"]
+commit = "3653f841dbb645225fd095948d3ab4c347f5e21a"
+seen = "2026-12-20"
+
+[tags."release/humble/automotive_platform_msgs/3.0.4-3"]
+commit = "dc770c012372c52a793965e6df400574f6e44b75"
+seen = "2026-12-20"

@@ -1,0 +1,101 @@
+url = "https://github.com/ros2-gbp/ecl_core-release.git"
+
+[tags."release/kilted/ecl_command_line/1.2.1-5"]
+commit = "fbe0dea1af9f3ae45919d76d5b32150fdf6e7621"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_concepts/1.2.1-5"]
+commit = "d6dc3a99c8c2d717e194b8f7168555c643cf772e"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_containers/1.2.1-5"]
+commit = "7de301241280927f513024928cc74ad9853f39ed"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_converters/1.2.1-5"]
+commit = "83217ca890dfd7e51f324000ce8fd238e6fb3bad"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_core/1.2.1-5"]
+commit = "0af9e5a9838131630873bd9b68402a3660d34d05"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_core_apps/1.2.1-5"]
+commit = "d3fd9765132c678d14169a0ec880d9224712a403"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_devices/1.2.1-5"]
+commit = "7251e0aae479f6c48eecb9ad7a7c716273d231fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_eigen/1.2.1-5"]
+commit = "840b7600626b9293dac44184158a54cc656fbd6a"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_exceptions/1.2.1-5"]
+commit = "682b1d70ff5612d636b14c6cc9c49d7f69952b2d"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_filesystem/1.2.1-5"]
+commit = "225f1f88ebdce304498594178d6c5de07c70b181"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_formatters/1.2.1-5"]
+commit = "386142e4255183dec2fa55aa22c7ce32beba6353"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_geometry/1.2.1-5"]
+commit = "13aa5c1501fe96cd29dca0c2d591fffb4145fcf6"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_ipc/1.2.1-5"]
+commit = "d25975568ee023207a6058935be65d55b469ec59"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_linear_algebra/1.2.1-5"]
+commit = "7ceb6675e06a0c7492bed70ce3651d79d2b74e32"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_manipulators/1.2.1-5"]
+commit = "5e2ae6fdab9b3458105fe362f3604185516e5f52"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_math/1.2.1-5"]
+commit = "e0ca4715e8ed238fcd5ec51dbb35f733386c1328"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_mobile_robot/1.2.1-5"]
+commit = "9e4f9f45dc21aef569ff769b489c4bad39bb1e7c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_mpl/1.2.1-5"]
+commit = "7dcfe6198d3a367525974dcb51eeb5c488bd6e22"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_sigslots/1.2.1-5"]
+commit = "4c9d438ed5fbe4b0d12ac9a561490bd53fec72cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_statistics/1.2.1-5"]
+commit = "70231be65a5a9757b58c3bde01817011a8c6b07f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_streams/1.2.1-5"]
+commit = "ca6c552d44096d7321a8268d65bbe7cfa1ceb58f"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_threads/1.2.1-5"]
+commit = "98a79ef006281ae1a770a4aefb85a463cb81ee4c"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_time/1.2.1-5"]
+commit = "fe686e18f773d11b74aae4a2dc868d41b5306628"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_type_traits/1.2.1-5"]
+commit = "d449eb4e484a1ef597e6dd740e147d95b404d8e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/ecl_utilities/1.2.1-5"]
+commit = "eac204c5414892cec43604b85e786a6f962d92b2"
+seen = "2026-12-20"

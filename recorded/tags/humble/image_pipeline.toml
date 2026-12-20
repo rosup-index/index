@@ -1,0 +1,321 @@
+url = "https://github.com/ros2-gbp/image_pipeline-release.git"
+
+[tags."release/humble/camera_calibration/2.2.1-5"]
+commit = "053e1c01d2fc91eb4682f4a15f30ee96568b5e5c"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration/3.0.0-1"]
+commit = "04a919d921752aaa265b850402588dd044ebb83c"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration/3.0.3-1"]
+commit = "9d8de0e19cd2a69ab4b0089f0046eb3d14f088b1"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration/3.0.4-1"]
+commit = "5f0105730001517214088eb15dd2967d2845f077"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration/3.0.5-1"]
+commit = "b11ed7618cf89d7e2b8ab571ed62b7139febb982"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration/3.0.6-1"]
+commit = "07487016e4ecd0f9b0eaea9938a9c2b67a3e94db"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration/3.0.7-1"]
+commit = "74e3fad8aa2f95bf67254d7ac8c15b63d5de2144"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration/3.0.8-1"]
+commit = "f2f24ba748a36e2916a95c0721dcb51cccb80485"
+seen = "2026-12-20"
+
+[tags."release/humble/camera_calibration/3.0.9-1"]
+commit = "41197d80eebc8369def018947d2bc9ffa19fa0d6"
+seen = "2026-12-20"
+
+[tags."release/humble/depth_image_proc/2.2.1-5"]
+commit = "c933deccb21499b662c755345c79552969a170df"
+seen = "2026-12-20"
+
+[tags."release/humble/depth_image_proc/3.0.0-1"]
+commit = "ac8700f961f81b6882a54a0c3332d2f5582fc025"
+seen = "2026-12-20"
+
+[tags."release/humble/depth_image_proc/3.0.3-1"]
+commit = "ff3b07bc88d114d426f42f2a6641b06b61b3fff8"
+seen = "2026-12-20"
+
+[tags."release/humble/depth_image_proc/3.0.4-1"]
+commit = "e9a4d09458c25159ac45a7dcea74a86970b2834b"
+seen = "2026-12-20"
+
+[tags."release/humble/depth_image_proc/3.0.5-1"]
+commit = "3b6da385fc944ea35086caec1f6235be01e88f27"
+seen = "2026-12-20"
+
+[tags."release/humble/depth_image_proc/3.0.6-1"]
+commit = "37cb2165cbfeedbc89813ded336e069cd7abb22f"
+seen = "2026-12-20"
+
+[tags."release/humble/depth_image_proc/3.0.7-1"]
+commit = "4d62e8fcdd0dae34a061d85533391c3e258af86d"
+seen = "2026-12-20"
+
+[tags."release/humble/depth_image_proc/3.0.8-1"]
+commit = "cc5be07dcd33859c59e142d2e35a174799bddb92"
+seen = "2026-12-20"
+
+[tags."release/humble/depth_image_proc/3.0.9-1"]
+commit = "503c2aff70d07d9d2ecb500b06ca14f2d4639923"
+seen = "2026-12-20"
+
+[tags."release/humble/image_pipeline/2.2.1-5"]
+commit = "2f8163bba3dd0df7618f728f13c085de0db3a959"
+seen = "2026-12-20"
+
+[tags."release/humble/image_pipeline/3.0.0-1"]
+commit = "1b088656d2a75b276811ce1adf9d35eab1f0f42f"
+seen = "2026-12-20"
+
+[tags."release/humble/image_pipeline/3.0.3-1"]
+commit = "aeba7d5a82d8beed8a1681adba8d546bb586b97d"
+seen = "2026-12-20"
+
+[tags."release/humble/image_pipeline/3.0.4-1"]
+commit = "cbbb6b61985fc3dcfbdcefa0061022402c7f6b58"
+seen = "2026-12-20"
+
+[tags."release/humble/image_pipeline/3.0.5-1"]
+commit = "71f425a2d98e7e5d1d46a9f883ae1679059360a7"
+seen = "2026-12-20"
+
+[tags."release/humble/image_pipeline/3.0.6-1"]
+commit = "f9f7904db8b0c5fba59686c5a01ea9d610ab6415"
+seen = "2026-12-20"
+
+[tags."release/humble/image_pipeline/3.0.7-1"]
+commit = "0342d66a026540fc1a20f8ffaa2ba600180182ce"
+seen = "2026-12-20"
+
+[tags."release/humble/image_pipeline/3.0.8-1"]
+commit = "07080934cd3c076dc9935a1662becb20772eabe7"
+seen = "2026-12-20"
+
+[tags."release/humble/image_pipeline/3.0.9-1"]
+commit = "148865c083257ad99f00c49ccd6365ee0adf187b"
+seen = "2026-12-20"
+
+[tags."release/humble/image_proc/2.2.1-5"]
+commit = "72932fada25f5b9fc319533de3b3dd6c94a2ccb0"
+seen = "2026-12-20"
+
+[tags."release/humble/image_proc/3.0.0-1"]
+commit = "b4e5ece1a5ed13154488164654ac86fc765ba798"
+seen = "2026-12-20"
+
+[tags."release/humble/image_proc/3.0.3-1"]
+commit = "a23922989c696df096bee58fa809a7293dabf585"
+seen = "2026-12-20"
+
+[tags."release/humble/image_proc/3.0.4-1"]
+commit = "8a88a095bf39e620b84e708fc14e665462d57ea5"
+seen = "2026-12-20"
+
+[tags."release/humble/image_proc/3.0.5-1"]
+commit = "0808867c890e26fff51a93cd890577ca82d98277"
+seen = "2026-12-20"
+
+[tags."release/humble/image_proc/3.0.6-1"]
+commit = "88268c1c4cc1de44947a0fa9bc2e750b67430483"
+seen = "2026-12-20"
+
+[tags."release/humble/image_proc/3.0.7-1"]
+commit = "3dbd287ec4efdbe608c8cca7318d6f6fe40f5e64"
+seen = "2026-12-20"
+
+[tags."release/humble/image_proc/3.0.8-1"]
+commit = "246fbb5615385140b0ad8d4d2a33d0eb7d643dab"
+seen = "2026-12-20"
+
+[tags."release/humble/image_proc/3.0.9-1"]
+commit = "a4f99665b3689320ab6e478446bcaba11ec28559"
+seen = "2026-12-20"
+
+[tags."release/humble/image_publisher/2.2.1-5"]
+commit = "f161e7fd1e89cee9bce69ca7e47475b0ee074628"
+seen = "2026-12-20"
+
+[tags."release/humble/image_publisher/3.0.0-1"]
+commit = "98dc9cf0762dd8ace3b97c02f3ecc293c1462b34"
+seen = "2026-12-20"
+
+[tags."release/humble/image_publisher/3.0.3-1"]
+commit = "bece7a2f34afb923ffaa8f6a4601bd9029b7b3dc"
+seen = "2026-12-20"
+
+[tags."release/humble/image_publisher/3.0.4-1"]
+commit = "e9a09c090104413b528d4159ae2f1809b21bcffe"
+seen = "2026-12-20"
+
+[tags."release/humble/image_publisher/3.0.5-1"]
+commit = "d8b040296cad43d6cd18a548c9df7129e01a30bd"
+seen = "2026-12-20"
+
+[tags."release/humble/image_publisher/3.0.6-1"]
+commit = "38f511886ff1cf27a7c52f7ba9f43b17c5e9a035"
+seen = "2026-12-20"
+
+[tags."release/humble/image_publisher/3.0.7-1"]
+commit = "a790e3380ae807154cd7cd1901e1079e7a3247ac"
+seen = "2026-12-20"
+
+[tags."release/humble/image_publisher/3.0.8-1"]
+commit = "c8ee9ff6d56353690f056b2953c953b066235b92"
+seen = "2026-12-20"
+
+[tags."release/humble/image_publisher/3.0.9-1"]
+commit = "e5f3447101ca57ba6bc1d18a6cd075b9a41f8092"
+seen = "2026-12-20"
+
+[tags."release/humble/image_rotate/2.2.1-5"]
+commit = "373cff959e079ba9e74e12ef6489ce23697ab1df"
+seen = "2026-12-20"
+
+[tags."release/humble/image_rotate/3.0.0-1"]
+commit = "b2e7cae3a4f7f7e97262db5421c9720a036f3e1c"
+seen = "2026-12-20"
+
+[tags."release/humble/image_rotate/3.0.3-1"]
+commit = "59e8fb465f249684b5414812a5f2f24ef4298838"
+seen = "2026-12-20"
+
+[tags."release/humble/image_rotate/3.0.4-1"]
+commit = "92e9921ed5e98efab269c55197111c4654aaa3d2"
+seen = "2026-12-20"
+
+[tags."release/humble/image_rotate/3.0.5-1"]
+commit = "8d4810256b4f6a32b7b087a49f7866ad75aa6c14"
+seen = "2026-12-20"
+
+[tags."release/humble/image_rotate/3.0.6-1"]
+commit = "7042de62f5572ac84fda992ee95136f9e899a76d"
+seen = "2026-12-20"
+
+[tags."release/humble/image_rotate/3.0.7-1"]
+commit = "744ba5eab16082545367c80b91a99b1784d05ce4"
+seen = "2026-12-20"
+
+[tags."release/humble/image_rotate/3.0.8-1"]
+commit = "ff6ad346bf16b23a6f6042b19973ac61a38a7aa2"
+seen = "2026-12-20"
+
+[tags."release/humble/image_rotate/3.0.9-1"]
+commit = "a3ad3f0f38c6765335faa42eadb581c1403c335e"
+seen = "2026-12-20"
+
+[tags."release/humble/image_view/2.2.1-5"]
+commit = "33bf6c0008f4da2b67a5beb77b40d9e95e23f3f1"
+seen = "2026-12-20"
+
+[tags."release/humble/image_view/3.0.0-1"]
+commit = "784f025d8504106d0d84e584b73b00fb436d2897"
+seen = "2026-12-20"
+
+[tags."release/humble/image_view/3.0.3-1"]
+commit = "84e4e89d3d607eaa4795ba069da12f04faf1937f"
+seen = "2026-12-20"
+
+[tags."release/humble/image_view/3.0.4-1"]
+commit = "06a85ee4b771769cb4e791a8d3a58c2d12a97db0"
+seen = "2026-12-20"
+
+[tags."release/humble/image_view/3.0.5-1"]
+commit = "ff929ce944391ab57292a0d5eaa81a2979ea811f"
+seen = "2026-12-20"
+
+[tags."release/humble/image_view/3.0.6-1"]
+commit = "4430b3bc86bbcb890bcc05a29b48e6b0a865c3d6"
+seen = "2026-12-20"
+
+[tags."release/humble/image_view/3.0.7-1"]
+commit = "6765946c111a219838ac66801813649b09c08720"
+seen = "2026-12-20"
+
+[tags."release/humble/image_view/3.0.8-1"]
+commit = "2f1bd9d5b993293fdaf15f885be916d800d100a2"
+seen = "2026-12-20"
+
+[tags."release/humble/image_view/3.0.9-1"]
+commit = "1c099d0d6b2c0046d42f3cf5ccf950f555becf4a"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_image_proc/2.2.1-5"]
+commit = "3849ea82bd9bbe9c914a4ab56a56ee570cb88e02"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_image_proc/3.0.0-1"]
+commit = "2332eb400be3fb266bf5773bf0f53deb535b39f3"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_image_proc/3.0.3-1"]
+commit = "e02dd9f079bb47772be67ea361e5565c4a1e98f7"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_image_proc/3.0.4-1"]
+commit = "9593d1df3e3c94b9bc9ffa943ed07949eb877886"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_image_proc/3.0.5-1"]
+commit = "3839a59ac580339cd87577038b16ebf221da40fb"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_image_proc/3.0.6-1"]
+commit = "355624ce895226ecaa25670637e74d056d7ab98e"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_image_proc/3.0.7-1"]
+commit = "f775a99015b873f2ca2a3f572b9a843131aa167f"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_image_proc/3.0.8-1"]
+commit = "cd2a3f5554dc17f866f18ace80bf26f1df3c5c0e"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_image_proc/3.0.9-1"]
+commit = "7e4b07649c5436f52f1064f2707ae8e094a34586"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_image_pipeline/3.0.0-1"]
+commit = "d6b17d75cf1775ea2693a61d832d384d5ea5dd22"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_image_pipeline/3.0.3-1"]
+commit = "3ba3d8d7247fa2f004cf5e390e2ccaac085484a3"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_image_pipeline/3.0.4-1"]
+commit = "16228f98386ecb9fbe3c99a27f1213855a3ffd3e"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_image_pipeline/3.0.5-1"]
+commit = "e347e2da50ac9cb5d2c3d6111c4c51dce8005cb0"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_image_pipeline/3.0.6-1"]
+commit = "7df82da11af7698b3950622164412e0ba48562f1"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_image_pipeline/3.0.7-1"]
+commit = "965d15328395d12bec34ebecbf70f246598444c1"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_image_pipeline/3.0.8-1"]
+commit = "78faff89ea0488530d0359431eb66f9a3af1dbaa"
+seen = "2026-12-20"
+
+[tags."release/humble/tracetools_image_pipeline/3.0.9-1"]
+commit = "c067327d5e1d7fe0825f9a9a80d56453add60571"
+seen = "2026-12-20"

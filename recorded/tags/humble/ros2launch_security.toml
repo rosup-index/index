@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/ros2launch_security-release.git"
+
+[tags."release/humble/ros2launch_security/1.0.0-3"]
+commit = "0319b727c62bf805b225995defc6b952374d19af"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2launch_security/1.0.2-1"]
+commit = "a7ca7c4d5f3a3e7cc74a45756e28167a7e5500cb"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2launch_security_examples/1.0.0-3"]
+commit = "0a4348ea553fc4418d73c3fa687f4a16124bf2d6"
+seen = "2026-12-20"
+
+[tags."release/humble/ros2launch_security_examples/1.0.2-1"]
+commit = "9802da13daa265e8489bff438ffb1ea4f4d66d9a"
+seen = "2026-12-20"

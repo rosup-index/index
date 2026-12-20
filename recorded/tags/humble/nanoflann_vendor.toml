@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/nanoflann-release.git"
+
+[tags."release/humble/nanoflann/1.10.1-1"]
+commit = "1299f7e4be03af970b2db69b1cef53d99f71eee2"
+seen = "2026-12-20"
+
+[tags."release/humble/nanoflann/1.11.0-1"]
+commit = "f130c98413663b82e54667cae1a5a1f1a81ba742"
+seen = "2026-12-20"
+
+[tags."release/humble/nanoflann/1.12.0-1"]
+commit = "c09038cb8f2cab960553042e61c245ff60d6eafe"
+seen = "2026-12-20"
+
+[tags."release/humble/nanoflann_vendor/1.12.1-1"]
+commit = "0458f78af0c6581487f9e71acf351529d861c145"
+seen = "2026-12-20"
+
+[tags."release/humble/nanoflann_vendor/1.14.0-1"]
+commit = "e28700515d73a1b359cf46b1788687a4ff750c0b"
+seen = "2026-12-20"
+
+[tags."release/humble/nanoflann_vendor/2.0.0-1"]
+commit = "c96b0ee244f387dcbf167834e70fa2ae446d2e3a"
+seen = "2026-12-20"
+
+[tags."release/humble/nanoflann_vendor/2.0.1-1"]
+commit = "83d031c736a6f447a24a20858afe3ff27dfc383e"
+seen = "2026-12-20"
+
+[tags."release/humble/nanoflann_vendor/2.0.2-1"]
+commit = "1081bf835e471c3cdbdc536ae65fc2334a344d32"
+seen = "2026-12-20"
+
+[tags."release/humble/nanoflann_vendor/2.1.0-1"]
+commit = "b533b8c8a2e5ac23e1242604765764ddfc17903c"
+seen = "2026-12-20"
+
+[tags."release/humble/nanoflann_vendor/2.1.1-1"]
+commit = "b89dd0ae1fb738306685cc5c4549bf170b9ed4f3"
+seen = "2026-12-20"

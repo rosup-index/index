@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-cpv5-crpv-28vq",
+  "modified": "2026-12-03T03:22:13Z",
+  "published": "2026-12-03T02:23:36Z",
+  "summary": "C/C++ SDK: invalid UTF-8 in a message text field frees the caller's buffer (double free or invalid free)",
+  "details": "### Summary\r\nIn these libraries:\r\n- C and C++ SDK: 0.8.0 through 0.32.0\r\n- C++ remote data loader SDK: 0.11.0 through 0.32.0\r\n\r\nSerializing a built-in message type whose text field contains invalid UTF-8 frees memory that belongs to the caller, which leads to a double free or an invalid free. Any application that can put invalid UTF-8 into a text field is affected, for example by copying in untrusted input. The Rust and Python SDKs do not use this code and are not affected. Upgrade to version v0.32.1, or make sure text is valid UTF-8 before you set it on a message.\r\n\r\n### Impact\r\n\r\nSerializing checks each text field in turn. At the first field that is not valid UTF-8, the SDK passes that field's string buffer to the system allocator's `free()`, then returns an error. Earlier fields are not freed, and later fields are not checked. The buffer still belongs to the caller, so what happens next depends on where it came from:\r\n\r\n- **C++, string on the heap:** the `std::string` frees the buffer again when it is destroyed, which is a double free.\r\n- **C++, short string stored inline:** `std::string` keeps short strings inside the object rather than on the heap, so the SDK calls `free()` on memory that `malloc()` never returned.\r\n- **C:** if you free the `foxglove_string` data yourself later, it is a double free. If it points to a string literal, a stack array or memory from a different allocator, `free()` is called on memory that `malloc()` never returned.\r\n\r\nThe error is returned before the second free, but checking it does not help: by then the buffer has already been freed.\r\n\r\nOnly text fields are affected. We read the source of the SDK's other C functions that take strings from the caller, such as the topic name and message encoding when you create a channel. None of them frees the caller's memory: they check UTF-8 on a read-only view of it. Messages logged on a raw channel are bytes and are never checked as text.\r\n\r\n### Patches\r\n\r\nFixed in version v0.32.1. \r\n\r\n### Workarounds\r\n\r\nUntil you can upgrade, make sure every text field holds valid UTF-8 before you serialize the message. For text from outside the program, either reject it or replace invalid byte sequences, for example with U+FFFD.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "foxglove_bridge"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.8.0"
+            },
+            {
+              "last_affected": "0.32.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.11.0"
+            },
+            {
+              "last_affected": "0.32.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "foxglove_msgs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.8.0"
+            },
+            {
+              "last_affected": "0.32.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.11.0"
+            },
+            {
+              "last_affected": "0.32.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/foxglove/foxglove-sdk/security/advisories/GHSA-cpv5-crpv-28vq"
+    }
+  ]
+}

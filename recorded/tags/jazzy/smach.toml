@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/executive_smach-release.git"
+
+[tags."release/jazzy/executive_smach/3.0.3-3"]
+commit = "01a5cca0e387bee47acbf617134ea0e851c7d993"
+seen = "2026-12-20"
+
+[tags."release/jazzy/smach/3.0.3-3"]
+commit = "b15e2d1392843c513a463dce44ef17bf45b1c103"
+seen = "2026-12-20"
+
+[tags."release/jazzy/smach_msgs/3.0.3-3"]
+commit = "e4906ce6c6e13e5c028b738e8f00b7b518a5d76e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/smach_ros/3.0.3-3"]
+commit = "d16b3bef96ff7b3cac35e8f8ec771f6503498842"
+seen = "2026-12-20"

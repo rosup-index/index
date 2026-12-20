@@ -1,0 +1,265 @@
+url = "https://github.com/ros2-gbp/gps_umd-release.git"
+
+[tags."release/humble/gps_msgs/1.0.4-3"]
+commit = "3c7518e5a45108748e7a5510937b47f9199825c1"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.0.0-1"]
+commit = "9c61a86bbfe3a58475cc45ad21aa2ce02eb09e1d"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.0.0-2"]
+commit = "a64c4bc06b5444ac0552a39aa1fa4732d0869c38"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.0.1-1"]
+commit = "8180faf07802c335854333915f996af283b7f7f6"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.0.2-1"]
+commit = "ba719e978370ed792405ede52c897b6fd71a81bb"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.0.3-1"]
+commit = "f0067419e74da50e8a39d58f4c71dd91d5f46fad"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.0.4-1"]
+commit = "3cbd45efab1d023215faeac3a0526371f99617d0"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.0.5-1"]
+commit = "909561f8e220685bacabe66ec1bd98043334f4d0"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.1.0-1"]
+commit = "bf6c30c18f3720d4a417a4e045fa086e0f9444ba"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.1.1-1"]
+commit = "9db501afeced672332ad857c91f9ba6fe49113af"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.1.2-1"]
+commit = "db377d3b148256109578043f8d89c9c227525300"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/2.3.0-1"]
+commit = "87f3da34deab2725c972c409f94b7a04712aace4"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/3.1.0-1"]
+commit = "b66483a0ba5994a2ece5247a823fd73579dce3c6"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/3.1.1-1"]
+commit = "54eb596f76b28a359ed42b65cd802f4764c14332"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/4.0.0-1"]
+commit = "2b2617bdf4984cc570339b2f804666da7ef061f2"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_msgs/4.1.0-1"]
+commit = "b43d5dec84d29a7287fe932b9dab6e4e999dc684"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/1.0.4-3"]
+commit = "8ccb819845a4808daf634c64832e98f7824fce4d"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.0.0-1"]
+commit = "fb4469457de310eb7a267eac4f56db689818d085"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.0.0-2"]
+commit = "949cbb3dba2a1e490ac6578564bede980c9d1174"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.0.1-1"]
+commit = "cfbd329e67189e46250ae1b92a39d746dbab87ee"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.0.2-1"]
+commit = "3b0b11d33fb3391d25d13a1e14095de8fc056c6d"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.0.3-1"]
+commit = "7fbba29d9bb6b078c585f8215d614f64487e6949"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.0.4-1"]
+commit = "0abc201c53c3e3b0ac8ed53cebdf22f9c34a70d2"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.0.5-1"]
+commit = "79e7e871fc617181ef20488d5c3ff63a06a73db9"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.1.0-1"]
+commit = "042a341977c0e683cc36add3ea30284afefeb7f6"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.1.1-1"]
+commit = "3e61a6417311bf425023f010016423d550bf5b2e"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.1.2-1"]
+commit = "64f28acebdf4f05db63776c3b8c070ea7bc45738"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/2.3.0-1"]
+commit = "7afefc08a52a9d7ce18614651ba8c664f4717efb"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/3.1.0-1"]
+commit = "321a0550bc66e660349d061760c4d5fd1dd8e9ec"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/3.1.1-1"]
+commit = "ea075170e07819ce17c27257b998cb5e32480f6b"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/4.0.0-1"]
+commit = "7734e212fba5e1c1233c992a4fd1a0ab7e6a7ded"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_tools/4.1.0-1"]
+commit = "ff665a870dbf4439779854e8d5436fd6e764e8bd"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/1.0.4-3"]
+commit = "8d30879f63ccfb662895598c2046973a541a22d8"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.0.0-1"]
+commit = "905e6a3130dcdd564ad5afba4447ae9334146fd6"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.0.0-2"]
+commit = "1cbc4c6de6069f76a74eb057e22e65037c7954f3"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.0.1-1"]
+commit = "d625fe91ff2f0ae4b4754c8ecc636374052dc515"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.0.2-1"]
+commit = "c0e9a396c4dad319750b2d80fe8835d64ea63380"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.0.3-1"]
+commit = "52582fba0e4f8a4245f162b0470ac1e60a1c7d4d"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.0.4-1"]
+commit = "590c5000d3bcc960c07195ccc3902e00ecd38ce8"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.0.5-1"]
+commit = "a7ed33ab06323cf71163d31b3b847f5679dafaa1"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.1.0-1"]
+commit = "90a6ec231c8f2c9597568778075227fed2d29f87"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.1.1-1"]
+commit = "bd8bb3a6c1c36cf40ed2dc5442d2440edf9654e8"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.1.2-1"]
+commit = "87ad28c238745d1ea2e38027aa7f4e4709b2fbd4"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/2.3.0-1"]
+commit = "b21be3cce2d21c13cfd573c08eacdc5b7d036571"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/3.1.0-1"]
+commit = "8eeb29f5f351dc7ae14f6288de36d28062c80420"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/3.1.1-1"]
+commit = "8f18b09254361f981e03eb1d3b49c366af2f01bc"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/4.0.0-1"]
+commit = "f0a8009905a14bf4629e682d4afd7354c28a0e1c"
+seen = "2026-12-20"
+
+[tags."release/humble/gps_umd/4.1.0-1"]
+commit = "102d4f17eaf54755cc75b2a9f5587686bc994ac8"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/1.0.4-3"]
+commit = "b0eaa948ab70534c04519154a100e45d58dfff49"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.0.0-1"]
+commit = "46b0c155c523443e784691f6326a5316b6346b6f"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.0.0-2"]
+commit = "e5079a2014664470a24c6553e999ceae1f356186"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.0.1-1"]
+commit = "ad94773dabfb3ef0439bb85aa36ff210c940cdeb"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.0.2-1"]
+commit = "740efadff04258a6d9c6f0c2286e05342343e9fa"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.0.3-1"]
+commit = "4f82ce44f4e1c27b774f9ecb82ee2cfe58c00d2c"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.0.4-1"]
+commit = "df12ba4f25487ea034154876cdae789f0518bc13"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.0.5-1"]
+commit = "dd20daf28d61d3992812ba05150a6ecf28f0fb1e"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.1.0-1"]
+commit = "6cc2a6da5dba477b6d81ad34259b9e5274529b6f"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.1.1-1"]
+commit = "f651f292b14d312823813fec32c9e72d88f27c26"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.1.2-1"]
+commit = "fa9dbca4bba163e60206719804fe0ac0d72087f8"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/2.3.0-1"]
+commit = "0c3f4611556320d2d529242de2e90a2dff4114ff"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/3.1.0-1"]
+commit = "23ffc505a27a345219ffd80c9834ed320938b4b9"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/3.1.1-1"]
+commit = "699594a478fe3e0f2667a151785680a3b1905b3b"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/4.0.0-1"]
+commit = "786aba82483ff4ba56edb9ebab5db33edee3049e"
+seen = "2026-12-20"
+
+[tags."release/humble/gpsd_client/4.1.0-1"]
+commit = "d1b8c27f0532072ded2e7a03f3fd02b42e816661"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_gnss_skyview/4.1.0-1"]
+commit = "8cb1b1c2bc6750618f5bee66c6412c5f1ddf10e2"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_gps_skyview/4.0.0-1"]
+commit = "df1380207226ceef972e504c4e50fc5357768473"
+seen = "2026-12-20"

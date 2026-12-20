@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/realtime_support-release.git"
+
+[tags."release/lyrical/rttest/0.20.0-3"]
+commit = "e7e5d86da7a4378f330ef7f98cbfe18762a312d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rttest/0.20.1-1"]
+commit = "a2a3e68d6e403c0fbf28af4fb3daf6676a4987f6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tlsf_cpp/0.20.0-3"]
+commit = "48cd05d0a1360991884cd9b68df57269026ce67c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tlsf_cpp/0.20.1-1"]
+commit = "77a05e8631c7cfd421211c1d10faa5402d2a6e1a"
+seen = "2026-12-20"

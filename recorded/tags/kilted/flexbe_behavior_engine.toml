@@ -1,0 +1,145 @@
+url = "https://github.com/ros2-gbp/flexbe_behavior_engine-release.git"
+
+[tags."release/kilted/flexbe_behavior_engine/3.0.3-2"]
+commit = "e999fd02354cb339f7db37ec29f46181b2785301"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_behavior_engine/4.0.2-1"]
+commit = "6f36ed1b31ab0d9c904732f5c41dabb7301bc355"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_behavior_engine/4.1.3-1"]
+commit = "56180eb9703c2c3f9aa8a5a3c8a0e3138bde0f16"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_behavior_engine/4.1.4-1"]
+commit = "b70ee90d295ca2e944d2afa5be30a1f048a72da1"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_core/3.0.3-2"]
+commit = "beab6775f0737da465375ae2419633f8d3cd1e58"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_core/4.0.2-1"]
+commit = "99b8882408488c62cfc40bb0444c4196b1a26334"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_core/4.1.3-1"]
+commit = "7ab640c800161a69eb84fded8af15672ec710dd8"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_core/4.1.4-1"]
+commit = "75a59e9cb2a83ae113060d144c231a0dbc93fa83"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_input/3.0.3-2"]
+commit = "8eb2ea33aa8e8e77170a40620b6514412bd4e47a"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_input/4.0.2-1"]
+commit = "4117eccd6acc0f08af6d77fb9f86d1b9d2303d4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_input/4.1.3-1"]
+commit = "6da5b404cf7f2de27ade40b2f07c24d8e7752c9c"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_input/4.1.4-1"]
+commit = "46c48cbddcc4b031c04ff570e34c420ae5428ac3"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_mirror/3.0.3-2"]
+commit = "546b9058c283d1a928002f5642a2535a61e658ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_mirror/4.0.2-1"]
+commit = "9e606fa3dd50d90fd3b93381f1e8af3980a0a4a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_mirror/4.1.3-1"]
+commit = "3fe8b435fb935d6c82498c54b9739765cffe93cc"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_mirror/4.1.4-1"]
+commit = "aa5c751e09db82f72d663a399c3690a5b7919887"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_msgs/3.0.3-2"]
+commit = "9d7ad1439635855f90ad9e15303145b60a1d1258"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_msgs/4.0.2-1"]
+commit = "3fd97f6ff77bfe50f7b6ddb2f434f841714fb847"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_msgs/4.1.3-1"]
+commit = "5678d3acad107e4a0c311a63b90dbc550d127482"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_msgs/4.1.4-1"]
+commit = "eec7e6825c35a0d5eb973e745ee644ed9ee9e185"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_onboard/3.0.3-2"]
+commit = "0ff65033bec1ce5fb688c0778c3b9c202fc1b545"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_onboard/4.0.2-1"]
+commit = "80ed28c37c444ff567b857fe0faaf24e80c9b852"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_onboard/4.1.3-1"]
+commit = "46c1c7032097437fbca0233d325ca4448aeeb191"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_onboard/4.1.4-1"]
+commit = "73dced8f00dc031ed3565c54fa7233bd91e25b02"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_states/3.0.3-2"]
+commit = "46f138bc911cb004691ae47d305988a0083d1da2"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_states/4.0.2-1"]
+commit = "4ae7e870ab828d7f40df6770d3fe18860f9a0c87"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_states/4.1.3-1"]
+commit = "177ea64756e7d1e23d5300db80f0a82a84a04e09"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_states/4.1.4-1"]
+commit = "632b749f9729824bf917b86c4dc8ff7f1ac0fc4d"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_testing/3.0.3-2"]
+commit = "9a6a715312314c17a88d244913ce56e63c146c0a"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_testing/4.0.2-1"]
+commit = "144e39823822d70dc88133e752f923ff98983943"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_testing/4.1.3-1"]
+commit = "73fa71799200d13c9c31b9a15f9872fe986b31b7"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_testing/4.1.4-1"]
+commit = "5e4f4b9c342e3dbf71c05e5d98e355364d593224"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_widget/3.0.3-2"]
+commit = "8431152635bb576fdabe33447167882980ae5991"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_widget/4.0.2-1"]
+commit = "36ad54ec487547c268eec23daa11b85d808a90ef"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_widget/4.1.3-1"]
+commit = "e7718a795a7abfc911d57e37e5169d0d57310908"
+seen = "2026-12-20"
+
+[tags."release/kilted/flexbe_widget/4.1.4-1"]
+commit = "51e0ede357afeda3cdf65e14da3ef1c9d08922a6"
+seen = "2026-12-20"

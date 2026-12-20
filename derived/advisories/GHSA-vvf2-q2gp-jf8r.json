@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-vvf2-q2gp-jf8r",
+  "modified": "2026-12-18T12:17:18Z",
+  "published": "2026-12-18T12:17:18Z",
+  "summary": "JSON injection through the program name in the PolyScope X dashboard client (commandLoadProgram)",
+  "details": "### Summary\r\n\r\nIn ur_client_library versions 2.5.0 to 2.17.x, the PolyScope X dashboard client\r\ndid not escape the program name when it created the JSON body for the \"load program\"\r\nrequest. A program name that contains a double quote can add more JSON members to the\r\nrequest. The robot can then load a different program than the one the caller requested,\r\nwhile the client reports success. Version 2.18.0 fixes this.\r\n\r\n### Credits\r\nReported by Aditya Gupta  (Attify)\r\n\r\n### Details\r\n\r\n`DashboardClientImplX::commandLoadProgram()` (`src/ur/dashboard_client_implementation_x.cpp`)\r\ncreated the request body with string concatenation:\r\n\r\n    std::string endpoint = \"/program/v1/loaded\";\r\n    std::string program_key = \"name\";\r\n    if (robot_api_version_ < VersionInformation::fromString(\"3.1.4\"))\r\n    {\r\n      endpoint = \"/program/v1/load\";\r\n      program_key = \"programName\";\r\n    }\r\n    return put(endpoint, R\"({\")\" + program_key + R\"(\": \")\" + program_file_name + R\"(\"})\");\r\n\r\nThe function inserts `program_file_name` into the body without changes. The characters\r\n`\"` and `\\` are not escaped, so the caller can end the string value and add new members.\r\nThis function is called by `DashboardClient::commandLoadProgram()` and\r\n`DashboardClient::commandLoadProgramWithResponse()` when the client uses\r\n`ClientPolicy::POLYSCOPE_X`.\r\n\r\nThe PolyScope 5 implementation (`ClientPolicy::G5`) uses the text-based dashboard server\r\nprotocol and is not affected by this issue.\r\n\r\nThe fix in #622 creates the body with nlohmann::json:\r\n\r\n    nlohmann::json payload = { { program_key, program_file_name } };\r\n    return put(endpoint, payload.dump());\r\n\r\n### Proof of concept\r\n\r\nRequirements: a PolyScope X robot or URSim with Robot API 3.1.4 or later. The robot\r\nmust have two programs, `harmless` and `other_program`.\r\n\r\n    #include <ur_client_library/ur/dashboard_client.h>\r\n    #include <iostream>\r\n\r\n    int main()\r\n    {\r\n      urcl::DashboardClient client(\"192.168.56.101\",\r\n                                   urcl::DashboardClient::ClientPolicy::POLYSCOPE_X);\r\n      client.connect();\r\n\r\n      // The caller expects that a program called 'harmless\", \"name\": \"other_program'\r\n      // is loaded, or that the request fails.\r\n      const std::string name = R\"(harmless\", \"name\": \"other_program)\";\r\n      auto response = client.commandLoadProgramWithResponse(name);\r\n      std::cout << \"ok: \" << response.ok << \" message: \" << response.message << std::endl;\r\n    }\r\n\r\nVersions before 2.18.0 send this request body to `PUT /universal-robots/robot-api/program/v1/loaded`:\r\n\r\n    {\"name\": \"harmless\", \"name\": \"other_program\"}\r\n\r\nThe body has the key `name` two times. The robot uses the second value. It loads\r\n`other_program`, and the call returns `ok: 1`.\r\n\r\nWith version 2.18.0 and later, the client sends one string value:\r\n\r\n    {\"name\":\"harmless\\\", \\\"name\\\": \\\"other_program\"}\r\n\r\nThe robot does not find a program with this name, and the call fails.\r\n\r\n### Impact\r\n\r\nThis is an injection into the JSON request body (CWE-116 / CWE-74). It affects\r\nintegrity only: the robot loads a program that the caller did not request. The program\r\ndoes not start. An attacker must be able to give a program name to an application that\r\ncalls `commandLoadProgram()` with the PolyScope X client policy, and the application\r\nmust not check that name. Examples of such applications are HMIs, REST bridges, or\r\nROS / ROS 2 services that forward a user-supplied string.\r\n\r\nApplications that use only fixed program names, or the PolyScope 5 client policy, are\r\nnot affected.\r\n\r\nWorkaround: update to 2.18.0 or later. If you cannot update, accept only known program\r\nnames (an allowlist), or reject names that contain `\"`, `\\`, or control characters.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "ur_client_library"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.5.0"
+            },
+            {
+              "fixed": "2.18.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/UniversalRobots/Universal_Robots_Client_Library/security/advisories/GHSA-vvf2-q2gp-jf8r"
+    }
+  ]
+}

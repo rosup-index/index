@@ -1,0 +1,49 @@
+url = "https://github.com/ros2-gbp/franka_ros2-release.git"
+
+[tags."release/humble/franka_bringup/1.0.0-1"]
+commit = "ad21150c5c3a5874b42a8742fbb37c520c688a24"
+seen = "2026-12-20"
+
+[tags."release/humble/franka_example_controllers/1.0.0-1"]
+commit = "b74520680b264e8a16b42519ade8bcd62c5e9fac"
+seen = "2026-12-20"
+
+[tags."release/humble/franka_fr3_moveit_config/1.0.0-1"]
+commit = "7897e58a3eb17e44a0d0573380e00f60dc86993f"
+seen = "2026-12-20"
+
+[tags."release/humble/franka_gazebo_bringup/1.0.0-1"]
+commit = "10d9cac5b4ebb4f0422195f2d43b4d17c7e92fd6"
+seen = "2026-12-20"
+
+[tags."release/humble/franka_gripper/1.0.0-1"]
+commit = "98e20cc91ea253c5e2b975e5e3aa91a2afd9ec57"
+seen = "2026-12-20"
+
+[tags."release/humble/franka_hardware/1.0.0-1"]
+commit = "67c5fe809a9f24a171f0249fa5e086384843dc0e"
+seen = "2026-12-20"
+
+[tags."release/humble/franka_ign_ros2_control/1.0.0-1"]
+commit = "b5cc7bab902d0b9194632077a4470a01ac891ba0"
+seen = "2026-12-20"
+
+[tags."release/humble/franka_msgs/1.0.0-1"]
+commit = "d36e94200f42a6aab66c16ae93d5472337f05115"
+seen = "2026-12-20"
+
+[tags."release/humble/franka_robot_state_broadcaster/1.0.0-1"]
+commit = "3e0dc9752932d90883e834e952f365ef3efc57ab"
+seen = "2026-12-20"
+
+[tags."release/humble/franka_ros2/1.0.0-1"]
+commit = "d47aaabdb3ef2d56f4534883d3a9ab0172a84cf9"
+seen = "2026-12-20"
+
+[tags."release/humble/franka_semantic_components/1.0.0-1"]
+commit = "52c4717bd5617be5952aaa48b878530482c8bd63"
+seen = "2026-12-20"
+
+[tags."release/humble/integration_launch_testing/1.0.0-1"]
+commit = "36249263f5f658ce4488fec0c9312d27c652d609"
+seen = "2026-12-20"

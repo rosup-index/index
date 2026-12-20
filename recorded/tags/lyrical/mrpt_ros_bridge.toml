@@ -1,0 +1,65 @@
+url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release.git"
+
+[tags."release/lyrical/mrpt_libros_bridge/3.5.2-3"]
+commit = "2ddb769baae636ecd7c360edd59478cd9179d19e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libros_bridge/3.5.3-1"]
+commit = "c4b2a40193ab7f44372c827e26ff809d3573a33b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libros_bridge/4.0.0-1"]
+commit = "541eeef16ed1ad2720ade80412a845631ceeb027"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libros_bridge/4.0.1-1"]
+commit = "98e6841e3ed5f0a037700016505b1d6972c5b1b0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libros_bridge/4.1.0-1"]
+commit = "2851d05568f8fa25b8e7ac4f20a470ced5103fde"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libros_bridge/4.2.0-1"]
+commit = "a4af37424f5fc39c52f5a9951801f121e92cb89a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_libros_bridge/4.3.0-1"]
+commit = "35ef9a0089e1ab9710bb4a10dbe345ebcb798281"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rawlog2rosbag/4.2.0-1"]
+commit = "d997bf2ce642e9d4d3ebd62b2082212c6a3b0b11"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rawlog2rosbag/4.3.0-1"]
+commit = "3ab79487725d9d7b27f957197e78b55b0f06daeb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2rawlog/3.5.2-3"]
+commit = "9cc4cf4abdbf3b070753f8ccb0d6eb9465af4418"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2rawlog/3.5.3-1"]
+commit = "31e42fb34bd7c10cc6283134641bc4dd902815e1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2rawlog/4.0.0-1"]
+commit = "7c68bfc27c28a9224346c82a39f1be961bcbf3ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2rawlog/4.0.1-1"]
+commit = "6a45e9ec27369277ee500f67679a1caf264828cd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2rawlog/4.1.0-1"]
+commit = "e8f10093428fa75261235ea4a2ced228f313f201"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2rawlog/4.2.0-1"]
+commit = "dc2c8068c7058cff019599c085953724339d17d2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2rawlog/4.3.0-1"]
+commit = "2a74169b0dfe8cb1c3b2b23cd5625181235728f4"
+seen = "2026-12-20"

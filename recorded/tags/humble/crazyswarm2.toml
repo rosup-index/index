@@ -1,0 +1,197 @@
+url = "https://github.com/ros2-gbp/crazyswarm2-release.git"
+
+[tags."release/humble/crazyflie/1.0.0-1"]
+commit = "a0567908f90c6deb0895827c9d9fb1d45e2e5eb3"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie/1.0.1-1"]
+commit = "802a7647f5da76c745f9a3ce2aed060dddbc9f45"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie/1.0.2-1"]
+commit = "44a9a0d6ed63edfad3ced965cc66494510bff00f"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie/1.0.3-1"]
+commit = "f0557d657c819724e7d1784ad1a101e78be87bf9"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie/1.0.4-1"]
+commit = "b3914d9938f3e092c84a4076f813a2e886a27aa7"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie/1.0.5-1"]
+commit = "a2c0a72248bf187c7915117a162156f2f8c64f3b"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie/1.0.6-1"]
+commit = "d95be15f640c451eb60232bdd1a410ea0fddb8b9"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie/1.0.7-1"]
+commit = "dc44b0c79b495cb62616d902d7bfe66dd9331eb1"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_description/1.0.5-1"]
+commit = "aa03b6833b5fc4e99dd05038b620e8ba5822e9e1"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_description/1.0.6-1"]
+commit = "75cba63391177be828ab47e2a81031d9a369ac01"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_description/1.0.7-1"]
+commit = "c2b301ca64a7eab54fe51cbe471f32470cb5064c"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_examples/1.0.0-1"]
+commit = "2dd3a5f0e6750b4248836c7502aafe7081f9c593"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_examples/1.0.1-1"]
+commit = "8addae9e436e561d28e4f05e1dfab3f9f1a6abbb"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_examples/1.0.2-1"]
+commit = "5bb8820962a5b3bab2f2587e45a9f21660bf0ea8"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_examples/1.0.3-1"]
+commit = "eaba128b071fd2c139e38d83da36ee47f7d238d7"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_examples/1.0.4-1"]
+commit = "bf354fcaf08e5555ca67e602fd5116b2dfd2d7ef"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_examples/1.0.5-1"]
+commit = "453e90034b2f00e76f7d4e5f9fc028fecab3d287"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_examples/1.0.6-1"]
+commit = "638100c112b25fa6f504b7050d67ff25aec91d93"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_examples/1.0.7-1"]
+commit = "64674f3b0f0af3ea27af407661967757afebb749"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_interfaces/1.0.0-1"]
+commit = "818b74f5c3f3f34c74dd9b8dbd3f672a3f61ab65"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_interfaces/1.0.1-1"]
+commit = "5874b8b6e049ddb53ebdf085f29eb339d316aaba"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_interfaces/1.0.2-1"]
+commit = "8dd920d2fc8fd18903cbbb80ce2bfb58eba8194c"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_interfaces/1.0.3-1"]
+commit = "5dd25c3846545e5fd599461803cbafd7647ae3f0"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_interfaces/1.0.4-1"]
+commit = "3b5fe10140e9e61920c828aed1c94bddaade6158"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_interfaces/1.0.5-1"]
+commit = "4fbacf1fb2322b27e8baa927096a70e6e03b2536"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_interfaces/1.0.6-1"]
+commit = "b9e4c0860f716f78b7297eb8a54ca8a5b0ea9e1a"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_interfaces/1.0.7-1"]
+commit = "f312d95e1d1c257b521d1173e959704c987a07c9"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_py/1.0.0-1"]
+commit = "6c68e43857634632fcad55dc51c9a468be13a659"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_py/1.0.1-1"]
+commit = "4d016498e03881ff0c6e59a9e08f66ca3fc2691c"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_py/1.0.2-1"]
+commit = "084e42aaa41c0921fc12a95aec1c2b056c445d67"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_py/1.0.3-1"]
+commit = "1b6b17e414c4d7c66e33de10706ed194e0d238d4"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_py/1.0.4-1"]
+commit = "c26b78a1b8fb376a2171e1804a656118c47e650e"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_py/1.0.5-1"]
+commit = "eebe77c21cf130809850af47f0ab01d901c2506b"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_py/1.0.6-1"]
+commit = "b69169631d7bb5da64bbbe48bcf332135b139325"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_py/1.0.7-1"]
+commit = "94849bb8920e6cc1494887137ebd5d1f7aec26d9"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_server_cpp/1.0.6-1"]
+commit = "4a53c0a5a5a550352d5feedca01d6e4237f95621"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_server_cpp/1.0.7-1"]
+commit = "68ae36e540bda2c5e74602bdf83e8490969d0cc2"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_server_py/1.0.4-1"]
+commit = "777cc3210bdb81046698501987e51badda326c04"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_server_py/1.0.5-1"]
+commit = "2fe14caa44ba2e82f0548627f06e2fffb9f8ee0d"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_server_py/1.0.6-1"]
+commit = "263e8d0072d32a57a8491ac293d6f837aba19389"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_server_py/1.0.7-1"]
+commit = "90f0657da6e617922fa65fe5a468c2262a4fa3bf"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_sim/1.0.0-1"]
+commit = "3c9b17de8ca0e795be2c5259ee7673d6033ff839"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_sim/1.0.1-1"]
+commit = "1b649050dba82084c41649b7cffc115c5a35960e"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_sim/1.0.2-1"]
+commit = "6e227f8219167254db4695f37f0f4c367be87f61"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_sim/1.0.3-1"]
+commit = "ec252b72562ffd4ae868293a5567624ddf23d377"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_sim/1.0.4-1"]
+commit = "c48b70117ba211415e9c9346d9b387dcb196ede1"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_sim/1.0.5-1"]
+commit = "09974d9c9c020995c847256d2fd112c8d3a030b5"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_sim/1.0.6-1"]
+commit = "691d4e83b55e377d989b4ada6ec4d84da2facf5d"
+seen = "2026-12-20"
+
+[tags."release/humble/crazyflie_sim/1.0.7-1"]
+commit = "63648aa108df32cb89359543a5f29e4d0ea8a163"
+seen = "2026-12-20"

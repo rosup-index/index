@@ -1,0 +1,153 @@
+url = "https://github.com/ros2-gbp/cartographer_ros-release.git"
+
+[tags."release/rolling/cartographer_ros/1.0.9001-2"]
+commit = "074b65c2125137fedfe2ed0002493a5fafe62971"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/1.0.9002-1"]
+commit = "714f01cdb12f4c3397948037d80967d763a2dc88"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/1.0.9003-1"]
+commit = "45595ed61c6df8ec9cce3af63a9a4f195e9077ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/1.0.9003-2"]
+commit = "ffe431eb9a66d2029333c29c02ad6c67abecdce1"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/1.0.9003-3"]
+commit = "e718ac8e5ed0f3a4eb8428d0c3f7b66d836a0054"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/1.0.9004-1"]
+commit = "e7cc1ee27c34ed84b09b136be73a0d1623f86f56"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/1.0.9004-2"]
+commit = "407cf6d319035f6f0e229b2742fa4e88b2c55325"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/2.0.9000-1"]
+commit = "41d69d7ba326eb0ce9bdcd561d8361b2dad9754c"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/2.0.9000-2"]
+commit = "cc6c3e73d086bfe2dbe7609b8c331103cb2389c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/2.0.9000-3"]
+commit = "00805c403dd9a74bc8ce3b407f5082a60c264685"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/2.0.9001-1"]
+commit = "0b905b5be9faceb736e63cc579e05ed00eace3b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/2.0.9001-2"]
+commit = "18a86ca9a2d869dc3ff329e7be9dbae0bb6ec25c"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/2.0.9002-1"]
+commit = "f5ceff8084649be7f88021a89ca6116690b5d5c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/2.0.9003-1"]
+commit = "3d872cd7a18b999cdf018395efa737ad62005e46"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros/2.0.9003-2"]
+commit = "89eb70a0844a740837bfbc22a9816c72bbe91486"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/1.0.9001-2"]
+commit = "d1ce1532729638496a639f6822acecaa858b1953"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/1.0.9002-1"]
+commit = "6ab41a6d1e22410c6dca2855b4f465e79ba95591"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/1.0.9003-1"]
+commit = "5ee6e9f2d5e3e3e1f7d6afa6bd4bfa07009722da"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/1.0.9003-2"]
+commit = "4bf7a12242d013a7082f9bdefb07aa55491f364b"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/1.0.9003-3"]
+commit = "8f9b133bb12c5a6947280717b24ce90d2f875d78"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/1.0.9004-1"]
+commit = "dcc693efb9450ec76a6f4bb5be52953e35aeb807"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/1.0.9004-2"]
+commit = "4b617c93e38e45e5398afb69c88c4cbbbfbcc5d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/2.0.9000-1"]
+commit = "e6caa22938f8c991820991c715ab6e536e97a5a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/2.0.9000-2"]
+commit = "a814af63b55205d800d8383f737a2763a3fecb7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/2.0.9000-3"]
+commit = "aef8d2b49ad61aa9c921e9bd6b645bc2c009c71d"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/2.0.9001-1"]
+commit = "c683b6bf0c0e969bef29aa99e1bbd2c700c4591f"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/2.0.9001-2"]
+commit = "72f5ecb737d761e0c9bf3e6cdc4f47cefbc5d8dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/2.0.9002-1"]
+commit = "eb6ee05eac0f196b698a0bd13adacc8390de92c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/2.0.9003-1"]
+commit = "0f8c1669775f566ff9272c7115b81e64f8c9695a"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_ros_msgs/2.0.9003-2"]
+commit = "3cb62d12415bcd32d8cc971387ce719dc94cadfb"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_rviz/2.0.9000-1"]
+commit = "e55778a59a024b4b70d6e0406e79e0dfdf38fba2"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_rviz/2.0.9000-2"]
+commit = "6b134cdef22b2ada8d2313ce0aa842685c280762"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_rviz/2.0.9000-3"]
+commit = "1e3a46cf9803efb0d30cd8964ecfeacdd327e7c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_rviz/2.0.9001-1"]
+commit = "317a47f1734569422971f7195236017660ebc58a"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_rviz/2.0.9001-2"]
+commit = "b9fd59e1718b221c65e1f6506b29418fea2a734c"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_rviz/2.0.9002-1"]
+commit = "d9a27fd440ba1486dcbc0d92852d5ed628c050a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_rviz/2.0.9003-1"]
+commit = "bbfcf90c36c5c15f560b572c98f886d744b51253"
+seen = "2026-12-20"
+
+[tags."release/rolling/cartographer_rviz/2.0.9003-2"]
+commit = "ad227fa4c297d75e6568e055080363abc3fa3f27"
+seen = "2026-12-20"

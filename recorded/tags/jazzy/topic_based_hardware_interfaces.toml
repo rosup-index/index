@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/topic_based_hardware-release.git"
+
+[tags."release/jazzy/cm_topic_hardware_component/1.0.0-1"]
+commit = "2dfba9b8d1ed7e36b07e19a5145b1a10d3893f44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cm_topic_hardware_component/1.1.0-1"]
+commit = "266c110a108dde48866230ea393b4d8000ae587b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cm_topic_hardware_component/1.2.0-1"]
+commit = "77d7c9b88a9ef96885f397bc021e7a5c2b187c70"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_command_topic_hardware_interface/1.2.0-1"]
+commit = "49f0bd53341d2b01bb182a8af1462b81eedfed1f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_topic_hardware_interface/0.2.0-1"]
+commit = "159d4fa6fec7d300347ebf74ca1fd60bb07207a1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_topic_hardware_interface/0.2.1-1"]
+commit = "ebfc6d81121af05b235fd4cdb464d6b3911e072c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_topic_hardware_interface/1.0.0-1"]
+commit = "27b132d1995572b9661d013c1b9e78483218590b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_topic_hardware_interface/1.1.0-1"]
+commit = "c21bb99590a395c700e145aa4a7239f74edb3e23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/joint_state_topic_hardware_interface/1.2.0-1"]
+commit = "184bec48be8848f6c123c2ff3543938abc137d7c"
+seen = "2026-12-20"

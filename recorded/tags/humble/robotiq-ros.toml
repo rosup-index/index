@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/robotiq-ros-release.git"
+
+[tags."release/humble/robotiq_controllers/1.4.1-1"]
+commit = "593fabc095873394ed03f816459d51190e98ff78"
+seen = "2026-12-20"
+
+[tags."release/humble/robotiq_description/1.4.1-1"]
+commit = "16f7a6b3b6e0b7b2f17913de3f832927e193bb9e"
+seen = "2026-12-20"
+
+[tags."release/humble/robotiq_driver/1.4.1-1"]
+commit = "ff009c166ab42f476a44ab7d89ca1fbd2ae17a16"
+seen = "2026-12-20"
+
+[tags."release/humble/robotiq_grippers_sdk_vendor/1.4.1-1"]
+commit = "5ad7cbc2bf4de8c0dcc6c42f10841962db9ec335"
+seen = "2026-12-20"
+
+[tags."release/humble/robotiq_msgs/1.4.1-1"]
+commit = "3cb7349963ee57eda69665238a2e06c63cad661d"
+seen = "2026-12-20"
+
+[tags."release/humble/robotiq_tactile_sdk_vendor/1.4.1-1"]
+commit = "cfc57a4066871a5d6f6d108e5f91dd3ac168ced4"
+seen = "2026-12-20"
+
+[tags."release/humble/robotiq_test_support/1.4.1-1"]
+commit = "52ec86e7648985c9b63a0527cb0eb51c863c6290"
+seen = "2026-12-20"
+
+[tags."release/humble/robotiq_tsf/1.4.1-1"]
+commit = "6701a87b3d2c043d36e4009e99ac2d5df65a7213"
+seen = "2026-12-20"

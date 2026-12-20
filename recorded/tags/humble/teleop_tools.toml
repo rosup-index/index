@@ -1,0 +1,181 @@
+url = "https://github.com/ros2-gbp/teleop_tools-release.git"
+
+[tags."release/humble/joy_teleop/1.2.1-3"]
+commit = "53c4523bc26f7c51d51569848f48c15f2b0012cb"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_teleop/1.3.0-1"]
+commit = "bc20317d2cfcf461995a6d666b58c9b103d8203e"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_teleop/1.3.0-2"]
+commit = "bb893dddc28b9708f8aa4cef73a98b2cf8b81453"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_teleop/1.3.0-3"]
+commit = "71253f4d15436b131d16373c047804ef4b07cc2e"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_teleop/1.5.0-1"]
+commit = "ae91056920182790c86872c1eca691fbf9eb0d37"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_teleop/1.5.1-1"]
+commit = "69c964b954fe8131b9234d3b273ab8a86cebc608"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_teleop/1.6.0-1"]
+commit = "7d37bde1e507af37cd7ada86d143a81c3d09f045"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_teleop/1.7.0-1"]
+commit = "9051ee25c20e8a26029cb43256b7499919719aba"
+seen = "2026-12-20"
+
+[tags."release/humble/joy_teleop/2.0.0-1"]
+commit = "ed5501fa2c38e0784f14a388d55aeb99285a0769"
+seen = "2026-12-20"
+
+[tags."release/humble/key_teleop/1.2.1-3"]
+commit = "0ab60221a3668c63994a1b79e79a7c2d8109a7b7"
+seen = "2026-12-20"
+
+[tags."release/humble/key_teleop/1.3.0-1"]
+commit = "5366531b5b1ff6a9b3941ca313837691a242e7a4"
+seen = "2026-12-20"
+
+[tags."release/humble/key_teleop/1.3.0-2"]
+commit = "0aedaa480c0173071d200d2a890c67064eefb0ce"
+seen = "2026-12-20"
+
+[tags."release/humble/key_teleop/1.3.0-3"]
+commit = "b18600e80b994834b60b727e213b0229bbcc3334"
+seen = "2026-12-20"
+
+[tags."release/humble/key_teleop/1.5.0-1"]
+commit = "74e108c4bd7264050ec731f12664d096ba308a0f"
+seen = "2026-12-20"
+
+[tags."release/humble/key_teleop/1.5.1-1"]
+commit = "ea49d8da59c509328921f37bc6e0c59e9eed03b5"
+seen = "2026-12-20"
+
+[tags."release/humble/key_teleop/1.6.0-1"]
+commit = "9222e53b1d4db0e046bc047fea54a46c948c7868"
+seen = "2026-12-20"
+
+[tags."release/humble/key_teleop/1.7.0-1"]
+commit = "beb6a08358552c8b11f560dd02aa2e2d9e88e71e"
+seen = "2026-12-20"
+
+[tags."release/humble/key_teleop/2.0.0-1"]
+commit = "02b6e458d16c35ade2f5c02ad753195ff8fd26d7"
+seen = "2026-12-20"
+
+[tags."release/humble/mouse_teleop/1.2.1-3"]
+commit = "55a5ec16b4f71666c83e886240e6c94426852f1f"
+seen = "2026-12-20"
+
+[tags."release/humble/mouse_teleop/1.3.0-1"]
+commit = "f33bd2fe8445d1bf6c69d881d01934ab7908c23f"
+seen = "2026-12-20"
+
+[tags."release/humble/mouse_teleop/1.3.0-2"]
+commit = "fe2292ef1e6a8fbdce2d3a2f16dc7734925938f3"
+seen = "2026-12-20"
+
+[tags."release/humble/mouse_teleop/1.3.0-3"]
+commit = "4e3662f264eeba7c2c3af4c71d54c13ed86f16e8"
+seen = "2026-12-20"
+
+[tags."release/humble/mouse_teleop/1.5.0-1"]
+commit = "e3013657fc89e668e48b2c88e60c461eb6d0eaba"
+seen = "2026-12-20"
+
+[tags."release/humble/mouse_teleop/1.5.1-1"]
+commit = "7f3feb479210e8744cc389d230f8197806218cb0"
+seen = "2026-12-20"
+
+[tags."release/humble/mouse_teleop/1.6.0-1"]
+commit = "d09aa250f94c010ccf0009e0e0400964d508c83a"
+seen = "2026-12-20"
+
+[tags."release/humble/mouse_teleop/1.7.0-1"]
+commit = "f65cf9648950e807aeebdf4257982515225a8ab6"
+seen = "2026-12-20"
+
+[tags."release/humble/mouse_teleop/2.0.0-1"]
+commit = "50781c2056b89341d781717caae09a214eaeb3c1"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools/1.2.1-3"]
+commit = "e926fb46eb2c2feae9c8a9998105a60710d03b32"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools/1.3.0-1"]
+commit = "b476cc8ae69998846650cfea332f612af5ff2c7d"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools/1.3.0-2"]
+commit = "8bc4523b0f29e3f7a7b9f99fb82faba1d9e10a22"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools/1.3.0-3"]
+commit = "ad4288451f46dcb9459a77e384b900afc2399e45"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools/1.5.0-1"]
+commit = "66b3082c94524f427f9b9584383aa127e0e986bc"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools/1.5.1-1"]
+commit = "deda86517891606be831cb4c2e528b3738b646e7"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools/1.6.0-1"]
+commit = "6a0f143e9e00dfa9116c02d4144ac9ec2df5ff5a"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools/1.7.0-1"]
+commit = "bc93083aa08ff5c85ebec73b89c5fa6e52203eac"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools/2.0.0-1"]
+commit = "dccf4ef5422bae9b67f0c326326ab7df06aae9a3"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools_msgs/1.2.1-3"]
+commit = "effc650aac1ae5816f9ed8d3d9653e34dce8ecb4"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools_msgs/1.3.0-1"]
+commit = "c84458772228f967b6ef0dbe0bda3afb17548388"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools_msgs/1.3.0-2"]
+commit = "c09e85aaca542361a8cfbcc2f5684126a3b81c5c"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools_msgs/1.3.0-3"]
+commit = "c477ef24a8d91d868efa64950d24b439dcfd124a"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools_msgs/1.5.0-1"]
+commit = "f509115a27efb05d43d25d1e0de9aea1e8c8b437"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools_msgs/1.5.1-1"]
+commit = "509d9eef81e1d625d719ced0bade5d79f11bb8e5"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools_msgs/1.6.0-1"]
+commit = "01818e946d04da7183bc54ca0fab5f51f45dca57"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools_msgs/1.7.0-1"]
+commit = "18622de286c586f3a4340202ece36a1378d4fdc9"
+seen = "2026-12-20"
+
+[tags."release/humble/teleop_tools_msgs/2.0.0-1"]
+commit = "714e3d5812e561891a62b55d86b9e0b2d474f6bf"
+seen = "2026-12-20"

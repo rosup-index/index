@@ -1,0 +1,417 @@
+url = "https://github.com/ros2-gbp/common_interfaces-release.git"
+
+[tags."release/humble/actionlib_msgs/4.2.1-2"]
+commit = "e04503fa050fb66d10d13fdcb27d4d5ea1ce7d52"
+seen = "2026-12-20"
+
+[tags."release/humble/actionlib_msgs/4.2.2-1"]
+commit = "44a438b8a868b131b479798d65b1942a34cb9779"
+seen = "2026-12-20"
+
+[tags."release/humble/actionlib_msgs/4.2.3-1"]
+commit = "94164ffe82713062d72c28717104cb7f6d654485"
+seen = "2026-12-20"
+
+[tags."release/humble/actionlib_msgs/4.2.4-1"]
+commit = "c4557e38a953625a0b4289adcc5d4ceae5d02c23"
+seen = "2026-12-20"
+
+[tags."release/humble/actionlib_msgs/4.8.0-1"]
+commit = "cae44ac80692c1d8dc44be9cf1c111b970957491"
+seen = "2026-12-20"
+
+[tags."release/humble/actionlib_msgs/4.9.0-1"]
+commit = "57d040f6ef3cfc56158581d6d2185c04a92ee414"
+seen = "2026-12-20"
+
+[tags."release/humble/actionlib_msgs/4.9.1-1"]
+commit = "f842195e6223feaad8c52d196cd8b8e74cb398de"
+seen = "2026-12-20"
+
+[tags."release/humble/actionlib_msgs/4.9.2-1"]
+commit = "fbd8fb58d8fdb101456a632d8d48346f64e223bd"
+seen = "2026-12-20"
+
+[tags."release/humble/common_interfaces/4.2.1-2"]
+commit = "699db67be108f363c071d5b113218bd8fe20a0fb"
+seen = "2026-12-20"
+
+[tags."release/humble/common_interfaces/4.2.2-1"]
+commit = "47cf40c2bbd960294a58cc635d23ea1281464bf9"
+seen = "2026-12-20"
+
+[tags."release/humble/common_interfaces/4.2.3-1"]
+commit = "33e701b5ca18d56bc52428a18bfe2c5480d6f048"
+seen = "2026-12-20"
+
+[tags."release/humble/common_interfaces/4.2.4-1"]
+commit = "e3445d5c86e116fe9801ed2ac68837ddbba19600"
+seen = "2026-12-20"
+
+[tags."release/humble/common_interfaces/4.8.0-1"]
+commit = "c015a9ce4486a6b3b9a6099d70bc615430ebf6a4"
+seen = "2026-12-20"
+
+[tags."release/humble/common_interfaces/4.9.0-1"]
+commit = "187402686aa8cf29e0e34aa6fa0a46fdb7ba954f"
+seen = "2026-12-20"
+
+[tags."release/humble/common_interfaces/4.9.1-1"]
+commit = "aeeab5fccf6dedd02bf6730bf8694e510add7c17"
+seen = "2026-12-20"
+
+[tags."release/humble/common_interfaces/4.9.2-1"]
+commit = "3c924734a991100c86717bf56f6f7d50e02e5d10"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_msgs/4.2.1-2"]
+commit = "87d6fe6d89f60a7238a38f846ca35ff44e44aa9a"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_msgs/4.2.2-1"]
+commit = "d6e983671380c46d9e65a39fd9179868d480c947"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_msgs/4.2.3-1"]
+commit = "9e446948254c317793d47067e16296650124006f"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_msgs/4.2.4-1"]
+commit = "77073742b2e04cc808f3f4dd6edf9dae30017dcc"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_msgs/4.8.0-1"]
+commit = "f3c3610c33fa863bb84586155ee0c65b08e2e8e2"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_msgs/4.9.0-1"]
+commit = "93dca93ee9d6fcf46c58ea2ca3cf0002c012021c"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_msgs/4.9.1-1"]
+commit = "4ea26e854ec1858065f984a58b4274d9b1d1235d"
+seen = "2026-12-20"
+
+[tags."release/humble/diagnostic_msgs/4.9.2-1"]
+commit = "7d02becd2d5b80597e33f79421c2d1616a381e0b"
+seen = "2026-12-20"
+
+[tags."release/humble/geometry_msgs/4.2.1-2"]
+commit = "6628980bb5ed510c6720530eb767c5994ba0598d"
+seen = "2026-12-20"
+
+[tags."release/humble/geometry_msgs/4.2.2-1"]
+commit = "1cf8484038e8eb62795f342751cea7db9dc384d9"
+seen = "2026-12-20"
+
+[tags."release/humble/geometry_msgs/4.2.3-1"]
+commit = "797aa22919f7fd12f907f921f5e013ef452b9243"
+seen = "2026-12-20"
+
+[tags."release/humble/geometry_msgs/4.2.4-1"]
+commit = "5d5e76a497cf8afff478122e6fc0829bf001ccac"
+seen = "2026-12-20"
+
+[tags."release/humble/geometry_msgs/4.8.0-1"]
+commit = "c60710c2ade4a1d235d149953d8e8abe626395a5"
+seen = "2026-12-20"
+
+[tags."release/humble/geometry_msgs/4.9.0-1"]
+commit = "ae841579b62e1b277eb4b90c66e947573f207da0"
+seen = "2026-12-20"
+
+[tags."release/humble/geometry_msgs/4.9.1-1"]
+commit = "e3310ce59088046cfbb397273694a3a7e8b1a154"
+seen = "2026-12-20"
+
+[tags."release/humble/geometry_msgs/4.9.2-1"]
+commit = "d9196023b314d9c95fbbcf7d26951e43a558051d"
+seen = "2026-12-20"
+
+[tags."release/humble/nav_msgs/4.2.1-2"]
+commit = "47dfcdeaf1cd636fb05ce99a2fab53c66099ebd2"
+seen = "2026-12-20"
+
+[tags."release/humble/nav_msgs/4.2.2-1"]
+commit = "537f86e1aac32ed1d9971fcdec49d44b0fa46fff"
+seen = "2026-12-20"
+
+[tags."release/humble/nav_msgs/4.2.3-1"]
+commit = "1aa30001c0fde78d424339a49ce71b651e16e2d0"
+seen = "2026-12-20"
+
+[tags."release/humble/nav_msgs/4.2.4-1"]
+commit = "b9d95790457216030e8170763edf0a2af7c38304"
+seen = "2026-12-20"
+
+[tags."release/humble/nav_msgs/4.8.0-1"]
+commit = "1b6ca23e5c700f1b0eb95d5e6749f1e3a8dd8a51"
+seen = "2026-12-20"
+
+[tags."release/humble/nav_msgs/4.9.0-1"]
+commit = "133de895a0ee68431ad4a0de5a6c71858799269d"
+seen = "2026-12-20"
+
+[tags."release/humble/nav_msgs/4.9.1-1"]
+commit = "278be2ed5dc88669ce75de3f333f80c65e90004e"
+seen = "2026-12-20"
+
+[tags."release/humble/nav_msgs/4.9.2-1"]
+commit = "aae990d1104ae7699daf3688112daf073093325d"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs/4.2.1-2"]
+commit = "d76fa33a0d824deb1e5a7a2df5b39fb9bef8c51d"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs/4.2.2-1"]
+commit = "3d781b968a9dfd176ebffff58dc8879742531127"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs/4.2.3-1"]
+commit = "d3b031085485d4d1bfecb3d8995a0a69572d8b2a"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs/4.2.4-1"]
+commit = "c3efbd1121a5dfae2e5e897ff348fac213cb3131"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs/4.8.0-1"]
+commit = "22bb723d3c7c5bb7ee9322da853ce7a386a18e0b"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs/4.9.0-1"]
+commit = "6dbf8ff932a9d22ba662d26c89721c303cea172f"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs/4.9.1-1"]
+commit = "15b2f3007151a8522a2acc07741b840e4f6b2e4a"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs/4.9.2-1"]
+commit = "a58c5b4bfa2e91dd9e276bccf6399fc8031078a8"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs_py/4.2.1-2"]
+commit = "94c42c83c7be9bc429ad33967197a76a0b8d43e4"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs_py/4.2.2-1"]
+commit = "3d1af20a535485722ed824d74110dbef17f73075"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs_py/4.2.3-1"]
+commit = "338d991bec8d410afba887c242830bb636732e50"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs_py/4.2.4-1"]
+commit = "fd2bd56232f069feb0ec752d43b8758cc5d16821"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs_py/4.8.0-1"]
+commit = "4274a5343a47cdcf309f2aa7df1b068d5bebaf0c"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs_py/4.9.0-1"]
+commit = "fd082cd05e506290ffbd32f99ac3408880007e5a"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs_py/4.9.1-1"]
+commit = "72ef0f4ebfe9255a80fb85f0e198a4c22e00f2ad"
+seen = "2026-12-20"
+
+[tags."release/humble/sensor_msgs_py/4.9.2-1"]
+commit = "11522550f3e4afd07cec05297f0e7d5d7b952d4b"
+seen = "2026-12-20"
+
+[tags."release/humble/shape_msgs/4.2.1-2"]
+commit = "ad2d9a38a7d9967f24d444c124b1c88593043802"
+seen = "2026-12-20"
+
+[tags."release/humble/shape_msgs/4.2.2-1"]
+commit = "30a5478e1a66d257d0ee5f4d33fdb6536f106841"
+seen = "2026-12-20"
+
+[tags."release/humble/shape_msgs/4.2.3-1"]
+commit = "2bd5621859f130ba8706d115d6fa0396329dd049"
+seen = "2026-12-20"
+
+[tags."release/humble/shape_msgs/4.2.4-1"]
+commit = "97a0902a8f3aec4d1d42c0ac3364cb39cc9c7728"
+seen = "2026-12-20"
+
+[tags."release/humble/shape_msgs/4.8.0-1"]
+commit = "0d073d7cc0364903249f95b42170e49c914e96cf"
+seen = "2026-12-20"
+
+[tags."release/humble/shape_msgs/4.9.0-1"]
+commit = "9bfc905ca7df01cb2056f2d06515593200706300"
+seen = "2026-12-20"
+
+[tags."release/humble/shape_msgs/4.9.1-1"]
+commit = "42b5929c277f711a628460a876cbf379481e7302"
+seen = "2026-12-20"
+
+[tags."release/humble/shape_msgs/4.9.2-1"]
+commit = "c7a7bba50387e287833f49bfc422cba1d39b0284"
+seen = "2026-12-20"
+
+[tags."release/humble/std_msgs/4.2.1-2"]
+commit = "114607bc5d597f121350a693f88a35b3bd717b75"
+seen = "2026-12-20"
+
+[tags."release/humble/std_msgs/4.2.2-1"]
+commit = "e19956b419bbb5142116b94ff7cdebc3a858b0a5"
+seen = "2026-12-20"
+
+[tags."release/humble/std_msgs/4.2.3-1"]
+commit = "2f5d021380f3714f367adfce298c1e8af72967b1"
+seen = "2026-12-20"
+
+[tags."release/humble/std_msgs/4.2.4-1"]
+commit = "0e7fd0e925dff00ec94de5712ca9b65f09dcf6f1"
+seen = "2026-12-20"
+
+[tags."release/humble/std_msgs/4.8.0-1"]
+commit = "4a720d6369a86a93ea6c050b080b3e389c4366e5"
+seen = "2026-12-20"
+
+[tags."release/humble/std_msgs/4.9.0-1"]
+commit = "43c9941be81302592479e45d1ba5db877e61a477"
+seen = "2026-12-20"
+
+[tags."release/humble/std_msgs/4.9.1-1"]
+commit = "8a0c0bef9c2ec1c1145be93966a0675a96ed91ec"
+seen = "2026-12-20"
+
+[tags."release/humble/std_msgs/4.9.2-1"]
+commit = "1b8580e354bc2aad3392166a2212f9998905d761"
+seen = "2026-12-20"
+
+[tags."release/humble/std_srvs/4.2.1-2"]
+commit = "0f142e68bee6cce3d1976a66e4675c553fb2c2a1"
+seen = "2026-12-20"
+
+[tags."release/humble/std_srvs/4.2.2-1"]
+commit = "6323417c2bdf615137a29dda05bdc0fbde4fc8e7"
+seen = "2026-12-20"
+
+[tags."release/humble/std_srvs/4.2.3-1"]
+commit = "be8e6e81ebf29d2c91f85223766780c16e37be10"
+seen = "2026-12-20"
+
+[tags."release/humble/std_srvs/4.2.4-1"]
+commit = "a0cc6a28fcf25449556885b85c3adbc7d4f8443c"
+seen = "2026-12-20"
+
+[tags."release/humble/std_srvs/4.8.0-1"]
+commit = "9501c08c5b6ba9d66cb90a15b66449feb898cb07"
+seen = "2026-12-20"
+
+[tags."release/humble/std_srvs/4.9.0-1"]
+commit = "be630e9dfde0e1827093c6213134ec8b87662461"
+seen = "2026-12-20"
+
+[tags."release/humble/std_srvs/4.9.1-1"]
+commit = "c3444a1dd346b1a63302fca9bd01b1ac205b850c"
+seen = "2026-12-20"
+
+[tags."release/humble/std_srvs/4.9.2-1"]
+commit = "24631d3a8c6685f5b59c58b04efb7a938598f4ea"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_msgs/4.2.1-2"]
+commit = "547395b027c0c6805e8ddf81fba3b0c7722e2369"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_msgs/4.2.2-1"]
+commit = "0b26210e108520765f20de0a32ed92046f02e926"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_msgs/4.2.3-1"]
+commit = "c180f785c084c3ffd2cab12855721f4a45d6480e"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_msgs/4.2.4-1"]
+commit = "645a1c75ab6da3718df296ab02ad76f78488ec10"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_msgs/4.8.0-1"]
+commit = "9bb325c1eaea189ee76672be180d60c1c6f240c2"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_msgs/4.9.0-1"]
+commit = "fd3d3ca7adf79d77c252dc1c3e5c3f01a2e06cdc"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_msgs/4.9.1-1"]
+commit = "f6e83a3ece7bd20f719f7d0011712285d42f1135"
+seen = "2026-12-20"
+
+[tags."release/humble/stereo_msgs/4.9.2-1"]
+commit = "48c65537cdaf8bc7764d042458695c6b5c6c07bb"
+seen = "2026-12-20"
+
+[tags."release/humble/trajectory_msgs/4.2.1-2"]
+commit = "fede3aa149353552b1d55fdbb049baa4736bfea5"
+seen = "2026-12-20"
+
+[tags."release/humble/trajectory_msgs/4.2.2-1"]
+commit = "29f88cba37b73e802283aa67d617b79e7dad4575"
+seen = "2026-12-20"
+
+[tags."release/humble/trajectory_msgs/4.2.3-1"]
+commit = "aac5ddc02b777ae9d1da12112f84b43dbe1f176c"
+seen = "2026-12-20"
+
+[tags."release/humble/trajectory_msgs/4.2.4-1"]
+commit = "25fd27cc6224dbee72d489d536aa6075acea31cc"
+seen = "2026-12-20"
+
+[tags."release/humble/trajectory_msgs/4.8.0-1"]
+commit = "1703e0dcb868ea159dc0f5f87b28836f644b68c4"
+seen = "2026-12-20"
+
+[tags."release/humble/trajectory_msgs/4.9.0-1"]
+commit = "63cdcda1a8e5ee6854797c971e38fdad3a243dea"
+seen = "2026-12-20"
+
+[tags."release/humble/trajectory_msgs/4.9.1-1"]
+commit = "aee79eeec4e22d3d7c595e2ff24016018528f38f"
+seen = "2026-12-20"
+
+[tags."release/humble/trajectory_msgs/4.9.2-1"]
+commit = "3690b359de26951dbb50acbb60bd23288dc2dd21"
+seen = "2026-12-20"
+
+[tags."release/humble/visualization_msgs/4.2.1-2"]
+commit = "7cac5df3fd0174aecc605906066770fe4f6d3589"
+seen = "2026-12-20"
+
+[tags."release/humble/visualization_msgs/4.2.2-1"]
+commit = "6ad907e4beef596800b992179fdc3ace28f5ec44"
+seen = "2026-12-20"
+
+[tags."release/humble/visualization_msgs/4.2.3-1"]
+commit = "9ccb0ba5c5ec775f58a774ff177af1a11e155db0"
+seen = "2026-12-20"
+
+[tags."release/humble/visualization_msgs/4.2.4-1"]
+commit = "8c3f8aabdb0a64c94e5f5b52adff8f2b3cb5878e"
+seen = "2026-12-20"
+
+[tags."release/humble/visualization_msgs/4.8.0-1"]
+commit = "dcd437d4a9c70e523ef3ea6009cedd6bef1a5d1a"
+seen = "2026-12-20"
+
+[tags."release/humble/visualization_msgs/4.9.0-1"]
+commit = "1efc4e396d27204bc31c73dd3c5478101f1612f6"
+seen = "2026-12-20"
+
+[tags."release/humble/visualization_msgs/4.9.1-1"]
+commit = "2c6d14e5add7682e94b75cf0bd3816a57d8c8907"
+seen = "2026-12-20"
+
+[tags."release/humble/visualization_msgs/4.9.2-1"]
+commit = "7baa152c8f82aeb555884a20cfddb7632414d49b"
+seen = "2026-12-20"

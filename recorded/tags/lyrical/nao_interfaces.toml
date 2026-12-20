@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/nao_interfaces-release.git"
+
+[tags."release/lyrical/nao_command_msgs/1.0.0-4"]
+commit = "f3e1b13bab53b918b526e31f5caec3ca2fa959b6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/nao_sensor_msgs/1.0.0-4"]
+commit = "c37a996fa798ca7430df92227c6b88640ae5106a"
+seen = "2026-12-20"

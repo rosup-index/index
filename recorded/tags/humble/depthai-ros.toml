@@ -1,0 +1,745 @@
+url = "https://github.com/luxonis/depthai-ros-release.git"
+
+[tags."release/humble/depthai-ros/2.10.0-1"]
+commit = "65d960f1ffde08177b9dfc1f73d173ea5f103f15"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.10.1-1"]
+commit = "b8dbbc1e7566e4eebc1153a61c71d285005fb874"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.10.2-1"]
+commit = "6c9730283f92a8de773b9ae46bf332cf90c4e860"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.10.3-1"]
+commit = "2e83e2e753ee68491f4c20720405c65a42f0e746"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.10.4-1"]
+commit = "e80483404a698fd1327c244cb8c1e3815bf4a535"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.10.5-1"]
+commit = "b4a8bb6a56da7e2b0f93112b2a6b199b56bcb869"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.11.0-1"]
+commit = "2325adaa83b609756a07e4dee59c42451600e4e2"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.11.2-1"]
+commit = "07a6967187dbf81b7eb18d6b9184306a16bbdd09"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.12.0-1"]
+commit = "788b45dda414e7b3ee3cf3e86fbd14ee80793a8b"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.12.1-1"]
+commit = "50e7d42fb67b0a3e747efb4e4a4172b31c39ab30"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.12.2-1"]
+commit = "ca34ba6c3f026cbb5caaaaf9bde7b33591cc31c7"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.5.1-1"]
+commit = "ce58745d44a0acaa1fa87fd35bc6fcdf8481d659"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.5.2-1"]
+commit = "c261f59d036d448db0ccae952a9186337b44c4a7"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.5.3-1"]
+commit = "d5747cdadf9b95eeb4d30c69d3325c11077d234e"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.6.1-1"]
+commit = "60ae3c7413d6b11409f63391953f415f1fc8a0b3"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.6.2-1"]
+commit = "90b54aff8e5569c84a9e1da7be37907e42bbbed8"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.6.3-1"]
+commit = "fa159a4c526b0236ab8edbe20d831c66792a3a8e"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.6.4-1"]
+commit = "19e258b157861ae02c6052e7eacb021e6228fb48"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.7.0-1"]
+commit = "5905c8b8242d9ee57c7b4a12e7d9c03c8954d79e"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.7.1-1"]
+commit = "5740c1299efb587ed5de1254e034f2d713427f7d"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.7.2-1"]
+commit = "36704088bf79b1bbe4468ae061109f83f8d8eef5"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.7.3-1"]
+commit = "8ad057df0c2372c46efb53105f4eac28464498fb"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.7.4-1"]
+commit = "a4d15acc9f5a85e714d0504cf7a3d885a65b6e79"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.7.5-1"]
+commit = "cdd2070491c87e83128c60631feebf3e700e084a"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.8.0-1"]
+commit = "c0f6ed2f75c2a53eac7eec3682633c3da706d14d"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.8.1-1"]
+commit = "c0660b91886af730026341988d92ee915f1f301a"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.8.1-2"]
+commit = "3d40499c6280cb16ad88bf5ffb9377676fd40e00"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.8.2-1"]
+commit = "16cf1f4110322508667ec2a46e79d7c44e6b795b"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai-ros/2.9.0-1"]
+commit = "efff0ced5b6910083d205d2f4601863ee61258d0"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.10.0-1"]
+commit = "468a8db2f98e4b0032d715e5f4e916f4efea27e7"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.10.1-1"]
+commit = "d0c0ecbbfc4c2f8300fca058ee495c86ad4510bd"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.10.2-1"]
+commit = "a386709cd89de39d6fa27cf7c57be00787d9a74a"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.10.3-1"]
+commit = "551f3ec6a6c5fe621963553a151af38666a69e6c"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.10.4-1"]
+commit = "86e0e5c1b662d90c83ab9dc42bbd6798a7f84db1"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.10.5-1"]
+commit = "e6d18ebfbddac91d56340810db62ce5cfb391446"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.11.0-1"]
+commit = "b826738bc6f09f6a12d5a2b09afbf843c945944b"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.11.2-1"]
+commit = "8d21481687dd3e8ab0da3ae8480192fe10763c1f"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.12.0-1"]
+commit = "6a22133deafc114442011fd754d7f6ccbb1c520d"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.12.1-1"]
+commit = "a8f66d947268d0352728cecc8fcaf1cd80434839"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.12.2-1"]
+commit = "f1f69a75f0863a1e31f347d45147b4e108db54cc"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.5.1-1"]
+commit = "16d87be4b8e8ef5614c41e8d7d9850f7026af4af"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.5.2-1"]
+commit = "dd2231b88c001c8433fcaf6476e2d00c69ff77e0"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.5.3-1"]
+commit = "64c657d63d72da8e2454f80b3f923d91296bc4a7"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.6.1-1"]
+commit = "20ffc4dfc42ac0ec590644b191517a6757f64b38"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.6.2-1"]
+commit = "aa0035660db7244703682642fe0e5f7c935d32e9"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.6.3-1"]
+commit = "68872a1eaf2f5dcd99aa5d5184e052d5a39e986c"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.6.4-1"]
+commit = "74236468592ab21a6f8ded95b6f573d1c3140a48"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.7.0-1"]
+commit = "31012411019fd805dbefab14278c44f894f937bb"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.7.1-1"]
+commit = "39f0bf93d4e5d410bfb980640913d6bbbfb2c3aa"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.7.2-1"]
+commit = "a95cd18efc2fb26d062ad9bf1577e8bfa4a732cc"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.7.3-1"]
+commit = "fefd4694fdd5a33e462493f9b1905c67a05cccfe"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.7.4-1"]
+commit = "de809300537193abebee333b1be3d13d19db8fb9"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.7.5-1"]
+commit = "62eacec334ec0e5292b2ee1b12eb2e15adabbb73"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.8.0-1"]
+commit = "79ceadc3d204df447f9828d3e8cbf22bfe2a8c07"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.8.1-1"]
+commit = "7a9fb57c27a30b04a46ccc84d151064846cfaff8"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.8.1-2"]
+commit = "b0dc375015947f251f169ac2a48d5f6b034125b6"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.8.2-1"]
+commit = "a97347a8f206b7aaf0ec3f6a8cd4279b3e10bfb7"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_bridge/2.9.0-1"]
+commit = "244454421b47523a129499cf25d030387320f7c9"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.10.0-1"]
+commit = "9e2f93a5f308dd8d31cbe47d9320c73be35eccf3"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.10.1-1"]
+commit = "8cb13930a56cf83f47bd60b58b697c92018124fd"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.10.2-1"]
+commit = "9908c4d5c416a328b5bc869543d9211200f5a0f8"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.10.3-1"]
+commit = "ece3caa4c3ce51bcea7ff29726984194d797a2c3"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.10.4-1"]
+commit = "521f6e17ed54c09bd46c90da5767c552090d8638"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.10.5-1"]
+commit = "58cf3b1a8a38746c9834fa538980e070857827f3"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.11.0-1"]
+commit = "4c33a70c34eaf6835cd63069c53e42ca9e192708"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.11.2-1"]
+commit = "b30523b45338a2576a4e908cf57e356d2d3a07bd"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.12.0-1"]
+commit = "a0f647d772e2166c4be4c73728bb76632b13be1e"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.12.1-1"]
+commit = "4f9ceb961211a29bbaae3bb6e9d7bf10969e8074"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.12.2-1"]
+commit = "657c3f21d89fa5cf1e5738b0868af8ff9e9b1f7f"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.7.0-1"]
+commit = "470b369c1f62bff0306e491004f5720a5696044b"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.7.1-1"]
+commit = "e144f2edf51ba65d551f27b4e6f297f7529df04b"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.7.2-1"]
+commit = "982c5acc841eef62557681fb2050012b226e7eb8"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.7.3-1"]
+commit = "33c0b1825d7f0d53d33d5675fa63a653b80e1ad8"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.7.4-1"]
+commit = "7f3a0984bc8cbc9e9845090b6b3217a56f1e95c0"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.7.5-1"]
+commit = "16e4b1912f97279302fa0332bdae520951474802"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.8.0-1"]
+commit = "971fdbfbe8e30fb8a388b4f914fff78d6355590c"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.8.1-1"]
+commit = "87b3ec5c658356ddb7cf856113141e0e3e5301dd"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.8.1-2"]
+commit = "e6e64987dbbe2fbd0409f572a9f6b9fef2968567"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.8.2-1"]
+commit = "5fa3ae6172c4dd8c7c422541a016d22adbafbd6b"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_descriptions/2.9.0-1"]
+commit = "3f33f92593b00215e907f0dd2a2416f7f2c1f906"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.10.0-1"]
+commit = "eea37caa035e53f8e02de82b6afc3f0406170492"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.10.1-1"]
+commit = "49da22bd4670e4796705de7c1e6423f72221c15e"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.10.2-1"]
+commit = "d79868339c3273a62a81f3a44804d47f9f6243d4"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.10.3-1"]
+commit = "fcd62dffe2bec891c15dd909bd4b1ef1c386671c"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.10.4-1"]
+commit = "31fb80b15fbd4063709d7b3d6b7a87edf2284469"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.10.5-1"]
+commit = "04b4495f62531a18f944868b881fcc2bd70e5066"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.11.0-1"]
+commit = "17f8dd277339d27422215cebc6b7963eb9d8f34c"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.11.2-1"]
+commit = "cdc262e9f7ba0a0e7dc1fc37bdd4c268bcf52774"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.12.0-1"]
+commit = "849ea2a1d29f278923395b9c2558a23467af2d59"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.12.1-1"]
+commit = "37c1b82f13c03b806183ecfc8df07ede39b6da68"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.12.2-1"]
+commit = "ac49824034b4917c281107f29058371e722948d1"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.5.1-1"]
+commit = "9d98ecf62fb61a2ebbeddb3bdbd449a91fa308c2"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.5.2-1"]
+commit = "f76b5a0668bac199c613509bebb4c6a8e6dd8350"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.5.3-1"]
+commit = "c249fa313e4ee8d180cdb6c5bf21ae93e834e404"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.6.1-1"]
+commit = "b91e1dd791a16a179eb94183b48f003ae7ab1e7c"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.6.2-1"]
+commit = "59793f20ff25a2f5e4b8e724a8d32616617f4ff8"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.6.3-1"]
+commit = "02db708e017494a1e8b516fe884f246eff8dda02"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.6.4-1"]
+commit = "901b7e110d5aa36177a90aa28f5de4260157c1d9"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.7.0-1"]
+commit = "52a4c1542ea1dc0ee5bbd939c36abec4969a8408"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.7.1-1"]
+commit = "12a3a766159d516fb0517005e88f8f6609c2b290"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.7.2-1"]
+commit = "026a69cfbcbeb3bdb701b95faf4d52acf454f62c"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.7.3-1"]
+commit = "438dc1cbbb78d7bcdfa810bf861f256ddd614fd5"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.7.4-1"]
+commit = "83346a6819c64bd2fa61564d3561619e5d31cc13"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.7.5-1"]
+commit = "869173187ff37ae5a90faab0508038271ed9a162"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.8.0-1"]
+commit = "02e7198cdbe3d4a337b0415d76d6835712184d9e"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.8.1-1"]
+commit = "b338b282a14e029c316c2fc434e72ab39a1331da"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.8.1-2"]
+commit = "a0ae5a0025492c57b0bddbabaec812d78c52ae4c"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.8.2-1"]
+commit = "817db60c62f68e28d84d7c0d2c0827a5261d1ee0"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_examples/2.9.0-1"]
+commit = "6d5a7fc9fdb7d0cf7b812b87dccec597e37edf0c"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.10.0-1"]
+commit = "190fe63b150103b1ed93d37608ec5e616852908e"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.10.1-1"]
+commit = "f1807d65bcdd8810c9c1a58e7cbd98d6811bc009"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.10.2-1"]
+commit = "c2505e4bd6e8459075e049702090f5871c0b2f40"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.10.3-1"]
+commit = "a4ebe0cdc8ef5d8beeee3be6d2f038d2102e0dfb"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.10.4-1"]
+commit = "595745f8236edc45d0e5b39431af43cac54c084b"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.10.5-1"]
+commit = "2e3a157a4bac0c7b85d68f373f318f447dbd61c0"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.11.0-1"]
+commit = "7b31795677cef4fbbb34a9b49e3035b6606ee348"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.11.2-1"]
+commit = "c6f246e9808ef56001bae752896bea2ac1482d62"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.12.0-1"]
+commit = "9b861b4561742ff13f800c7921156aa1c1425f30"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.12.1-1"]
+commit = "79a2d453004ec78f2fdb27600454342e8a59c729"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.12.2-1"]
+commit = "476af551fd6b455b3e9fb341abd4a156965de2ca"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.7.0-1"]
+commit = "e027ae4f3e327679a8a923212e3ff40f2a50f4a6"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.7.1-1"]
+commit = "c8cf6562378ddfd9b1b604a15367a6db78d44e01"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.7.2-1"]
+commit = "eef99bccb96d3d35970405c20b924fdc183e6f0d"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.7.3-1"]
+commit = "3f2a7b4f415610548ac3a60eea6d391890830bfa"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.7.4-1"]
+commit = "673da1383028ad15d034a0260a4857e6c85d91bc"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.7.5-1"]
+commit = "ca30e8577bd176c5b34524e0dbe7d2873ef37269"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.8.0-1"]
+commit = "acba954076e66622c876d0cfa1519008d3b1514c"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.8.1-1"]
+commit = "c0804016a00a7f8551c195e94aeee40fbfd06e61"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.8.1-2"]
+commit = "4ee4d71bef32ec3f0d7b4254e305a0e8e0eb9a1e"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.8.2-1"]
+commit = "d6f26c38aabb70c97b89e730db0d6206e6baf8ec"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_filters/2.9.0-1"]
+commit = "5b430bbabcfde790e5c0a9198f1d751c73d50762"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.10.0-1"]
+commit = "48ce206c4753b3629d5c7dba6352e1e0c2cfcab7"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.10.1-1"]
+commit = "112b2c1d8bbb48740aed67daa84234dbba9f2583"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.10.2-1"]
+commit = "aeace3b7bdd0367d9399168fc94d33d4f14e25c3"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.10.3-1"]
+commit = "1155b4f9c2e9a4406f88c06d403bd430ad19ceef"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.10.4-1"]
+commit = "3dba425eca813693f63373f501846656ef8cd423"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.10.5-1"]
+commit = "2080b2c5f560b6b50ed46bbf546675f802bc2547"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.11.0-1"]
+commit = "0deb7a0071a37419bdf5a49108440043309b11c0"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.11.2-1"]
+commit = "cccf31986a98465b7bb3fb91dfdf2a334713db87"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.12.0-1"]
+commit = "716fa3b2beafa72294ef418f33403683dc4f5a6f"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.12.1-1"]
+commit = "5a0408af058395bdc26de6e465e550aad9b26d35"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.12.2-1"]
+commit = "4e4a25bf37ee635a000b446bba51ced0f5b80b43"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.6.1-1"]
+commit = "b187e06695420f37028a9b06bb7ff9a437d963a6"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.6.2-1"]
+commit = "3b16eb0fbfe43fe51f99c65aad37d4bcfc482d48"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.6.3-1"]
+commit = "17d9032454fc558ac51c58528f61b7a2380e82d5"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.6.4-1"]
+commit = "b51bd9314ad8d96fbe47a863f1f60b3d7e031e94"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.7.0-1"]
+commit = "7d9c2b1c86519d121dfb849bdfb2e0bd8d87ea53"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.7.1-1"]
+commit = "87bb73e2d7e07f9d1c8b90d2834046f11833f8c2"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.7.2-1"]
+commit = "4a53066094b672bf12c24672e19bd8e75b879bfd"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.7.3-1"]
+commit = "ad9e2378388ff553901231786fa8205c8f296c81"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.7.4-1"]
+commit = "6fa71316cc385d79bfd238162d0855782ee654ec"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.7.5-1"]
+commit = "ad25599dd454ce7c1676974f0a7f94206fb914c6"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.8.0-1"]
+commit = "7a3ee9a7bdc6c8b22550cf06de2336116a9c9d2f"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.8.1-1"]
+commit = "7bff4f7feb395f5549eefaedc7f2098318101a9f"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.8.1-2"]
+commit = "d1ad9b098939a12e61cb993d6e2332b7b25902fb"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.8.2-1"]
+commit = "e3ee38fafb3825b3b914a988d40481b459837089"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_driver/2.9.0-1"]
+commit = "10d71b86477217caa796fe92a5bc3579782d17d6"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.10.0-1"]
+commit = "1953529aad4beb137aff16e6a444c245e5b6bfb3"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.10.1-1"]
+commit = "ba8724d120691dc4ca62b5cbfef58534c4803806"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.10.2-1"]
+commit = "a90b1faac88c06ee0dba68bedaa175cc2048ffc0"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.10.3-1"]
+commit = "49df0824bca62c871cfdd94696acdcaacced08cd"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.10.4-1"]
+commit = "3f02a540422df18574acedda859156481e82967e"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.10.5-1"]
+commit = "792d65d4b6d21c41333b25b968ad72faaa9969b8"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.11.0-1"]
+commit = "0f60fa9eed2843d5211f66217385a40fc1416637"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.11.2-1"]
+commit = "b15e1d3f30cdd747672578ff91d4e8ce92c02bd5"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.12.0-1"]
+commit = "d060089e766215f1815d1df62ca6e3d3068f97f4"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.12.1-1"]
+commit = "7a35a5f4e0195916881a301957130d118c83bb24"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.12.2-1"]
+commit = "a2f316a2a72a23ec99e8ff0275c13abf22799638"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.5.1-1"]
+commit = "cfe1cfdea4d991aa50437c8648effb73c6c880a9"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.5.2-1"]
+commit = "f3b5eb43b979c5e7d7f5098753fa1fe81e6108a1"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.5.3-1"]
+commit = "24d302157a98309ef42d09d3abdd68888c81b615"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.6.1-1"]
+commit = "740abaf32a02e7879f98987ce8792768f6468729"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.6.2-1"]
+commit = "40f635e9440637f5ce77cd45a5cf646bc1c52dda"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.6.3-1"]
+commit = "58eb13a672239d87f571fb69bb9d6c7eb21eb7db"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.6.4-1"]
+commit = "bd6d85aff86ca96b4899ec391a1b24415d0f6096"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.7.0-1"]
+commit = "c9b818a109ec0c8758e356dd197906b9f7f38666"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.7.1-1"]
+commit = "c7ad190b924989dd6b06992d404a2a39d0694a87"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.7.2-1"]
+commit = "4709f165e2b5338aa3c56e65234e15496832208e"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.7.3-1"]
+commit = "2973fabadb0a6a3021f40cb124766fc5e184d8e0"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.7.4-1"]
+commit = "c77f2dc53b3e042679b8473cefdce614d27e0fa7"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.7.5-1"]
+commit = "61bed124e5c0e384f831e337895167a144cf28f8"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.8.0-1"]
+commit = "0fd3a58f6a1fe36fed021800d999e595af1a381b"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.8.1-1"]
+commit = "60378117951d0079157a91d802012e7e4780292f"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.8.1-2"]
+commit = "9d3fea087262a35dd2a3e2569d51e2ed941702a0"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.8.2-1"]
+commit = "024e8917f8d8d4e187f690cb90d14cf1ddeb2838"
+seen = "2026-12-20"
+
+[tags."release/humble/depthai_ros_msgs/2.9.0-1"]
+commit = "4478bb4e047eb792c515907dd66ac51fdf0cb268"
+seen = "2026-12-20"

@@ -1,0 +1,25 @@
+url = "https://github.com/clearpath-gbp/puma_motor_driver-release.git"
+
+[tags."release/humble/clearpath_socketcan_interface/1.0.0-1"]
+commit = "2c0f00c1b1cdabd101827ed30eba79def7caf529"
+seen = "2026-12-20"
+
+[tags."release/humble/clearpath_socketcan_interface/1.0.1-1"]
+commit = "b7da478beb861fed1e2e420fb257c93ac25bb844"
+seen = "2026-12-20"
+
+[tags."release/humble/puma_motor_driver/1.0.0-1"]
+commit = "af42312035faa8478cd15fc928a8841ad361e49a"
+seen = "2026-12-20"
+
+[tags."release/humble/puma_motor_driver/1.0.1-1"]
+commit = "dd40b72a1061a81a97e357f11627185b0b97aa42"
+seen = "2026-12-20"
+
+[tags."release/humble/puma_motor_msgs/1.0.0-1"]
+commit = "60f65aa8fa978c8cb5ff7467dc497478466d5d23"
+seen = "2026-12-20"
+
+[tags."release/humble/puma_motor_msgs/1.0.1-1"]
+commit = "81149b119b5c336f38006a812d647a790664a20a"
+seen = "2026-12-20"

@@ -1,0 +1,213 @@
+url = "https://github.com/ros2-gbp/urdf-release.git"
+
+[tags."release/rolling/urdf/2.10.0-1"]
+commit = "675f56764d0c97b46c78dc83f239df0cac79ff85"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.10.0-2"]
+commit = "be090a29d04347d3c527979e55f0bbf4d0d683cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.11.0-1"]
+commit = "42777195449dde904947760cf708586706d4d955"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.12.0-1"]
+commit = "36871dcd5a47d953a281ba3d54d41a8d102e1acc"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.12.1-1"]
+commit = "14d3af7b618363e1539359b235e20a78e418c8c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.12.2-1"]
+commit = "d046181fec6f538fe054f6b96c6f94c6cb432601"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.13.0-1"]
+commit = "f8d32f02032e355ac42eed1482453ccf19b73fca"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.13.0-2"]
+commit = "dfd64b7935e443230bbff67eda615eb629d1c9cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.13.1-1"]
+commit = "408930409ba1aea13ad009986924d7249a4f8489"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.13.2-1"]
+commit = "9066af37df0451668c00b6e0fea880e67674da53"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.13.2-2"]
+commit = "d115dbffc87fb364490094ac12dabc9fb5f49ffb"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.14.0-1"]
+commit = "8c9336b5ab15dcee3c65ad9f78286bb65d4e52d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.14.1-1"]
+commit = "7c1314a4b682adfb735f667fe993a7da233e7c79"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.15.0-1"]
+commit = "cad4636102f660e5ff2ff5d3cfed7d21ec2b4f26"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.4.0-2"]
+commit = "7d1557ce7c0b378c24474cb7330010833bf0ec27"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.5.0-1"]
+commit = "3f05b52cfc4a55d1842af041d909ec57956b287e"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.5.1-1"]
+commit = "0cd246fba48bc850d0283b7b719c4f5d5958865c"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.5.2-1"]
+commit = "282ccf61e814536bdce2edb39897009451c40a33"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.5.3-1"]
+commit = "550df8678c0dc55bbd3f03d4413aaa8da2ce2fda"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.5.3-2"]
+commit = "fc2e46a9bedb0c1f88604cb2656c998f240f14bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.6.0-1"]
+commit = "453525c2f64c3f102a642331d8fbfa673eeb7992"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.7.0-1"]
+commit = "bac7b66fc4bf5139325d46dae4ae8b7fda558f25"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.8.0-1"]
+commit = "2020ec6655801fea365513fd21fd88055828ea15"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.8.1-1"]
+commit = "f25d01fdf268bac7852426eb91172987c7f81025"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.8.2-1"]
+commit = "68795e6ffe5b16180f3e66b2a39c5ec6c03ed99c"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.8.2-2"]
+commit = "bf03d45fa4d4e108f197ac9ea0d03316fb47bcc3"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf/2.9.0-1"]
+commit = "1221bf59ca3af54850f75869eee94e095daa2837"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.10.0-1"]
+commit = "a75a2b4a79259c5a14fc6594017ade8149829bdf"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.10.0-2"]
+commit = "a810342684fc5a3a83f2f4411fd993abc1eef65a"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.11.0-1"]
+commit = "419c6c4e63e3ba0c02e388532e9ba917298f5c29"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.12.0-1"]
+commit = "dad41adcdb0eb1dabc8a2ff43909f5107bc3e37e"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.12.1-1"]
+commit = "b20790605b723175c249ab84a09d9b779faa403e"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.12.2-1"]
+commit = "86b3ae8cd192ff999428c49e4ee0a5f9ef01c874"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.13.0-1"]
+commit = "cdaeccbc95753514adf9034cd88bfaa12b704575"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.13.0-2"]
+commit = "3aa8be54a27f430d645d00357e2b5e416aec4725"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.13.1-1"]
+commit = "f9b5ae9208ea119965bb491a447de3a033cb194a"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.13.2-1"]
+commit = "2153b4c0a1a1ba6727221b1c8af2ca6a07d2f317"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.13.2-2"]
+commit = "3af6f0eb03333905049d4b0e1b26e7388feda36e"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.14.0-1"]
+commit = "93ec62635a263709fdfe326de3b6d4890caedb1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.14.1-1"]
+commit = "23cdb5fda72b1eaa6657bace3f389f409571387d"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.15.0-1"]
+commit = "c97cd173f7cf3ce54cae6184b7188705f8ac07a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.5.0-1"]
+commit = "5ce8e06aa5dd7ab51458399d4beec1a30133d78c"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.5.1-1"]
+commit = "68f8f8febb12208b9930a77b2b55cb30174ec5cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.5.2-1"]
+commit = "308d53a0f63f05e4ce94f5fe15b735e7f29ad349"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.5.3-1"]
+commit = "14368c5073f43fb199f8d4db351c53732d3783bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.5.3-2"]
+commit = "58d1a57810a49f27be335a4f60218fb1dd656969"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.6.0-1"]
+commit = "4e89500c940f2cfc29ce98609d84c133c050adf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.7.0-1"]
+commit = "47fae5b6f6fc82024d3627401b115556638e9d94"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.8.0-1"]
+commit = "20537edf2885fab41e18a64cf7bca2559ea89a47"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.8.1-1"]
+commit = "d79c8e3808c0e7dd2e3ad300c2ede26bbba8c79e"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.8.2-1"]
+commit = "6e5f018c8fcfd6603c40fe1d623f8c2bce17a569"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.8.2-2"]
+commit = "8f826e761f5f5a5ee69191a27134d2bf77e7acf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.9.0-1"]
+commit = "de18f937b59dca6815fa5a64c8e22d05c61799fd"
+seen = "2026-12-20"

@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/urdf-release.git"
+
+[tags."release/humble/urdf/2.6.0-2"]
+commit = "491b263ce81ff79135003ffb74dbb88db80501b6"
+seen = "2026-12-20"
+
+[tags."release/humble/urdf/2.6.1-1"]
+commit = "dec26030c83abefe2dad07a002b4225fafdf0ad9"
+seen = "2026-12-20"
+
+[tags."release/humble/urdf_parser_plugin/2.6.0-2"]
+commit = "ec11cfc4a436b162e092fb9486b3c055de5d93ea"
+seen = "2026-12-20"
+
+[tags."release/humble/urdf_parser_plugin/2.6.1-1"]
+commit = "42aa79989161ac2796ed490ef687206dd2e39652"
+seen = "2026-12-20"

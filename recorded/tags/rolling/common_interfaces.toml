@@ -1,0 +1,2641 @@
+url = "https://github.com/ros2-gbp/common_interfaces-release.git"
+
+[tags."release/rolling/actionlib_msgs/2.0.1-2"]
+commit = "cec2b1400579ea0caed5bce4abc793e82ca54b34"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/2.1.0-1"]
+commit = "0f4b14ae3c2d60c54c64a67fca338742a1577ce2"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/2.2.0-1"]
+commit = "68bee52213713455355ab7c4e9b0cd8a8d1b344a"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/2.2.1-1"]
+commit = "80d9062983cc13e5a0f64b42b0b5a2b069e1d753"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/2.2.1-2"]
+commit = "258458d41ea1f28797e42f95ef186d5249f3f813"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/2.2.1-3"]
+commit = "c6e319fe68590831c0557c16ecf231688dc3370e"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/2.2.2-1"]
+commit = "4110daa7d4ad439d6a545eb70a43a095c5c0face"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/2.2.3-1"]
+commit = "1f2864ef5fe8d13ca7b5f6b9be76996327ef796e"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/2.3.0-1"]
+commit = "1639e9897e706f400c6de4e49fba08336c4cddcd"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/3.0.0-1"]
+commit = "cd81623afb0c008345901e6ac51b5db0860804be"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.0.0-1"]
+commit = "b2eb994464d2f4ed4ddce5019b0e2ad688bae548"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.0.0-2"]
+commit = "be1a8013d61ba5ba8fb7fa8c829d809eb72f6c96"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.1.0-1"]
+commit = "e5a1350110368423b491d68e1d6156ff04c54ef2"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.1.1-1"]
+commit = "0f164875827c501d262b6adf03efc5fb38c1837b"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.2.0-1"]
+commit = "1df5e3ec0e1bac512a5d375f2f224ab9b9ebd53d"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.2.1-1"]
+commit = "fde19d77873557148fbe9a8a2b80a236bbe68ecc"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.4.0-1"]
+commit = "f8ab2aa74fc681213f618ce1474a4b49a8c2dcf9"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.5.0-1"]
+commit = "e8b6e8ebbe900f27daf0ace27e06c17de4fa9731"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.6.0-1"]
+commit = "b51908761ed46af9e6eed04610e7cf861dedf2c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.6.1-1"]
+commit = "d10722198cd6501b1302c8af41479675bee46362"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.7.0-1"]
+commit = "600163d0e4be5fce95eef6dc3ca321ebf64bf6e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.7.0-2"]
+commit = "a147aa5f6be1a6417c710226614bd80141388412"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/4.7.0-3"]
+commit = "409470ee039702c35605372fd196b1ec89c8001e"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.0.0-1"]
+commit = "83ac1ada27506e75162ea02e68a6776dc5d4fe69"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.1.0-1"]
+commit = "79411dbd1608304a131cee84e44203fefbc71d5a"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.2.0-1"]
+commit = "15a51ac6af780bfed508ef54fdfa77228f7470fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.2.1-1"]
+commit = "4b4284a2d2576bf6e2cf3188621282eb573915d5"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.2.2-1"]
+commit = "f5106f4b5e21128d41c335246e7317d30eb1e5ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.3.0-1"]
+commit = "da464dda8deeb65eabe4d819defa53f16e96443d"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.3.0-2"]
+commit = "baa42cdb32732b83ffb57579b4b7b340ab921c6e"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.3.1-1"]
+commit = "9501140317515494b2bdf721343c8d32f348a4a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.3.2-1"]
+commit = "9010a78ecad55dedfe390b44e9c88bbf20c2dde3"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.3.3-1"]
+commit = "1120d538ef146a494dc747a2a861634926d86205"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.3.4-1"]
+commit = "53e3485d5645505704190578d977b78a3a67c866"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.4.0-1"]
+commit = "80eee6a998754dc57bd2ec104d19797cadc88e38"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.4.1-1"]
+commit = "f5035948dce2ee364ae95ec431dcd3523e4b2b56"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.4.2-1"]
+commit = "786522906847491da603dd66c5b1d37bd488fea4"
+seen = "2026-12-20"
+
+[tags."release/rolling/actionlib_msgs/5.5.0-1"]
+commit = "535647d354f1294e98c687170ce7aae82b853902"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/2.0.1-2"]
+commit = "026fc5195c9fa6017719366971230311f28f5464"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/2.1.0-1"]
+commit = "027b492c3d35f7e74db8b1f73e5e8d3fa6723ab0"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/2.2.0-1"]
+commit = "d33f16a0bdad40edda3fa9d977a042fed299584b"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/2.2.1-1"]
+commit = "026422a918331b1f827466f75a3c66b9c9194e8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/2.2.1-2"]
+commit = "e4622192a92bb3771c45f81320f66a46e9b342e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/2.2.1-3"]
+commit = "dd9628d2dd279f790d0f0c53ddba7bc4cd2c033c"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/2.2.2-1"]
+commit = "fd69f38904d29ffbebe5f750f7f5ea0370989c29"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/2.2.3-1"]
+commit = "f6b3bcb1ec515cccc7b590e84719e7047245e319"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/2.3.0-1"]
+commit = "5a4b94d3013faeb956f3c179ca2fed92684d8bde"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/3.0.0-1"]
+commit = "dbbd382dc946bb083f439282b6fe0af5bed27e7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.0.0-1"]
+commit = "d016b9f61fc6c8fa43cf93de967661c548499184"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.0.0-2"]
+commit = "b5eb3e5adcdb2fe8561597f0829e3b822b8d35a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.1.0-1"]
+commit = "2d93ad788d8c31d5b5b18eeac34a2f1b7cb13a25"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.1.1-1"]
+commit = "f5e94a20ba025c788161e1ed47d7e493625c3800"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.2.0-1"]
+commit = "8077a500b02bff040cc1f129931f1f283b184465"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.2.1-1"]
+commit = "b91028323a3643088aaa48e8f8947f661f517b87"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.4.0-1"]
+commit = "a77bfddeafd73f1327a202d6ab5a59d207fea1ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.5.0-1"]
+commit = "29d5b41b5b2979723e1c2ae3a1a5534deb3f01d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.6.0-1"]
+commit = "6a4725b0057ba497f873257bbe72d8daca4a0a99"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.6.1-1"]
+commit = "fe9907c9ed4eadc330e42e4a28f8dc4441714409"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.7.0-1"]
+commit = "1b9e6d43439ba3b57b7f22ebaa0abf6dc490dae1"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.7.0-2"]
+commit = "30f83f603513898676a2cbed499026e882133b9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/4.7.0-3"]
+commit = "10f1a33e573b10649cfcda58b5b42952833deee4"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.0.0-1"]
+commit = "a49289f6b70d4635f90e187e081ced442ac57924"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.1.0-1"]
+commit = "d512289b5d845de3ecbb59057b2addaca35071e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.10.0-1"]
+commit = "7a1ddf76526372ebb6955084557be1e35095dfc2"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.10.1-1"]
+commit = "2bfbf2eb020f8802b19234802afa65458bd8bdf5"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.10.2-1"]
+commit = "e24c5ce488567383320ff46944ea8ce78535f915"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.10.3-1"]
+commit = "687bfb16ae5e3a61a4aa8683290fbb3229673eab"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.11.0-1"]
+commit = "e765bdd013b184fa2d27faf3b4f3f143003d00bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.2.0-1"]
+commit = "7c3b57f01a7610b068afc67bf835f5d5c2025fd4"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.2.1-1"]
+commit = "32a06412b4a6134ba5b93e4e357941fb06c10501"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.2.2-1"]
+commit = "ccaf3c9411dc6c9d4d5bfc12ceffebaf0a07fc25"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.3.0-1"]
+commit = "3465a590be6c924de49b0536bcfa5650a42326b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.3.0-2"]
+commit = "f8fa19c6af0837d4612fe35c84ba8f337bf4bfe1"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.3.1-1"]
+commit = "3a51619ac0c708067957239381936bebdb8ebb40"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.3.2-1"]
+commit = "0e008c9e9e8dc510ddb109c7db8741871b1875b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.3.3-1"]
+commit = "31af2fc9505f5a4eedeafca347c105263feb67c2"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.3.4-1"]
+commit = "9272ab7aa7439589930cc7f779e3728dd888196d"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.4.0-1"]
+commit = "f0d603a88179aded7d3fef1eeef4155377a38f05"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.4.1-1"]
+commit = "5bdd17489af0e10295441cf99d06ea662173c04a"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.4.2-1"]
+commit = "6a685bf6b6ad51b6b854df39d5230a43edd6fdd9"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.5.0-1"]
+commit = "f426a8825288bd5c9d8af137ae4eecce541dfb68"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.7.0-1"]
+commit = "3712049410e3f2c4a9c173ef07411fa7a85f419d"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.8.0-1"]
+commit = "0fd8c19789e8f8a6b9dea1c5f064cd6d1158b78b"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.8.1-1"]
+commit = "b3991a8586badd93d3dc9553669ccf9a95c03afd"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.8.2-1"]
+commit = "8c05cf86e516c44f51b7bccc1877dc22fb0527c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.8.3-1"]
+commit = "a1cb891b261d6a0fe35a68b1c583ea0458310b7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.9.0-1"]
+commit = "00d17dea306d0828990919e8296d3a27d0e24f2d"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.9.1-1"]
+commit = "8e824a7fd6ca70523c42e6b8628404eb2d5d7b4d"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.9.2-1"]
+commit = "869eb9706cd0d2fbc370e2a4eb39748f0c3c230b"
+seen = "2026-12-20"
+
+[tags."release/rolling/common_interfaces/5.9.2-2"]
+commit = "fceb7196c8fdb741f9c862bb6adae29cf951f5c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/2.0.1-2"]
+commit = "f61e97f205dc9ffe5f059a3a795a7bc7c05f4952"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/2.1.0-1"]
+commit = "cacec26d0765d67c61fe170a511ee44480527ebd"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/2.2.0-1"]
+commit = "e86049cb7b170a2ae59dafe294276ce6748ad933"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/2.2.1-1"]
+commit = "daadad9b8daf6fbfcce7022f9482b8bddb3ec9b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/2.2.1-2"]
+commit = "75a3e76cf4c71ec8fb441b80e4e386bb720f561a"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/2.2.1-3"]
+commit = "3f61da030fba458e166370b29923145ee4b99736"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/2.2.2-1"]
+commit = "fce4d3a43dfa6e4f8bfc8a757c1cbacbb3cd230e"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/2.2.3-1"]
+commit = "4447fdc365831a42d946dd99e24bb63948dc4f27"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/2.3.0-1"]
+commit = "9e4cca6815918959ed28ff99babab74d34cc5b3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/3.0.0-1"]
+commit = "b8855be766816e7b23a51d9d06c82e7dc4debb9c"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.0.0-1"]
+commit = "f28658bc5ed5d1669a7c75931f10dce55fffab57"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.0.0-2"]
+commit = "66ff27fb6d332b129df18911582a3320f5d90e5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.1.0-1"]
+commit = "d81a5778c2be81cf2cae61c8b62858f81a11e2b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.1.1-1"]
+commit = "3cefd3e9daf8d60e31fa423bd2a516974943c708"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.2.0-1"]
+commit = "b92b6530742d504d5690782699c21af4f74772ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.2.1-1"]
+commit = "91679911a24dc47d548cd47b82a563b7d05fe57c"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.4.0-1"]
+commit = "0420d3b792bd8658993458d10f7574d0af2cde39"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.5.0-1"]
+commit = "d790a3d355f21176033535db72dca90f94f74cb7"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.6.0-1"]
+commit = "3823280c48fc40b06aaa77d004f24071422966fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.6.1-1"]
+commit = "9780bb36ae5ac1ca413fa71f0cb79a9d313de5f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.7.0-1"]
+commit = "dfd7df0490e104284cbe31e1f7eae592aee39ffe"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.7.0-2"]
+commit = "00e46dc5d42a1a1c51facb8b9495d98d26d996e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/4.7.0-3"]
+commit = "35212cb1d989a5cfae05dd1820f85f86fab285a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.0.0-1"]
+commit = "a99085589e05cda03ed89c4f818c05f494621e94"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.1.0-1"]
+commit = "19c5c9d5add2b9fcfa06f385aed89dd110de9259"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.10.0-1"]
+commit = "1115878b216a543ef346650c2253e05aad7df7a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.10.1-1"]
+commit = "046e0485ee82552dacbf1a40bb8deb9dd05fabd1"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.10.2-1"]
+commit = "94bc9718a1f2099adb9fb3c6fee612ee08742fb2"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.10.3-1"]
+commit = "706ef3f0e541a07c2ca0e700d0859e095cad8c44"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.11.0-1"]
+commit = "3e2139d7e6ed69539f63905169d98d460d096d9d"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.2.0-1"]
+commit = "82dc79598a77af99f1a9b25d8683a5b9e3faf626"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.2.1-1"]
+commit = "5efc9fb01ab49b890f1ef38870107285350915c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.2.2-1"]
+commit = "005e873604353d46d32ce41e80d1e91fff2ed24c"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.3.0-1"]
+commit = "7f5a92ec2c47962eecbc2e5be3cea1767bf4e40e"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.3.0-2"]
+commit = "a9b77aceb9de44476c94c2caefb6f52f58b7219b"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.3.1-1"]
+commit = "c880cf304d2bb46f23812c5ef2234033611981f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.3.2-1"]
+commit = "e6871381269526e010248588ae086216f8e36a32"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.3.3-1"]
+commit = "7216582dd39d634e8ab14aac57b65d84fcbc91e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.3.4-1"]
+commit = "28c23fb80ba9fbac0932592a16d7709d5b5ff30b"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.4.0-1"]
+commit = "fed3714e24082f3de1fc3249155622c292fd2f72"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.4.1-1"]
+commit = "7154fea364cabc46edd39c64261c39eeb9807394"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.4.2-1"]
+commit = "ded412b198d934ca9daab1b0042fd3170d486f37"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.5.0-1"]
+commit = "40dff0d99167120ea01b3df730f67bfe2a950c47"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.7.0-1"]
+commit = "86ff752436d8db87231ff68a21df48864e01773b"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.8.0-1"]
+commit = "5d8193336e830727cc5a902f588dd1b7095bed07"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.8.1-1"]
+commit = "425881dbe622c7714eb5091ef748dfc69abb0555"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.8.2-1"]
+commit = "e1551bb7081c90cf9dc7a3be6ceabe0b02f70c8c"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.8.3-1"]
+commit = "b2d16b39c844d6eb6dc44fc742dfc0d7a165c9f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.9.0-1"]
+commit = "ab223c60c3be3fc3dba407d2a85c6cdede1099bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.9.1-1"]
+commit = "1335f524d1521a968fbf26389c42761430c4f403"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.9.2-1"]
+commit = "19871ddc898113e82a3249258c2c91df5934d864"
+seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.9.2-2"]
+commit = "b9a46431ad75173f67214a7636a6d41551a07eb0"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/2.0.1-2"]
+commit = "9415900a22e440b7241f28d55435e544f1d5fd95"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/2.1.0-1"]
+commit = "7101091ae9279ad7847b40986ab4c8e43a198e00"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/2.2.0-1"]
+commit = "ede6f4b2fa691b3685069f6f723b2b60a951f258"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/2.2.1-1"]
+commit = "aacbeeefe28b6f08e3c05b96d477b0c819a94645"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/2.2.1-2"]
+commit = "702ae5a55eb9582ddf7f64c86377aa46ccc86549"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/2.2.1-3"]
+commit = "24e60914e923616c9bb840dcc2e1bfa666fac69c"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/2.2.2-1"]
+commit = "ae749c8ac3589b51db8fb254132e11d8035a43ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/2.2.3-1"]
+commit = "3e23fc32e50b902ffee2a311ec402b0b7f76a84f"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/2.3.0-1"]
+commit = "e44566c166059542b43813e4303578d8dcaddeaf"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/3.0.0-1"]
+commit = "fd0a35aaed6681b1f08507283e0d453c6aaec94f"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.0.0-1"]
+commit = "2a98163a4d6d7c4da10edaf3d873c9c0a2629474"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.0.0-2"]
+commit = "9384ea16d959507f85d920755652bfae025e8e5b"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.1.0-1"]
+commit = "c2c3f2fbdc21b13041c5b8db9e81020ee8341f4e"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.1.1-1"]
+commit = "0641b89c68d589473dbcfa431ee9b94cbf9107e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.2.0-1"]
+commit = "689b62f83fc84332a54f7dc44631ef3faa5a0d3c"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.2.1-1"]
+commit = "f529163d58d036a4a458ae87a1e080174fbafe00"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.4.0-1"]
+commit = "66cb4796bdef0a1d4b0627b012ee2183afe937a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.5.0-1"]
+commit = "501472ae59ca774519db9cfc568d53b117381554"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.6.0-1"]
+commit = "4826e47b6a7661da4a69489a5593fafe89375c3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.6.1-1"]
+commit = "f3ec75f29f680234ba69090fd86421d1a9fadd30"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.7.0-1"]
+commit = "11ee0d2dac0a8c5e8d047fe48080305ab3dba73e"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.7.0-2"]
+commit = "941ab573e8b781f31e9f0c072fbe62e8551179db"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/4.7.0-3"]
+commit = "725f715890cc07bb6b623dc1082b88ddfb18173c"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.0.0-1"]
+commit = "4baa931b534bb58fdb5cac7dbafdc34878d0c237"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.1.0-1"]
+commit = "48d80b851f795bd0124b082214a054077416e4c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.10.0-1"]
+commit = "98e13d2fbae34b5915834a0a89931c165132d704"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.10.1-1"]
+commit = "5449d51dd2326db794ad4d994aaea9ba2ebbe2dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.10.2-1"]
+commit = "0280747ff2afd6393204c793bc11c7b677cec8fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.10.3-1"]
+commit = "7a61ad56daff743931ad08c1f5cd97118dc674cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.11.0-1"]
+commit = "b61b1a2550c9f9d9967bb24ec95003d034b6ef04"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.2.0-1"]
+commit = "af83a871740cb9094dbbe73ddae7bb41efd934b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.2.1-1"]
+commit = "e4b49f7bd8534cb83b588ce429ee5f688e4dd691"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.2.2-1"]
+commit = "7d91c7d0c6ab72b3a5a9dbdd717f740400dbde98"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.3.0-1"]
+commit = "04f9e8f9e166553cc2725169f4d26d36823a2ebe"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.3.0-2"]
+commit = "272b5ad94f2afa01391912b5f530d85053506de0"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.3.1-1"]
+commit = "b152b70a650ecc40137ae8db30f2686138a65fad"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.3.2-1"]
+commit = "2c4db6f6e16bb63ab3eb8020f1070a3eac8d13cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.3.3-1"]
+commit = "8f45a8374fe28a51bd8e13b0bd3f7adedf2bc321"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.3.4-1"]
+commit = "a24b2105f566dbc15a20b227ed3d02b4f0843c94"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.4.0-1"]
+commit = "ff719eaf3b0a449e9f585ee223f29b2c0728d969"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.4.1-1"]
+commit = "026ddae2e1fc15cd04b84540bf2de87e3b81d317"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.4.2-1"]
+commit = "746275d3a681976cb1a474638c2a4c7ce92e06fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.5.0-1"]
+commit = "cfbf47c0dbb5f90192c918d2fec16f17a52e1ac2"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.7.0-1"]
+commit = "8613c9815ab4e88ea574dbb70c33ea2ff1d8f804"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.8.0-1"]
+commit = "c4841cf24ada4f7536dbb134efa9bd0b4aafb7dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.8.1-1"]
+commit = "29f2b47b506480e35446593a75de5b9ed2630977"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.8.2-1"]
+commit = "0cd2a14e092dfe268c0722c38c426cbd458c1257"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.8.3-1"]
+commit = "bbf5114e2795f37ebfebe27ee10a5fb5f42f573a"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.9.0-1"]
+commit = "a84d2580951bd9ef442617f18a50297a40184ca1"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.9.1-1"]
+commit = "ad2f314fecb760452ec897816b1c77141a218b08"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.9.2-1"]
+commit = "10c0538b22b431e880fdc3208b72351781ee8065"
+seen = "2026-12-20"
+
+[tags."release/rolling/geometry_msgs/5.9.2-2"]
+commit = "173c666b033841ef5e06facba839eeb4636e3d63"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/2.0.1-2"]
+commit = "ea4276ceb8eb40ae3f5f6b8ab49c8ab0098c8019"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/2.1.0-1"]
+commit = "78a15936174d0fe00ccab177de031497112d352f"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/2.2.0-1"]
+commit = "0f77f9416ce52ead0f0f7031da349a89eddce381"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/2.2.1-1"]
+commit = "2716ce580bf084648c7a4517de3dcf14fdf42b39"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/2.2.1-2"]
+commit = "3c0aa7eff41274eaacee840c24e79dd13b04f3fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/2.2.1-3"]
+commit = "aa1f99774ddf63060628b1313f9e0382a752abe3"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/2.2.2-1"]
+commit = "6689c54a3bc9b0ac75e64cf251fb1fd5d075f07c"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/2.2.3-1"]
+commit = "e696fa06a17aca08aec131fbbd744c6b8b14b584"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/2.3.0-1"]
+commit = "9a8c3b26fbc60ff20405b86dd37ee6b39179c73f"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/3.0.0-1"]
+commit = "7ce3e7b12fdd29683575d02db70dc77785b67b9f"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.0.0-1"]
+commit = "123f706074b46fc6fe4bb572a80e3be38717aa3b"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.0.0-2"]
+commit = "5c8bfb8523aa3c2480aa0db1e4a8ba2b7a232851"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.1.0-1"]
+commit = "97e35ce7257c765202753abbeb8d7331970ef3e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.1.1-1"]
+commit = "0e3f70ceffae65e42e6db5e6303e255be829ed65"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.2.0-1"]
+commit = "3cc7bf00ddde96feadb0fa961bc10298b1df7c15"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.2.1-1"]
+commit = "a4fb946df729b582cb2e3472c1ad8b9828e2c68b"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.4.0-1"]
+commit = "2f4f79ab2d46101ed8cc2fbe57d643089dc9f54d"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.5.0-1"]
+commit = "9cd54dffe780b64dfba4d3b1546d85bf3d9835ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.6.0-1"]
+commit = "109c611bc9fce831bbcd76ef291bb0590f6c568c"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.6.1-1"]
+commit = "7fd83a550582a8097c3652f0a8270090c3806df0"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.7.0-1"]
+commit = "cc1283a9cd0affecbf1e625e02af0af3ef5818a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.7.0-2"]
+commit = "cb6a6de91eed44f965a142b13878197b5d2ca176"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/4.7.0-3"]
+commit = "53c573daf443813db0edeb44d10dde6071404ef9"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.0.0-1"]
+commit = "7ea775579501a872f92b2e606ebc7cc24365e9be"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.1.0-1"]
+commit = "79b58dc360681a3bcbb7c7c2a70d23891a415a10"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.10.0-1"]
+commit = "36cb0d6047b43c261f4e37364fdf7713369bffce"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.10.1-1"]
+commit = "e0c84a2d2cec45eb90070880c968a3b1e9ebddde"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.10.2-1"]
+commit = "47f8ec00536cda415897c00e0d2f4358c6e2cc37"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.10.3-1"]
+commit = "4695758ef39e616500ab62268573ebd7c7ae3ed9"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.11.0-1"]
+commit = "8f8d69873ad046a5eb239486337b8764202dcc90"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.2.0-1"]
+commit = "9bc1fc7c9045f184b370bef31cc1e6bb11df3beb"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.2.1-1"]
+commit = "bd39654087cd2083cbbb7cd96b490c11ae08cddd"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.2.2-1"]
+commit = "e9c58fe009c28beb3c2a45cf2c1d9b5a67e61c81"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.3.0-1"]
+commit = "f1b7222c5809c2bcb47a1125ac57ff6128402bc9"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.3.0-2"]
+commit = "889c8dad11c979230e5db5500cdc385df4e1359b"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.3.1-1"]
+commit = "9f62857e6158520ea0a51c04c01bbc85e2c36d5a"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.3.2-1"]
+commit = "4f8d4cb6aa263ce37181b837587138d56c1cf61e"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.3.3-1"]
+commit = "c38dce36ccd052cfcbedf4650cfb002ffe5057d3"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.3.4-1"]
+commit = "ed02322fceb68bf358104056a50085e2629db5d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.4.0-1"]
+commit = "a0c3ff5457104cb8752dcdd6a233985a9aadb253"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.4.1-1"]
+commit = "cc47cfffcc25d41c45d304dbdce3bab5056fe540"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.4.2-1"]
+commit = "10ec99e9770c392e7362947fdd997abdb9ded9f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.5.0-1"]
+commit = "8f47f38b0687b18dad15a2335f0d876dd12a9f09"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.7.0-1"]
+commit = "cce8c76674d5583fb7e7c5eda36ad0e95e9bad20"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.8.0-1"]
+commit = "c7912c1327dbbd6cad3a6eaee59dd4497c232485"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.8.1-1"]
+commit = "166a26a98d3645a0a856ff8907c2af0aa3d552ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.8.2-1"]
+commit = "b45aea591843e691b549ca74cedf44509235303f"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.8.3-1"]
+commit = "99507922beeedf8fef8a60b8723c371a2e5792e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.9.0-1"]
+commit = "b674b5b5194c0c61a3138a39dc7af5c747555d51"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.9.1-1"]
+commit = "a0006d5b9c1f4b474870f4198023bdbdec1042b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.9.2-1"]
+commit = "27610b2451572980459367245dd935801d4aa514"
+seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.9.2-2"]
+commit = "6acd26dd3929481ceda1223b9a6908ce82e19993"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/2.0.1-2"]
+commit = "69074380367af95b31e5741d0401f35044f76444"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/2.1.0-1"]
+commit = "268e9b1f769ba2e758b2678b1158ae0deb419a1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/2.2.0-1"]
+commit = "64a1c0859fcbacc142402e18ce5d27aca8c4bfb9"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/2.2.1-1"]
+commit = "e8fa6aaadfa43c531612c2115d45df0b0800ca71"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/2.2.1-2"]
+commit = "1aa08701115ba64a455f989253f9565cf08c0fb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/2.2.1-3"]
+commit = "e9b23e5af7265c689ffd208a7f510d97245b8545"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/2.2.2-1"]
+commit = "4bfbfd4015cbf74de86b089b2376d702d5193961"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/2.2.3-1"]
+commit = "2c078a0e8c474fa9a5937ca78d5085c6192c247f"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/2.3.0-1"]
+commit = "64a0f71603bd1f0cb581a065a4b3d788be8d9cad"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/3.0.0-1"]
+commit = "ddbae4cde52faf2f44f4328938df23f67cda7059"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.0.0-1"]
+commit = "4a9b8e6f840648f00a03c5fe8a06dda38231ae7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.0.0-2"]
+commit = "537e7943ca8fce7b0c694be21848ecd469a9f4bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.1.0-1"]
+commit = "d38064c93e40d2d329ecb64775e8abdf34ac5d46"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.1.1-1"]
+commit = "898382cef7c5cf0549e708741615d60b41d97828"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.2.0-1"]
+commit = "ae0d2ded2c681abf1f30e4fe4cb405f9dd1bfcb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.2.1-1"]
+commit = "ef4dd0829153c5f8c6b26ec0ead39fbe002c4a39"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.4.0-1"]
+commit = "cb34366dd67b2e9a1bda9afb8c9e05c2a10f8975"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.5.0-1"]
+commit = "963a006346d4d094bd773394ae8d166d8f0186f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.6.0-1"]
+commit = "823dd988f39d11fe5640015613857e027c795346"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.6.1-1"]
+commit = "6e06d78364d88fb5edb9343a503a4e39a3d8946b"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.7.0-1"]
+commit = "35a0c5bf47e4911f2e121a12ffe169b083c23f3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.7.0-2"]
+commit = "db9712775adc84d41deb70b297df2b4f04d7976d"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/4.7.0-3"]
+commit = "3d3cbcc5950b06fd3c5d9ee1df71bf4878197d60"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.0.0-1"]
+commit = "2fb14f09a33b16b35eec7282ca59f9e92c2e5403"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.1.0-1"]
+commit = "2a23ff7fa514111202bbf6462ccc50f2aeade4c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.10.0-1"]
+commit = "5d7bc4464fca720bf08cb2d7717c708d13234bc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.10.1-1"]
+commit = "f25375209af6def921a1ae22e06553c82dfc475d"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.10.2-1"]
+commit = "c7b1fdb0d12bc0a5bccd61cb2d966f564b1f08f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.10.3-1"]
+commit = "b907c64d00cadf65b387c03920b04ce666b0f5ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.11.0-1"]
+commit = "9dad53fcd4fcfeacd871c1d7a19ea74c14b9688b"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.2.0-1"]
+commit = "761adf2e80260723251d1db63200573ce16b3556"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.2.1-1"]
+commit = "3182937dc8c2f737d99daf23ce291bf88cbe524f"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.2.2-1"]
+commit = "f4ea6a901ac50308a839c9b321777e4cfa135e25"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.3.0-1"]
+commit = "072a1b3d932cf196c5974734efd5ccacfeb3fc8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.3.0-2"]
+commit = "ee0a3e260eadf6d421a6bb731ceecd0e6a1816c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.3.1-1"]
+commit = "a6a733b11acc18bcaec5728bacfbbce072e9c35d"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.3.2-1"]
+commit = "257027d7d00ccf909708ba094269ef0dd1e89042"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.3.3-1"]
+commit = "0a60e32211f8c68a81da6f0fad328d269794bb31"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.3.4-1"]
+commit = "3f7bd5760a7a11fa9e31719c64316a1e2c2ec944"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.4.0-1"]
+commit = "aaf80dfb7e67d4f397e02c4420822ea422c10128"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.4.1-1"]
+commit = "9ad158665e37b84d8036bf192b2f5ae13439d949"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.4.2-1"]
+commit = "2c189690c9c6e02e9734e7befb1f644e5ee7427e"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.5.0-1"]
+commit = "12a7afb9f0c07c976248b941b19bf3e6efe52d86"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.7.0-1"]
+commit = "6e1dcad877d0bc396d2dfed55433aed549ec228d"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.8.0-1"]
+commit = "a78f9d7daedade850eb8bcf5005dc8a3e25185ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.8.1-1"]
+commit = "d66fc2766795547452a95fd64e76b13f17c89b51"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.8.2-1"]
+commit = "ac70ae8bf89901f834e5e0b3bd7aa799882c2a96"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.8.3-1"]
+commit = "98a10da7e8716ac432641cd44a0f7600d2995b62"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.9.0-1"]
+commit = "7577423449958a410efc719743332b90b0641995"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.9.1-1"]
+commit = "4126133eeeaffb04630eebcb59851e83affcf7a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.9.2-1"]
+commit = "2132b64ee42af82705611168bff39483bb6fc0f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs/5.9.2-2"]
+commit = "f391398f610bafb8d2c9f91c005f7f757f29164c"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/2.2.0-1"]
+commit = "30e32fb0cc276292a2fa8652ab4283f8db3bd55f"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/2.2.1-1"]
+commit = "dbb7717fd4a36e8700fef9267eeb99e561d7a3e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/2.2.1-2"]
+commit = "a4d03ea14a3cb7cd460f6c00cd2b5f3aa5040a18"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/2.2.1-3"]
+commit = "209fb30aab7f630ddf6efaf96198b1fadd424348"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/2.2.2-1"]
+commit = "ebb6ebf29b0d9b103e70e69e758aa4452dacc54b"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/2.2.3-1"]
+commit = "e63aa94e59e293890d55eb4a5a797d801f2cb5b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/2.3.0-1"]
+commit = "35b53e0d1523e75a7fe23427c2ba6b569cab1b55"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/3.0.0-1"]
+commit = "982a0d0cc6242d2483a3ff27ffdfb3ba5e6600bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.0.0-1"]
+commit = "eb56035cc5158256a7b167e190831a125b940e85"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.0.0-2"]
+commit = "97e46b3dad05d5daf8b6a570692843ea506bc4f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.1.0-1"]
+commit = "4576d4f4dccc4cad0731ce3e437a1c3de060eb6c"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.1.1-1"]
+commit = "5a80a77b0376951930e11421ebfabe86275c6691"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.2.0-1"]
+commit = "bf14eee52ff426f075157e33153684984ca752fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.2.1-1"]
+commit = "d5663c3a3a5fabbc4215dfa3cdd812ec883179a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.4.0-1"]
+commit = "f3a6a2e4e9fdccfd799adbfa8a1481d70046c1bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.5.0-1"]
+commit = "8c93717efb5a16ef6896f1213f8eb5f7067738a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.6.0-1"]
+commit = "a4070aca3f2d06113b446040cb73d488912b230d"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.6.1-1"]
+commit = "3300359691e2c7de7000db72fe42da4eb046e054"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.7.0-1"]
+commit = "ef87938754031fbb60fc76ecd5c558b154e65e80"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.7.0-2"]
+commit = "6f8e13af7596901860f80b3885782ae3d6f72696"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/4.7.0-3"]
+commit = "5172a82b4fdebcaa04bcd1b47b2b15a533481fc4"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.0.0-1"]
+commit = "8ec92009ac4994cc33904bcf20961f1b0e3a0bc8"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.1.0-1"]
+commit = "bb8780c52eaaa8ad217522b2afbad820e8d0ba67"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.10.0-1"]
+commit = "15d70c277e6ad67079282ae13b61c2099e5f5edd"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.10.1-1"]
+commit = "f44281900825e0c9b99b0cbbbcf9b157d98e4d94"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.10.2-1"]
+commit = "31de50b12af923d4d8483bbdd16c6938d22046a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.10.3-1"]
+commit = "3ac07382f8e28570f24495a4af9621f49c4b827b"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.11.0-1"]
+commit = "485afdc642c2251ef6f9adeb11e26f6cccb5a3d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.2.0-1"]
+commit = "0852ceb56e8307a31dd5e1abf673921e6eb50522"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.2.1-1"]
+commit = "58706cbb6916581f00728b7dcc8418511478187b"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.2.2-1"]
+commit = "1db65c586ee04324fbdc400c3127788597f40977"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.3.0-1"]
+commit = "c34add25e64b33c60a0b5ca122d44fda3c7da32c"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.3.0-2"]
+commit = "bb3e52b62d89ec414cf38514c5316f7bf2624aed"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.3.1-1"]
+commit = "af33a5f4941a225197c5530160c21fa092d8ef0e"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.3.2-1"]
+commit = "3f8b3d197b1fcbda6eaea3a0ac58426cec17a920"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.3.3-1"]
+commit = "dea5b5938b9137b2197bbc6c69a821cbeacf5c99"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.3.4-1"]
+commit = "d9d2a44d541279859231d73680d7988f28724363"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.4.0-1"]
+commit = "018e6a8d19e6671c0224315ed6e0c382ad5db983"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.4.1-1"]
+commit = "01387914c80c8a75bea8b032db9310c0370c49eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.4.2-1"]
+commit = "1d4fb0b93f3b9ba6a18060ff7df42facab793184"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.5.0-1"]
+commit = "a4fe4cc96800c308000117148c3da816bc6ebd81"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.7.0-1"]
+commit = "144a9ec40d72b764da0cd098f08d4c8b0884d60b"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.8.0-1"]
+commit = "e8042b5b4e1421c8d4417d7e3797b38099d1bb94"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.8.1-1"]
+commit = "01eb9a466b24e8824e1a4af4262beecf33ca0e42"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.8.2-1"]
+commit = "712c8071b74387cf26050c70ed027b02627b34e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.8.3-1"]
+commit = "08b80436f5c37e0eb638e24bbbb6f53228668f33"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.9.0-1"]
+commit = "da341b344e71b11c78554f89a1dd27fec6c76450"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.9.1-1"]
+commit = "23f9bb4b9a8f70a22ff949d07425961b745afeea"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.9.2-1"]
+commit = "48b7aca5cb107888bb7cc073b6725c8cc603d799"
+seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.9.2-2"]
+commit = "fcffcf26298802d90def0839a7f4260b3780b4ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/2.0.1-2"]
+commit = "5aa4751e90201fec0c36acf2ba2e7e781b6ef73e"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/2.1.0-1"]
+commit = "a05697cb9d654201435f25550f8db00b9a359de5"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/2.2.0-1"]
+commit = "d82b23bbf8daa813d624403ece7ad71cd68d7ec2"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/2.2.1-1"]
+commit = "a15ffcfb97212c60337239a44d796bd2496a3acb"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/2.2.1-2"]
+commit = "fbd679e1b761276f55cba3aa233241da69a39f73"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/2.2.1-3"]
+commit = "fe2f9a52860d8e7dd2b2fdf4aad2efcf17dec231"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/2.2.2-1"]
+commit = "dbe67e2405333a41aef2b9006e02e669477cfffa"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/2.2.3-1"]
+commit = "31f4abd6ec5eac741a5b29bdd312a9f025910f2e"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/2.3.0-1"]
+commit = "1e6e7ec55231e44de21929aababc77c1b2d6f8f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/3.0.0-1"]
+commit = "98341cf93e59ca857551a54735e39e4612e5fc36"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.0.0-1"]
+commit = "bd4d0f9cc200a07b354efe2e48e2f31425ae1915"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.0.0-2"]
+commit = "827bebdec317573bda0926f54c2d062214830416"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.1.0-1"]
+commit = "80197fc862b77826daa14f5e0d91444f09857e1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.1.1-1"]
+commit = "d361d596625ed39978acbf747c172ba871d070b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.2.0-1"]
+commit = "3d2592b60c823e8bc5ae1a2bbd5b01f80963d5e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.2.1-1"]
+commit = "ae3c73eb278fcb07894e284069b3b77cd01924a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.4.0-1"]
+commit = "c6207c32fd0e9bbaded6d7b80ed63c59cabafe0a"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.5.0-1"]
+commit = "47f12311b0334734c3c03a342af28fbe48984293"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.6.0-1"]
+commit = "34f6462e2ed3c8de8b79fb16d3b7bc5b1a614667"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.6.1-1"]
+commit = "b2439e7567c577cd88ec40966b56bb815df3d1d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.7.0-1"]
+commit = "c93887647d36f008d12f9999bb649d89d000691e"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.7.0-2"]
+commit = "dedbe87f4940a8a39af9d4d32f3d0b760bc35e0f"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/4.7.0-3"]
+commit = "310ed967e1c74c140c60a6b7dc085d8501989dbb"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.0.0-1"]
+commit = "8d309bd35c834dbf910733a2b4854d95f1a39ac2"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.1.0-1"]
+commit = "b5b77368ec5d6258c083af08671275d645b4a678"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.10.0-1"]
+commit = "322b792e74627e0a92cb5f19cc240272d281c083"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.10.1-1"]
+commit = "851df324710b6a9f987fcced657f616c78e41816"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.10.2-1"]
+commit = "cd27ad58cbf196a65124e65ed77aa3d5fe7cce8c"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.10.3-1"]
+commit = "021a095d44f319af185774a8eedd211c5e7b0f56"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.11.0-1"]
+commit = "02c0d513f1e745ad67be10c69ea5b78d9798b9f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.2.0-1"]
+commit = "e3f2d4cf7886a564dc41124b20e9a0a481c21ce9"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.2.1-1"]
+commit = "590ff07f1490d09c7ee5d5f701f6260d5f342fbd"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.2.2-1"]
+commit = "f10cfe4d6575ba76e4be17ac4b4d8ea1abed1bd2"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.3.0-1"]
+commit = "e66f3e763a9c047dbf98afc13cfd26810b899235"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.3.0-2"]
+commit = "81095c0f0991d1c5a4fce058fc9b7ae437116a06"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.3.1-1"]
+commit = "51184e2ef45d026c89e4aee7d1c11162a30d925b"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.3.2-1"]
+commit = "256c9149a109ac53d0eccf4e8100d2eeb653b5e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.3.3-1"]
+commit = "f8e54ed568df0db78723f636813bc95ca2ae71d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.3.4-1"]
+commit = "e479e5382038112be71fa7170c59e36ee75c1021"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.4.0-1"]
+commit = "11bc2410529925b2a27b7f3268af0e3ff81d7bec"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.4.1-1"]
+commit = "f20ef5cf36184023870a21277e9cb7bd4366edfa"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.4.2-1"]
+commit = "5545d982b0b9cfdbde6c70829b8f00eaa662f593"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.5.0-1"]
+commit = "a4833a5a8108456c71fa39deb9dbdb0fe372312f"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.7.0-1"]
+commit = "91af469e5046c84cea8debaeb91bf821a434ddf8"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.8.0-1"]
+commit = "df24c889ede593b92b008d213e2fd9c35badda4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.8.1-1"]
+commit = "f19def4a33b78e8c53d42c9a084951b22f6b9814"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.8.2-1"]
+commit = "04e0ec0024985d92550429e084b9127e6d8794dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.8.3-1"]
+commit = "621b3927dda0c87ce2a1c152bc87a060a2ae4f34"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.9.0-1"]
+commit = "8643c02b499bd78b7268890a2042df922f5bd651"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.9.1-1"]
+commit = "e1ab514d03e2ec9d18a11047ff643facc9639054"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.9.2-1"]
+commit = "bc763574bfa61f7e3dab2e0020d8671f47f5a925"
+seen = "2026-12-20"
+
+[tags."release/rolling/shape_msgs/5.9.2-2"]
+commit = "dea4a6ca6eb138bd13af3b2a290be7da57eb9ef4"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/2.0.1-2"]
+commit = "516db875c56b32039ab4b0db2f97e50e61f218c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/2.1.0-1"]
+commit = "edf94edd730611bb56fe35ddab04e740ec591c7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/2.2.0-1"]
+commit = "622fe9f9f1679282c921bfa748e1043a3798a702"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/2.2.1-1"]
+commit = "262c694fa684c49684487cec828bc16610247a42"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/2.2.1-2"]
+commit = "cdb44a1ef6683e9787eb38f576ab3a4d6814e1d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/2.2.1-3"]
+commit = "f8041a8e3685a658baf88805caf94b5b2c1718a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/2.2.2-1"]
+commit = "d01a47a6b8929d40106a4a9e98600562064f443a"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/2.2.3-1"]
+commit = "531c679db080e1ac5fdcbfaa2f47d7fc908877a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/2.3.0-1"]
+commit = "2061ba932b48635404a4a770f3a9eab3479e341b"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/3.0.0-1"]
+commit = "118cc575b91284a3f639cec82db475f9ab3dfd13"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.0.0-1"]
+commit = "81dbd86c2cafee4b421d7c566417288f81a8c901"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.0.0-2"]
+commit = "eafc238e5d55d2b3b746a78aaf517d37cfbb9745"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.1.0-1"]
+commit = "b6cc12b1d6ffe5fa5f471dcaafc4e9d80745c6eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.1.1-1"]
+commit = "a87baa3ba33311fe8ddfcb8eb49de36cd9f57746"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.2.0-1"]
+commit = "f3bcb3e5764530639eb8c55e38593a630b7fe090"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.2.1-1"]
+commit = "696b821cf28d33a2732e09eb0f4960ce0b5ea763"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.4.0-1"]
+commit = "5dee69cade7295df8f319abc2f9426ef92be26be"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.5.0-1"]
+commit = "15b040c644c028dd4c8b3829a97b411f364d6144"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.6.0-1"]
+commit = "be9624112e207004d3c13cadb9c90e34b1c1e094"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.6.1-1"]
+commit = "342e537bc46039ccc8f028b6d7ab21ba9e14b7e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.7.0-1"]
+commit = "26b342d3f90c49cc0902fefb7556a6c8fcf4a6f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.7.0-2"]
+commit = "cc2e720567cd0635df00b1ff34f4a36706436d03"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/4.7.0-3"]
+commit = "ec6f7da1fd008ed77368c96de2d6104144ceeaf6"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.0.0-1"]
+commit = "ae239ca463c429bc9c81ff9310de12dbdde2502b"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.1.0-1"]
+commit = "790fd00f6e95fcd87c3dbc65ea83b37e2adf50ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.10.0-1"]
+commit = "8c96f264e940b9c69f776ea94734d4cc45084c8c"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.10.1-1"]
+commit = "ac72c3b5024d836a7375fd333fe0a2ba3e3ee1a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.10.2-1"]
+commit = "963f38fbbecabe93ae72ed503032e5d3a861ef18"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.10.3-1"]
+commit = "79f72f385854d7a0bb2a87cbb32b001e58c41429"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.11.0-1"]
+commit = "7168b4769c2836ea9f1b03357cccbfe55b8b94fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.2.0-1"]
+commit = "87f641adf07dbb5757a41dd00d3dc567ff5a91c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.2.1-1"]
+commit = "db8aa8bcd15d5c0f458782d46804291246b7f999"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.2.2-1"]
+commit = "83e23ad2bd6d4514777b6cccc096c1c89e1eb906"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.3.0-1"]
+commit = "39b761feddc1e855ebf443a201ed13c6c326dbe6"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.3.0-2"]
+commit = "6a12c6f57eca18008fd5958ff998503ed69279a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.3.1-1"]
+commit = "633124ce8a42b8bdaf35540428b13614f22560d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.3.2-1"]
+commit = "831387444ae02e0915c9605c02dac9ca75491eca"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.3.3-1"]
+commit = "d6b4ec3dc7254debb0e59f3bf5d661b031001080"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.3.4-1"]
+commit = "cb92eb62c861b41d8ace4c78e2e422b090818033"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.4.0-1"]
+commit = "cc5f2396cb7324dac5369f96d4f295936a740fbc"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.4.1-1"]
+commit = "6caa3d659eddf3f3520a563afd579207e7b0e060"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.4.2-1"]
+commit = "cf5ebefe7be1a9dd4369f6f7306bf56d975f883b"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.5.0-1"]
+commit = "1e112bcc4ff8484e6745774fb78a66d37028860c"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.7.0-1"]
+commit = "e8dfa0bad4ea241b4bd80c84fe1c2d8551490474"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.8.0-1"]
+commit = "b599b74c83772fd7871805cae0574431a09a219c"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.8.1-1"]
+commit = "248510c939901f57ac0bc1cfa69b50ed942276ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.8.2-1"]
+commit = "19b360042aaead6ac1a6ac1ee8208da44a1c38a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.8.3-1"]
+commit = "6f09dc8a19d07efe51f651e90ae6380370de359a"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.9.0-1"]
+commit = "0e4a8f05b7d801e6c5872ec4fd969dd593720376"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.9.1-1"]
+commit = "d02112c706b33fbb6115b197de8be490c485a01c"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.9.2-1"]
+commit = "9a2b0c8f8bee31ec277d3e324936f61d1ff710a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.9.2-2"]
+commit = "b96a4dbc426274a9dee4e4973c2db755393bab8c"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/2.0.1-2"]
+commit = "19895a37448f3dc084bf37139d4d3742fa78687f"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/2.1.0-1"]
+commit = "996a4391800504652dabdf4bc12000a29dece127"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/2.2.0-1"]
+commit = "d983428e91a4eb0872b128fffab0ee56321a0973"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/2.2.1-1"]
+commit = "f740dee409b8da46a537d29ea5453f1dfd0a0f79"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/2.2.1-2"]
+commit = "e388e91d5a7c28b6067d5678da8857836eeec952"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/2.2.1-3"]
+commit = "89b601dfbd4b810d2e4cb020354de4179695629b"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/2.2.2-1"]
+commit = "c9a8e28a9c105d0ad4f94fa9cbb8dde7031bafc4"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/2.2.3-1"]
+commit = "b41d6040ab495ee5ffae75ba352afc78a486b085"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/2.3.0-1"]
+commit = "e3e894fabe19acc1aef27a3c7782d3d626d60859"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/3.0.0-1"]
+commit = "7b89c9dd4ca7c1d17579286c83298e618e807ddb"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.0.0-1"]
+commit = "d0779bba3606a8cf08b1cc2ce52cd576aadd1b62"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.0.0-2"]
+commit = "32faf2588e96db051649cf46d7c55d532a849fed"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.1.0-1"]
+commit = "d7ae031d2659ef87309dc1ce7ca3f068542292a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.1.1-1"]
+commit = "2efccd0c42a4d401dba37f3987948010f3ca4d3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.2.0-1"]
+commit = "ff3f86a4991f3c3ca074cc01474fdf310b3f6931"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.2.1-1"]
+commit = "979e08169e927be28a968e0eafd9e69f1b98d358"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.4.0-1"]
+commit = "e5c7eabf7248f197bdcb43d65a9533944a6e67c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.5.0-1"]
+commit = "1e3fa347d76dca356e2ea9924c74b62dd35b8501"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.6.0-1"]
+commit = "17706855a8077ba289c2262f2c446ca3d1be405c"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.6.1-1"]
+commit = "293364035b182c15b723500e38f84402de038150"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.7.0-1"]
+commit = "33b927ff2105c9b9c7b650f219b8dcb76d324c44"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.7.0-2"]
+commit = "05174e78ba98b1e9dc7ac44071b06e04fd9c4bd9"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/4.7.0-3"]
+commit = "b69e0037807f6b990d5c68ddac842a2614f90cdb"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.0.0-1"]
+commit = "c7ec7a2c4acd12c177b1086008b28ab3f5cdedfb"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.1.0-1"]
+commit = "b878a4782b167f1cba1f62aea118980347a451eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.10.0-1"]
+commit = "74ef32c728a8fc39486088be7096a2b4fbea437f"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.10.1-1"]
+commit = "fcdd0b5fadac97ee9b0362674a928e2c8f1da23d"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.10.2-1"]
+commit = "65765fca92f58b0d92cccc3832a8d967c48debc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.10.3-1"]
+commit = "0206727f447aeb79620b1584b265181deea0fdd1"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.11.0-1"]
+commit = "c700f4f156e3cd2921c81136badc869d42a09259"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.2.0-1"]
+commit = "bc736fbc04f0eb0cee035d05415fab2cd6f2cff8"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.2.1-1"]
+commit = "b713ac4f6fe385ef2b935c5ea495b81f46fe1352"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.2.2-1"]
+commit = "f456ee3d7fbde5f74b1e165aaf228b85c88b7cb0"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.3.0-1"]
+commit = "772077b184652ec48df1d2e21c17314b6af6d759"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.3.0-2"]
+commit = "7b99230dec67a13414c0d5806f31c67a7f3f6940"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.3.1-1"]
+commit = "a9d66d2ee22ca25ceaa52f7de0ad62305745c939"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.3.2-1"]
+commit = "d943c16f8f492a358154f3009c11a1f682694cb4"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.3.3-1"]
+commit = "396afb54a97a2db2b02908327cac36d88aa820e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.3.4-1"]
+commit = "b592fd5091836d8f5262a196165faf83c043286e"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.4.0-1"]
+commit = "ca7a907eb4e8e1adba4f40c217c6f171c075113a"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.4.1-1"]
+commit = "08515a4af1637209ef330a1f54bf88224f8606b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.4.2-1"]
+commit = "2bd5ca2155ca6ce575f0aa778ba9d21d3e963443"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.5.0-1"]
+commit = "e8f1431924e74fecd9f3fa0db1589cf9d03e186b"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.7.0-1"]
+commit = "a7c125925a73ecc679ffaa2051dade1b7f4d76f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.8.0-1"]
+commit = "ba609429ab87931579d632538090f2d6c6100989"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.8.1-1"]
+commit = "415251ea2ce890a53d7c62e7983a6730a3fecb65"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.8.2-1"]
+commit = "9817e35092bf238af85b71da46bce092f825cff7"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.8.3-1"]
+commit = "ac0941aa9f2df3ecc2935fbb124d1c059f1da38e"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.9.0-1"]
+commit = "032755d26c4805f46421566c906d1e51661a4fc3"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.9.1-1"]
+commit = "efbc08458753a2bc43a94618f3c397c2ba62f3cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.9.2-1"]
+commit = "61626a65d5731717910d54040313d32bf2c0410e"
+seen = "2026-12-20"
+
+[tags."release/rolling/std_srvs/5.9.2-2"]
+commit = "41caed279729455c9c33dc78e3207c90a95ebb73"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/2.0.1-2"]
+commit = "aa0c31e74d8f96760685183812ec9af122737a50"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/2.1.0-1"]
+commit = "2d305a8e61d594e2f9e80b6aab2beac536392628"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/2.2.0-1"]
+commit = "b23dcaec4e2196f4da0e4f12b9b586cc27e8ba06"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/2.2.1-1"]
+commit = "d33d55b38eb98f702915c15425dafe3a9342e210"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/2.2.1-2"]
+commit = "9bb4bbf80a0996f60b8acc66610882c388737ce9"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/2.2.1-3"]
+commit = "bfdfcf90acfce1d06c36b696a1cb96f4f3b377bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/2.2.2-1"]
+commit = "73e5f005f10540003680dc199a5e2fef53606083"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/2.2.3-1"]
+commit = "10d05c2efe215bdbbf99b1369a5074badd60ad16"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/2.3.0-1"]
+commit = "3d8dd757b6ebd9898a30dcbd4db040065a9b3b25"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/3.0.0-1"]
+commit = "46efa33e045ca654f947fc96601a1f529a0d5c91"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.0.0-1"]
+commit = "51e499326e6a2389a819af6c9c2fafefded7a81b"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.0.0-2"]
+commit = "dd3cdaba16bbc64e7eb529c8bc8e54b27bf99584"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.1.0-1"]
+commit = "5b6fc70449f1633cea47873cb67e28185bf4dbed"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.1.1-1"]
+commit = "6f26dfaf2bbe117941c9b0ebb924421d0ebc3bc3"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.2.0-1"]
+commit = "36061e9da108f342aade0c7f23527d7fa1c1e7f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.2.1-1"]
+commit = "d86e6baafaffe62c5b76d9f0ca8ce356fdc6a4b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.4.0-1"]
+commit = "21ff33209a00c59cfbf9df2bdecb199ebc44d630"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.5.0-1"]
+commit = "7257a041cacb0f48243121b8e77a98688ed81bf1"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.6.0-1"]
+commit = "ebe0674a189d3fb82ff8a812df8c740904c1e9fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.6.1-1"]
+commit = "dde2566e9adb2c3479b042c36a8bab959f63e1d5"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.7.0-1"]
+commit = "d6895fa36af4a171929e4aa80e4cc19f28cc7442"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.7.0-2"]
+commit = "239aeffe36b1d48f89d18522cfb83877bb1c4142"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/4.7.0-3"]
+commit = "386109d912a6ce8965d51a21ba25d65cfb9e9ef0"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.0.0-1"]
+commit = "ac2818dac618ff4de6a86333ced6af495ce0c6a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.1.0-1"]
+commit = "03aa32a0ee7d81be5d9cfb34da6ee4d860543ac8"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.10.0-1"]
+commit = "324b7002f857eeb61125b2680938c167ce6028b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.10.1-1"]
+commit = "2ab238941f33658358366dac1d98f27a3c22ebc2"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.10.2-1"]
+commit = "386b5ed3516a23cc06c25dd3397e62bcc766fe06"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.10.3-1"]
+commit = "662efaa7f82a268b76fc4d2f78a306481f421ea5"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.11.0-1"]
+commit = "16eed5ea5370087b04b78b80ba8b76183ce2931e"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.2.0-1"]
+commit = "300184682e07d5e0cb7c083bc3db6734047b0913"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.2.1-1"]
+commit = "715a3e5a5b7db1239f3d93759648d1c04912373e"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.2.2-1"]
+commit = "ef57813a59e37fbfd67b086e7d3de8ee6ad9e5e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.3.0-1"]
+commit = "ac7acd02b6dc8220317cf4167c9110d4bc2340a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.3.0-2"]
+commit = "e2a6de93f68bc99134467a7409b7b68894939d28"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.3.1-1"]
+commit = "658939776c435931773ed08204904739c9697445"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.3.2-1"]
+commit = "738929e23a8a9eb352d2b4500adef1350960146d"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.3.3-1"]
+commit = "6c76f43e16173118f29f0a4e3d02cf6f1096cd1d"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.3.4-1"]
+commit = "46a04c575739042c6bf4db9fa8892d3751f136a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.4.0-1"]
+commit = "65300e50665cc5faeefd53f0d66b97f354da9c61"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.4.1-1"]
+commit = "0888846426c3944223b3f65c780dce03a7d6b0a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.4.2-1"]
+commit = "9d0639978fbc81beaf4233020e0220a0d594a81c"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.5.0-1"]
+commit = "926bb454d12975d03ac062d450c4d43b1cd15f3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.7.0-1"]
+commit = "8515b1ea062c27beb637adb82ee209db1bee932c"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.8.0-1"]
+commit = "263aa753494e49f7b257192f59b8e4fab74e00fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.8.1-1"]
+commit = "c1ac44dbb53432d52ecac7bd2e1e7c8cf77b3233"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.8.2-1"]
+commit = "0c3b61e028366341d1b708c642bde0478eea9392"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.8.3-1"]
+commit = "2d6de5f71175d3ade54aed66748c8ccf8fb3c5b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.9.0-1"]
+commit = "eaf24e705a29c7eb4aaacfe115ba26527574e46f"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.9.1-1"]
+commit = "1e0353c19ec6c78622d38ab83a080329d0a4dc0a"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.9.2-1"]
+commit = "3ce5b13f8736d34fbcb75c84e1b5f1453f517237"
+seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.9.2-2"]
+commit = "f54c88be4dd8df7d3605525d1f70b50d67bf7cf3"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/2.0.1-2"]
+commit = "dfb1f125d40e04811d5c17dc270da2ddd7827166"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/2.1.0-1"]
+commit = "ff8aafb62e7fbd92562687b3f8615b6a85b9f456"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/2.2.0-1"]
+commit = "f4e43dcce07bd779903922ae36ba1136b0aebeb3"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/2.2.1-1"]
+commit = "44ff68387070b1a6890e88f4beeb9ff67d297c91"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/2.2.1-2"]
+commit = "7461d132f836dabf1056dc18fbb6681a64602a16"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/2.2.1-3"]
+commit = "79591791cd2f6ba5c8565f8fe9bb2dd8b30b8f70"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/2.2.2-1"]
+commit = "6b2ddc2e928f1d5338abe4b0efa07643e2e1040d"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/2.2.3-1"]
+commit = "3ef5db4fcdf6d8c1cbb7221ec8e90999b1164404"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/2.3.0-1"]
+commit = "e8e07389a6ec97de5203df68c518a18e07cdaafa"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/3.0.0-1"]
+commit = "7b50abb6d4bc2b47cbbc27175a2dc0126e6ed270"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.0.0-1"]
+commit = "dfa0a64844d2ce5f4f660bb62f6c6c7e354a3a9c"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.0.0-2"]
+commit = "a14ef76bd08b51a2429df2c21d3b643e4b8f9886"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.1.0-1"]
+commit = "bb8d0e35a246f5539a7fb256e6776d6ffaf0027d"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.1.1-1"]
+commit = "a7d1c130a01e7323751182053ff459edbc0d4ce3"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.2.0-1"]
+commit = "b92c627d9330fa50727239235740d8a180281b29"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.2.1-1"]
+commit = "7dadb6dfb840724dd306e5d9990ea19f85151a4b"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.4.0-1"]
+commit = "b43ff9521a99d482e902c773a4c619845f1e2e87"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.5.0-1"]
+commit = "5180f55495ed25d42dd91a44134a7729352042f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.6.0-1"]
+commit = "a0b3e30ca83744e903c5919fc7361b948b61b9b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.6.1-1"]
+commit = "94fcbeeeb329cd6b87654b8ac4e788f2ca68ae57"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.7.0-1"]
+commit = "68bc5b96a39b9f7004f36a4c554ea8afe4e64f22"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.7.0-2"]
+commit = "59a6987ba8e411d617d39025b868c914ec53240c"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/4.7.0-3"]
+commit = "f6934ee6d5f0e857110d437bb6b854b344a9713a"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.0.0-1"]
+commit = "a3916b5d6d24e2f29f3d55f25d42240d5c398e21"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.1.0-1"]
+commit = "bf3168a8793acb228a8d5bb789f60fe97ec2c322"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.10.0-1"]
+commit = "067e542f645753cad5974105ee4f387c8f5cbfed"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.10.1-1"]
+commit = "e77f3ddb41587d9b2bc7f851aa6502d41daf2dc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.10.2-1"]
+commit = "8fb61ea9a8ad152f7fdaec3d4af91f6f9320aa10"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.10.3-1"]
+commit = "6eb5c19141fc33d2758aeee2eaf07068bc31bcff"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.11.0-1"]
+commit = "de598a5d6cfd090c5e487d3dafa4c0aff2950b42"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.2.0-1"]
+commit = "69a4fce771fc45b9e689be0460b4be96fcc5e141"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.2.1-1"]
+commit = "d60f8c7264897252279e875aba4ebfa316a99799"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.2.2-1"]
+commit = "f7ba00471878d883e61cd570a4f71b7efcdc0dfd"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.3.0-1"]
+commit = "652fa0314ccd6e91a3204770112a88b61115b911"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.3.0-2"]
+commit = "81b045dc507333cbed1eff93f05d1c631dc7c91f"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.3.1-1"]
+commit = "9c77a932414de8b783ec9e1ef164340b291666da"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.3.2-1"]
+commit = "5dbfeb4bb6a0638b620c27b1aa3678906ce63d14"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.3.3-1"]
+commit = "d14a5377a7797532036ba7aa73d9ecb2c291d27b"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.3.4-1"]
+commit = "d48251ef7aaeb8d08148ff9bfee55bbe5607755c"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.4.0-1"]
+commit = "da457e6951838f93e6ac504018bb9cd76e1f73c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.4.1-1"]
+commit = "5f93e172df3020f096b3d40e4363c3224203619b"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.4.2-1"]
+commit = "a62a85031d57e21e0753d1b553f71b0d0be87586"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.5.0-1"]
+commit = "132c04c15d30ca449981b64f1d4314cf0fd374a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.7.0-1"]
+commit = "aabb5fca64316ce00a1c7ddf4696d971f1871743"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.8.0-1"]
+commit = "29bf949601793192415cc137adbd1bbff17ef96b"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.8.1-1"]
+commit = "f096cf22ae5376fdd76a1acff50bd4b9c13d2fda"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.8.2-1"]
+commit = "428f194b322e9d03498660b5f829685a92fd05d3"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.8.3-1"]
+commit = "8bf2e6d3494afdd9182c548015c4434db52c5279"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.9.0-1"]
+commit = "bda6ec70e96cef06e513603a760106385f71fb82"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.9.1-1"]
+commit = "67b5dd2688d97f8d56831d54a7e3fed311f71ee6"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.9.2-1"]
+commit = "f9e29ea37ab3bee7693ac2624e0580485364d25a"
+seen = "2026-12-20"
+
+[tags."release/rolling/trajectory_msgs/5.9.2-2"]
+commit = "8346203ea32d2bb4568978ee4fa454babcc5fa5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/2.0.1-2"]
+commit = "f56a928ef14753eb3c151395bce46d6a83acaf43"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/2.1.0-1"]
+commit = "014f5c1e37e107ad50eaeca915801d8d2db7302f"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/2.2.0-1"]
+commit = "27e389c1d9865f6d60d3f57f530f792b7f66c17f"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/2.2.1-1"]
+commit = "3c668d6e1174aa6bee6088a629460a4bd7984705"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/2.2.1-2"]
+commit = "033f73405f043cb7fef299f9b58b62cfdeeacaea"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/2.2.1-3"]
+commit = "45047558765e6dfcfe583cde88a87d72bc494cb0"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/2.2.2-1"]
+commit = "a765c8d91c234303f51d62e903a282f2fb6c5d99"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/2.2.3-1"]
+commit = "f0fe5cc2708343254de1f7c64e486fdcffd55288"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/2.3.0-1"]
+commit = "0cbd063579d782dca64a5435ef35ff60d16543c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/3.0.0-1"]
+commit = "9703684d63f0c26412dd97048092c4a44fc01c91"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.0.0-1"]
+commit = "6a4e6f86647944001424f63ea2d5488673cef531"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.0.0-2"]
+commit = "da229539ba03adb56ee7b2c23ed7ecfddd6a6e0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.1.0-1"]
+commit = "19b6340ee8e5c1e59dddd368c380ad80d214e809"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.1.1-1"]
+commit = "ecc46c37ea2fe7962f42e4f9c42d08f48d4072b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.2.0-1"]
+commit = "ade250fc7fef5bce1e231fc0b53387498afe4f0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.2.1-1"]
+commit = "57811b10ef10f01c5a73c82643daedf6da47c1e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.4.0-1"]
+commit = "4e90e17e8828d4cf0086beb069f35236cf1c85f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.5.0-1"]
+commit = "2ed632cc4728bdee65b3a2d931727c3503ba07f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.6.0-1"]
+commit = "1c21b8323e55a7b94b37f4c717002b731ab899ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.6.1-1"]
+commit = "adabdabf1188b98763ee3a40fb54f5a070de596e"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.7.0-1"]
+commit = "99a931509af472c9fb4f18cc2de616076c4aa44b"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.7.0-2"]
+commit = "71bbdb05f8265ca2ef4fed6051304007cefab2ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/4.7.0-3"]
+commit = "df56a4cd54e63f6d085960097148e7f965f9dc04"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.0.0-1"]
+commit = "e51e465fbe74614096d95d5e7aa481b9b51c3e98"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.1.0-1"]
+commit = "4f0a5d9370cf1aba43b015262d88a8bce5ed8b8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.10.0-1"]
+commit = "28aab34a6dcea25dabe9ded689ba9da268abd43a"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.10.1-1"]
+commit = "99968611192457f23b77e60bd5c735a2f2c5c385"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.10.2-1"]
+commit = "b055f7451a984292d10cabe5a70bb2845b470036"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.10.3-1"]
+commit = "c7542b90d3105335cd146a9399ad59fcb6a90897"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.11.0-1"]
+commit = "bd415778cdcae804f894ae5bb408b1f724509e0d"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.2.0-1"]
+commit = "2eebff32364448f47ea6676aef939ade0b521d57"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.2.1-1"]
+commit = "fefaef5a9bddd448f6a015beda6d8e8214bbe979"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.2.2-1"]
+commit = "faa64744b5b0711680c1f71f4d6efd5cd26ffb3c"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.3.0-1"]
+commit = "594b86318f895ac3f20c0c09e7df3d1ac74f8cd1"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.3.0-2"]
+commit = "ca7f0f1d7cc0baf508a8e51c09114fabaddf040a"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.3.1-1"]
+commit = "7c79746f1447a27bea3d2da526d3df667f33f782"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.3.2-1"]
+commit = "850ea6327c0cd4df6bfa737aea3d0b55c5e7c9f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.3.3-1"]
+commit = "40439cb1cca94291a883fb0b8b5f9a5ade556424"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.3.4-1"]
+commit = "b1fdba373a0fecc5b3e85f194e0daae4a28e3817"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.4.0-1"]
+commit = "821613896fd59f2fe37b316f110028b8ef40c075"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.4.1-1"]
+commit = "1e543ac937d80aaffa1e61f7ceff31b5fe61f59d"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.4.2-1"]
+commit = "2eaf85aede3bcd7e70f471ed62129b8f5d0a566b"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.5.0-1"]
+commit = "fd1ef178b201003d5e9920fbceb974a2f37c98a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.7.0-1"]
+commit = "b6ea00d02f2e41a5e4b3de727362639bc91e527e"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.8.0-1"]
+commit = "bd3315dc21c4b95a25245e87ed1faa587f7c24d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.8.1-1"]
+commit = "9b8689dfb8992e2525b24905f89a8684eba1a367"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.8.2-1"]
+commit = "3d77d2add522dcfca368d2b605ba8c2f3f12eb41"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.8.3-1"]
+commit = "ff679bc9672db55a1dc1ea315e3fdfdd3605f0f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.9.0-1"]
+commit = "bcd0fabf48a6f4bae16986bacbfe7b9458c6bc07"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.9.1-1"]
+commit = "ee5f54918cbe6215bf95d0cae4585fce27375a8e"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.9.2-1"]
+commit = "a1722c3d1946d32790e024aa5b2c2290b84a0ffc"
+seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.9.2-2"]
+commit = "e5aeccafa57887559775fc8d794eb3be4c1c6ab6"
+seen = "2026-12-20"

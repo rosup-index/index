@@ -1,0 +1,49 @@
+url = "https://github.com/wuji-technology/wuji-ros2-release.git"
+
+[tags."release/lyrical/wuji_bringup/2026.10.26-1"]
+commit = "178adf361231a55203946ad2dfbc22ca5a9fef06"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_bringup/2026.12.7-1"]
+commit = "729cd275507a29bc3a373264140cf6c9c075d7d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_glove_driver/2026.10.26-1"]
+commit = "38d08ddd2bc803073ec70be686da2bbde467f873"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_glove_driver/2026.12.7-1"]
+commit = "7afd099e71b0724aaf8118fef66668e95d0212b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_hand2_driver/2026.10.26-1"]
+commit = "381f49b7d648595dbc09f2a5a54d2aa78bf15f44"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_hand2_driver/2026.12.7-1"]
+commit = "806a630ea0c6835f83447785d39e21c74b20e3fa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_msgs/2026.10.26-1"]
+commit = "2f171f4f211f89cdeb32fc8162102b25cdc42ea5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_msgs/2026.12.7-1"]
+commit = "0155fc07d3420cd6df3c571bf0f34692e467e77c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_sdk_vendor/2026.10.26-1"]
+commit = "84d9a2e5cccb3ec0a92bbef58a76eaa1f1df5344"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_sdk_vendor/2026.12.7-1"]
+commit = "78274a57c4096fb5f676e5f9c8690852ab2db987"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_tools/2026.10.26-1"]
+commit = "94e9dff4140b9f7d19c660e21a12279307ba8846"
+seen = "2026-12-20"
+
+[tags."release/lyrical/wuji_tools/2026.12.7-1"]
+commit = "69c6e6bccb2bd5f92c599ec2de65e1dcd611061c"
+seen = "2026-12-20"

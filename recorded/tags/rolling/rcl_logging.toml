@@ -1,0 +1,489 @@
+url = "https://github.com/ros2-gbp/rcl_logging-release.git"
+
+[tags."release/rolling/rcl_logging_implementation/3.4.0-1"]
+commit = "99c131c9c77a172620052a1efcf50167413f5d5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_implementation/3.4.1-1"]
+commit = "2352375957e397d8a08cf10a47e6d99ba449ef1f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_implementation/3.4.1-2"]
+commit = "d527977386e85021d59c8d5277f374b10bcc163b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_implementation/3.5.0-1"]
+commit = "da8248161e0e5392e26c2eb8d395f67b31340d6e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_implementation/3.5.1-1"]
+commit = "e144bb98d3dd24a22b231a04f119e424d05f4fd9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_implementation/3.5.2-1"]
+commit = "15d3d436de4584da808daa1e63984eb89bc475c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.0.0-1"]
+commit = "eeb1c6ab070c36877a4389279a8ef55b1dd6f149"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.0.1-1"]
+commit = "08d2b417d9b5df41092212f41440935a1d88e2d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.1.0-1"]
+commit = "0d61d171aefb8e846e025c5f5b1b9879b909be18"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.1.1-1"]
+commit = "586a3f6dff51e13a2f2c40bf977a9c30861ffe8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.1.2-1"]
+commit = "800eec0e1d20a235f1ec16c1fbdccc33bce213e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.1.3-1"]
+commit = "c27465446cdff415eb780780b68e55dd1beda61e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.2.0-1"]
+commit = "984ec0e1b0fc45421d99d7370e820a4336a141bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.2.1-1"]
+commit = "bc01d43c94186d71e930f6dc731799019b593ea3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.2.1-2"]
+commit = "1fbc9504e941c44e3662989a502c9f497a38e2db"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.3.0-1"]
+commit = "79b909cd3a7debc280fd1811ea16deddb8848ba8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.4.0-1"]
+commit = "e2dbc1e0d0d1434bf1948677c4e85efe953abc06"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.4.1-1"]
+commit = "a775a2399f5d900daf562d937e898f23457169de"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.4.2-1"]
+commit = "d0139fbf51fcdb6064fa122c9d70e86bd3c80584"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.4.3-1"]
+commit = "f19635f964fab35dbb3112d24375a90263f465d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.5.0-1"]
+commit = "8203447834ba7bbc3d62bbc989512c0eec0908ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.5.0-2"]
+commit = "b3d8f4c3692fe35a43488f2c8bd11520c95ca885"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.5.1-1"]
+commit = "066faf567bad825840014b6d4d1d960c237bc361"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.6.0-1"]
+commit = "b2f7f363738de27212389503764bf80d70b12f6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.7.0-1"]
+commit = "051c177cc8693acc5f4631e0f90d6b68fc98fa8c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/2.7.1-1"]
+commit = "93a2108f88d507324397eedf00d9758e6c9075b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.0.0-1"]
+commit = "b08554d714b7328ccb2ebe3679834ee46819f07c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.0.0-2"]
+commit = "60813c68d1e929f316379eb9cac1e1fc59ebd7e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.0.0-3"]
+commit = "8aecb072fbe5b0d1104734407f5bad2544a5c692"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.1.0-1"]
+commit = "8a6e59994ee42d88881bfe3009d014812b303e21"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.2.0-1"]
+commit = "c6610c0c180c65c8f2b905137059d4ad974f709d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.2.1-1"]
+commit = "3f1144cd0743133ab5c363aef570a252e953d934"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.2.2-1"]
+commit = "eef818957b98c74cbc0edead0bacc0a9a6e6ab6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.3.0-1"]
+commit = "e5390bc816e36d9256c7f751fe620582692db87f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.3.1-1"]
+commit = "6643f73cf4fdb2a53f404b843bd6df46dc8d8647"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.3.2-1"]
+commit = "e19be35baf80052998ea4d69aa721670ba95460e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.4.0-1"]
+commit = "8ba1f581f613d84da2f389ef0b39fb8b788b895a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.4.1-1"]
+commit = "ad12a7344596b0690a84c390c8245a3767059f2d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.4.1-2"]
+commit = "f6c589e5af2441924554e5960893214909e3b9d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.5.0-1"]
+commit = "c4c6f0213213bd04bb2fc4b30cc17cda9acf7dd5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.5.1-1"]
+commit = "e0ca1f78c10b87f483e000bcf955e07d92abf11e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.5.2-1"]
+commit = "3f579ac716c823832e8e414ae8c8f89cdb81407d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_log4cxx/1.0.0-2"]
+commit = "8c0840f1d79411e9532619d4ddb16e5aff62333a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_log4cxx/2.0.0-1"]
+commit = "0cd543f5bfb2b63ccc2e8388fc06f31ee1fbc726"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_log4cxx/2.0.1-1"]
+commit = "79ab6e0272d92eeb42903b2c02f24a6e0d420123"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_log4cxx/2.1.0-1"]
+commit = "48ca3dde629227b7b49bec3df23796c058aede31"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_log4cxx/2.1.1-1"]
+commit = "cb5f17a1f0f5d61fbf337de68cf539644b93e6e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_log4cxx/2.1.2-1"]
+commit = "71dad5bdd6977ea47480043e96c38ce8e3344ac0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/1.0.0-2"]
+commit = "342cfe0f16eee15e58bbe3c2a053e0aeab2fec88"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.0.0-1"]
+commit = "3271510dba9d44ddc9bee34459f74313d8816d1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.0.1-1"]
+commit = "0d87a48ef3e9f63bf2d227b8d86c89b978c83838"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.1.0-1"]
+commit = "c79a96d5f7e7f3bcd878a4807cc33d6e6d5aeb7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.1.1-1"]
+commit = "2e49a1c648ca968855cde3026dd0db47f4edb84f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.1.2-1"]
+commit = "829b5db2baf6590fa4a84c3ddeb6df9c8f5aa718"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.1.3-1"]
+commit = "255343859e2f5708a543a8e453e5556e8eaa8ff6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.2.0-1"]
+commit = "f587fcdfedfc40154e557d104260cee50d06d6cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.2.1-1"]
+commit = "516319e1e5d36cc470305e12ba7e8a3b3f1afeb9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.2.1-2"]
+commit = "ad4347fea3fffd9df87eb79184a582fc6ec1c23d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.3.0-1"]
+commit = "f1153e78756894f345afed1a368743490441ced9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.4.0-1"]
+commit = "bfdc686404c31f3d33574d0e47f10674c8933cb5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.4.1-1"]
+commit = "aa74bc3ae66b37190f0674062a7fa9246b019e05"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.4.2-1"]
+commit = "00495bd9c2add7b1eebd0615b4ab178f8cec706a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.4.3-1"]
+commit = "a278a6b4b806c4f08e3159bd0326bfa820a9585d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.5.0-1"]
+commit = "f784207873a9d3f2af87625dd66b733e024c30f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.5.0-2"]
+commit = "e184810594e39934e621d1a6b76c404be2ba2fdf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.5.1-1"]
+commit = "6bccd0aa496f8925522ee63d2842decfffe85da4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.6.0-1"]
+commit = "f363fae28cd79a6d6728d1cfbf5283fa4238d763"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.7.0-1"]
+commit = "001392ce6f798fc62538d1485a86692fedd53e4a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/2.7.1-1"]
+commit = "b72ca3efd51363e62a46a7057c7b28f78a95bd4d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.0.0-1"]
+commit = "978eb0c4a9786fb08c31cfce4f9d414ed9ce36c0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.0.0-2"]
+commit = "9f8373adf91209e28553606356f3748b475fdf0d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.0.0-3"]
+commit = "2ad59d63e45469ca4e8356c8afb1c93e3ad26b0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.1.0-1"]
+commit = "dd86f7ff7f41289c49ee4b40498543372bf81f70"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.2.0-1"]
+commit = "904f481ae1d6376f17313539ceef569343fbec74"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.2.1-1"]
+commit = "c5b1b8992fa5846b0716e38d06a336636c6c57cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.2.2-1"]
+commit = "31c929d69f73eacc3310ff50b7de3da2da0eeb6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.3.0-1"]
+commit = "896fe1ef132395ed0f7c3a2c4df945dad38f46e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.3.1-1"]
+commit = "2d7da54dbbe885bb4c2bb95a62140d863211bd07"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.3.2-1"]
+commit = "476d862fad0b1c8e87e6597ef7d8883eef0ac4e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.4.0-1"]
+commit = "d647872fdac4ca43ebe5bc54d5b0ecf66070da4e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.4.1-1"]
+commit = "ae2c08e1e2e2e7a3ae0ebe96f8066c85b58b56ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.4.1-2"]
+commit = "56ce2756e298944a2d774d46a6243a664d08e2f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.5.0-1"]
+commit = "034a49fd23a80cac2f3ca43ebf20ff4166658652"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.5.1-1"]
+commit = "cab524ee8d776e9c4ada27380163436772de18fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_noop/3.5.2-1"]
+commit = "3737fc672c16be19e8b03e6c663cb74fbd9fd4c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/1.0.0-2"]
+commit = "89e0b4d0a8c715ef688b6238e956a5016ba1ffe3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.0.0-1"]
+commit = "1ba29a348a691fcc73142b2b8d640aba54244408"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.0.1-1"]
+commit = "041167104b7258f6aa1f086ddc962e793f2dbc0c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.1.0-1"]
+commit = "37c32efc7df433107d39bd0e0587a8ee7412239f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.1.1-1"]
+commit = "bee56c313aa63dad2eb3b0fe8c860a081950e25b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.1.2-1"]
+commit = "e8f3749bd7c228287e026d97ce78854ccc21f494"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.1.3-1"]
+commit = "34fd7e8af74f521e80a33658788cfa6a772ba683"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.2.0-1"]
+commit = "4a9627980d5b3373c84524b148c9458f4470705e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.2.1-1"]
+commit = "d8fcb87baa9a697b3f10286360a296e0641b706f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.2.1-2"]
+commit = "a3452ae4f8cc49c610a4838bf8ce09fe5ac13a86"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.3.0-1"]
+commit = "9464d52de6baf0870e909af38057c05212dea811"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.4.0-1"]
+commit = "7d0c29be115dd72e8e4bcb935d9b10ccbf00ccfe"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.4.1-1"]
+commit = "05a3a44f42db5df5f0199bbe3f81e6bb1e3cf725"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.4.2-1"]
+commit = "71bb5b10d0a770666f0d9965e2c33ebbb1225e75"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.4.3-1"]
+commit = "7377e2083a2d5218d7ff7325daa933538b54c6be"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.5.0-1"]
+commit = "32501f9882a923560bde77a82b01504528e6103a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.5.0-2"]
+commit = "1e296c090bb8697f7731c4161b2a435b23625291"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.5.1-1"]
+commit = "bb7dfc08e8f949e8af7068ff1b65e7e4ed5f1367"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.6.0-1"]
+commit = "16f82796e35268738578ea0d7f4e702e571c717c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.7.0-1"]
+commit = "a9e7b0cd482d308c116d2762c5bb3c9256a36143"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/2.7.1-1"]
+commit = "7ec375e4147ec6e10d79399bfc9ec2eb4970df7d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.0.0-1"]
+commit = "82e504325d47d967fd6a2b2c3babfe1466381f01"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.0.0-2"]
+commit = "af40f461e8103402685ae1802af7e7de953dc1d5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.0.0-3"]
+commit = "10e3e8add96ab4049b46518289828a8c103e9325"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.1.0-1"]
+commit = "46d313754bc9df15e46d03c3cca293b0a325460e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.2.0-1"]
+commit = "6f2ec79fdede246ac7717267cb9e60049b4bff2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.2.1-1"]
+commit = "4f719b39b3a71e82677f4a3937be8516957d3d3a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.2.2-1"]
+commit = "335167127c4e5747d4cc8195a0f838cf085eda64"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.3.0-1"]
+commit = "ecc0efe1c1dd5e4163071960ba5f38ea819dd46f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.3.1-1"]
+commit = "ed07ad266c43adc4f5334d71660ef60c6c5619e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.3.2-1"]
+commit = "99d2d5267ee08d4f4ccc4e872ccef567ce0db0f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.4.0-1"]
+commit = "2f75623fe76646ee6a29db67c154111a22d9b0d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.4.1-1"]
+commit = "93be7d76cd0314b34cce0a5672182fbb89b27103"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.4.1-2"]
+commit = "78f49f9f12ac7b70c46645fc84ecea307b74f174"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.5.0-1"]
+commit = "78d66e6706a6c8bdb714898fdd0c2535ccf65899"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.5.1-1"]
+commit = "805637861df72c22ad6c00294c4f639d19b82704"
+seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.5.2-1"]
+commit = "ab1bf802860c99a8986cbd509dfec050d1a8a769"
+seen = "2026-12-20"

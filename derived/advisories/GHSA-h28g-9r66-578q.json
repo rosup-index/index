@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-h28g-9r66-578q",
+  "modified": "2026-11-25T08:12:05Z",
+  "published": "2026-11-25T08:12:05Z",
+  "summary": "TCP transport stops accepting connections after an accept error",
+  "details": "Notes: The Debian/Ubuntu packages `robotraconteur` and `python3-robotraconteur` are built from the same source and are\naffected. The behavior was confirmed in every release tag checked, back to v0.9.0 (2019).\n\n## Severity\n\n**High, CVSS 3.1 7.5** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H`\n\n- PR:N: an unauthenticated remote host can cause the accept error by opening enough idle TCP connections to exhaust\n  the process's file descriptor limit. No Robot Raconteur protocol data is needed.\n- A:H: after one accept error the node accepts no new TCP connections until the transport or process is restarted,\n  even after the attacker disconnects. Existing connections keep working.\n\n## Weaknesses\n\n- CWE-755: Improper Handling of Exceptional Conditions\n- CWE-400: Uncontrolled Resource Consumption\n\n## Description\n\nThe TCP transport accepts connections with an asynchronous accept loop. When an accept completed with an error, the\nhandler returned without starting the next accept, so the node stopped listening on that socket for the rest of the\ntransport's lifetime.\n\nOn POSIX systems `accept()` reports `EMFILE` or `ENFILE` when the process or system is out of file descriptors. A\nremote host can bring a node to that state by opening many TCP connections and keeping them open; by default there is\nno limit on the number of connections. The denial of service then persists after the attacker's connections are\nclosed. Heavy legitimate load can cause the same failure.\n\nWho can trigger it: any host that can reach the node's TCP port.\n\n## Workarounds\n\n- Restrict network access to Robot Raconteur ports to trusted hosts with a firewall.\n- Limit connections with `TcpTransport::SetMaxConnectionCount()` to a value well below the process's file descriptor\n  limit, and/or raise that limit (`ulimit -n`).\n- Monitor services and restart them if they stop accepting connections.\n\n## Fix\n\n1.3.0 keeps the accept loop running after errors. It stops only when the acceptor was closed or the operation was\ncancelled; for other errors it logs a warning and retries after 100 ms, which avoids a busy loop while the error\npersists.\n\nFix commits:\n\n- [`1ab60b09ba`](https://github.com/robotraconteur/robotraconteur/commit/1ab60b09bae83d5a759c9076a0d2c33551b296b7) \"TcpTransport: keep accepting connections after an accept error\"\n- [`5b2a73e64d`](https://github.com/robotraconteur/robotraconteur/commit/5b2a73e64d16eff0dd0c29eed2ea41eab19f7496) \"Test: skip test_tcp_accept_error on Python 2\" (test only)\n\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/495\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.0",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-h28g-9r66-578q"
+    }
+  ]
+}

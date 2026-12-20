@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/vision_opencv-release.git"
+
+[tags."release/lyrical/cv_bridge/4.1.0-3"]
+commit = "086f57b2c429bbc43e69eca485ca4eb2266b7372"
+seen = "2026-12-20"
+
+[tags."release/lyrical/image_geometry/4.1.0-3"]
+commit = "4e4ed5a4f4c32fb19d5b6c90c7c02b209e5ab1e1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/vision_opencv/4.1.0-3"]
+commit = "5d775c08776170da4a0e6bdf4202cab63cc746dc"
+seen = "2026-12-20"

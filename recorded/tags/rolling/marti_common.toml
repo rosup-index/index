@@ -1,0 +1,1329 @@
+url = "https://github.com/ros2-gbp/marti_common-release.git"
+
+[tags."release/rolling/swri_cli_tools/3.10.0-1"]
+commit = "d4dcb57608c75a30f28d182393e5790ed8c79168"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.11.0-1"]
+commit = "d4c25abf4552b07ca64e83b78ac3aa2ec7db6a91"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.12.0-1"]
+commit = "b47c3dd211103899767cdad160958ae4a4301321"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.6.0-1"]
+commit = "1aac76715507999f17c56453b92a6045161a35f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.6.1-1"]
+commit = "9e5d81544f4d13643d7743fada81cc81dde32239"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.6.1-2"]
+commit = "6e2440ffc1ed9e04928bd65a79ff68bb2e5df934"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.7.1-1"]
+commit = "0e043b1d8a866aabad98811285c440bb3b3a0369"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.7.2-1"]
+commit = "e3acb29fdd9857c6e0e226c0ec8752cb7cf8dae5"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.7.3-1"]
+commit = "e22f7603d5cdefc019d425ddb587eb875b0930e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.7.4-1"]
+commit = "0dceb218f465d395a3144c8f966edc167fb667e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.7.5-1"]
+commit = "93a025cc0f9531031a4f23c205708ea256d0cff9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.8.0-1"]
+commit = "969274f89a67df1ff8d3eac1bab034884626eb7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.8.1-1"]
+commit = "4942b23addb0a350712a81637b40f726b9865a34"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.8.2-1"]
+commit = "8962991fb8a21f7ea96a6fdbb311d0bff529b1b3"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.8.3-1"]
+commit = "856b4b4e536c03780a1ac6acf6f791c87b7b4d1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.8.4-1"]
+commit = "386929ef93392e617ef0a1c424e989767abe8572"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.8.5-1"]
+commit = "6faeda4e080af7b9b76a5735362af52033ed2022"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.8.7-1"]
+commit = "0b14b2ab8079229665f800ce0fdbcedefea8f059"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.8.7-2"]
+commit = "fdf002fec78f4db75861f01b5052ffe6a5d3e7c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.8.9-1"]
+commit = "dd45e7549b1a87cede6f4a2e0b290fc0325e2e2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.9.0-1"]
+commit = "21a256b1dfdcc167616ff21bb11aba1016f01783"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.9.0-2"]
+commit = "a17efe14daeedda21f2d34cfdb5ec5914df563ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_cli_tools/3.9.1-1"]
+commit = "fd039f2e84bba2a251f4200833f3f0829b397e79"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.10.0-1"]
+commit = "754cca79cc6386a3726f89f5857cf3a19f4cb9b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.11.0-1"]
+commit = "5ae09ebb79f9ef766824f4c1b04223168573e0d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.12.0-1"]
+commit = "1f170f33402fde605c06e3d3c620bc309108e587"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.3.2-1"]
+commit = "7372b9acd024ad985c075fea29aa2c431a56c396"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.3.2-2"]
+commit = "daf5e38525fd8a458c377f8da7bf56305820669a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.4.0-1"]
+commit = "ef53a9f121e71c5ac8f82e36b7a625f80ae8b6e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.4.0-2"]
+commit = "489fc2a3a8077db820481f105c51c760bfde2eca"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.5.0-1"]
+commit = "54f2f2d5dcdbcb96170abec14c1fc88978182054"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.5.0-2"]
+commit = "b50536abe87ce60bc1e91f7583935d4e4b62e0bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.6.0-1"]
+commit = "464d5f064d33481b710b63b2a4fb23445d406f69"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.6.1-1"]
+commit = "744d60b0b2d8d322e3035823acc10b96ba9fcd3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.6.1-2"]
+commit = "324246c929f44dcb3eb1acb78814d7d96d297831"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.7.1-1"]
+commit = "f441db1f2cd5e63c850761f521bf7a2d92ce80a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.7.2-1"]
+commit = "4ef1021a8a2786760a8689e78709279cabeaa465"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.7.3-1"]
+commit = "dced1d7c008826152d81a1f367ecc3e0d5439e22"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.7.4-1"]
+commit = "fa0347f24171c84aec04268815f4662384e39be2"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.7.5-1"]
+commit = "aa344858efabf02d3664f5dbc1f328945e4fc3bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.8.0-1"]
+commit = "8799c13a28502d6f062a66d11928fcd91b4a6587"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.8.1-1"]
+commit = "4c67ea573b3e4248de3494cd2a274da8acb469e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.8.2-1"]
+commit = "1910c78c8df0b17d1a407978161af987c5655883"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.8.3-1"]
+commit = "4d5e5647555241d096556af1c98ee8b4d941a2a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.8.4-1"]
+commit = "498b56b7153c1441cecb8fcaafe3eb3ba8fdf5a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.8.5-1"]
+commit = "9dbc93cea3b18962eb54388fb87dc4a65ee36dab"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.8.7-1"]
+commit = "66e072838ca227bfe9362a6ea8d72492aca029b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.8.7-2"]
+commit = "3829c608202448e5582793dddc9ba8dc1096c5e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.8.9-1"]
+commit = "58f11c94360fb963d55c272c9e55cc2eeca9e62b"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.9.0-1"]
+commit = "a0974ceb74d288bf4aa529bb7f97d432511203aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.9.0-2"]
+commit = "d7dc7d7d907a64aee02834da76a44c8514dc2c77"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_console_util/3.9.1-1"]
+commit = "9425faa5d2096934bfec029889e52aa69a65eab2"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.10.0-1"]
+commit = "58f998c934e8b1c45b2168d4370312d61b6d896b"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.11.0-1"]
+commit = "14450cda394519b9b07a8e38166e752bed7b19cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.12.0-1"]
+commit = "8c16a7eb69f8c214c07dd4270a97d0cc422cd4dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.3.2-1"]
+commit = "4547f627d4853844147e0498910e7105b90ae67e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.3.2-2"]
+commit = "55f432eae6fa44750bb215fa4f6df8910b0d3eb4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.4.0-1"]
+commit = "f1dd765b20958030157eafc43345598a5a4b9c13"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.4.0-2"]
+commit = "58fd848064caca5b18f4a2c3d8bf0f1d2dcca319"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.5.0-1"]
+commit = "a24c8d0b899273f61b8dc63b8ddb71ff97c9b166"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.5.0-2"]
+commit = "59978f4d74f2328d6f362d0247def1fe623da7f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.6.0-1"]
+commit = "5ace5d562791f6bbda326d468b2a8341c7d490f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.6.1-1"]
+commit = "d3baf07dfb82fcd3db345d2f182b1aa1b0e2d7a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.6.1-2"]
+commit = "1710f3e09598496c55fc21f0e47e999a6b5f279d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.7.1-1"]
+commit = "fd8a9e9d6c60946813a43d53a7f9ec53cf831ed2"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.7.2-1"]
+commit = "b8dc38c91e0cfe00de276f1652a7ae5149e51b80"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.7.3-1"]
+commit = "837c510c007b0546895c9004b7a9fe2ffef91205"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.7.4-1"]
+commit = "3fc0a261ce219ab1d30baad3ac507a3aa7788fd5"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.7.5-1"]
+commit = "c2d9bda05bfe4877dd4c87094410c34c5263dc7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.8.0-1"]
+commit = "b94c804b278cf6fd0c96b8a040fe2a2c5c0eb8fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.8.1-1"]
+commit = "cb570cb61a9eebfd869f8e533874747995b0504a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.8.2-1"]
+commit = "91b7e99bbbbc5a2178950336d48e35dbda86edfb"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.8.3-1"]
+commit = "17e63164884c824f718e7d0f2ada03f8e3f2ee66"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.8.4-1"]
+commit = "1b2c80dff35fff24bb8dcd5b0a7b004ab390cda9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.8.5-1"]
+commit = "e8fb26b63abc8eb54d6be9f24b3e41758079b65f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.8.7-1"]
+commit = "4c9ddfdcc78d7f80e1086b8d4773fbddf5c6086d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.8.7-2"]
+commit = "f49e33e22f73250f6caf49027eb4366ff1c1920c"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.8.9-1"]
+commit = "7ac1fbd5d06a6176b7ed55c28aaffdf45371ef74"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.9.0-1"]
+commit = "523092a98d24ba2ca76a3f360419e5bc9bbd7c00"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.9.0-2"]
+commit = "6aabee51d6f227a803c0a337e4f7c6bf6e73cd10"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_dbw_interface/3.9.1-1"]
+commit = "ed6bfe4490038b42207ed9850c91eb31e314a39a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.10.0-1"]
+commit = "80f576eee3f22a88bc753b7d0f9869ec2c616c5b"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.11.0-1"]
+commit = "f8aea51695916ce8bdb469400b9eaa110f19e059"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.12.0-1"]
+commit = "30e7f15fd21283f401a3b2d2202f9678c329cbfe"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.3.2-1"]
+commit = "309ed6a950ed7f5979fea8fbc5ae601b8741e94b"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.3.2-2"]
+commit = "26903fc94482eabefb008cf9856722e02451be98"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.4.0-1"]
+commit = "f8551df98ea8f4352b0681bbe8256dbb038662d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.4.0-2"]
+commit = "a9ea33dcf0727b7a6ff3b72daf3308e53cc62dd6"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.5.0-1"]
+commit = "ae849f8e4e168cc114fa23ff67cdb866bda2128e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.5.0-2"]
+commit = "69dcee8d30b2000bc4882e44f26474f1763e0a78"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.6.0-1"]
+commit = "aeb09ba8b0a8e794f7f2be76c38dd70d33e0db49"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.6.1-1"]
+commit = "cd52ff4edd57d41a9bc2e3658f1d9ce8b57121d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.6.1-2"]
+commit = "fa70815e37bd9176d8dee31a6ad85bd88484f336"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.7.1-1"]
+commit = "2d5f9d5b5358f32f55ef836c65b07446ec41002a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.7.2-1"]
+commit = "bb4a3eea92c2c61cdb1f31462ad9c0f54a96cf8d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.7.3-1"]
+commit = "a5505a50d63255f0a68d1e97f5484a6be3458f1e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.7.4-1"]
+commit = "a7c6852326402734bae8cbd0aa441c9d2dee0c7a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.7.5-1"]
+commit = "f10c94ed4706937531100e1830cd52c060b51438"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.8.0-1"]
+commit = "55fb2003a0c8aacefb0f1f7cfffd135a3208f6ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.8.1-1"]
+commit = "70ca4a1db59cade1e2a65f894d0d233d2af2d168"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.8.2-1"]
+commit = "6af079998aa1aae0bb244662fd5dc9524ea8776a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.8.3-1"]
+commit = "40c1fe2825db41140b1d35e01cee9faee49d1162"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.8.4-1"]
+commit = "eb3d69375bb630229fad7760ab7259da7682df22"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.8.5-1"]
+commit = "aec3b531edb0bdb27008fe5f300463cc646e6139"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.8.7-1"]
+commit = "f09a294ce77569ab8832225467d04722bdf12bd5"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.8.7-2"]
+commit = "a4b27818659d00d6c1584e392d3b6c19b142112a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.8.9-1"]
+commit = "e0eaac33d5f02e9b6c2438d69e4e902afbf62862"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.9.0-1"]
+commit = "cda407eee5e4a7c2687fa09197d6722930ee8def"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.9.0-2"]
+commit = "6783d0f2547c1a10e52676b91a47deb01fcfa0bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_geometry_util/3.9.1-1"]
+commit = "9d64ac40b704f461ef9d624c41a582292f35c0e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.10.0-1"]
+commit = "41d479e0459e661b89b3ede3bf60c9d2771cea38"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.11.0-1"]
+commit = "1ae13074027303f8ba5a1e4b1bd28a28010e58b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.12.0-1"]
+commit = "c66317fa71230817c425bedafb84f49fe4dd88d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.3.2-1"]
+commit = "7cf7939ca9c8e6c204f10bb32b66f525057748f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.3.2-2"]
+commit = "0e15bcadbc0e02f63e3f9d9eb2b4c2f7c8047bcc"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.4.0-1"]
+commit = "9912edf4c93d7a27d66aa1735313ea69d4338943"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.4.0-2"]
+commit = "e9e322a0c1109e725736fe31d7b670563fa6dbc1"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.5.0-1"]
+commit = "506b650b26fa215236f06fd8b3ead2d2fec93be3"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.5.0-2"]
+commit = "7f1140077558c4dc2fa76ad7d090f84587d40a50"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.6.0-1"]
+commit = "6ac608dc74a4fed00bd48430d09f498854308cab"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.6.1-1"]
+commit = "3ada3b13864da0a9df774c40a7b49abf957a26d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.6.1-2"]
+commit = "ad7a1d61498977bd47d1d95857fdb6a2182e6e4d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.7.1-1"]
+commit = "56ad7bfb29f597bededcb447cd60eadd0b17f480"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.7.2-1"]
+commit = "d45a9e9fa97242a73bbab61bfd54a4317d224800"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.7.3-1"]
+commit = "b6519c551f52fcbf0e635aa3bb406ac8e810940b"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.7.4-1"]
+commit = "f285aec7443cc450b7b2b3934b1fe94213081257"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.7.5-1"]
+commit = "8d7f113520c4bb10f9d4c064fbcb7bddcb241828"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.8.0-1"]
+commit = "6e01369c22b9d2b2ceb9b782aebb7bd943a7ee26"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.8.1-1"]
+commit = "1e2db9e433feea08f90e041ec6aeb09b06e79e15"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.8.2-1"]
+commit = "60bc09b7b962071517626820823dcce74f098098"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.8.3-1"]
+commit = "a57aad3bc9b32c7939e00232e9fb91b3c99758c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.8.4-1"]
+commit = "6b1dae8d2ccfbe94e1f0302b7c8994381c32c7f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.8.5-1"]
+commit = "869379b5d2ca65340d7a5898b5b59311ccf1b047"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.8.7-1"]
+commit = "6bd985cab3e4cba5d97f1328cbc976e77a162b78"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.8.7-2"]
+commit = "51676650d3006f1833b909052c7dd25003aa8533"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.8.9-1"]
+commit = "901eee3b325a1edbf3a8383714a88149847707a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.9.0-1"]
+commit = "a9af919d340ccc53ec836b6faf0759afcc8e2926"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.9.0-2"]
+commit = "bcc546260480d26f112ef6f110d4d4ac874bb565"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_image_util/3.9.1-1"]
+commit = "c460d0a298048a29fb7860c6098194300b6c3370"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.10.0-1"]
+commit = "b161245dc8facc559e4219a5005c5822883f2366"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.11.0-1"]
+commit = "1bb7cfb23ef2873b03b66c2e026f33940be5fa7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.12.0-1"]
+commit = "0c16ae34213c29b6da3989081d58334bc88395b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.3.2-1"]
+commit = "309a18ff985fbea13d373c94c79fbaf429808698"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.3.2-2"]
+commit = "dab5842e90b7ec537becdbd17ff7c229260e20a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.4.0-1"]
+commit = "d9d17b0cc9852b2eb0e41936b0e5703a88c9da4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.4.0-2"]
+commit = "701b6d3b55723572a47d35524878a7ddb5a67955"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.5.0-1"]
+commit = "10937a6d8ea8fbc4d4603201895526821abd3caa"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.5.0-2"]
+commit = "3f6d4964aa551e2cd05f217725d1a3d7de8e1083"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.6.0-1"]
+commit = "31a298242ac8d32c817fff8efbd100cade055308"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.6.1-1"]
+commit = "d24452f3c63ad64f5eac7420a6f925a1f7f1aa1d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.6.1-2"]
+commit = "0b2609025c1fa8126c8d3639987d8c92b38f849a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.7.1-1"]
+commit = "5e03ef6d6f19e54a55fa40b3e3064bdef277385f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.7.2-1"]
+commit = "fa3aa6b7385021bd80901c1fc15b3a4ced5b7ff8"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.7.3-1"]
+commit = "c712b994883ae2864c11c14f739473a84a47edd4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.7.4-1"]
+commit = "2fe2331a432353211de4f54f2ac2d4bd51d1333f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.7.5-1"]
+commit = "79c10b833257eb6114f85197c06283b2293c1ad5"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.8.0-1"]
+commit = "8b641a7c44a3c2d9f0beb1c41c323fabc3a78b05"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.8.1-1"]
+commit = "ba47796e563258571666c6b02f0d37b17d12c282"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.8.2-1"]
+commit = "15c03291c8b60e2271a44d3e68db648c53e7fef1"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.8.3-1"]
+commit = "e7b2e962d2dd6c2a2fe99c2907ae07ea0a412f61"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.8.4-1"]
+commit = "df3d7860e69932dc1bd5ef6d944ee273d625bc19"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.8.5-1"]
+commit = "0bb4faec015fdf12e9f5c384a76e1a45f4514a29"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.8.7-1"]
+commit = "b536d551818d08cf4690ffdf6c373341a538fcc2"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.8.7-2"]
+commit = "d2e14e2195a2638eefccb0e556ca41f7cf14acb4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.8.9-1"]
+commit = "20ebbed0408bb124f47e95a7506b39846d496509"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.9.0-1"]
+commit = "13d26bb860c67ee1571673a1bda438f916762104"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.9.0-2"]
+commit = "4dc6cd212feb82917d0fe0fde5181749ad217d19"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_math_util/3.9.1-1"]
+commit = "3a4573cd87cebdce90d5814e20c75a969d8c8a28"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.10.0-1"]
+commit = "010a7288789e2f06ee32b197ffb5bf60e086bfab"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.11.0-1"]
+commit = "c77b649d896863d7697d76b8eb6f727fe7ee9377"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.12.0-1"]
+commit = "b751d157dffe95d4b51028551b603dd14dd4e52d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.3.2-1"]
+commit = "909e843c9171d8304e632d4ed851dbc5f81c661b"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.3.2-2"]
+commit = "eb055e52d3212241cde8f5aae1702cec22c741d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.4.0-1"]
+commit = "54174ad0e2bbe510c8a2300d59ed34b0466027fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.4.0-2"]
+commit = "a6a3fbb33ffafdd477101c9c389d09f249239885"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.5.0-1"]
+commit = "8493ee754c5d6a18d24c1736c44ea6c59853db43"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.5.0-2"]
+commit = "3dbf8810ab050d3399f3edd80c30b9d5e0498a54"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.6.0-1"]
+commit = "b720eb09ea5ee2aa413df41e71217bb9f7fc16d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.6.1-1"]
+commit = "427b4e84fb56f120c503c5bc939e3b151368dec8"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.6.1-2"]
+commit = "b00f912bffbfc4bcd5a5b4c0981cc987449719f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.7.1-1"]
+commit = "398f35ba7e61a01b648f917dd5e98efcbbed35cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.7.2-1"]
+commit = "7792015171796db6115737fa6a9750bba0c7846c"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.7.3-1"]
+commit = "c7d46bed3e778008cc382894ad1de167a83f44b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.7.4-1"]
+commit = "7c13c389ba188fcb4b58cd6b9c64cfee7596d9a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.7.5-1"]
+commit = "0da55965abc9d9ac6a14feb4646e85195f43ae35"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.8.0-1"]
+commit = "b012f9c865d53bc569abd0371bf361caaec1b801"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.8.1-1"]
+commit = "00fe549d78fbbfc4200e53548f60039eb9dc052f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.8.2-1"]
+commit = "42a41c152be185feba12fec0838183d4e560ec29"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.8.3-1"]
+commit = "eb4a549f8a4365b9933c9a2fceafc9660b4e1523"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.8.4-1"]
+commit = "2b94d99d99b0692c73a1195a075e5483ce28d113"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.8.5-1"]
+commit = "72844896b4226a11d2e2d589363bf003854064db"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.8.7-1"]
+commit = "df6d65f540b9780f60a6d9a761007f8b36e18366"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.8.7-2"]
+commit = "391c1b58b387f55c3ac354d235217b7286bf5a58"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.8.9-1"]
+commit = "f758b593be490ca2aa70e98df0ffa607cff44b40"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.9.0-1"]
+commit = "074086c7b500cd0a502bc2f55f1600cf5c3f7491"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.9.0-2"]
+commit = "6d83d63fbec773d82dc45f7a544ef77ddfd7c582"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_opencv_util/3.9.1-1"]
+commit = "bd6e9e7ccdd4bcb686cc3283e5cec18bac2b5a35"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_prefix_tools/3.3.2-1"]
+commit = "fa22f68d6c04c35883bc7c08f20b81bbbc67223d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_prefix_tools/3.3.2-2"]
+commit = "555d42fa96f266308e70e658dc9438c63ca2ae14"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_prefix_tools/3.4.0-1"]
+commit = "6bac28971bbe36418baf2ca8eb4e67929c2b5ade"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_prefix_tools/3.4.0-2"]
+commit = "e46e8bf4abe2ebf11c5e8550376e3354ef5f634f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_prefix_tools/3.5.0-1"]
+commit = "a16741768e91b05eb48b4e52cde82cdb6df03af8"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_prefix_tools/3.5.0-2"]
+commit = "65c3bbddd786c45357f3cd78e1228ff2b8065137"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_prefix_tools/3.6.0-1"]
+commit = "06a2058f495020d4b4d0a10322ee345f9c0210b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_prefix_tools/3.6.1-1"]
+commit = "276395d13e783de3117ea8d8d600c4973acfea70"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_prefix_tools/3.6.1-2"]
+commit = "66405b88cb16e0f3544e6be10cd8c50296dee895"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.3.2-1"]
+commit = "919602147a17a591c84f9960565e6efdc61231cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.3.2-2"]
+commit = "5567e866020b41ee1011923dcbda6dc04a913ce6"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.4.0-1"]
+commit = "fb3ea007177a0c2891ea6e27dae7f4c8d254e423"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.4.0-2"]
+commit = "286199216d394d5e32960d71c3d6bd40cffc58ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.5.0-1"]
+commit = "7cc9e1ccee6b0aca3978478f3bae59039254ca8d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.5.0-2"]
+commit = "6f0dff404a97aade17eb7d3831a7c9acd260b58c"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.6.0-1"]
+commit = "d80ef36a12862b84b3c81d9c43a0856bd6a486b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.6.1-1"]
+commit = "d80a70aeb99fa3a4043d331383f174790f819860"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.6.1-2"]
+commit = "6a55de02c8b218f8d051e13245b672e536a90021"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.7.1-1"]
+commit = "11ad9883d266286b45a044668b405a24f6c53965"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.7.2-1"]
+commit = "8f4a9156ca23606d7f293a814f20f467bb247b67"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.7.3-1"]
+commit = "91f705878c525169595dcb44486fc504b5df25e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.7.4-1"]
+commit = "de2a0b2330da29d495fda5076b99ec8ceaee97cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.7.5-1"]
+commit = "34ac97c96a2d86fa712f54a26974083c511add8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.8.0-1"]
+commit = "fa235384442d3a169c98eaf99ce00126e2f0ccac"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.8.1-1"]
+commit = "e44c31229d5fbf1428aaa0f6374677ee9cd94b75"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.8.2-1"]
+commit = "40321787f317ce99bc2c6091db085e1b599c4eea"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.8.3-1"]
+commit = "999c03a247825b91d3a875f0ec45a7eb6773ab9d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.8.4-1"]
+commit = "f3319ceb46da5addab0b0c73478b0210276d304b"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.8.5-1"]
+commit = "9f75a9b3371e71a44bd8891bd6a23a4127fd9c0a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.8.7-1"]
+commit = "beaf9787472b497ba394580ff3f166dd340f44e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.8.7-2"]
+commit = "9c6eb58086224991ef8ac0282a770f0fffc12883"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.8.9-1"]
+commit = "a03f9c45010a9a9e1d614470b8787d4a1e94db40"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.9.0-1"]
+commit = "647288ae66e86357d3cb323185ac02e6c70f3003"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_roscpp/3.9.0-2"]
+commit = "6595bc0fd30eec0199f54c81a9a49be12cab210c"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.10.0-1"]
+commit = "eda6773ed2952d3944a53858d0dde949d8f5a7bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.11.0-1"]
+commit = "079dc96a99a59c5678f757726154acb2af76f57e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.12.0-1"]
+commit = "59370fb5ce99bcb94ccd49d465bbfbfb3cc9ff22"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.3.2-1"]
+commit = "908dc58d059cadb85eb792e6121dd1ae13d8e298"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.3.2-2"]
+commit = "384972131ac35f41048c179821b0f592ff116394"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.4.0-1"]
+commit = "edbe84161f05ffdd7a27ff9d810fd9906ca0df34"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.4.0-2"]
+commit = "c9a45f8d9dda5a74b3d814a9ed51bb3d804d24f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.5.0-1"]
+commit = "e7315d9deac8c342cb269f2c9b8a42d784d1365c"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.5.0-2"]
+commit = "f286935226f1def00c94c0d1b26884caa0e6347e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.6.0-1"]
+commit = "309e4acf9ee60d6635f7426877dfa35a9dccd793"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.6.1-1"]
+commit = "8e541196aff4cdb0bb5fcd99c363d56f87b804f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.6.1-2"]
+commit = "4caa708f0efe9e521318efd1a3da6318c648a389"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.7.1-1"]
+commit = "4f1a262908325af17ee2f0454a5a5c62abf55101"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.7.2-1"]
+commit = "26668f6eaa69cc258b7522316e6f2205e4dc2a01"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.7.3-1"]
+commit = "eacb8ff673c5a1ab57ec2ce18e4ef50d7fe3694d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.7.4-1"]
+commit = "4ee996e1f8cc661b788b202351d61db3e0f1ef74"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.7.5-1"]
+commit = "4ea03be1399ee9a857a137dba37ee494e0f54d9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.8.0-1"]
+commit = "4b54d8150fb11524a41d9d712c48d5506bf1f013"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.8.1-1"]
+commit = "93e806b0fb78827d3c83d70af04027208615d609"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.8.2-1"]
+commit = "d721ad0b55082e8008667abc66a863f51e3b8bfc"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.8.3-1"]
+commit = "2a32f144ab081c3e593d291c145d6cebf2b752c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.8.4-1"]
+commit = "6199cfe41012ad67d45b6c86f85d89b454b108a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.8.5-1"]
+commit = "13b2479f6252069b222abac611a1bede1bde94bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.8.7-1"]
+commit = "35c018a40a60a58d03572cd2d422305b81bcfdf8"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.8.7-2"]
+commit = "dd7f43483e743054c22b657fb022b084c07434e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.8.9-1"]
+commit = "89a865d76cea23ad9acbc1a360c5c0fc297fdc6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.9.0-1"]
+commit = "2f118be70d90c8e2d2a64373011483b0bca7e92e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.9.0-2"]
+commit = "0b8adbc0e76cfe3347c18e9a92d4b8d2283b7a54"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_route_util/3.9.1-1"]
+commit = "28af7fd1d95c405549c76a077459fed6cf9aa056"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.10.0-1"]
+commit = "a7ba840228ab145721e66994989d5c5c7069ca3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.11.0-1"]
+commit = "74717ceae1a281c23a9ec86102d981391dfb094e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.12.0-1"]
+commit = "2426a66a5412da74371c477771ed9d90af46354f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.3.2-1"]
+commit = "3fb73e5feb7dc4651fe458526af6d04ac46645ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.3.2-2"]
+commit = "be5a17cd014a47299621286d6fb333502361ceaf"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.4.0-1"]
+commit = "6cb8d18325f6661a9c9bd0c3af236f197a79b427"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.4.0-2"]
+commit = "bbeca9dfcaebcda64e5349505958f71191374f2d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.5.0-1"]
+commit = "5bc97d6b1f44a58ff69f3222e928b967ad42ebff"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.5.0-2"]
+commit = "01d2082c4b725eb0e8606e855877591e3236401f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.6.0-1"]
+commit = "6f8cc5cc93f384f1c1979769373de6efe1e5395a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.6.1-1"]
+commit = "4fb626d550764a982c1cc520d8dae24ecbb248bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.6.1-2"]
+commit = "d59982026e607f7de8bd8736efbd62d59bb72ebf"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.7.1-1"]
+commit = "4c9e29034c2a33145c8623dd1d36a44a845c05f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.7.2-1"]
+commit = "9fbbb9f0f3d23850e3dd0f5ad896f10ad14d0a7e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.7.3-1"]
+commit = "59d5646ed755e43207b6119a84ade33efc78c083"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.7.4-1"]
+commit = "e829d4de6a3897ae9a389ead9543b62fa20cdd6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.7.5-1"]
+commit = "39e6ef6e18a5c4c37d6908ce7645b4afa7c10374"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.8.0-1"]
+commit = "20ba5272204baaf0571a14c1d21b7456773a297c"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.8.1-1"]
+commit = "afcf1e092ec7eaf98b661ae439f48bc10b6c1340"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.8.2-1"]
+commit = "f944a4593ef7efe0a3cb446335f41c0b20ebcddf"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.8.3-1"]
+commit = "1d3e2dd343030b95afa1d2105f3f1384d942640f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.8.4-1"]
+commit = "e0aec1e51d88d681efd22da7464ae61cc366b6fa"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.8.5-1"]
+commit = "b31bf197c5e10ffcecb092ef12b8d7121b51b8eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.8.7-1"]
+commit = "d16ab66c0ddf223cafaef985ecaba8b80e63c0ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.8.7-2"]
+commit = "c7157fdbd7b23e9687d50a36f49e916e47d002e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.8.9-1"]
+commit = "15965d9f37e67bc0b769ffbf10091e334ece81a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.9.0-1"]
+commit = "f58d092add9c7d808f8f9b52e78ff20e7e8f7410"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.9.0-2"]
+commit = "c7a6926218e578b2ac3e044744981d8bc60ca27e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_serial_util/3.9.1-1"]
+commit = "c660317387bb57e6861198d7e8f0d9b0d21d4aee"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.3.2-1"]
+commit = "fdb7ab2e69fc5096470fdb62d2ca07158723fc1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.3.2-2"]
+commit = "137b6921335d3cd16c5d69e6e84e4fec25c3410f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.4.0-1"]
+commit = "eaf589695adfdc581ac78f823610c4083df9facc"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.4.0-2"]
+commit = "c379c78f4024bc2dd327b7c59a5aca25981f22b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.5.0-1"]
+commit = "5c446452c6e8ed9c16254f7d74bef7db5b219156"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.5.0-2"]
+commit = "85a6cd46f9ea73139affcfeb5a6ea7b6fd0c98a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.6.0-1"]
+commit = "448bf283c487f206540110a5c519584a0707e0ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.6.1-1"]
+commit = "0bd6c7df6e5e53f57dd77b9eac825d3c6211ceff"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.6.1-2"]
+commit = "210c7d436115b5fe409acda70d88f4c838f6ef21"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.7.1-1"]
+commit = "6f0fd3a3e913d09d70e34147ee2ee22753ff32fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.7.2-1"]
+commit = "ba1e4d0bc8b7d89d4966f15d9da5c65ced0b8613"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.7.3-1"]
+commit = "b72d92f99fa6084c4243fee1629cd511712a59a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.7.4-1"]
+commit = "1d188ee0b2a775b66594e63c381c16abe4b2c22f"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_system_util/3.7.5-1"]
+commit = "b9a343206c8a1fbbd40f9e59580f71def48d8a29"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.10.0-1"]
+commit = "fca1fa53d8d519e04a80aeaa098912e885dfdcf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.11.0-1"]
+commit = "874ae2c35acf14b744cb68f436ac503efa8ce2fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.12.0-1"]
+commit = "88eb97dc8704ea1c490cb780f0acf9dbe7104154"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.3.2-1"]
+commit = "717348eae8c7bc4aaca20c6f93cf8d6d705fa3b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.3.2-2"]
+commit = "c5e6858ecbc0edada8949ebf026b0d7d22e74474"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.4.0-1"]
+commit = "2df1ce51da3c7873e8d7f9e264dfce29e29af802"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.4.0-2"]
+commit = "29cb2152dd2b76e795d36de36a3159ee20df481a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.5.0-1"]
+commit = "bc83aaff1ad816f062fb8e008b06c90483c9f41e"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.5.0-2"]
+commit = "df73658161d7a25cf20eb50d0c9373e61f543853"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.6.0-1"]
+commit = "f3befb4438d3f58957a6e9792a175161e7b88a09"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.6.1-1"]
+commit = "79fb9fb08d23b8d644959fe0cb6fcb842b8250a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.6.1-2"]
+commit = "24284842a901cc33e5ae1a98bd972d8b36179fb0"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.7.1-1"]
+commit = "cdd7a0cd9edb5ca5ea25fa4de3bdb7c9e6fd89e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.7.2-1"]
+commit = "a6b3a369ba298571e5151d5750f4db91531ca38b"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.7.3-1"]
+commit = "2449a87220579100817417aab1f33511f923c23d"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.7.4-1"]
+commit = "d8f4502161658642fae706af69336b2d598c3cee"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.7.5-1"]
+commit = "540ad36cb5bd342ac3b24d8a50d29831b1c0325c"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.8.0-1"]
+commit = "4bdf3f090bf92a5804f1c3240225ea15b9133129"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.8.1-1"]
+commit = "afa4fd04eb3d36cc87d6a0e9367e2613098f0292"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.8.2-1"]
+commit = "7232de9533d2bad1d63ac058e25f76f5eed638e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.8.3-1"]
+commit = "058c2a3bc5628f8fbee71a45652ca11909aabef5"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.8.4-1"]
+commit = "fac2a6e45626495bc0ead56a5553d6839d669b8a"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.8.5-1"]
+commit = "ff52329b7beb5d3b4a699abf576e06d63b8483ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.8.7-1"]
+commit = "9be30223c4680771c31e1a09c6a8437af2af4b54"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.8.7-2"]
+commit = "c71103e568f7659401e2b2875826bde76e7b2033"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.8.9-1"]
+commit = "90bf7a31536342ce2f5cf29864c4c1ea962784cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.9.0-1"]
+commit = "f74ef4a7697b9227826419f79e45262eb575ff21"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.9.0-2"]
+commit = "6e6b8591402be8c96f31e9a3b458e85e816c4a63"
+seen = "2026-12-20"
+
+[tags."release/rolling/swri_transform_util/3.9.1-1"]
+commit = "bc2fe138df6d1e2c3a138a143b55ebe08c52b87f"
+seen = "2026-12-20"

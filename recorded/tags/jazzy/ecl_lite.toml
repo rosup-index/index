@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/ecl_lite-release.git"
+
+[tags."release/jazzy/ecl_config/1.2.0-5"]
+commit = "19f1dae955c6a2accdf1e788f69880c70658033c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_console/1.2.0-5"]
+commit = "8ae020da4280c2a5035e07302d4bb15e2e59a78b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_converters_lite/1.2.0-5"]
+commit = "11f9c0317747fc6f91194c2cc986acb51c53eb7c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_errors/1.2.0-5"]
+commit = "22b35c290286e16af8fc32b17a30d92f0dbc0f16"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_io/1.2.0-5"]
+commit = "42299c5544a59b82a57735e51e4a761e53f41952"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_lite/1.2.0-5"]
+commit = "b21a43e7be198acd2a02ba5e51ee340d19675952"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_sigslots_lite/1.2.0-5"]
+commit = "5ef1635c1eef70e7fa3bb94f07a43adf19806042"
+seen = "2026-12-20"
+
+[tags."release/jazzy/ecl_time_lite/1.2.0-5"]
+commit = "e01d6ea66feaa66afcb6351f65934b129fd692fb"
+seen = "2026-12-20"

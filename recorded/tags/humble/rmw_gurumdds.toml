@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/rmw_gurumdds-release.git"
+
+[tags."release/humble/gurumdds_cmake_module/3.3.0-1"]
+commit = "cbac8bdc12a13f2c8442bf611a23a4138595aa51"
+seen = "2026-12-20"
+
+[tags."release/humble/gurumdds_cmake_module/3.3.1-1"]
+commit = "c8ce41fdba57967122489b8ab8cb80748e670a6a"
+seen = "2026-12-20"
+
+[tags."release/humble/gurumdds_cmake_module/3.4.0-1"]
+commit = "d9dec5df8cee57da09e79e9bf03c07c68755dd52"
+seen = "2026-12-20"
+
+[tags."release/humble/gurumdds_cmake_module/3.4.2-1"]
+commit = "256077c24c4aa72f0682f7b4c7139295d483d2e8"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_gurumdds_cpp/3.2.0-1"]
+commit = "8953eec7b475ab55f5f73e001f10610573a4794a"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_gurumdds_cpp/3.3.0-1"]
+commit = "e255fffb1bfeafd697919b09e3eac51356e19e8e"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_gurumdds_cpp/3.3.1-1"]
+commit = "807eb7164fe868634027f9fbc52239bd5b49b923"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_gurumdds_cpp/3.4.0-1"]
+commit = "db19fbf5d1dd8628157006b576b5fe2f9b359634"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_gurumdds_cpp/3.4.2-1"]
+commit = "03b6e386167ab9ad9f2410ea1b1617cbc564dae2"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_gurumdds_shared_cpp/3.2.0-1"]
+commit = "1e2ac51b9d878f7e7bdb1f8c3a4dfd0547d58efa"
+seen = "2026-12-20"

@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/octomap-release.git"
+
+[tags."release/humble/dynamic_edt_3d/1.9.7-3"]
+commit = "dfec1c14fd608d0d62aa62da72a0ccaf1febba0f"
+seen = "2026-12-20"
+
+[tags."release/humble/dynamic_edt_3d/1.9.8-1"]
+commit = "29c9ce0b0a49db5405883739ee1673e205511f1e"
+seen = "2026-12-20"
+
+[tags."release/humble/octomap/1.9.7-3"]
+commit = "02cf9461b54a650e0ebd985ba875ca09c6224b6c"
+seen = "2026-12-20"
+
+[tags."release/humble/octomap/1.9.8-1"]
+commit = "71d3428f9ce3c55acbe624261166f6eb2f513798"
+seen = "2026-12-20"
+
+[tags."release/humble/octovis/1.9.7-3"]
+commit = "259756928c7a84d48db806b537f2844533c1c1eb"
+seen = "2026-12-20"
+
+[tags."release/humble/octovis/1.9.8-1"]
+commit = "55c571b77872f5b0747f694dffc5d3449a70adb3"
+seen = "2026-12-20"

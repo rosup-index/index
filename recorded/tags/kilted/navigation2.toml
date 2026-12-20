@@ -1,0 +1,529 @@
+url = "https://github.com/ros2-gbp/navigation2-release.git"
+
+[tags."release/kilted/costmap_queue/1.4.0-1"]
+commit = "0da798ed0400e4bad0dd9f464d8e840cd62b98c7"
+seen = "2026-12-20"
+
+[tags."release/kilted/costmap_queue/1.4.1-1"]
+commit = "9027a54ce62fe3f0bf0e52e3b29583610c289941"
+seen = "2026-12-20"
+
+[tags."release/kilted/costmap_queue/1.4.2-1"]
+commit = "da8d0f88afab63c8a1accdd5d413a86c4b7260e6"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_core/1.4.0-1"]
+commit = "ab871344d4f9e7968fc628695e24f937239cf719"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_core/1.4.1-1"]
+commit = "d3ef4fafd0a96a9b89974952269610c21d79514e"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_core/1.4.2-1"]
+commit = "139ca65d951280b91578c1bb386e919f86497bec"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_critics/1.4.0-1"]
+commit = "e27cc1e801885f353168f913fdb3805ac1b6adbf"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_critics/1.4.1-1"]
+commit = "be1e1e6041e848a64e744088b2d68ed554f3b1cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_critics/1.4.2-1"]
+commit = "73e70ac20d0022bb8742fed108b61c2c0181bfa6"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_msgs/1.4.0-1"]
+commit = "4173d0bd76639a19ff337bc6d58a0cfd77ddd209"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_msgs/1.4.1-1"]
+commit = "16a33cb888fe453ec6b3b5d1762e9338b2fef602"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_msgs/1.4.2-1"]
+commit = "2c6008cac5a516b54c7e3858e05589432e763439"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_plugins/1.4.0-1"]
+commit = "2556739da29f727a11404070cceb432be2c25988"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_plugins/1.4.1-1"]
+commit = "9212063326d1ea32148b43ae85a9c7484da0b517"
+seen = "2026-12-20"
+
+[tags."release/kilted/dwb_plugins/1.4.2-1"]
+commit = "e3f553c5ee82d45a8557c707b3e1d16aac5411cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_amcl/1.4.0-1"]
+commit = "1622870b1406bc1b42f94778c02e95ab51999808"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_amcl/1.4.1-1"]
+commit = "8703120530d4bedc481fd6b7a425883d891f9d74"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_amcl/1.4.2-1"]
+commit = "b3ef4259d3031003e8b48b58560875e6995c01f0"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_behavior_tree/1.4.0-1"]
+commit = "3b0987a9ef2b5bd95c63249e2219174eaa8e11bf"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_behavior_tree/1.4.1-1"]
+commit = "06e80ebd889ffc5629b9478c576ddfdf8dded818"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_behavior_tree/1.4.2-1"]
+commit = "f05cd2d6439e764f05bc4e7b7b34e7e552059dc7"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_behaviors/1.4.0-1"]
+commit = "58e9f9e45b0a9f4ef7012d5be943c8ee88303bce"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_behaviors/1.4.1-1"]
+commit = "b925d29f18c59df20c3d8ef9986f895a921c549c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_behaviors/1.4.2-1"]
+commit = "1d7b75943708246a3fef1986d8ca6c2964b294be"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_bringup/1.4.0-1"]
+commit = "34482d5a5568bc1d4be6830f04cf9c438ada9669"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_bringup/1.4.1-1"]
+commit = "626f6471a0c87827be9f206d655c1cd74eda7e6e"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_bringup/1.4.2-1"]
+commit = "b82ef3b1480e277b57e22631c882283c589a1974"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_bt_navigator/1.4.0-1"]
+commit = "09a59915b53b0ad08bc0bc3db944f8e9142470ee"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_bt_navigator/1.4.1-1"]
+commit = "7e5a75c56046603186423bd8db0490987748ed48"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_bt_navigator/1.4.2-1"]
+commit = "e03a15e52a98181cec70a524d3b75437ca0e2a92"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_collision_monitor/1.4.0-1"]
+commit = "ec3cb51cab0a7b08353833a5c30e4e5979b3a02c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_collision_monitor/1.4.1-1"]
+commit = "b5d598352b58dfd0dca343ecb00a23a0e307004c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_collision_monitor/1.4.2-1"]
+commit = "c9007e18e1b0a3acf0bff34dc30dee65cbff1549"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_common/1.4.0-1"]
+commit = "639a7bea43da2df2422521319d8cf931f17ff712"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_common/1.4.1-1"]
+commit = "338187554f538943e268110523250009a0835c46"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_common/1.4.2-1"]
+commit = "b59a127bba33c6e21970bdf6d29c505bc9816397"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_constrained_smoother/1.4.0-1"]
+commit = "8b6c185e8b3b362225c8c1d146d80ab273276611"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_constrained_smoother/1.4.1-1"]
+commit = "8a56f4b43c66ee7fff7d6474ce470fb7322516ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_constrained_smoother/1.4.2-1"]
+commit = "b8d633e6b49f1ee40af2530b41bac79a3ade2d8d"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_controller/1.4.0-1"]
+commit = "b5810efb81ff95e779348f924771dfd534186e38"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_controller/1.4.1-1"]
+commit = "5115557b2c756330b7e822b99427dd296d83f839"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_controller/1.4.2-1"]
+commit = "2ec9dbbbaacda54a3b94c68c2f3ff08c36745efc"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_core/1.4.0-1"]
+commit = "4e0dc2b8d378bc52da86b0f425621103c71f3aa3"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_core/1.4.1-1"]
+commit = "7f4908c432308e904f88fe4e49e5bb004fb900b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_core/1.4.2-1"]
+commit = "334533cc50d6f34cee2475f2d1303e13ed26d8f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_costmap_2d/1.4.0-1"]
+commit = "7c0ed6803c6803fcd2a5a7babcef868c9ac4eb58"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_costmap_2d/1.4.1-1"]
+commit = "4dc67dbae9bea5455bec91df1c444d96896236ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_costmap_2d/1.4.2-1"]
+commit = "587bd29b60710149c351328589c7866c9cb7cd13"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_dwb_controller/1.4.0-1"]
+commit = "5aaf1e02b905c8f883d79fe1e4ebc4d0bc9fec16"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_dwb_controller/1.4.1-1"]
+commit = "b3d9e839ee74c71ccb215ab214471227ddd8fed4"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_dwb_controller/1.4.2-1"]
+commit = "d453c766a06808367d2e95bd867eca9fe9b8a172"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_graceful_controller/1.4.0-1"]
+commit = "f3360cc07ddb9b24af686b0ddf44e7ce5927f946"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_graceful_controller/1.4.1-1"]
+commit = "f1a7e5aef7c0a1ec86595fbd1090526b88e137a7"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_graceful_controller/1.4.2-1"]
+commit = "0b7affa61276f4f8bd420b07c0b21877f5ea5d2d"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_lifecycle_manager/1.4.0-1"]
+commit = "f02f47c9bedd2145a9bb142d37da41cb21a2bf74"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_lifecycle_manager/1.4.1-1"]
+commit = "59bfbb6ef4fb9f57cb3bda69d2e157e713e872e6"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_lifecycle_manager/1.4.2-1"]
+commit = "5758cccff5ae6a4b0ccda6e2fb4071ed8c3008f5"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_loopback_sim/1.4.0-1"]
+commit = "d840d6866f8687735dbf5034e71537d194f9028c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_loopback_sim/1.4.1-1"]
+commit = "611db22b4e8a83430da58d4509a57f75afdad624"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_loopback_sim/1.4.2-1"]
+commit = "7641c63e8694aee95e6a77de035a02fb83f2132e"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_map_server/1.4.0-1"]
+commit = "10773108495fa0c96319571a02deaf0b951eea4f"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_map_server/1.4.1-1"]
+commit = "2d7d01bbd6c4713b866590a69b2f17cb0ef1cf4d"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_map_server/1.4.2-1"]
+commit = "dbbd1efb2841905932f67b1d4c54065728175a81"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_mppi_controller/1.4.0-1"]
+commit = "a36e3ccc7022cae075c284db45d6288b1f8fa78b"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_mppi_controller/1.4.1-1"]
+commit = "cd9463639794f741aa39d50d0f10ce449ce2deb7"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_mppi_controller/1.4.2-1"]
+commit = "c5ba1d7e0af716224a731e59a9dbb5b7f2e42bc2"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_msgs/1.4.0-1"]
+commit = "425ca459842c2c6a7b71148e840cd972b6f688e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_msgs/1.4.1-1"]
+commit = "c19480cc23eae9d5f6dc5ec2f8973cb459da11b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_msgs/1.4.2-1"]
+commit = "5c2592fce64d47bdfdd18b5c2e13002b501c9113"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_navfn_planner/1.4.0-1"]
+commit = "d84df3e4cee77ef969aec36eec356e97dbb08a33"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_navfn_planner/1.4.1-1"]
+commit = "b2cfd204aa93932ed14bf4514bb44945afd0be5b"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_navfn_planner/1.4.2-1"]
+commit = "2ed80177f61edaa8ec8f098471d9eb5e3fad8f8b"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_planner/1.4.0-1"]
+commit = "50eb7feee59c731dbd3d9772a475c9e2d3abcdfc"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_planner/1.4.1-1"]
+commit = "8528fccc225c42d97da1e0c033db40cfe344ad9e"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_planner/1.4.2-1"]
+commit = "e68dadfead10d9a614d219f15334530a66d76cb4"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_regulated_pure_pursuit_controller/1.4.0-1"]
+commit = "84754c6ec2b3a8f4e54ca517d9cc93f5636bab8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_regulated_pure_pursuit_controller/1.4.1-1"]
+commit = "b5d7be389fa83309d153c7d1dcc01f090c0efee8"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_regulated_pure_pursuit_controller/1.4.2-1"]
+commit = "ae53e8ca11ec608428d2ad2147df7799f03fb90c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_rotation_shim_controller/1.4.0-1"]
+commit = "00a16b21be5e3375c3dcabc231eaadd5dd346739"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_rotation_shim_controller/1.4.1-1"]
+commit = "307c592be2c8c1de1e4b303f9c3352d83e22b4c4"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_rotation_shim_controller/1.4.2-1"]
+commit = "c3a1578847a9039a5e49fed8570ae0b194d5b1d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_route/1.4.0-1"]
+commit = "1e6f12759a469278a1c5407011903c7b3b44acca"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_route/1.4.1-1"]
+commit = "99248f1fffedce872002dc239dc7a557add2032c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_route/1.4.2-1"]
+commit = "8afd9832c0fb79b2b12eee57df73139cfe63f4ff"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_rviz_plugins/1.4.0-1"]
+commit = "36d6e47d47361b40624c194613da7d293a0d9892"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_rviz_plugins/1.4.1-1"]
+commit = "eb4c5b05c0f7d28bface06799a1ac2dfb6783001"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_rviz_plugins/1.4.2-1"]
+commit = "7af2204b96f106d26695c15447dbbd8c73bed640"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_simple_commander/1.4.0-1"]
+commit = "41b72472b16ea7865387e98409bf30882b7f8a5e"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_simple_commander/1.4.1-1"]
+commit = "ebe0a3c19529c119c35b64ce4f4238447c36c71c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_simple_commander/1.4.2-1"]
+commit = "faf5c4fb2f60b37295415d9f8f6d43aeccf1016b"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_smac_planner/1.4.0-1"]
+commit = "23b20b043debf94201191c07b074cd670c98e1b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_smac_planner/1.4.1-1"]
+commit = "59c21d55b5d654be4a617797ed777b3b36516fc4"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_smac_planner/1.4.2-1"]
+commit = "4c88999346584415f91872f1b4b04ec5854f95f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_smoother/1.4.0-1"]
+commit = "3425541cc226db6afde1efcae9b76a9c115737f8"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_smoother/1.4.1-1"]
+commit = "d94f60a8311636eeac727805fd9a99576a912af1"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_smoother/1.4.2-1"]
+commit = "cb685260ceb14e9ef245af9c6d1bf230cc17681c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_system_tests/1.4.0-1"]
+commit = "bb27f68d005a81a6ad3c78888b1cff5962ad50ef"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_system_tests/1.4.1-1"]
+commit = "52048a3f1828cba52deedd2b4047934cf39a5b2c"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_system_tests/1.4.2-1"]
+commit = "69898bd339270400ddc0dc93a5e8c6fab0ac3a46"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_theta_star_planner/1.4.0-1"]
+commit = "7543726e76e914b2c2c31592b1ad771b3d2ed4e8"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_theta_star_planner/1.4.1-1"]
+commit = "00dca1d536960e83674f2c94429375130eca4699"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_theta_star_planner/1.4.2-1"]
+commit = "598bebba980dd05ab43ba34e5bcbd6bc0b979af2"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_util/1.4.0-1"]
+commit = "e0623fe5a2fbbe575ff09bee62cb81a993cd41d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_util/1.4.1-1"]
+commit = "5098416d0b3b84aec348a9d165f69caa9b4f190a"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_util/1.4.2-1"]
+commit = "f134b3ba0c30857ec492255ed52c28bea159fe92"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_velocity_smoother/1.4.0-1"]
+commit = "7994b36f2ff05e3daeea2f73ef1a88e61114ff55"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_velocity_smoother/1.4.1-1"]
+commit = "ae5a559494323644d3628b2827029486811e95c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_velocity_smoother/1.4.2-1"]
+commit = "04d66ba8cc3ee79d829421c3d26191525df04534"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_voxel_grid/1.4.0-1"]
+commit = "77aa257b198a5bbd001aa7ede55aa8a5f4da36a8"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_voxel_grid/1.4.1-1"]
+commit = "6b50174adc814da4207e1a32aaf9ed5401e9d504"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_voxel_grid/1.4.2-1"]
+commit = "fdd8c4b2a79cd2d5e8de15a246d679903c029203"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_waypoint_follower/1.4.0-1"]
+commit = "ca7c9b4d4d022d1d0473a06bb68585a8371a9c96"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_waypoint_follower/1.4.1-1"]
+commit = "02b59737127c3332426ab3f134f3810fbfbf3f04"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav2_waypoint_follower/1.4.2-1"]
+commit = "13f2ec8d4273408af8be1f885ff8b110dda88c43"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav_2d_msgs/1.4.0-1"]
+commit = "49891abab9cb85c036436dc5055c1cfa60184af6"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav_2d_msgs/1.4.1-1"]
+commit = "8bb7251bf6e9a0e5e8c04087c8fb7feaaa09ee94"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav_2d_msgs/1.4.2-1"]
+commit = "ab25c986fbb989b2e637b0aa6fb5c4954ccd33f7"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav_2d_utils/1.4.0-1"]
+commit = "a164bf160e1c4aa03316422727b4e2890496f742"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav_2d_utils/1.4.1-1"]
+commit = "48c791d5cf6e520af92cccd51b0240fc1872a58b"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav_2d_utils/1.4.2-1"]
+commit = "c86bbcf02374dca0ff7ea3c2ebeff06105a59365"
+seen = "2026-12-20"
+
+[tags."release/kilted/navigation2/1.4.0-1"]
+commit = "6c3d298d9cd622e81c9714766af1599e6f1ee790"
+seen = "2026-12-20"
+
+[tags."release/kilted/navigation2/1.4.1-1"]
+commit = "afef60837a6b36efd73760a86afdd4eea2e5fbb1"
+seen = "2026-12-20"
+
+[tags."release/kilted/navigation2/1.4.2-1"]
+commit = "e496f5cf1b3a0e1e57037669326159d7e6f05a4f"
+seen = "2026-12-20"
+
+[tags."release/kilted/opennav_docking/1.4.0-1"]
+commit = "d32b0144e51279909f66f4c18c7386ca6f80d8d2"
+seen = "2026-12-20"
+
+[tags."release/kilted/opennav_docking/1.4.1-1"]
+commit = "1d59ce092e8055891d1e44161ecfc6e882b6d83f"
+seen = "2026-12-20"
+
+[tags."release/kilted/opennav_docking/1.4.2-1"]
+commit = "d784fba57f473762f7e841af7b5230a55233df15"
+seen = "2026-12-20"
+
+[tags."release/kilted/opennav_docking_bt/1.4.0-1"]
+commit = "548b54eecfc3dcaf381579734991e6e12d437df6"
+seen = "2026-12-20"
+
+[tags."release/kilted/opennav_docking_bt/1.4.1-1"]
+commit = "690ac3881b2ba24bfd483400d8a9bf64eb645624"
+seen = "2026-12-20"
+
+[tags."release/kilted/opennav_docking_bt/1.4.2-1"]
+commit = "f9c8f012e977363370ee8928c6a53e279973806a"
+seen = "2026-12-20"
+
+[tags."release/kilted/opennav_docking_core/1.4.0-1"]
+commit = "e7cb915ca6f971fb43a9a7e5e30986ea26b0360e"
+seen = "2026-12-20"
+
+[tags."release/kilted/opennav_docking_core/1.4.1-1"]
+commit = "c097a51d83d8e80c8744cd27e03b37eaff63e393"
+seen = "2026-12-20"
+
+[tags."release/kilted/opennav_docking_core/1.4.2-1"]
+commit = "ebb71d1a400b70344af7ca67d80fdd7a5c201bcd"
+seen = "2026-12-20"

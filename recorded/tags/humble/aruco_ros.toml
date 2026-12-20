@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/aruco_ros-release.git"
+
+[tags."release/humble/aruco/5.0.0-1"]
+commit = "da6e9a36a222ceb02164a1260560eea18fe44aae"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco/5.0.3-1"]
+commit = "dc1f32b1411733e8c90aadbf4baeb842e6510b65"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco/5.0.4-1"]
+commit = "c085bd9e348be2c004b595c701c8543d581e1114"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco/5.0.5-1"]
+commit = "a0b03139f84da42e3f3d48403ae7aa45f6eeec19"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco/5.0.6-1"]
+commit = "c72595cb23885e1125fe329b5b5f3b96dda36e9c"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco_msgs/5.0.0-1"]
+commit = "415688390f27aafd2ac8fe4c52f72bf0e5f79f79"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco_msgs/5.0.3-1"]
+commit = "23f64e551115365f177ae7b80c6cb5eeacf75153"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco_msgs/5.0.4-1"]
+commit = "623f24672968591a65b98a95685bc4e3633994c9"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco_msgs/5.0.5-1"]
+commit = "b08e374b49f3c348183226824bb4bd2161bab741"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco_msgs/5.0.6-1"]
+commit = "07e818a3095d1cb6a72f34cd591419ec75e7eb60"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco_ros/5.0.0-1"]
+commit = "e5370c9114acfd7f49bbce455f3ca341fa437864"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco_ros/5.0.3-1"]
+commit = "144b8e3493698eea429b109330787428832127d1"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco_ros/5.0.4-1"]
+commit = "9c5640963e16fe715011ae9ca49ecf6150e84af2"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco_ros/5.0.5-1"]
+commit = "1cb48821023017dc1bddd80173a04f9407d52040"
+seen = "2026-12-20"
+
+[tags."release/humble/aruco_ros/5.0.6-1"]
+commit = "b202d26a65678e087441b85e1cc1bc988cc9824d"
+seen = "2026-12-20"

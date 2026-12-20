@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-cj95-9m5v-p2wg",
+  "modified": "2026-12-02T11:09:27Z",
+  "published": "2026-12-02T11:09:27Z",
+  "summary": "Malformed error reply leaves an asynchronous request without a result",
+  "details": "Notes: All packages are listed because they ship the core library. The Debian/Ubuntu packages `robotraconteur` and\n`python3-robotraconteur` are built from the same source and are affected. The affected code is in every release tag\nchecked, back to v0.9.0 (2019).\n\nThe Go module links the core statically: its `scripts/build_native.sh` builds a pinned core commit (d8a4b228, 1.3.0 plus\ntwo later commits, in both 0.1.0 and 0.1.1). Go 0.1.2 pins core 1.3.2. To keep using an older Go release, rebuild its\nnative libraries against the fixed core with `RR_GIT_REF=v1.3.2 scripts/build_native.sh`.\n\n\n## Severity\n\n**Medium, CVSS 3.1 5.3** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L`\n\n- PR:N: a service can do this to any client that calls it, and on the service side any connected client can do it\n  when answering a callback.\n- A:L: each affected request never completes, so the operation that waits for it (a connect, an asynchronous call,\n  a lock, a pipe or wire connect) stalls. Other requests and connections keep working.\n\n## Weaknesses\n\n- CWE-755: Improper Handling of Exceptional Conditions\n- CWE-20: Improper Input Validation\n\n## Description\n\nWhen a reply to a request reports an error, the node builds an exception from the reply's `errorname` and\n`errorstring` elements and passes it to the request's handler. Before doing so it had already stopped the request's\ntimeout timer and removed the request from the list of outstanding requests.\n\nBuilding the exception assumed both elements were present and were strings. If a remote node's error reply left them\nout or used another type, building the exception threw, the exception was only logged, and the request's handler was\nnever called. Since the timer was stopped and the request was no longer outstanding, neither the request timeout nor\nclosing the connection could complete it any more. Code waiting on the request waits forever, unless the operation\nhas its own outer timeout (for example a connect with a timeout), in which case it fails with a timeout instead.\n\nThis affects every asynchronous request: asynchronous member calls, pulling service definitions while connecting,\nauthentication, object and monitor lock operations, pipe and wire connects, and the synchronous wrappers built on\nthem. On the service side, replies to asynchronous callback calls were handled the same way. The plain synchronous\nrequest path throws to its caller and is not affected.\n\nWho can trigger it: a service (malicious, faulty or a different implementation) that a client sends requests to, or\nany client connected to a service that calls its callbacks.\n\n## Workarounds\n\n- Connect only to trusted services, over TLS connections that verify the server's identity.\n- Add an application-level timeout around asynchronous operations whose completion the application depends on.\n\n## Fix\n\n1.3.2 builds the exception even when `errorname` or `errorstring` is missing or not a string, using empty strings and\nthe entry's error code, so the request's handler is always called.\n\nFix commit:\n\n- [`7572f0b615`](https://github.com/robotraconteur/robotraconteur/commit/7572f0b61530f4634910e6d2df126b32583a01e7) \"Build the exception for an error reply that lacks a string errorname or errorstring\"\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/513\n- Pull request: https://github.com/robotraconteur/robotraconteur/pull/511\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.2",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "0.1.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-cj95-9m5v-p2wg"
+    }
+  ]
+}

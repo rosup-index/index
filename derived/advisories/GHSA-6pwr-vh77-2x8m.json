@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-6pwr-vh77-2x8m",
+  "modified": "2026-12-10T10:06:46Z",
+  "published": "2026-11-30T09:12:06Z",
+  "summary": "Unauthenticated remote DoS via unbounded TCP-connection thread/FD spawning in the TCP transport",
+  "details": "### Summary\r\n\r\nA remote, unauthenticated attacker can deny service to any Fast-DDS\r\nparticipant that exposes a TCPv4 listener (the documented configuration for\r\nWAN / containerized ROS 2 deployments). Each accepted TCP connection is\r\nhanded a dedicated OS thread with no pending-connection cap, no receive\r\ntimeout, and no keep-alive (the keep-alive cleaner is disabled in the OSS\r\nbuild). Thousands of idle connections pin one thread and one FD per\r\nconnection indefinitely; escalating further crashes the participant process\r\nvia an unhandled `std::system_error` when the OS refuses `pthread_create`.\r\n\r\n### Details\r\n\r\n`SocketAccepted` (`src/cpp/rtps/transport/TCPTransportInterface.cpp`, around\r\nline 1640) unconditionally allocates a `TCPChannelResource`, pushes it into\r\nthe unbounded `unbound_channel_resources_`, and calls\r\n`create_listening_thread` — one real OS thread per connection, no pool, no\r\nconcurrency limit — then immediately re-arms the acceptor.\r\n`perform_listen_operation` then blocks in a synchronous `read()` of the\r\n14-byte RTCP header with no receive timeout, and `set_socket_options` never\r\nsets `SO_KEEPALIVE`; the application-level keep-alive cleaner is disabled in\r\nthe OSS build (\"Keep alive feature only available in Fast DDS Pro\",\r\n`keep_alive_frequency_ms` defaults to 0).\r\n\r\nAmplification: a single 14-byte RTCP header with `length = 0xFFFFFFFF` makes\r\nthe `Receive()` drop-loop (around `TCPTransportInterface.cpp:1360`)\r\nsynchronously wait for ~4.29 GiB of body, pinning the listener thread on\r\n14 bytes of input indefinitely.\r\n\r\nVerified on Fast-DDS v3.6.2 (the latest release at the time of this report);\r\nthe vulnerable paths cited above are byte-identical between the `v3.6.2`\r\nrelease tag and the tested revision.\r\n\r\n### PoC\r\n\r\nAttached: `fastdds-tcp-slowloris-poc.tar.gz` — a standalone Python attacker\r\nplus a minimal Fast-DDS participant as the victim (unmodified Fast-DDS, no\r\npatching, no instrumentation).\r\n\r\n```bash\r\ntar xzf fastdds-tcp-slowloris-poc.tar.gz\r\ncd fastdds-tcp-slowloris-poc\r\ncmake -B build -DCMAKE_PREFIX_PATH=$FASTDDS_INSTALL_PREFIX\r\ncmake --build build\r\nexport LD_LIBRARY_PATH=$FASTDDS_INSTALL_PREFIX/lib\r\npython3 poc.py            # ~2.5 min (60 s observation window)\r\n```\r\n\r\nExpected output (observed on v3.6.2):\r\n\r\n```\r\n[*] victim pid ... baseline: threads=7 fds=12\r\n[*] t+60s: threads=1507 (+1500) fds=1512 (+1500)\r\n[*] 1:1 thread/FD pinning per idle connection, no reclamation for 60s: YES\r\n[*] Phase B: single connection sends RTCP header with length=0xFFFFFFFF...\r\n[*] after 14 bytes: victim thread pinned forever=YES\r\n[*] Phase C: escalating to 14000 total held connections...\r\n[*] VICTIM PROCESS TERMINATED during escalation (exit=-6)\r\n[!] Vulnerability reproduced ...\r\n```\r\n\r\nThe victim's own log captures the crash:\r\n`terminate called after throwing an instance of 'std::system_error' —\r\nwhat(): pthread_create failed: Resource temporarily unavailable`.\r\n\r\n### Impact\r\n\r\nRemote, unauthenticated availability DoS (CWE-400). Any host that can reach\r\nthe victim's TCP port can pin threads/FDs 1:1 with idle connections and\r\nultimately crash the participant process. Workaround: restrict network\r\naccess to the TCP port; deploy a TCP proxy with connection limits. Suggested\r\nfix: implement the OSS keep-alive cleaner, set `SO_KEEPALIVE`, add a\r\n`max_pending_connections` cap to `unbound_channel_resources_`, add a receive\r\ntimeout to `perform_listen_operation`, and handle `pthread_create` failure\r\ngracefully instead of letting the exception propagate.\r\n\r\n[fastdds-tcp-slowloris-poc.tar.gz](https://github.com/user-attachments/files/30538274/fastdds-tcp-slowloris-poc.tar.gz)\r\n\r\n### Fix and mitigation\r\n\r\nThe plain-TCP code described above is unchanged in the patched versions. Plain TCP has no authentication and must not be exposed to untrusted networks. The fix ([9b59a2957](https://github.com/eProsima/Fast-DDS/commit/9b59a295712268b9e971271e5f0d796e65d98bd6) and its backports) makes TLS over TCP an effective mitigation. Up to 3.6.2, the listening side applied the TLS verify mode only after the handshake had finished, so client certificates were never checked and enabling TLS did not prevent this issue. In the patched versions, a TLS-enabled transport creates a channel and its listening thread only after a successful handshake, and closes connections that do not finish it within 10 s. To mitigate, upgrade to a patched version, enable TLS (`apply_security = true`) and set `verify_mode` to `VERIFY_PEER | VERIFY_FAIL_IF_NO_PEER_CERT` on the listening side. Peers holding a trusted certificate are out of scope, as with DDS-Security.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "fastdds"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.6.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-6pwr-vh77-2x8m"
+    }
+  ]
+}

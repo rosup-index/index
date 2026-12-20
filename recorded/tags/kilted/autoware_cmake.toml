@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/autoware_cmake-release.git"
+
+[tags."release/kilted/autoware_cmake/1.0.2-2"]
+commit = "5f0dd30ab1d248ecb8900e6587eb5a039477b1d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/autoware_lint_common/1.0.2-2"]
+commit = "33dcbe6aaff9affea9aae803d0b5b56c0ab6c1ab"
+seen = "2026-12-20"

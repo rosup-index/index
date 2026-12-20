@@ -1,0 +1,221 @@
+url = "https://github.com/ros2-gbp/tiago_navigation-release.git"
+
+[tags."release/humble/tiago_2dnav/4.0.0-1"]
+commit = "6578b653923c9cd007f1b07be79a01d32329485f"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.0.1-1"]
+commit = "58cee4ec32ea578d8255332c4faa5867a1c08f08"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.0.12-1"]
+commit = "897c70daeb7a567817f4561d5aeef45bc8c7dc8e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.0.17-1"]
+commit = "9b866a6807606bf09ddf12beb13d75d353145c1c"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.0.2-1"]
+commit = "ae109750f8cf7c73d9ceac156c1b8bde391320ae"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.0.4-1"]
+commit = "ef3d13379568d051d051cb18af09a8580481abbb"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.0.5-1"]
+commit = "5568887dc353bd13b8db6cfbd01aab0c61d39230"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.0.9-1"]
+commit = "b8b9794300df2d6bc75e6b95a1099390c21d5ca1"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.1.0-1"]
+commit = "6deeed910ad55f58ea75ed927e4af41856abf587"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.1.1-1"]
+commit = "26f8d27d6242a4d3bc8eab5f9b56b8627ab6796d"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.1.2-1"]
+commit = "7af1ca09f43909f0ac6e62d058f9e80ccfff06d4"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.1.7-1"]
+commit = "b6edac39307e0e06a866c3ffec3511e3a18c0024"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.11.0-1"]
+commit = "034bfa18839f8b3141213ebfc9ba7ee4533caeea"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.12.0-1"]
+commit = "de6caea2da5abdd308c2565283a2ba9b38c26e6a"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.13.0-1"]
+commit = "e5511e3e21a66503490e185433993c4936d07979"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.2.0-1"]
+commit = "7d84f93b231528b14283b88f53652a592dedcbf3"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.5.0-1"]
+commit = "06298e325803a8e16cf033695acd85655bb1c826"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_2dnav/4.9.0-1"]
+commit = "59320b96fcada0dc7c16090b999ae9c1b30e446e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.0.12-1"]
+commit = "c558759c56807a8627f1abf3618557d4178609fb"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.0.17-1"]
+commit = "2f5b0b7a8ca33b1d02feb2b741dd2bb4deece141"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.0.4-1"]
+commit = "c9b1c3bb29b92d178e4310266510065ab57a3fe7"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.0.5-1"]
+commit = "bcb10b840a19c009fc0bb29593ac3495f2e90bf2"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.0.9-1"]
+commit = "8abc28f2202d8c526dfb51b7dcc2f89b418e7fda"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.1.0-1"]
+commit = "dff812f66f96fe979ad25a510be64e1d3e3595db"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.1.1-1"]
+commit = "f217b3875e27d800c04badd8a6af820abab3b75c"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.1.2-1"]
+commit = "393a9874ba07de75bb2e8ca6a7470fe6f293fa70"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.1.7-1"]
+commit = "dd986cc30e43a5c1a52986d135f0716ffd721b3f"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.11.0-1"]
+commit = "8bef1046631b9dc483fdaa6653418b2624f12659"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.12.0-1"]
+commit = "e354c9c56701dae008cfb69f059b38753ac5764f"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.13.0-1"]
+commit = "32e8f6e6d328ad2d5e20bab78992746851bf1ac4"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.2.0-1"]
+commit = "01ae444574759e201c6273bcfd185e4e7b0c7e06"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.5.0-1"]
+commit = "125ae7932332381dfc4726edb2b8cfe974180a4e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_laser_sensors/4.9.0-1"]
+commit = "b1ff93b92bb6025b8ebf8d1411f587f9cf08d799"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.0.0-1"]
+commit = "ab3033533d00b1a4fa2e58c808860e7575162ff4"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.0.1-1"]
+commit = "3c0162da5e553cb0fba8e74a6da41e99b445e1e5"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.0.12-1"]
+commit = "7dd8f23d81548039a1b32361b248ff3b215f60fc"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.0.17-1"]
+commit = "36cddafa76957f1b2f3670b131e7a623185542be"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.0.2-1"]
+commit = "6d3ee3607cf285364c5d7e7639d95c66422cc554"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.0.4-1"]
+commit = "bb7d24645ced6269ed363654181f2991ef41a7f1"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.0.5-1"]
+commit = "d328e4c23f0003fe5787852138d6a8d4bd16432e"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.0.9-1"]
+commit = "ed9687ca2d8c949cf4686941f8d305ad28779cf1"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.1.0-1"]
+commit = "7d15a56a3f289becedbb3e45714d74f84623e42d"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.1.1-1"]
+commit = "66ac15181b81ba9b82cee1fcc23341474dd996ab"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.1.2-1"]
+commit = "45d45674bab8648217f2f08789c2e134ab1d06c4"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.1.7-1"]
+commit = "2b4f028d3d6ce1df730aedacce094f1dacffc131"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.11.0-1"]
+commit = "4fe6b69a75e96fc04c3f40e560db425992e60bde"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.12.0-1"]
+commit = "289c7213e93f94dd5960d5e1dead6224c86355ad"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.13.0-1"]
+commit = "002144c530af1066de6cb5afb78c152f375633b7"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.2.0-1"]
+commit = "a430eb794b8ed756bf4ca15e9328e2d1561dfe58"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.5.0-1"]
+commit = "4cd7b0b47ee23923e0598a41524d1d7255efa145"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_navigation/4.9.0-1"]
+commit = "c8c50df054c545747251ffec0d573a2683f99386"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_rgbd_sensors/4.11.0-1"]
+commit = "aa04fd1a81dcb94f095d8aa73b5cce2573e74c9d"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_rgbd_sensors/4.12.0-1"]
+commit = "f59eebc1ff63dea41786526d0d9433e32e832867"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_rgbd_sensors/4.13.0-1"]
+commit = "b8529b740599953fe71a264a928a9fa15512b3e9"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_rgbd_sensors/4.9.0-1"]
+commit = "e97d9735575103931a9175c8bbd2fb0b04329d3c"
+seen = "2026-12-20"

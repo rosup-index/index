@@ -1,0 +1,185 @@
+url = "https://github.com/ros2-gbp/mrpt_sensors-release.git"
+
+[tags."release/kilted/mrpt_generic_sensor/0.2.3-2"]
+commit = "20825e6fdd406bcbe923854639d4ab589cc352b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_generic_sensor/0.2.4-1"]
+commit = "c9fb510ff991d1cad9b8d97f57a78331411a7da1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_generic_sensor/0.3.0-1"]
+commit = "0988ae81aa5d44cc961f20af74fdd6e12d5c8760"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_generic_sensor/0.4.0-1"]
+commit = "173a9ad05e8bf252dfcf1d0f83add0e666c8716b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_generic_sensor/0.4.1-1"]
+commit = "e8ec5d174904c73e6a58e7d34264b0797ac11033"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_generic_sensor/0.5.0-1"]
+commit = "e5905a82ee56275fedd07811baaf947151429a7b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_bumblebee_stereo/0.2.3-2"]
+commit = "c86c709f5208044ad95e6f83fbb61d1a2f9b9602"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_bumblebee_stereo/0.2.4-1"]
+commit = "d11bacfee4809e8d2c9a4c330c0b06631240b8a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_bumblebee_stereo/0.3.0-1"]
+commit = "002a112f00ec5bfb0919edfff2aeee43f0d5a76a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_bumblebee_stereo/0.4.0-1"]
+commit = "39c5cd46c7d6d6a49e07390a80fc06bb1de4cf94"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_bumblebee_stereo/0.4.1-1"]
+commit = "4929a830844f9eb9f9b96eca42060fdda67e6cae"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_bumblebee_stereo/0.5.0-1"]
+commit = "0ae9f325a6cf02f7767bd9d118dc53faa42df0ab"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_nmea/0.2.3-2"]
+commit = "c001c53f225ac6b977b2a1b63e9953882cd1d64a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_nmea/0.2.4-1"]
+commit = "962f95c8013fdbfce833c0467a2a286357af547c"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_nmea/0.3.0-1"]
+commit = "091d987bddd60210d12a57b4f7a50847d5f60054"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_nmea/0.4.0-1"]
+commit = "ff4d2b9a652d462f5d8bbf8dbbb5e611b2c831d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_nmea/0.4.1-1"]
+commit = "037f1e6fc281e86d533d3e5b5a4e85a9330002b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_nmea/0.5.0-1"]
+commit = "7a5f16499087e50086be49fce12e3846074012cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_novatel/0.2.3-2"]
+commit = "f8eddb8f864c6af49e740896cd6fc3a0cfa5f0b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_novatel/0.2.4-1"]
+commit = "918dd93d0f83a1becfa5c72ffe4e5f8ecb8ed36a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_novatel/0.3.0-1"]
+commit = "bc297c1ba73ddabb091e0a96f60f6e24f9606907"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_novatel/0.4.0-1"]
+commit = "e39e02439889615944447a67a496e2bb34474355"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_novatel/0.4.1-1"]
+commit = "571aeb3bd9d2eb0774c966d63a9388eade1eb72b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_gnss_novatel/0.5.0-1"]
+commit = "0f64e2df03c71219f10401abfdd8f344436c927a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_imu_taobotics/0.2.3-2"]
+commit = "06ce3f614c39e1c35fb03c4ed14676af11a932a1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_imu_taobotics/0.2.4-1"]
+commit = "aa7e46527aadfb47e37e18e73e68f96544d427a1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_imu_taobotics/0.3.0-1"]
+commit = "3d576a725ed9b2c3124184448cebad336f751727"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_imu_taobotics/0.4.0-1"]
+commit = "8ad36085f0dad5eb5d257162c2cad86beb54d79e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_imu_taobotics/0.4.1-1"]
+commit = "f7aa5e8fb23ce8240f63c33d60f29affa0b03b2b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensor_imu_taobotics/0.5.0-1"]
+commit = "67857c600b6c17a95e16b34826262b127a4c0c53"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensorlib/0.2.3-2"]
+commit = "a44750ba6b0ef6b80216dbe8a3eae0511558cd13"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensorlib/0.2.4-1"]
+commit = "14e7ff49227843e5443c64218f53ea641efecca0"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensorlib/0.3.0-1"]
+commit = "87a16a56ac4910bfa10c709160102f0e2d72e51a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensorlib/0.4.0-1"]
+commit = "4a86391281947e3b236d05d93f94428718a53dcf"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensorlib/0.4.1-1"]
+commit = "1f1e99442fa095006be10ffc5632bba61b25fe87"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensorlib/0.5.0-1"]
+commit = "5883d8f29c0281d430078e98a63c31eb7417d8ff"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensors/0.2.3-2"]
+commit = "42bcd72483859b2ba87d1a7e24b03bbde6b4c0ce"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensors/0.2.4-1"]
+commit = "f6de1b5958ad91fdbed85ef04810b808f3ae07c0"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensors/0.3.0-1"]
+commit = "82b7f07ebabf00380592d684e61adf2848b08637"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensors/0.4.0-1"]
+commit = "fa100c1655b47cee05dc36825df109d57bd06c34"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensors/0.4.1-1"]
+commit = "acd54b91ed0a33ac3437126155903b04ea34ed7c"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_sensors/0.5.0-1"]
+commit = "ddfaf3f1c69fecb8f19d43485e89337028376f48"
+seen = "2026-12-20"
+
+[tags."release/kilted/novatel_oem6_msgs/0.3.0-1"]
+commit = "1bd23f9da4c1a3aa4089b82ae1ba178adc961705"
+seen = "2026-12-20"
+
+[tags."release/kilted/novatel_oem6_msgs/0.4.0-1"]
+commit = "416d1d6452b10946aee4168f67e5d90629e49fba"
+seen = "2026-12-20"
+
+[tags."release/kilted/novatel_oem6_msgs/0.4.1-1"]
+commit = "d7726bb1f532988819c442c39a1a17cb8265cb1e"
+seen = "2026-12-20"
+
+[tags."release/kilted/novatel_oem6_msgs/0.5.0-1"]
+commit = "2c7887c5a20ee2c87beec8a6fa34802e8eeead6b"
+seen = "2026-12-20"

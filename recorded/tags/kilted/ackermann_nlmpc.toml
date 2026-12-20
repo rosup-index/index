@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/ackmerann_nlmpc-release.git"
+
+[tags."release/kilted/ackermann_nlmpc/1.0.2-1"]
+commit = "c9484d56b05e2d7d097e81cf3caa08bf36abe162"
+seen = "2026-12-20"
+
+[tags."release/kilted/ackermann_nlmpc/1.0.3-1"]
+commit = "480d4a3863f3b2704ee18b9b7521f0a8dac02c62"
+seen = "2026-12-20"
+
+[tags."release/kilted/ackermann_nlmpc_msgs/1.0.2-1"]
+commit = "c300ba400d170ddf74982e17fa03f60c5ee4e145"
+seen = "2026-12-20"
+
+[tags."release/kilted/ackermann_nlmpc_msgs/1.0.3-1"]
+commit = "adecf95eee3fadc93c6772d496e76a833cffb0b6"
+seen = "2026-12-20"

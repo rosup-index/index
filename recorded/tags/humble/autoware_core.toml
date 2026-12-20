@@ -1,0 +1,1937 @@
+url = "https://github.com/ros2-gbp/autoware_core-release.git"
+
+[tags."release/humble/autoware_adapi_adaptors/1.4.0-1"]
+commit = "f6f15036518eec760ce5c66291cccfa0de3e12cb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_adaptors/1.7.0-1"]
+commit = "6a62beef86afe2ee25539c5825ef7f5e46a7fad0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_adaptors/1.7.0-2"]
+commit = "8b6f3eddf4bba53b75ce277675e16cc699bbd420"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_adaptors/1.8.0-1"]
+commit = "199f23545c53c7f0ccbdbb1fab9170e961a3c58c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_adaptors/1.8.0-2"]
+commit = "3137a1e3254ed27ab23e617cf1aafe00318598f0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_adaptors/1.8.0-3"]
+commit = "e83509d8c243f573acb6fb316e44244322a318e8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_adaptors/1.9.0-1"]
+commit = "1d89bb61f6e66a03a3e89da33e04ecd60d0f76c8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_specs/1.4.0-1"]
+commit = "af43ae91a335d501eb5b19ced0d76876997cf767"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_specs/1.7.0-1"]
+commit = "f22a04f73ae5a2b5ccee47844f7a1e6666736c53"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_specs/1.7.0-2"]
+commit = "1dcf9c1ca68c45fabb2d731328922f6c76433576"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_specs/1.8.0-1"]
+commit = "88cd26ba5b95a0a461851971b816bc4e204e5acf"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_specs/1.8.0-2"]
+commit = "b4375be84cec8f0257e2b65ebc15daa9f2ae2431"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_specs/1.8.0-3"]
+commit = "40b233850e20764821bd91d3c46a55b72b1c142b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_adapi_specs/1.9.0-1"]
+commit = "8c620ed58f083b2ee1ab990ab519a8a197daa269"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_agnocast_wrapper/1.8.0-1"]
+commit = "236e84495c210fdc63003a0e378c1350c428ea5d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_agnocast_wrapper/1.8.0-2"]
+commit = "550eb3f5cde9631c9ea7c87611cd74ee0b992622"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_agnocast_wrapper/1.8.0-3"]
+commit = "769cbdafe91a2db1dc3348085c3644e6cd9df353"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_agnocast_wrapper/1.9.0-1"]
+commit = "e6a7720b69eb5d8843ea227ca5f3919d7464fa6c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_awsim_sensor_kit_description/1.7.0-1"]
+commit = "b1f15f2a00b516da0e29a68c446a99a3aa4e9c3a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_awsim_sensor_kit_description/1.7.0-2"]
+commit = "e6df59d47d3b85ba04161180f8672439bcff6dfd"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_awsim_sensor_kit_description/1.8.0-1"]
+commit = "cfd3a49c0abcb808ec762670a0329aedaa6f894c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_awsim_sensor_kit_description/1.8.0-2"]
+commit = "bb217dd7d3a7926bc3e4ced6260cc61c1869b84b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_awsim_sensor_kit_description/1.8.0-3"]
+commit = "2eb2b5109cdd76135b1123bf8fae630c14258593"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_awsim_sensor_kit_description/1.9.0-1"]
+commit = "ed7f90ee107d80aee2f15eb89fb0dae6ef334e9a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner/1.4.0-1"]
+commit = "00169bc530533189c8bcd9177c94d489991c0d5a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner/1.7.0-1"]
+commit = "fbd5fc7eaa6a98690af5e9ce8f626ed06f6187a9"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner/1.7.0-2"]
+commit = "009345c61e56e80102b59192a37993503907afa8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner/1.8.0-1"]
+commit = "3bc47d3ab310332cd104c5c0a25b3b766c222989"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner/1.8.0-2"]
+commit = "6abf90dce75f3f6fbd52f296c90ac4e952639713"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner/1.8.0-3"]
+commit = "e9f06bcc7cffcdf87bef9d636f16852736b14baa"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner/1.9.0-1"]
+commit = "7a350942557881950e7b4ea73f2aa861f85b460e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner_common/1.4.0-1"]
+commit = "29cf0c1a47fd91c52b2432fafc810059359909bc"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner_common/1.7.0-1"]
+commit = "eed2078b42265aaf7a0dfbb905ed1a5ad077b6e8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner_common/1.7.0-2"]
+commit = "d7f119dcb630f35a5a8b540dc8ff1b3cf252af1e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner_common/1.8.0-1"]
+commit = "5ad98c5cbe6e2730ebadc6dfa9a97d89be23ac02"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner_common/1.8.0-2"]
+commit = "a7da73a64bad823a7e8af408f55989893e9368fd"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner_common/1.8.0-3"]
+commit = "97b93ec31112d773cb74cf756eb074cc91cf6d8f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_planner_common/1.9.0-1"]
+commit = "54590a3605524fc5097a8639f55c3d0869be2574"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_stop_line_module/1.4.0-1"]
+commit = "29838e2de23823453c171af4acd8070e67b185da"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_stop_line_module/1.7.0-1"]
+commit = "78212834438c74a7dda2ed9c3068ecf38b89ba4f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_stop_line_module/1.7.0-2"]
+commit = "0701f8a9d0a4e7ebaf0c83a942fa3d8f81c65700"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_stop_line_module/1.8.0-1"]
+commit = "81e3abd1b0a02f71afccf15bccde49403dd7aa8a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_stop_line_module/1.8.0-2"]
+commit = "a6bd4930741e52a9d6c4ff6c0cf2be669a712aee"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_stop_line_module/1.8.0-3"]
+commit = "2c50a7d770b738dbe38a1c6c993a0613bb205ba6"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_behavior_velocity_stop_line_module/1.9.0-1"]
+commit = "58179e9f9613cead65d371b6717433e7fb329321"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_command_gate/1.9.0-1"]
+commit = "38c6477decd542efc0c066508208876f8d096455"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_component_interface_specs/1.4.0-1"]
+commit = "7c0dbecdbc2d53b5449a0461ac3e8e6dbf1d6214"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_component_interface_specs/1.7.0-1"]
+commit = "ea1e34dfbcb4b19b6e8b68d15f3e3e605599fda0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_component_interface_specs/1.7.0-2"]
+commit = "ac71f09b515d7f211b51f3f44007325c6320c236"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_component_interface_specs/1.8.0-1"]
+commit = "962f8e2d3b0d7a1abdb96d96f32bd9af198d3f19"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_component_interface_specs/1.8.0-2"]
+commit = "845a825c0f7e26b56d9b057974cd395683a331d4"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_component_interface_specs/1.8.0-3"]
+commit = "9ed0997cc89e97e366729cf736fa7d24a82e0118"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_component_interface_specs/1.9.0-1"]
+commit = "8fb3306694bbb232d16496c1ab53a50de26cfcb6"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core/1.4.0-1"]
+commit = "916dbfe6d817e2f7b0f5495a8c26d8bd715b4d94"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core/1.7.0-1"]
+commit = "bd09deafc9810426a53378b823429a84f93f4ca0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core/1.7.0-2"]
+commit = "952a2f43dd3d68250d8ec1b01e0345ceeda2aae9"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core/1.8.0-1"]
+commit = "3237f3a4056d48455bfa9213af5edb12681712d1"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core/1.8.0-2"]
+commit = "a491143e2fe92a39850893e219e3212d9fdc976b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core/1.8.0-3"]
+commit = "7276397dadcf640023bf33806d9e3fc0651aef90"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core/1.9.0-1"]
+commit = "85b29b7621459814949a9de2d6657f2422e0eda4"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_api/1.4.0-1"]
+commit = "a0a624ae2099271d113bac337949f81f58198d9e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_api/1.7.0-1"]
+commit = "fb3dd27576cb8a1b0719e8e72cd8d5491f3a34ae"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_api/1.7.0-2"]
+commit = "a1c35b51bdd598bc35b01bcda545eec92a31bf13"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_api/1.8.0-1"]
+commit = "f7d50c9bc55c8f65aa2e21b0d43f32107a8c2220"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_api/1.8.0-2"]
+commit = "e07b46c66300923829756148b9883f638518c7c6"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_api/1.8.0-3"]
+commit = "0e526e4015a5c7d2a3b0a9ccdf35e873a19f93de"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_api/1.9.0-1"]
+commit = "155118e9da636fb7a4504818f0fc4c02124b79ba"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_control/1.4.0-1"]
+commit = "ade81282c2e1d9e7421ebddbd208ee9c4d4386b9"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_control/1.7.0-1"]
+commit = "f38764c6b38caab79a67c5eb5be8bd1600f24c74"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_control/1.7.0-2"]
+commit = "0ce91664c46a53a29ebc9bf22514e83b256a319a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_control/1.8.0-1"]
+commit = "ab12fc03345b71eeb90372c0288e98b44f8688e7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_control/1.8.0-2"]
+commit = "d7404b2499dee32b43a162df7d3b4eeeafb67730"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_control/1.8.0-3"]
+commit = "77b84d68915fa0a23f0ec3768702b675618ca4cd"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_control/1.9.0-1"]
+commit = "ef900b7298d4c0b14f8b20e92ac4447fe9c90777"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_localization/1.4.0-1"]
+commit = "b91f89ceb5764f32721d236e44b46cf31393f036"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_localization/1.7.0-1"]
+commit = "89e57a3cf13846b940b5e646b3d01fa6b75ff1c7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_localization/1.7.0-2"]
+commit = "c2dc8ebe6705c868b54a3d36123daa2d2d02aa42"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_localization/1.8.0-1"]
+commit = "b567f3812b3316b349abc71718a0cfaa3a36a2b5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_localization/1.8.0-2"]
+commit = "6eea8f9aa01745624c8632a60e9e537c69c1842a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_localization/1.8.0-3"]
+commit = "36fd0cb75a77d54d4e330fd11e3b996611c73ffc"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_localization/1.9.0-1"]
+commit = "924e7ffe2b0bf2f13febf9ea3d9ff93b7051a00b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_map/1.4.0-1"]
+commit = "0cd9c05b64dfc15b00b8f1a576fb0ad5fb6b25fb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_map/1.7.0-1"]
+commit = "1088ead12f760d0eeae9c3b66dcb7d715cf47aa8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_map/1.7.0-2"]
+commit = "f3712b19a5507ea65ded1546de34eff9c0d2b28b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_map/1.8.0-1"]
+commit = "12a18c0b3bc97c7dcfa87f40d67e287c7320eb03"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_map/1.8.0-2"]
+commit = "f0421e7a79a9cb1238f83ce5e4e9c0738a635849"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_map/1.8.0-3"]
+commit = "f2eb554e669f7e9855a585c74c52d5c38e675452"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_map/1.9.0-1"]
+commit = "859e5ac4232a19d3ef94eaeaa4d19584164c2b16"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_perception/1.4.0-1"]
+commit = "89461617870b12939100cb150488956550e0f0f7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_perception/1.7.0-1"]
+commit = "26b93a2ef5f0caa5aaf09361454a359442def417"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_perception/1.7.0-2"]
+commit = "d51d0188af5c09d65edca388e6c0e96ed3e88ffd"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_perception/1.8.0-1"]
+commit = "456e1cd34b953a713da8fd251b3a11b6b25d8b9a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_perception/1.8.0-2"]
+commit = "860d7d6dc8750383b0c3f9c7ccb6c848eca21e5d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_perception/1.8.0-3"]
+commit = "c1fe40b668be0da66bdd1b162e34dd04d817514e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_perception/1.9.0-1"]
+commit = "aac3a3b34643f5a9e87c9d4fffe969659fef963d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_planning/1.4.0-1"]
+commit = "bcc7c8a9f0a7597229bcbe7d3f597a587f67c098"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_planning/1.7.0-1"]
+commit = "27f32d98610b9c751bc203eed1e4e0ddb19fa6d8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_planning/1.7.0-2"]
+commit = "66b3b474b201e8b3295f6a6c900bbe545ea01dff"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_planning/1.8.0-1"]
+commit = "3a11aacee877ef940ee1482582199005f8f1b5d0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_planning/1.8.0-2"]
+commit = "e1e20a34cfc6b4934de8fef78fe081bb51d425ea"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_planning/1.8.0-3"]
+commit = "bfb2cb15c5fc90135d68ae11701b0ac16bb06e3d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_planning/1.9.0-1"]
+commit = "6fef2c7e54827afd2fa0dcca561de37c17ce0179"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_sensing/1.4.0-1"]
+commit = "21cb08381477a1fe1285926de4e7e6df5fc738e0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_sensing/1.7.0-1"]
+commit = "254f0b89f689135f519cc1b209ffed60eb7e1bc7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_sensing/1.7.0-2"]
+commit = "b8b52e60a7afadb6b701c9b8b0ac9aa764090adb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_sensing/1.8.0-1"]
+commit = "ed85496f38a5a9be5a3a1950e9741d4cf6deadf6"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_sensing/1.8.0-2"]
+commit = "d4ab276309e47487fb54773e2d6454ab61a61b1c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_sensing/1.8.0-3"]
+commit = "3072954160d4e5dd710c15f61ef9276b883ea6b4"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_sensing/1.9.0-1"]
+commit = "b40f831405fff9f6423e2e74bc9978eedc25756c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_vehicle/1.4.0-1"]
+commit = "ceeca54c454b6e367316f1f6865049b9420117d9"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_vehicle/1.7.0-1"]
+commit = "5e739dc510539b05bad21fb0c260143c519b397a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_vehicle/1.7.0-2"]
+commit = "de75ad789f6e8ad38c512ee533b1053882f36fde"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_vehicle/1.8.0-1"]
+commit = "5106790a8093bb66e3835786f45db636756f4eb3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_vehicle/1.8.0-2"]
+commit = "d501e03a9276ce31aa4d07e37c7aca61550f8b53"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_vehicle/1.8.0-3"]
+commit = "2d34478ad066dddbc39d25279e8a9fa8293ffa15"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_core_vehicle/1.9.0-1"]
+commit = "4532fdc4368980c5bbb307dfb00aa79bb717c2b2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_crop_box_filter/1.4.0-1"]
+commit = "5b383c394291003c4621753cd293ef0ee26cc3e2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_crop_box_filter/1.7.0-1"]
+commit = "34db98d98d53198214ea17041250cad222070312"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_crop_box_filter/1.7.0-2"]
+commit = "2a5c230179f7f6bc5fb927edad1fa19fa35d5a3f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_crop_box_filter/1.8.0-1"]
+commit = "abfb5e0a22eea5a608025d9d6ee41bb956bd3b50"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_crop_box_filter/1.8.0-2"]
+commit = "40a991fdc75b6af764aa14aa3dba66bdd5e35165"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_crop_box_filter/1.8.0-3"]
+commit = "beab2b831058e9c7208797ecf4329a3d2040d2fc"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_crop_box_filter/1.9.0-1"]
+commit = "acf7871f8eb3cd373e94c4424d76726e8dec5244"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_default_adapi/1.4.0-1"]
+commit = "38614c7d336a2444e7eac805680f4418049b4030"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_default_adapi/1.7.0-1"]
+commit = "7677dbb083890c13f8e088f9f4b103c7e06d7c78"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_default_adapi/1.7.0-2"]
+commit = "1fb5132510ca90a576be596d354f2b3161b317e8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_default_adapi/1.8.0-1"]
+commit = "110607c9d44d62b2da20d2e3eb69fd79501890ed"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_default_adapi/1.8.0-2"]
+commit = "f3bc113cad6f6d0e24fd4f99d1892449e7bb1fc2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_default_adapi/1.8.0-3"]
+commit = "f4f58ebf58bf61b8cb474cdbe7fff705a0e6f3a5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_default_adapi/1.9.0-1"]
+commit = "cd256e53446558e13683e850f564e10e9af50d16"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_downsample_filters/1.4.0-1"]
+commit = "d79c7de0e64a0a7310adb6d232cfaff7ec9901d0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_downsample_filters/1.7.0-1"]
+commit = "e1b7c898f24b0a42a0dc34e059e3f18a4351ec73"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_downsample_filters/1.7.0-2"]
+commit = "7eb23fa306d589beebf4ce55c938e77e664d6370"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_downsample_filters/1.8.0-1"]
+commit = "53e7037af4444d30a68616df784fae9ed863494f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_downsample_filters/1.8.0-2"]
+commit = "80c57d478cde5761376900325e010c33ed701b18"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_downsample_filters/1.8.0-3"]
+commit = "5f741f5c923c6040fae9fc4f980f026fbaaf7c5b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_downsample_filters/1.9.0-1"]
+commit = "720252653f7deccf83ffba9c2f3f315f16e57583"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ekf_localizer/1.4.0-1"]
+commit = "5b552e482f7da7878074d7ac52ff4b37bb9f307c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ekf_localizer/1.7.0-1"]
+commit = "05b0edc2d6138ce266e84dfd2ec9fdf34ee0f52b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ekf_localizer/1.7.0-2"]
+commit = "7e2dae1a8be8711cff4ff03d7336d09095dde240"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ekf_localizer/1.8.0-1"]
+commit = "33cbf532b56cb954caafaa6c85e30fe77f6bf4b2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ekf_localizer/1.8.0-2"]
+commit = "4fdbdf25aed12d34fe2de877502e97c00e6e1eb8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ekf_localizer/1.8.0-3"]
+commit = "a408d2c1a39fec920130ba50390ab253fbd9380f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ekf_localizer/1.9.0-1"]
+commit = "64e4a692832ba6a9b811714f0d8d56ce873349f5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_euclidean_cluster_object_detector/1.4.0-1"]
+commit = "98c4e596fc36f82c14e8a7ef84e0bf7046ffe123"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_euclidean_cluster_object_detector/1.7.0-1"]
+commit = "265a00cf59dc1f35a0f9f79478311a359081e2be"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_euclidean_cluster_object_detector/1.7.0-2"]
+commit = "2e6216e37cff6cedcf5b6402c9382e8ef1b38647"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_euclidean_cluster_object_detector/1.8.0-1"]
+commit = "2789bbef22b8f68fa2fb436941b7194bef9228bc"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_euclidean_cluster_object_detector/1.8.0-2"]
+commit = "1ea8005192c3dcb2965e16812d39c0887aab76b3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_euclidean_cluster_object_detector/1.8.0-3"]
+commit = "b8e605805b3e7a3694b712b610f67eaea1c22462"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_euclidean_cluster_object_detector/1.9.0-1"]
+commit = "112a5a71d7c4d84e476f455595a8d22fd17870b3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_geography_utils/1.4.0-1"]
+commit = "733cee06786ba858d807486f27a1f9659ba15411"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_geography_utils/1.7.0-1"]
+commit = "e1380f2dc38d26bbf11b190af2351786d7d86420"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_geography_utils/1.7.0-2"]
+commit = "179cb0adbfbd24a9e6faed9b3e62cba8f1e44180"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_geography_utils/1.8.0-1"]
+commit = "a44a79c4c8cb209fd5ea9178a777c944d75afc87"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_geography_utils/1.8.0-2"]
+commit = "604781e2fb24c9cd7df513e55186592d673f323e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_geography_utils/1.8.0-3"]
+commit = "a055ffc83f8a9aec281178e6c0f4031e56a89831"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_geography_utils/1.9.0-1"]
+commit = "6fc9124fa692ead9704fb573bd1c9a755c365d7c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_global_parameter_loader/1.4.0-1"]
+commit = "39bbd452ddfc506699a4d7cd004ca57f4bdc44f3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_global_parameter_loader/1.7.0-1"]
+commit = "07ba3f6270da49095181ed3675cee2a6503c09f7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_global_parameter_loader/1.7.0-2"]
+commit = "bd16d4cc29c452a325837bd88dbe03626d58213a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_global_parameter_loader/1.8.0-1"]
+commit = "9b752d6f5658fb30bcbed53c105e5879c916a39c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_global_parameter_loader/1.8.0-2"]
+commit = "19bf246ca0375d1095cd0e939c68d0e51611d41c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_global_parameter_loader/1.8.0-3"]
+commit = "864906bddb52932b1818271e1f89de242eec6671"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_global_parameter_loader/1.9.0-1"]
+commit = "547cbcb220a1d40610e30f67bbd87f72674e464f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gnss_poser/1.4.0-1"]
+commit = "00775a48dd3268a6078957747b99ede48fdf22d3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gnss_poser/1.7.0-1"]
+commit = "09fa7dc592dfeabacfb8b8d52ab40633cc24f913"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gnss_poser/1.7.0-2"]
+commit = "899910b93365f8976bcd5af97bd023dae739cf04"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gnss_poser/1.8.0-1"]
+commit = "32cd98501f85976158c52c7b8611c9bde97cb519"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gnss_poser/1.8.0-2"]
+commit = "74e3c7fde66934136c5382137386a75d0acb4573"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gnss_poser/1.8.0-3"]
+commit = "2c9f8f2fd8768aa1ea14a02457b0d685680cb18e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gnss_poser/1.9.0-1"]
+commit = "b27b5466530dceb8ac3c0049e26bffcd057ef8d1"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ground_filter/1.4.0-1"]
+commit = "3014b69e4de1b114796c6006f3408073cb06e828"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ground_filter/1.7.0-1"]
+commit = "061b20ff857f204d7b8bc3d080577952e8dbc99c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ground_filter/1.7.0-2"]
+commit = "bd4dd83397be4e89ac6cc1d5f88a8ef6d981219f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ground_filter/1.8.0-1"]
+commit = "1a5f82a5f517b0bbea3888ed10851290675996ef"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ground_filter/1.8.0-2"]
+commit = "6d9764b0cc8b1fc5f339e008f812bb79f8a98dd3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ground_filter/1.8.0-3"]
+commit = "ddf50504e6a39c6c1da646ac95894f048aa90e11"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ground_filter/1.9.0-1"]
+commit = "df2144f220960ac277a67b58e29b268124ae4715"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gyro_odometer/1.4.0-1"]
+commit = "9bb84c68aed3717902be35c1c3b081c53e5d012a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gyro_odometer/1.7.0-1"]
+commit = "0602995ea8ed3d36d8f2777485766338dd3650ce"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gyro_odometer/1.7.0-2"]
+commit = "fc9c2a6d03a8e665d95dde0b71f1bff990a926c2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gyro_odometer/1.8.0-1"]
+commit = "a5d74f77a8fd3f2cdf446a192a19c6b91ad34c3b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gyro_odometer/1.8.0-2"]
+commit = "c44ef3707013aed26039541fbdb6042760fe2a45"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gyro_odometer/1.8.0-3"]
+commit = "8a43f50867763ed78df8b4dbfaef7ed7dd0df72d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_gyro_odometer/1.9.0-1"]
+commit = "329560282769cd9de5ef1361e8788dc589401d6a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_interpolation/1.4.0-1"]
+commit = "244a2586866ffc7a3610c599ea8adc829bf5e00e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_interpolation/1.7.0-1"]
+commit = "53427c17ca7f8de94874ce47da9b0e5acaf751ec"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_interpolation/1.7.0-2"]
+commit = "086893083f96069410c3d846930caf0d60af06cd"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_interpolation/1.8.0-1"]
+commit = "cb2edd89ceead2e6cf165fd5b6018ee852e1ddc4"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_interpolation/1.8.0-2"]
+commit = "7c172f980ae13fc6aeda5cce23927dcfc5153a23"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_interpolation/1.8.0-3"]
+commit = "157529a6d5af61f73c4602879c74af561ec1206c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_interpolation/1.9.0-1"]
+commit = "0470a8af2c4ff70b0ae64a3c291d21adbc621f9e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_kalman_filter/1.4.0-1"]
+commit = "a6bc02652643dd5dfa9ffce8660f49396df8744f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_kalman_filter/1.7.0-1"]
+commit = "60d32597703047050617da877fe5a54be4c1e3d3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_kalman_filter/1.7.0-2"]
+commit = "dd7b8b6d37aa60453fc727d0a45fb6b217bebbfa"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_kalman_filter/1.8.0-1"]
+commit = "70032e707e0e8bdb2887228b0511736e66f7cbe0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_kalman_filter/1.8.0-2"]
+commit = "72c8782cf1a589a9b2d1bb94bd85cd9375e2a39c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_kalman_filter/1.8.0-3"]
+commit = "391684fb29720fafb4c658098998cfb293a8c63d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_kalman_filter/1.9.0-1"]
+commit = "62bfcc05f04fe3f2339f9c6f79922ebbcff54b14"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_map_visualizer/1.4.0-1"]
+commit = "e1f2e474e1c17e38b1939c5a42648ed120753618"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_map_visualizer/1.7.0-1"]
+commit = "95b735b2f327dc4909bc3f98456a224370bb33a7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_map_visualizer/1.7.0-2"]
+commit = "1abd5111a135a8da59c6bc633c722c8f4fa6eebb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_map_visualizer/1.8.0-1"]
+commit = "e46d3f244f643e3a59a4cb1930e8720f041f5692"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_map_visualizer/1.8.0-2"]
+commit = "32e46ef8a4ee02e66db69b1be82079aca86dc5d6"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_map_visualizer/1.8.0-3"]
+commit = "7035c95ce2946d323cae38d1288da244f37640fa"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_map_visualizer/1.9.0-1"]
+commit = "5089c49c2bb281a63a400dd0d612102f28f3848a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_utils/1.4.0-1"]
+commit = "bf32584408c6dd212c8d5158e002790e5bd3b0c0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_utils/1.7.0-1"]
+commit = "4dffe55342dccf9bc17e288395d0d847e509c0f8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_utils/1.7.0-2"]
+commit = "a80710061a1b7143f72abed47f7bcb750e4c5dcf"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_utils/1.8.0-1"]
+commit = "1a76b15b2454361a1e810be92112b5a08e5f28c0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_utils/1.8.0-2"]
+commit = "92275846fc0ddc769517b848df1ed43d3b69ef24"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_utils/1.8.0-3"]
+commit = "66dee2719df8a5b95b91fddd3b2fd6991c221b17"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_lanelet2_utils/1.9.0-1"]
+commit = "7062224020ba4c8e3160012b04c13ad4019b9752"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_localization_util/1.4.0-1"]
+commit = "1cd27ccdcc1ea920c8ad4be205bec8e4a0d9a7af"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_localization_util/1.7.0-1"]
+commit = "74420f9db91327ec44a942ee10e609afef1767b2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_localization_util/1.7.0-2"]
+commit = "88fd1d1e5ce9bd05567f23e1a53db0744c294bb5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_localization_util/1.8.0-1"]
+commit = "569bfd1ef7b2dbfd6863ce57ce12d4029c3d3bc9"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_localization_util/1.8.0-2"]
+commit = "abc7fd1662a6e8ba38e90dc69e7679814fbdbca0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_localization_util/1.8.0-3"]
+commit = "01072a8f1da055db50a9cc1e9c720df8912d0f53"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_localization_util/1.9.0-1"]
+commit = "c326944dc938567f567aef563c4efcbf3e056059"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_height_fitter/1.4.0-1"]
+commit = "2fd08ce2ab65703c92c59f9ea21ed6a181a6ea27"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_height_fitter/1.7.0-1"]
+commit = "2d7d948e09f81c3c070163b817e5e6c80df1ac63"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_height_fitter/1.7.0-2"]
+commit = "7edef8c3b9aceb0ddfca20298342444930994131"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_height_fitter/1.8.0-1"]
+commit = "5ef7289a23b639849baa905ab10bc7c9d6e4a911"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_height_fitter/1.8.0-2"]
+commit = "49c86fe736b4e9c0e525f0b7819112430d50d2fd"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_height_fitter/1.8.0-3"]
+commit = "4e4a3421c91f5a422fad4f8c2adfc2d27885a882"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_height_fitter/1.9.0-1"]
+commit = "548349ab81bfe1fdc7fea21af3386b11405c5f61"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_loader/1.4.0-1"]
+commit = "202d5a07de6e53785d045a7661cf4dcda43d2cd1"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_loader/1.7.0-1"]
+commit = "4ee58373999cd6fc31b8a32bd182b46c436562f6"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_loader/1.7.0-2"]
+commit = "fd4e98e746198854a653009b0269cd67bfee4155"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_loader/1.8.0-1"]
+commit = "920da6bff8579ee534a10ea436878c13cbe623c7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_loader/1.8.0-2"]
+commit = "b1cd8a5f11899ea117c7ef6279df6db8374cf7b0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_loader/1.8.0-3"]
+commit = "76c363098651e7fcd5645d6d4da24de3c5f1a826"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_loader/1.9.0-1"]
+commit = "68044ede01539bb1d0ed911fc4880e3629512a28"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_projection_loader/1.4.0-1"]
+commit = "4700e87f85aba5d03b5a923dfe83227085b7d67f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_projection_loader/1.7.0-1"]
+commit = "2b35660cb7b4bf0c5c1abb7feb146889e6ba7c78"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_projection_loader/1.7.0-2"]
+commit = "d36f12c693d27e51ab546a6eb2311a998d022a64"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_projection_loader/1.8.0-1"]
+commit = "ae41ec627c32a1d62f657e91b1b2d8659130b541"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_projection_loader/1.8.0-2"]
+commit = "f3e42975a15363d8c4b24fc88e8c440ef908ef05"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_projection_loader/1.8.0-3"]
+commit = "85a35b3bf3592da994a655902f82025e0e51c058"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_map_projection_loader/1.9.0-1"]
+commit = "3322be1cc5aa37dba9d52c5d0531433cc81ec855"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_marker_utils/1.4.0-1"]
+commit = "260c1b66c4ccdc7e1f8df7b518f616bf64d0ef16"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_marker_utils/1.7.0-1"]
+commit = "0353458f39a44e473c9869cba5282f5fa1df9e78"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_marker_utils/1.7.0-2"]
+commit = "b4406ece0d0e2b944c09914cbd6b9a8a2c3bf610"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_marker_utils/1.8.0-1"]
+commit = "c8304063f279725d88019d6cf8cfb2bf7cfc7731"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_marker_utils/1.8.0-2"]
+commit = "d49ef4f9ab60a7b576d147bd6cff220fa54634a5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_marker_utils/1.8.0-3"]
+commit = "9c04fe2996cb095251d2f2f8c9508993769cf5e7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_marker_utils/1.9.0-1"]
+commit = "0976ca5cdb89098aa3f525fdac10740d460890a0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_mission_planner/1.4.0-1"]
+commit = "9803abcb7582ee60453725ffa3d5ebfef5cd64c0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_mission_planner/1.7.0-1"]
+commit = "8f292ef61c5a389336fe6b6d4e3784faf3e74c65"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_mission_planner/1.7.0-2"]
+commit = "8de5eaf97c4de891f4e76e9806436af56124ba3a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_mission_planner/1.8.0-1"]
+commit = "a935ee8b7e1bc65c04c7dd2072b917dcdf61a641"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_mission_planner/1.8.0-2"]
+commit = "738a6fd0b9506d6547c02ac81c3a2fd808aeecfe"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_mission_planner/1.8.0-3"]
+commit = "bef5cdebbf691ed5205826eefe6a8ef12d09f541"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_mission_planner/1.9.0-1"]
+commit = "2e55609fea8e34cae8dc58c116461e386d38f29e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_utils/1.4.0-1"]
+commit = "8f01d06e523128f15b5ad7d96e55391d1c6b0475"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_utils/1.7.0-1"]
+commit = "3524d03f9cf7676a5ce1c14127dc9b52b6a667c7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_utils/1.7.0-2"]
+commit = "f9684ea4361e4bb8e8c9c0965e089877d54ae019"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_utils/1.8.0-1"]
+commit = "66c818cebcee26b335ef4ee8a4da47478e357521"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_utils/1.8.0-2"]
+commit = "dbd47fe981b67f552fd919d1f4deff12075179bb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_utils/1.8.0-3"]
+commit = "718c6095a1ebb9fa3d6c9ce2542f5b152986ee57"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_utils/1.9.0-1"]
+commit = "69b012d439b5bfefb388d6b4c723adc317080416"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_obstacle_stop_module/1.4.0-1"]
+commit = "83a55400da0a9420be7e8498ee13dfd791e95669"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_obstacle_stop_module/1.7.0-1"]
+commit = "e22918c486b4b190c5e8c340e97a793486acd4aa"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_obstacle_stop_module/1.7.0-2"]
+commit = "21b2cde7c93269af102da5e7f1af2bba206da2e8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_obstacle_stop_module/1.8.0-1"]
+commit = "aed577f17907fd0add5480d4708ccb604827e853"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_obstacle_stop_module/1.8.0-2"]
+commit = "d21dca9117816c4f62ab8b7a035f5128646607e5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_obstacle_stop_module/1.8.0-3"]
+commit = "679124b88f69830d036a42af36beccb3dc847fe5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_obstacle_stop_module/1.9.0-1"]
+commit = "3662a7e2b02875496ad3f9f7c9d7effc6ef44e4a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner/1.4.0-1"]
+commit = "3930eae01c347badbd988e38b5bb40d64378812f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner/1.7.0-1"]
+commit = "ac98888fd88b5f89981f822a927ad3ab2c27b413"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner/1.7.0-2"]
+commit = "89a65012a1396675866d7e39a31831f54661fd53"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner/1.8.0-1"]
+commit = "3261268be0b718f9203a64f67c377f0fc78d0eee"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner/1.8.0-2"]
+commit = "5c05d8871c73b4d1ad78b952ce6a0046d5f3a9ae"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner/1.8.0-3"]
+commit = "32b45184715fa2470d26ee5f9d00c388ee8f16aa"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner/1.9.0-1"]
+commit = "ba1c08f6ba7f9d1de8645fb2cffdeac8da724a93"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner_common/1.4.0-1"]
+commit = "cd42e3871b473218739c66f99c94fa556a8b0e61"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner_common/1.7.0-1"]
+commit = "9cd5745bf7fa64444a8ffac701f4158ba58ef4d3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner_common/1.7.0-2"]
+commit = "94874939e77ac8fe70bfd814ae38dfc88c4ecdf3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner_common/1.8.0-1"]
+commit = "b1f26551acf4b05c9df58e9b89f83d011da68089"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner_common/1.8.0-2"]
+commit = "a9dd6ce736f7929dbb2592ff1d0969d4208f4a70"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner_common/1.8.0-3"]
+commit = "edb13ed547b308d5acbafb72110f354f03bfd508"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_motion_velocity_planner_common/1.9.0-1"]
+commit = "fbbc0c19e84b44d4d110c04220514ed10ff87561"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ndt_scan_matcher/1.4.0-1"]
+commit = "236489c43cd2f219763b1ce660f84cee86d0ae13"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ndt_scan_matcher/1.7.0-1"]
+commit = "295781190279a120a53bd3b67db19b219502f2cf"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ndt_scan_matcher/1.7.0-2"]
+commit = "cc828a52b087b0fbb9acd1f0d9ff1ea019d4f51b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ndt_scan_matcher/1.8.0-1"]
+commit = "24f43fc920ab7daa8f9f22fbc44702c73dc0ea0d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ndt_scan_matcher/1.8.0-2"]
+commit = "70f1289c0939b89f565b707f5634981ccf274929"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ndt_scan_matcher/1.8.0-3"]
+commit = "5145442670663faefd6c9029944e03d49c97011e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_ndt_scan_matcher/1.9.0-1"]
+commit = "2caca5b94dee703c9811525d38005b8ea5ea7252"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_node/1.4.0-1"]
+commit = "cfbaf82fd8a5f36330be29796b9bdab2208ebd6f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_node/1.7.0-1"]
+commit = "84c7c01361e4a6c68f7888c15808750c0141017e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_node/1.7.0-2"]
+commit = "719e3ef6cda425cb7c0e6a91b58ab617f31962d8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_node/1.8.0-1"]
+commit = "f16aa53eaaa10ad88913096a29f244f67ee4d26b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_node/1.8.0-2"]
+commit = "1f8968ee6a015ff61ab85ea5b96c6f241ea53fc1"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_node/1.8.0-3"]
+commit = "add18687368353252da9e8f7e19b2407274a634e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_node/1.9.0-1"]
+commit = "3c206bb1f4f783bfc052dd95f4a1ed649d8161e4"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_object_recognition_utils/1.4.0-1"]
+commit = "e003ab7f0dd16a6a54e72cd447c39446c865e4b7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_object_recognition_utils/1.7.0-1"]
+commit = "c391cc0dc3626293f1934996181f129a7c44cb7b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_object_recognition_utils/1.7.0-2"]
+commit = "720bbcba27e8f85de23f24f6b4bca982482b32d9"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_object_recognition_utils/1.8.0-1"]
+commit = "2c6590e2105010130391bca391ec543c5e76e984"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_object_recognition_utils/1.8.0-2"]
+commit = "57d536e956773178c5942673c86d296be9ff6dec"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_object_recognition_utils/1.8.0-3"]
+commit = "f6e330a4be4976a458c67eafab5c16fce569588b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_object_recognition_utils/1.9.0-1"]
+commit = "ba02c3835fcc5a29d930f4d8b91c7b9b4c515e4e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_objects_of_interest_marker_interface/1.4.0-1"]
+commit = "5178450e97cac75a3d8b65317c35d138e4de08c4"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_objects_of_interest_marker_interface/1.7.0-1"]
+commit = "49a60dfba2e769589753486f21299b1d76357feb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_objects_of_interest_marker_interface/1.7.0-2"]
+commit = "d248e811c4586bafcc21c62a98e5f7cdeaadf937"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_objects_of_interest_marker_interface/1.8.0-1"]
+commit = "1df5643286e333bed24d48f5d2c6ae69f18410a8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_objects_of_interest_marker_interface/1.8.0-2"]
+commit = "0ae89139c020e6aba1d0a4d0de7b494278d89230"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_objects_of_interest_marker_interface/1.8.0-3"]
+commit = "6320c7071d7522017a1f48fdf577a1dcf0496c3e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_objects_of_interest_marker_interface/1.9.0-1"]
+commit = "2d745fc50464e40f3ba8fe81a9eb87700cf9ffbd"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_osqp_interface/1.4.0-1"]
+commit = "c755ac62b606a0d23d60a4512bfaf80259552ff8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_osqp_interface/1.7.0-1"]
+commit = "5e8409a0f75c4638765650293e75d031f062366c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_osqp_interface/1.7.0-2"]
+commit = "7ebc46c40d844a6d34d14f5019903fd7f85e3c0d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_osqp_interface/1.8.0-1"]
+commit = "d4c0bc056a291fea2743e43bc4a1f7f174f0da02"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_osqp_interface/1.8.0-2"]
+commit = "930bccc2aeb91ea82dcec7fd45e9ecf44c2dc161"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_osqp_interface/1.8.0-3"]
+commit = "c8c5f06ca1380e1e0df97563dcc2c58206b86d56"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_osqp_interface/1.9.0-1"]
+commit = "3cdddca0bc75f2a9fcfec5a1b73d8ab09a0f9402"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_path_generator/1.4.0-1"]
+commit = "f71e3af98439919c6a08216bd26a2cdeca2740c8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_path_generator/1.7.0-1"]
+commit = "00d770d2345d7d471125909c2d51da7448f1788e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_path_generator/1.7.0-2"]
+commit = "853e15e1c66823598702f5ba34a143ccee0377ea"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_path_generator/1.8.0-1"]
+commit = "c3a8ff51d564bd4e16b2270ed186b6072375f18b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_path_generator/1.8.0-2"]
+commit = "fa6ee18da8d01b5061464466c912105b1cdd9d47"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_path_generator/1.8.0-3"]
+commit = "d1ddd0c3fc422ce2a37c2c459f8b9979041df34d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_path_generator/1.9.0-1"]
+commit = "8429a4940fe136a7c0a8f5884961e1e4e27440bb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_perception_objects_converter/1.4.0-1"]
+commit = "3b28bd0943fb531077df35ae738e198159c58f90"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_perception_objects_converter/1.7.0-1"]
+commit = "439a3985d7c6153b8bf3f7f2a67cdc477950bbd0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_perception_objects_converter/1.7.0-2"]
+commit = "2c5624c0cc17774c229f489dd27ec08437792a69"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_perception_objects_converter/1.8.0-1"]
+commit = "01a6539a2385954cc2382ae8c8df2dcb95a2dd6e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_perception_objects_converter/1.8.0-2"]
+commit = "9aba883d1ce3c1da1d0959bbbd632add7eeeeda7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_perception_objects_converter/1.8.0-3"]
+commit = "eca9d826a889ccc5d07c691d511d27301d064420"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_perception_objects_converter/1.9.0-1"]
+commit = "e85c4c981bc813d6174f6c138b8922b6a1e9c8e0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_factor_interface/1.4.0-1"]
+commit = "849299453d3c04066140bfb672d20151c8d8c8ba"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_factor_interface/1.7.0-1"]
+commit = "d25190feba4c45995a895defecf473ddcdc63cea"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_factor_interface/1.7.0-2"]
+commit = "86cf082823d480dbaea83270f526548e38c02bb0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_factor_interface/1.8.0-1"]
+commit = "d85fb7e1c42ee85dbe5ed5edd0f114471d131c01"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_factor_interface/1.8.0-2"]
+commit = "90806289fc03e2f547aba7a28852c99bfc29490b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_factor_interface/1.8.0-3"]
+commit = "990eb759c7775d011524678ce927977de28c41bf"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_factor_interface/1.9.0-1"]
+commit = "a70cc2fad6437b50293daff9e4738b0883cd1e1b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_test_manager/1.4.0-1"]
+commit = "064c0f63501933951ff259a8e992438e21ef8b88"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_test_manager/1.7.0-1"]
+commit = "f23cb7b11d1ef6863c1ac147f57ce9b292e3c80f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_test_manager/1.7.0-2"]
+commit = "0f24c2b37f05949bf1aeaa56e559d8f288649d82"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_test_manager/1.8.0-1"]
+commit = "a1403f1578abc25834959a902acaf605dab75726"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_test_manager/1.8.0-2"]
+commit = "e722329fa42fcea2fd0f7b75b17b8f4ac877abd3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_test_manager/1.8.0-3"]
+commit = "6db42bb1314ee0327ae3a933a347e40bd09e0cbc"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_test_manager/1.9.0-1"]
+commit = "b3c159e115e8dbdd9e7afaf0bb6d3189dfe2f217"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_topic_converter/1.4.0-1"]
+commit = "416b4753d698de6d98714227fa2e1e11f9639e3d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_topic_converter/1.7.0-1"]
+commit = "589ff688f44873a4fbf91f8f062a099ce768eee7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_topic_converter/1.7.0-2"]
+commit = "cef70cb924c68ccc653635d0b25da682c10e897b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_topic_converter/1.8.0-1"]
+commit = "66f510337ac7639795b0fe3d9252705efdfb0d6e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_topic_converter/1.8.0-2"]
+commit = "836ecb998d556797e92c37c4193eda074ff957bc"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_topic_converter/1.8.0-3"]
+commit = "b6c631ecc781a4a07c3e841aa7a8548125510e15"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_planning_topic_converter/1.9.0-1"]
+commit = "367fcca793e6b99842fbcfc66fb3ba9c10fa2d41"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_point_types/1.4.0-1"]
+commit = "02804d14c6af9202b8c749e0e067e5fc36a067a2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_point_types/1.7.0-1"]
+commit = "c106c8f0eed86365ffcb43ae54ecea762dfc8aaf"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_point_types/1.7.0-2"]
+commit = "3c14585be58d14179e1fbbec409a16db039cd043"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_point_types/1.8.0-1"]
+commit = "9512e2d4918a20650dec64bbc17b652c5c049545"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_point_types/1.8.0-2"]
+commit = "b02b737a271abba97fdbc1f336ef9a1394c331cb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_point_types/1.8.0-3"]
+commit = "eb9720d1967bfb2e5b450ce7ddeb355cafb63abb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_point_types/1.9.0-1"]
+commit = "f845d7470aa78b44d2d678d0577a684fcf9ce567"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pose_initializer/1.4.0-1"]
+commit = "4a4e9740a76c94a1e6437835ac36b6a3127351c0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pose_initializer/1.7.0-1"]
+commit = "2a6603cea836238d7ac8c1cfd66c830f99711790"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pose_initializer/1.7.0-2"]
+commit = "b7371bdd40bf643787b76992b2310d78fef116fa"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pose_initializer/1.8.0-1"]
+commit = "ed7c5adc15673d91e56a2346eca04c6a2e5eead8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pose_initializer/1.8.0-2"]
+commit = "f9105374664ad6d01d39a0f51f1526e0c6ff67c6"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pose_initializer/1.8.0-3"]
+commit = "7cccd25611af79a2587e0c0d12b2480be9e62905"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pose_initializer/1.9.0-1"]
+commit = "d09da089f82740c19f35c981a22f4cb7dee10748"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pyplot/1.4.0-1"]
+commit = "e0f27ec34de7ac4b9fda23d26a4f04d1904c7a4f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pyplot/1.7.0-1"]
+commit = "49005796f639c6aa6f0d0f3a79855defa3624c9a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pyplot/1.7.0-2"]
+commit = "83fd1eefd470c05b56a0c10780f7f040ce646977"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pyplot/1.8.0-1"]
+commit = "56113294de8ce49310cab6c5d0690ecec7531862"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pyplot/1.8.0-2"]
+commit = "ff707f75edf515f61543f84433367a6a336c3cb2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pyplot/1.8.0-3"]
+commit = "7ab4294371a866e2e0081efc66fd0c1b2afbfd3c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_pyplot/1.9.0-1"]
+commit = "d58e238519b9e24005f649770a61517b4f7b69f5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qos_utils/1.7.0-1"]
+commit = "3160c91b0df1bfacc1d4aa0fb7e05484517afc72"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qos_utils/1.7.0-2"]
+commit = "872b1d391e3939d6e2b1f0609285117bd8ebd423"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qos_utils/1.8.0-1"]
+commit = "f37934dc53da0438b8255434a3a3801df53c39a3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qos_utils/1.8.0-2"]
+commit = "ac9a196edc7c46c1168c6c1900d5dff2670ac2b2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qos_utils/1.8.0-3"]
+commit = "90c17873a741651a419da915ce6cff0e73ff1b36"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qos_utils/1.9.0-1"]
+commit = "7ba45d2fca5bf7f98ed0fc54c8e17e3b4ae50db6"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qp_interface/1.4.0-1"]
+commit = "de0b4f65ce1cc65d2ca0e21b51cd78d7b27cbf2c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qp_interface/1.7.0-1"]
+commit = "6981c028cedf2d017906dca18d720bcfd7fd0cd3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qp_interface/1.7.0-2"]
+commit = "3facaa4fc866567961cdb7d2ab924c565dc64876"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qp_interface/1.8.0-1"]
+commit = "6ef802fd9e820bc3285d418c941a4b550908e1d6"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qp_interface/1.8.0-2"]
+commit = "03ab149a23dc148e80850bf011158df20e3a6bc3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qp_interface/1.8.0-3"]
+commit = "4dd28b37c57fff855884524e4daddf7e560bb040"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_qp_interface/1.9.0-1"]
+commit = "8e393df4cf577d6c17dfb6d9baa35a8db068c585"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_route_handler/1.4.0-1"]
+commit = "701937ea2c17f7f17a992cfff81b6de313bb5831"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_route_handler/1.7.0-1"]
+commit = "31d28cb69f3c4a7cd13a71a8c769a9277618f192"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_route_handler/1.7.0-2"]
+commit = "0945fa8c944a71e330f0da632417fba6ac7902fc"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_route_handler/1.8.0-1"]
+commit = "b0b2368607dbf3a7be01c4c5027401a131fece71"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_route_handler/1.8.0-2"]
+commit = "546c9ff6bd1f017fe3c67dcbb2e523b6f34a98f5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_route_handler/1.8.0-3"]
+commit = "f05a62ed2398d0c911e57ba7644bdb08dbb7d3f8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_route_handler/1.9.0-1"]
+commit = "9044e6ce00ef26f8ce96a1331f328a3c54276f79"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_sensor_kit_description/1.7.0-1"]
+commit = "6f96f80129dc3faab0bb0aebe0e41a0259862e31"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_sensor_kit_description/1.7.0-2"]
+commit = "6885f22dbb405395a9717737c73a33d11f27c1ce"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_sensor_kit_description/1.8.0-1"]
+commit = "72a347a8b085600dcdb6f300654b3d0040482110"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_sensor_kit_description/1.8.0-2"]
+commit = "c5b8e6871f9eef1457fc9d05dc46dcdb5fd2daab"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_sensor_kit_description/1.8.0-3"]
+commit = "d4913a5b66dcfe37c5957df2197fe1f272c6f359"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_sensor_kit_description/1.9.0-1"]
+commit = "2fbc0b6a7261b500e2f386799e7e82e6abec2e12"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_vehicle_description/1.7.0-1"]
+commit = "b2584caecd4b42de03cd7f8e21c8dc432df6a386"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_vehicle_description/1.7.0-2"]
+commit = "123e29f15b7a9100fdaf3ac6df4cc5ba500bf3dd"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_vehicle_description/1.8.0-1"]
+commit = "78e36a468ac81c885740d8633c158ec88b24ab9f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_vehicle_description/1.8.0-2"]
+commit = "c018879ff4ee67e4b40afce27ad1c0eee036aec5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_vehicle_description/1.8.0-3"]
+commit = "5f7a2dd143cbe96534f509b366ee63d626bbb715"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_sample_vehicle_description/1.9.0-1"]
+commit = "be0d37afc8a4e75237a24202511772f18a8dddeb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_signal_processing/1.4.0-1"]
+commit = "be3bd28d2ad7b9549f9c99bbf1e5ae92e6f6faaa"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_signal_processing/1.7.0-1"]
+commit = "03cf14a88cbce3f99fcf91f18250f02a627fd5c2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_signal_processing/1.7.0-2"]
+commit = "81030fb72f2df613a4d1d650d92fb22bd86e4203"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_signal_processing/1.8.0-1"]
+commit = "5c7bc199927d3e2186628569aa367f6c68890deb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_signal_processing/1.8.0-2"]
+commit = "f7076f351c075a55c5a67bb7530d8ca9c49703c0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_signal_processing/1.8.0-3"]
+commit = "d4524d1c47159217c0a768b9e51a4ecd5aaa30d9"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_signal_processing/1.9.0-1"]
+commit = "7514d0ae3fd09b6bdc39c440e31fe8dc596b79fe"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_simple_pure_pursuit/1.4.0-1"]
+commit = "0493774a00053a3a7a8ffce473228b45e18adb0d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_simple_pure_pursuit/1.7.0-1"]
+commit = "f7ebc25d03a8f09558362a7e39395a96cf8cb33b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_simple_pure_pursuit/1.7.0-2"]
+commit = "379b6189f905217b621d9d15e96fbe07f5ae933e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_simple_pure_pursuit/1.8.0-1"]
+commit = "9ca621818ba550646f87c9d2a839616d2372377d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_simple_pure_pursuit/1.8.0-2"]
+commit = "98aa4056ba698ffb225bb36a88382fc438beebcb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_simple_pure_pursuit/1.8.0-3"]
+commit = "8a91c9b0ed18fb230bb25cdd6e0eab3f59ebd575"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_simple_pure_pursuit/1.9.0-1"]
+commit = "7c9401913c2caf798ccff50d145d76ff4690e621"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_stop_filter/1.4.0-1"]
+commit = "6855eb03762a11f68f5868eda96f77008dad39c0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_stop_filter/1.7.0-1"]
+commit = "636920f588448ea6b54d5ffb00e892575ad36376"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_stop_filter/1.7.0-2"]
+commit = "d5e8eff18f3953998dfe3c127640dab54f0f6ee3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_stop_filter/1.8.0-1"]
+commit = "28a45c7a13bbe1534e9b0f069e5fe65ab28d7b75"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_stop_filter/1.8.0-2"]
+commit = "3783dcda06ddb276cf987d3c3b72507bec75d104"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_stop_filter/1.8.0-3"]
+commit = "b0b49e73e7b48650740c21b1daca5b4eed6c5191"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_stop_filter/1.9.0-1"]
+commit = "61fb079211643bac1b3f82d2c7457d7a16815942"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_node/1.4.0-1"]
+commit = "cbddffe2738380cc9b855322e28bcc608394101f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_node/1.7.0-1"]
+commit = "9ca09ce58013fbe034f2ed29ce8aac594b760a8d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_node/1.7.0-2"]
+commit = "0e7c13900b55f3c421ba150e69c2b55e57715366"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_node/1.8.0-1"]
+commit = "09c8962096a49fd3efd9128f1cc87226cf7ea8c4"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_node/1.8.0-2"]
+commit = "3f4c7bf4dd3e553874236f6f517aad43eb696832"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_node/1.8.0-3"]
+commit = "44ee96744f7d8278dc70f0f2d7235e310ce5fe45"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_node/1.9.0-1"]
+commit = "d31516519804c4cc586fbc319071ca5f9f29d77e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_utils/1.4.0-1"]
+commit = "2e1e0de55ec9e905badd13da56c3b213faac5956"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_utils/1.7.0-1"]
+commit = "8d537dc54b9492b4b64ad89f521ddd303b52cb5f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_utils/1.7.0-2"]
+commit = "1464827de314c1d50aadc21a8e81e443c211775e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_utils/1.8.0-1"]
+commit = "fe15cb0ad5b999898e64feca7f4a51ddde6248a2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_utils/1.8.0-2"]
+commit = "efe7de5cabeb803dc7df795669bc7cdaee791e47"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_utils/1.8.0-3"]
+commit = "877378dd13e55630d6fc9040f6a5450ad496c875"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_test_utils/1.9.0-1"]
+commit = "24da2a9d0862d80bdd24f9ff0daee63c4cc8cd82"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_testing/1.4.0-1"]
+commit = "ea1623faa8167ad4a796fbb922d59952477ca5cf"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_testing/1.7.0-1"]
+commit = "a92d6faef2a060721d4490b7605dcc4458d7cccb"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_testing/1.7.0-2"]
+commit = "48da1e8e85565549c1c8dbe3a57fe7360d49711a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_testing/1.8.0-1"]
+commit = "e87de156d226fcfa744994f61a5a0c085d61adf8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_testing/1.8.0-2"]
+commit = "a99a9a300c80a077756748d36813dfa96fd80d0e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_testing/1.8.0-3"]
+commit = "e13e3e44e575c86ae770504373f5f9efed536588"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_testing/1.9.0-1"]
+commit = "7ab661b810b64374a276adf8c8ff164c75668e36"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_trajectory/1.4.0-1"]
+commit = "0a38ffaa44a90ebe72efc4ff62c871f1f50678c7"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_trajectory/1.7.0-1"]
+commit = "7aaca10bcb926eac1f183d35993ca31842a2d5a3"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_trajectory/1.7.0-2"]
+commit = "b55e3c34ac95b35b8d5e10a081aa5641978a9e5c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_trajectory/1.8.0-1"]
+commit = "0b160b0254fe2b5863867cead8b20d986f93427a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_trajectory/1.8.0-2"]
+commit = "ff54a96b5c0c60e11e31add696733b1eea03e51f"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_trajectory/1.8.0-3"]
+commit = "ac7fbcc30590b1844970d7dfe451e68870174483"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_trajectory/1.9.0-1"]
+commit = "79a8f81ac48dfbac6268de0ad410dcd4d43171fe"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_twist2accel/1.4.0-1"]
+commit = "98c67ed9f2fb8262ec4974906bf439c86217ed4d"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_twist2accel/1.7.0-1"]
+commit = "8c542f1e27b4fa55eef6ad1b58587b8453bb9731"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_twist2accel/1.7.0-2"]
+commit = "32935ccb081481587c4cb0e6eb1b040d3ead6a96"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_twist2accel/1.8.0-1"]
+commit = "e3f9be17449c46a5beb66d42d2ee44c25f28cee9"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_twist2accel/1.8.0-2"]
+commit = "202747a68d23d9f1511ddf1dc3ffc0e0b80dac1a"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_twist2accel/1.8.0-3"]
+commit = "78b2ba872de66f434be2b05154cbf3672f9d16f2"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_twist2accel/1.9.0-1"]
+commit = "cb064cf8398454ef5fac654c1ea28eb46018fc9c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_info_utils/1.4.0-1"]
+commit = "00e199e8f4fa272803dc17e0901a8a43d1e85a98"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_info_utils/1.7.0-1"]
+commit = "1eb548c320a7b1825f96128f1c9013355984c87e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_info_utils/1.7.0-2"]
+commit = "29fefa5914d90c57ff005822e9e03e853cfe72f0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_info_utils/1.8.0-1"]
+commit = "b953e36b5945a926f2144513cb7eea161803f6de"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_info_utils/1.8.0-2"]
+commit = "bf8636c2fe693b6c893bfd63de0d91910de302ac"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_info_utils/1.8.0-3"]
+commit = "621bd065e63b8a7cc17a3480c28964cf8cd8ab90"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_info_utils/1.9.0-1"]
+commit = "bcbb273e90ea65d147de2de3fbe273ec9aa540c9"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_velocity_converter/1.4.0-1"]
+commit = "b60044c13b46d3457baa3ab44fb56d69b6259dc0"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_velocity_converter/1.7.0-1"]
+commit = "8f04e90ad48cf5708526cf8af67b750bc73d1c6e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_velocity_converter/1.7.0-2"]
+commit = "92a0d78bb472509f68d0c5282bddfcfb44eccb18"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_velocity_converter/1.8.0-1"]
+commit = "e2a9250ef8ba7824ce07f3f86c1cbe552d2be5e8"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_velocity_converter/1.8.0-2"]
+commit = "6c1e3ac5ffa329d3e60eefd0cf90725616b27c76"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_velocity_converter/1.8.0-3"]
+commit = "a9a9b832944415d447a92d874e3970085aeee33c"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_vehicle_velocity_converter/1.9.0-1"]
+commit = "0b2421bd618eab1ca2d193f41c8775271b4ff490"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_velocity_smoother/1.4.0-1"]
+commit = "a753f4ff34a4c29debb780163f54d27cfdb70907"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_velocity_smoother/1.7.0-1"]
+commit = "56adbb0ba1cd91592c6f3e050f16232ae535860b"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_velocity_smoother/1.7.0-2"]
+commit = "d6c049d6723f50249fa2d0b5e9d5c8a16d694637"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_velocity_smoother/1.8.0-1"]
+commit = "dcd976eddea6ffd642e273620422dfd0ffca38f5"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_velocity_smoother/1.8.0-2"]
+commit = "60928ee0f83496f282910f25f97abb345c81ca1e"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_velocity_smoother/1.8.0-3"]
+commit = "05d74810f498d9ee783d104a4225dc1d134be171"
+seen = "2026-12-20"
+
+[tags."release/humble/autoware_velocity_smoother/1.9.0-1"]
+commit = "cd79310e808481f90b046a6243d885d5d5854330"
+seen = "2026-12-20"

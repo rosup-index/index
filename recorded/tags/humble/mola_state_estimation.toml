@@ -1,0 +1,537 @@
+url = "https://github.com/ros2-gbp/mola_state_estimation-release.git"
+
+[tags."release/humble/mola_georeferencing/2.0.0-1"]
+commit = "0960a8ec60d2990c7195e05170b1c89f5784b8f7"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/2.0.1-1"]
+commit = "2ace2834c599baef5bbe4489db120f82831e908f"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/2.1.0-1"]
+commit = "b13884b8577f0678cee5fc252072781420a639c3"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/2.2.0-1"]
+commit = "55f71fce739595a1e48bc38827f754ccdb23bcf6"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/2.3.0-1"]
+commit = "60d05522944d8e8bab2587002d2268322c4c9601"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/2.3.1-1"]
+commit = "be72895f31958f1ccdafe675fe58016bcdf28ef9"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/2.4.0-1"]
+commit = "57fb4641ed41723829f65675715733b1af00d873"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/2.4.1-1"]
+commit = "f2ef67c1e36c52b389364dfa45c482bc22d24a62"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/2.4.2-1"]
+commit = "b3fcb18c2cba8f9dc5034e42835fb65cbe2beb93"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.0.0-1"]
+commit = "6a43f2a995c7d942df99770cd36fbba24065cc41"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.0.1-1"]
+commit = "0243f4ad308b97ea4f7a7315aeac4c3b5d8c71aa"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.0.2-1"]
+commit = "6f09bcf5122f3c2f6d04b860013c47331e77bb04"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.0.3-1"]
+commit = "e6ee3bb1fffa776c39196bf93cca40cd5df42339"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.0.4-1"]
+commit = "b12798967b969cf8330f96219c91f673c261e7b1"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.1.0-1"]
+commit = "6be93ae2e09e3f1a38fb24924374c53364fd401a"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.2.0-1"]
+commit = "1a83242dbabab4b5f8705716d23cf2dd400b3274"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.3.0-1"]
+commit = "e81ab4987d277fe8031a2683aa20898ee3518e14"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.4.0-1"]
+commit = "6515ff69a9b0affe07252e7124f8281bbe0467b0"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.5.0-1"]
+commit = "8d50b75684bedf1c72b1fde2f0c0182222de4474"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_georeferencing/3.6.0-1"]
+commit = "bdddc4ea292444c61d7a40c884f31a6ccd239768"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/2.0.0-1"]
+commit = "972c61ca7ebb4c18290cd3b73f0bd3ef90dec357"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/2.0.1-1"]
+commit = "4ec7cfedd299e8a4f8d7189445da373b2b993613"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/2.1.0-1"]
+commit = "c16ca78e87dbb4c4e738aba91b747adc5152fafa"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/2.2.0-1"]
+commit = "38e5b276061fb47a62436c72e37e34f2bb15f7d8"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/2.3.0-1"]
+commit = "965b00d2bf847b38d7f48f4c4c131bb6a307f1ab"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/2.3.1-1"]
+commit = "d19e676fa84ed453923ab775576cd54301f4bb96"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/2.4.0-1"]
+commit = "da0e5f2e0e8f3edaa1f13b6703139dddbaf88370"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/2.4.1-1"]
+commit = "678834c28c05bc55187777b04a8baade0f8965dc"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/2.4.2-1"]
+commit = "89c8734acba490f70709dc60876d1b19aead1c4b"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.0.0-1"]
+commit = "df05a9cf077d18cad2b5250c7762881409eaeb59"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.0.1-1"]
+commit = "7bce9ffbbf572036467468aa14036c5211e77a9a"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.0.2-1"]
+commit = "391ab343ccaa67eeef0d0a4fa0c14a19ac164b6c"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.0.3-1"]
+commit = "8d90cf99ff07002c7809577f32a8dd053bcad79c"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.0.4-1"]
+commit = "e2eaa4cb3be7965d27888ffe2ceb753f8d512723"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.1.0-1"]
+commit = "1e19f7fded21725b9d2466673f7f954e3690ea8e"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.2.0-1"]
+commit = "53d150d90c91ef6db2b64a5d5703687572c8ff69"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.3.0-1"]
+commit = "c724207cda9f96395efd78aae1c585ebffa5c3cb"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.4.0-1"]
+commit = "607c1f3459a115c3a78dafaef97322ad455258d9"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.5.0-1"]
+commit = "aec9ded32dd03cf92f99577676ef67d847850618"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_gtsam_factors/3.6.0-1"]
+commit = "17d3687dd90c8cef46b3d66717ba6b84ac0a8c93"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_imu_preintegration/1.10.0-1"]
+commit = "fe32d249a06b2dacc453bd4c9fdbf884f28b1d47"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_imu_preintegration/1.6.0-1"]
+commit = "2fdffc5e4b6d4eb800355ae920a78fc4212c083e"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_imu_preintegration/1.6.1-1"]
+commit = "f4616b583ba5516bb352d4afcd0c689fd6fd7b0d"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_imu_preintegration/1.7.0-1"]
+commit = "e32ae3bf09154d7b21bbc58b884358b182cdeae9"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_imu_preintegration/1.8.0-1"]
+commit = "b3fc9f39e0e2da8507b712e210edc1180b5c3568"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_imu_preintegration/1.8.1-1"]
+commit = "4858415865cec19379e0489442ff85c6c1837a42"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_imu_preintegration/1.9.0-1"]
+commit = "65a748532cbd9566913b71de2d6c955760a72c62"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/1.10.0-1"]
+commit = "33401fe6bcbc2819c4edec9867bd7890ee0cf10c"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/1.11.0-1"]
+commit = "281607c831cb72c8164bb690cf3599e03e61ffe6"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/1.11.1-1"]
+commit = "705c820849f8c06eed6f78bfecfec6d311c50ef3"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/1.6.0-1"]
+commit = "c325f56b3241150ef91d85babafaa6b0a4ee7be6"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/1.6.1-1"]
+commit = "1726409ec33c734025eda646085770b8a6874a19"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/1.7.0-1"]
+commit = "42e17cc28c9b34aa660d76d9bd4def5d0374e320"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/1.8.0-1"]
+commit = "16f523281278fb8951bc9dddfc383083de79f4a2"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/1.8.1-1"]
+commit = "40f9cc0d8061560ec756e63e1bc90196b4441e9b"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/1.9.0-1"]
+commit = "5f5eed9c9e20147e917e61c97c8f95300eb9f186"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/2.0.0-1"]
+commit = "f7adf311c58896131d6add5557586e31fc812cf8"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/2.0.1-1"]
+commit = "a83bde8979679b26985dbb2d7b3efddd0e6421bc"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/2.1.0-1"]
+commit = "c06c3a2f44e0ee3097e23c3406134df21a981072"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/2.2.0-1"]
+commit = "d815d8b3bda44057ba32cf66e29ee04e93ffad48"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/2.3.0-1"]
+commit = "434c9343e3e58f1852c2c983e18e76f5c30a5ee9"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/2.3.1-1"]
+commit = "1da41dd7fec3c40a29795b9c94cbb543883b5f1f"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/2.4.0-1"]
+commit = "a991034c4db050d1dc0843c40fbedc21f6243e2d"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/2.4.1-1"]
+commit = "1cd2985b5a915e464b2dfbbcf9fa9bd74e2233eb"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/2.4.2-1"]
+commit = "23ed7234b4bebbc8ac85d890fec6ab4b8441db0d"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.0.0-1"]
+commit = "2dcf6e7b97f557e52a25046f9223112663e5bf4c"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.0.1-1"]
+commit = "511dd3cc7937db772a443764942325f80846339d"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.0.2-1"]
+commit = "ceeb6ace5067c1574925ec86ec1bf0e43ba4ec34"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.0.3-1"]
+commit = "89485e4194d8cfc946abbc8dbdb8f2901046d8ac"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.0.4-1"]
+commit = "a581e16715fd8303c97c084231a15ff14f740146"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.1.0-1"]
+commit = "d76617d63d462cf8b8c5b90d730944551ba5d75c"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.2.0-1"]
+commit = "4592059ce720eac71f26d852fcb030245d3875ca"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.3.0-1"]
+commit = "7eff8cc2adc10397667bcbd1f41eb9ca7cbfbe55"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.4.0-1"]
+commit = "08236ee5865394d9eb9007eb131c4cb4e0df9d02"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.5.0-1"]
+commit = "db0289a6f8bc37dd91f97781eea09819f242c02c"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation/3.6.0-1"]
+commit = "284c8e0ac724064fbc9ca70267321bb159aa3053"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/1.10.0-1"]
+commit = "9f183c4fe193322bfc92079b79732b7138075a50"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/1.11.0-1"]
+commit = "c42a6004d471bc32d086e1a38d131bb823d05158"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/1.11.1-1"]
+commit = "8f55f07fd217300238b2a2925144b8a8434a3288"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/1.6.0-1"]
+commit = "bca149a50022d74f9c8bb130af21a2e9e2356a19"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/1.6.1-1"]
+commit = "7ca405e3b6a6810d98e116b4e972e9976081d6bc"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/1.7.0-1"]
+commit = "37a4d6cb38fe4f802a32a6cf965795cfc2cdb114"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/1.8.0-1"]
+commit = "552395838f80b2745f5bc1ca8ed935ae3ddb99e6"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/1.8.1-1"]
+commit = "b86cb731ce6003b6e2150123e626d43adb71ed8c"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/1.9.0-1"]
+commit = "9c8e5e0a61635ac500c40b4c3a0cbdac61d4c3d7"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/2.0.0-1"]
+commit = "dd088b9b524045f8718afda25b417d7e4d136b22"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/2.0.1-1"]
+commit = "56f55d5ebbeea62128be622e09fa76f086ffbeab"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/2.1.0-1"]
+commit = "2065a3151228920894956426c2b92ec4c8a8b566"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/2.2.0-1"]
+commit = "be38ad4fd376fe101ec170f3b518501ab8f51d6b"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/2.3.0-1"]
+commit = "1b04fc9ac1cf8d8211071e315720db4f3f3c5cf4"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/2.3.1-1"]
+commit = "f6f83f817f100338b19d2ef52c8255585554735f"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/2.4.0-1"]
+commit = "07473005e4bd399ecd8908a1c0a14bc8a521e2e3"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/2.4.1-1"]
+commit = "8f13ebbf493412299dd87e8e14652be9c4172e2e"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/2.4.2-1"]
+commit = "f5370092618d5e176ceb9e6161cafdb34a733c15"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.0.0-1"]
+commit = "b25abfb386ec5a595372a6922eee7fb8a45eb848"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.0.1-1"]
+commit = "15af69465f6fbf4a5d635563793c041e519d4802"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.0.2-1"]
+commit = "c223440f8a35dc8964cb421560c448e4e9ad9566"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.0.3-1"]
+commit = "577eb60c3e51c1bbf0c845574e3eb48e9bc61b20"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.0.4-1"]
+commit = "be9fb147493d96c3039f8a9b756cc8b075798518"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.1.0-1"]
+commit = "71d637c8228287c1b20631fab1d67b8fa0c13ae3"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.2.0-1"]
+commit = "bf02ac696f1831cb1f6b5d1f56f8bda6b2abdb30"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.3.0-1"]
+commit = "fbc308646a4e59c98e3b7a2e0c23c9f6b90a9f1c"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.4.0-1"]
+commit = "de00c55a6fe928aaa7695976b1a76712d281357f"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.5.0-1"]
+commit = "3fd6bc44220b6e2736f1de8febf96268410406a8"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_simple/3.6.0-1"]
+commit = "e6c6a24fe33d534f5727bd59f9c2a4e410a6e46d"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/1.10.0-1"]
+commit = "6aa91a3ecac30539ab8aa7193c563f43615f8771"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/1.11.0-1"]
+commit = "e3b154629cf487b66e1bb2a100fc561a8bbb588f"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/1.11.1-1"]
+commit = "a6e5f4a0326181f688d5cdcc942aff1b3e4a4249"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/1.6.0-1"]
+commit = "75efa8d555e6f1cefc2f6838d66185344dffc743"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/1.6.1-1"]
+commit = "a69e459787709bcc2a114a2b25a14345355b5dff"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/1.7.0-1"]
+commit = "bca80f38e0b63f0d30d89f149165a74a380c34df"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/1.8.0-1"]
+commit = "783aa58fd33b69a2d9839db8a8e2f91c32d7b7bc"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/1.8.1-1"]
+commit = "6ab3f618a75e8b7a927f3ff33f11365aaec327ac"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/1.9.0-1"]
+commit = "30224dd32e0bd532add2280cad624eb090bb0746"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/2.0.0-1"]
+commit = "27577a24bea8b8048e19d4d7fed944cdb672ece0"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/2.0.1-1"]
+commit = "3d546a16425f70a7551781bd2a7de10002f672b6"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/2.1.0-1"]
+commit = "722d9a7c012b28a838f3659d033db2547773bda5"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/2.2.0-1"]
+commit = "1a4313ae5df21ffdbeda1b838e798a8d51b7c0bf"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/2.3.0-1"]
+commit = "0fb1bef4cbb43ab627dce192afd47012cbd6b250"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/2.3.1-1"]
+commit = "36b61e6e5183b7f9f262723dbfc5fc8fecd006c3"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/2.4.0-1"]
+commit = "162056c3aa524a2bf94b670c827a22eeb7d2e13a"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/2.4.1-1"]
+commit = "bca5a25944ca4f296ed3946529894edf9c4bbc68"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/2.4.2-1"]
+commit = "99017a38d3ddd6d66aa87f3c4a28368fbf4de5a2"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.0.0-1"]
+commit = "c2df6cf635eabe12782602dfb38ff7697e9e3c38"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.0.1-1"]
+commit = "e6fa3ea70998a53fc9c5f91a57800aea997ea512"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.0.2-1"]
+commit = "0061a418d2e9c22b2d45e189fde3d9c6381fdc6d"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.0.3-1"]
+commit = "90828e302b87a9c0d04f3c0bc1a710cea171c5fc"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.0.4-1"]
+commit = "fdbbde10088a35b5cdba2e7b3f8219b5c7aa9a76"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.1.0-1"]
+commit = "fe1963ed1bba65d0719cbf34107b0b39b8408a4b"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.2.0-1"]
+commit = "b50bf9df8d3d34e9672c6616d9c61fae05218a62"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.3.0-1"]
+commit = "0aad1c2e831c1749df14ef636f68558f55e106d5"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.4.0-1"]
+commit = "214cbe10425b36da9e14eacbc2d5cdfc0bd80d54"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.5.0-1"]
+commit = "2f9565a35244089f579ec21545dd179b6d452609"
+seen = "2026-12-20"
+
+[tags."release/humble/mola_state_estimation_smoother/3.6.0-1"]
+commit = "ebe24ca1e98e54150c2586866245910fed3a137e"
+seen = "2026-12-20"

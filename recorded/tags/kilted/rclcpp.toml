@@ -1,0 +1,209 @@
+url = "https://github.com/ros2-gbp/rclcpp-release.git"
+
+[tags."release/kilted/rclcpp/29.5.0-2"]
+commit = "1aff452bc234c22935ad7a5b9ba1d12a2d395af6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.1-1"]
+commit = "cb280bf75d61638b537544ef75cf1934186edb33"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.10-1"]
+commit = "4ef3962b1b4be02781cf5f8818efd1b50c1d446e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.11-1"]
+commit = "92a2b5517ebb33b0397fe7a62c8b14dd39d34365"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.12-1"]
+commit = "f2b4a80cfbd926ae67fbb44fdd0fccd01d87117c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.2-1"]
+commit = "2b9998c1044fb60409137476b701cce1a1a9005c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.3-1"]
+commit = "65f93f476bbfa06aceeb2772cfae2cc78aad6051"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.4-1"]
+commit = "8b04952e63ec1f0c53af55e2c45bf3ab9dae7bbf"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.5-1"]
+commit = "912b674fdd40ef4bab932ea706c33779fa182c10"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.6-1"]
+commit = "4216c4b93b436852ff438ab9316512f80f255e87"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.7-1"]
+commit = "dc166d66f231992a0f25dddb33245bc0c3d44f5b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.8-1"]
+commit = "3b999cc61eabeaa202be4ca9229193909b248624"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp/29.5.9-1"]
+commit = "b247d721cef9cf046f475d01af7e95747f9e59bb"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.0-2"]
+commit = "cc7ef4b15c91280bde727f34ddd96ef8968d8ef0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.1-1"]
+commit = "5278d0191cd60e15669404807e9bd41b5623cc23"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.10-1"]
+commit = "f48976498b677df32407936fac8d5b14d92b4584"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.11-1"]
+commit = "4a1c5e0e17221ad54d32592507d4b6e5c4b83f05"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.12-1"]
+commit = "45f208404ef2ee95947b743383004d9593b6710b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.2-1"]
+commit = "9f5ffe6a6e2b98f47e0306961b999192db20390f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.3-1"]
+commit = "e993d9a3bcad977607bc14c87019da4f8aeb4d79"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.4-1"]
+commit = "0466825b8bbf74f46add672a61b93eac39ad61d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.5-1"]
+commit = "e925048c955607b0305c98a873a0731fe5e340e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.6-1"]
+commit = "be284007c7b47c68249927052a194ac265633946"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.7-1"]
+commit = "b1e7597c4d21967024194634acacfd62d7c1b9aa"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.8-1"]
+commit = "74e8e067572691cab670e64028f3b1f54dfcbe78"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_action/29.5.9-1"]
+commit = "43aa612dc11eaab3722636047dc0a8d8f83b3272"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.0-2"]
+commit = "4dad4aed4d08abf9b648b77c8ae425eba512cc4b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.1-1"]
+commit = "0ef391925b9f2c3587d797f3d569cf378c833710"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.10-1"]
+commit = "eeb87ca61c6636cb63f0f8dce82abc5c7794c7fa"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.11-1"]
+commit = "60f3eaf66835e51bd4384be57cb0bc4658278a9b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.12-1"]
+commit = "a47da5960a79b1362d2dfb743a2986be139b84a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.2-1"]
+commit = "b6f4789b85f40caf91f11f3be81b13521de6440f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.3-1"]
+commit = "8352ed8dc036bf5e5d2411cedadbd384f62ec4dc"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.4-1"]
+commit = "09bb4f705c0a4805491b4c872d3bf9bb3a71f6f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.5-1"]
+commit = "89a278833303272cbdc7d2b7a6ec8a089c9dad9e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.6-1"]
+commit = "bebeab81d078ea614275c5b30ddfad3bd980a4ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.7-1"]
+commit = "3b56df65da997d09a51eb23babc04eaea5347898"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.8-1"]
+commit = "d0461121a27e9478351a9ebdd59e2f4549a3772b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_components/29.5.9-1"]
+commit = "286e312062e5184bcc20e498c9cfebb3d40ea9a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.0-2"]
+commit = "6baa64ad5cf934e082265495939b177a66de9c55"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.1-1"]
+commit = "97c0e7f657a77be262808addef2bf2ea6c41d387"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.10-1"]
+commit = "22f1ffc96b191b56fa0966d8c915c1468ef1663b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.11-1"]
+commit = "f5d2620d8c2a62296e6a7e9bb0f9a68e43030de6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.12-1"]
+commit = "9dfa6709392311002b8cd5d20b9077c1d3920ea3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.2-1"]
+commit = "0183a284469c046d9785511b3050638ced34e585"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.3-1"]
+commit = "225f1357eb143ec5cac8a6c2c027f5fa6673672d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.4-1"]
+commit = "284fae0a139656c7552f99edc2f75aea150e5215"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.5-1"]
+commit = "6821b92f7014fdc25dca4e8132d591546670fea9"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.6-1"]
+commit = "41cda67b6f3e70e7b3dee41e9d6493ccf748ad11"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.7-1"]
+commit = "d5df11176985045359d12f9c98781a5b4c2a2938"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.8-1"]
+commit = "630295c26db89dcae1536c353099891a1a300432"
+seen = "2026-12-20"
+
+[tags."release/kilted/rclcpp_lifecycle/29.5.9-1"]
+commit = "45b878adec8e569fd99e25dfec32a2e097e82497"
+seen = "2026-12-20"

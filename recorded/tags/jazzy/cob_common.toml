@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/cob_common-release.git"
+
+[tags."release/jazzy/cob_actions/2.8.12-1"]
+commit = "271b088901c19e068d51565f569119846793e37c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cob_msgs/2.8.12-1"]
+commit = "74c5d79efbd5b4098b71d2f7ef082df4b630a47e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cob_srvs/2.8.12-1"]
+commit = "b52830fd1341c1c289d1924837a95c8e3e0cb601"
+seen = "2026-12-20"

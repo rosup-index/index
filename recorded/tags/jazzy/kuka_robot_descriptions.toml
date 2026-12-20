@@ -1,0 +1,181 @@
+url = "https://github.com/ros2-gbp/kuka_robot_descriptions-release.git"
+
+[tags."release/jazzy/kuka_agilus_support/2.0.0-1"]
+commit = "a3447d349e16d429e23cc2680d0620e81bf3e734"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_agilus_support/2.0.1-1"]
+commit = "2ed36ff6602278ed3b31e2245bee8f947ce72e75"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_agilus_support/2.0.2-1"]
+commit = "1c5e8c37e40ebf0b16af0228ce6bb3d2125e7f26"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_cybertech_support/2.0.0-1"]
+commit = "cf68d38600d8c3cc00a4f7ceca225e3f7fa6d25e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_cybertech_support/2.0.1-1"]
+commit = "a51b5e4e0d220d81c0943c6386108abb35e5114b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_cybertech_support/2.0.2-1"]
+commit = "8915c9303ecec0927d60ce39cf41815a8a203ad2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_fortec_support/2.0.0-1"]
+commit = "501d5cf6216f04df1c3159d155f766a93398dac9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_fortec_support/2.0.1-1"]
+commit = "2c76811980338f57a7a65d1eda3a33fa5af68fc2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_fortec_support/2.0.2-1"]
+commit = "fc063dc350f80c8755f0353dfe4d493625236abf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_gazebo/2.0.0-1"]
+commit = "cb2c0378ebd79ab84599d988c16c801c59dc0896"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_gazebo/2.0.1-1"]
+commit = "ed8e390da41992e7ce630b96e2721eb45c13720c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_gazebo/2.0.2-1"]
+commit = "94b08c3cc99c42b1df56ba445751fa22ef3d3630"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_iontec_support/2.0.0-1"]
+commit = "25fa9ebbc14acf03fd2ea41720ea73e61d0ab044"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_iontec_support/2.0.1-1"]
+commit = "5aac1228a728544afa34ae0d798a58d7ab2ea19d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_iontec_support/2.0.2-1"]
+commit = "ce7848119aa3c4075dd21bd645dfb06d6f16584b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_kl_support/2.0.0-1"]
+commit = "0e8a05c4371457bcd2df9b363640fa1c2165f992"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_kl_support/2.0.1-1"]
+commit = "6d78d892cd31054cb771204213142fe9821de2b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_kl_support/2.0.2-1"]
+commit = "fdf249929c33958403f6d98f3f05813ce285f973"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_kr_moveit_config/2.0.0-1"]
+commit = "78aa58ac311d8e4aeb713132d5c5f9889a723ef0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_kr_moveit_config/2.0.1-1"]
+commit = "367bdf6c62de18c603f93da2ee9ca20cb3349ba0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_kr_moveit_config/2.0.2-1"]
+commit = "b05245231a1d81d4646e568f260ef01da75ca3f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iisy_moveit_config/2.0.0-1"]
+commit = "985c4921aa3d44af5defd6dd7ad381b6f041f04e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iisy_moveit_config/2.0.1-1"]
+commit = "c89c1bfc6e2a3863686c25e925d16fca1fd252c0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iisy_moveit_config/2.0.2-1"]
+commit = "b59c09fadf99255bf7be60c435005ff9b2a5647b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iisy_support/2.0.0-1"]
+commit = "623359ecdc80895b922fac7dd0028b444224725d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iisy_support/2.0.1-1"]
+commit = "c41dfee373676e03b54f573ebe61ab3554404da1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iisy_support/2.0.2-1"]
+commit = "226bf58fc56545cf937ae319907ef956fe912514"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iiwa_moveit_config/2.0.0-1"]
+commit = "5352e16b828467e4e01a6f0a21185e66bbcea383"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iiwa_moveit_config/2.0.1-1"]
+commit = "a4d4a8710a9eb29f1fc030781712e532200b97ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iiwa_moveit_config/2.0.2-1"]
+commit = "57e7d44d17df99538f308b8315ac43c8d697c829"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iiwa_support/2.0.0-1"]
+commit = "50fcd80af800affba0a8255641624cfca66399b2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iiwa_support/2.0.1-1"]
+commit = "3f31bd63cc2281905058e43720fa7c2625a406ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_lbr_iiwa_support/2.0.2-1"]
+commit = "97649bcd036c1b3daff4d5fa57176b286c7b2a39"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_mock_hardware_interface/2.0.0-1"]
+commit = "5d7e64f619a5df7078d43f75a76d4b785b3301e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_mock_hardware_interface/2.0.1-1"]
+commit = "b9ca9d158290c7bae9f1420194db627a42e6c69f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_mock_hardware_interface/2.0.2-1"]
+commit = "0827dd544bd38eb0b15b9db8bf43a3cd2da7d49b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_quantec_support/2.0.0-1"]
+commit = "aeb4deeb1bfca4ec45836f16793b7856d396aa13"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_quantec_support/2.0.1-1"]
+commit = "71b99d0b29871576e91bf5e7011fd550971ced37"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_quantec_support/2.0.2-1"]
+commit = "65f36a532ee6e4ebeaba709b8f8c675c64c20408"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_resources/2.0.0-1"]
+commit = "0dd3ffd889201238f90ca1a4e54278eca3d09fdb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_resources/2.0.1-1"]
+commit = "560ddd66f720b5c901db05bf3bc4b1481790a603"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_resources/2.0.2-1"]
+commit = "df2243b3652e4cb1aca4562dc6e4a0221d1b9e9e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_robot_descriptions/2.0.0-1"]
+commit = "90c931904566b78027d53f88c7ea3077e259152e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_robot_descriptions/2.0.1-1"]
+commit = "68f0289fdea3d1b22a7598ab304231a0c12242e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_robot_descriptions/2.0.2-1"]
+commit = "f3cf4c96ea743c95130727a399b356c8e9f8267a"
+seen = "2026-12-20"

@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/rosidl_core-release.git"
+
+[tags."release/lyrical/rosidl_core_generators/0.4.3-3"]
+commit = "1a4aa4d60ee14f17cfc08dd6af9ec45b6ae5d960"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosidl_core_runtime/0.4.3-3"]
+commit = "94ad4eed00b958c27762c2ca928ef5958d9facfc"
+seen = "2026-12-20"

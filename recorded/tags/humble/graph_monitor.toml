@@ -1,0 +1,77 @@
+url = "https://github.com/ros2-gbp/graph_monitor-release.git"
+
+[tags."release/humble/rmw_stats_shim/0.1.1-1"]
+commit = "16b43f8c887ee3fd31b6940397944aaebd7352dd"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_stats_shim/0.2.1-1"]
+commit = "cb4b6ba8775a12da4be16b917f80b9ff57aa099b"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_stats_shim/0.2.1-2"]
+commit = "3b6bc7cbf74db4a198bbeb6658dbecdcffbbc6ac"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_stats_shim/0.2.2-1"]
+commit = "24d5358a4167adbf3bf7ea38bf95d2e335402c54"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_stats_shim/0.2.3-1"]
+commit = "34bd134c9d9bb3fce26a553a5b059813157a488e"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_stats_shim/0.3.2-1"]
+commit = "f89508e6eeefa9f0122b71f5a0eddf353497903f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor/0.1.1-1"]
+commit = "ce1927b2dc6b1ec6d56de01efd571f25ebabe6ea"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor/0.2.1-1"]
+commit = "3294911f3983b7afc0cf2515c86b517cd6bb7de4"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor/0.2.1-2"]
+commit = "583638811386a6e6515c445c88b879b4b8b79cc0"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor/0.2.2-1"]
+commit = "52e2352d2d9db66dfc2ca218cc956c13e52e392b"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor/0.2.3-1"]
+commit = "c0823d1cd3bd384fc80ce4864249553e71e456ec"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor/0.3.2-1"]
+commit = "31c598b267cd5f015bcc798f9f2e3ad91f188980"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor_msgs/0.1.1-1"]
+commit = "deca6446698538ea279b7a26c03945a8873ce3e1"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor_msgs/0.2.1-1"]
+commit = "162d7fe0fae90bb2f4d4e93b97cfa7a2c619a45f"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor_msgs/0.2.1-2"]
+commit = "72f00ff969c359023a0ef5aa314a81e06b9658ab"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor_msgs/0.2.2-1"]
+commit = "cb51d2846eec60a4a594f44872c739568551507a"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor_msgs/0.2.3-1"]
+commit = "9ea016be39f7615560d800a47826bd8476b97b23"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor_msgs/0.3.2-1"]
+commit = "f5de3e459f99d9b646a08e340d5d754ec58ba2c3"
+seen = "2026-12-20"
+
+[tags."release/humble/rosgraph_monitor_test/0.2.1-1"]
+commit = "6f9b8d7a158c7afdbd7e491d8f29e3889877bc24"
+seen = "2026-12-20"

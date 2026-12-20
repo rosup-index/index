@@ -1,0 +1,85 @@
+url = "https://github.com/ros2-gbp/ros2_tracing-release.git"
+
+[tags."release/lyrical/lttngpy/8.10.1-3"]
+commit = "f928902b5d92b890b51004d64e5cc20717492cd2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lttngpy/8.10.2-1"]
+commit = "116410ba603ad17c7c1dc704a57df4baa62d185f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lttngpy/8.10.3-1"]
+commit = "51fb5ba7a2c77874d3b92c5aed92fc1742b39144"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2trace/8.10.1-3"]
+commit = "6c9880b9a08a1273c29c0fabc883ac20cfa63483"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2trace/8.10.2-1"]
+commit = "a1d1b552f9cbc591d07cf8c6edc78e01c711c165"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2trace/8.10.3-1"]
+commit = "346c73b3ef8881653efdbedea9ef6e8bff5e9800"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools/8.10.1-3"]
+commit = "1b2836800dfee56e0691d9b44718eb2258c8e6f9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools/8.10.2-1"]
+commit = "1e1b7f3097371326453d7542fd855c01117dda0a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools/8.10.3-1"]
+commit = "3a8818f63d6b5197a7e9c7c043dc9f2e98e29d30"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_launch/8.10.1-3"]
+commit = "defd597cd513455c5c6524d2b4241ae15e2cb48b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_launch/8.10.2-1"]
+commit = "c65adac684d9cd57c27ca28ad9ece4c0eead58e6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_launch/8.10.3-1"]
+commit = "e594f06e6f59431db9e0ba01d9bece7259f70671"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_read/8.10.1-3"]
+commit = "9b6d07da961ab204dd5c37a1b830c641dd29e74a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_read/8.10.2-1"]
+commit = "14a59501b2ccff08027a9d8e59d6153846330a2b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_read/8.10.3-1"]
+commit = "ae96903f7213e75d54c89af93fa1d0501d6f1baf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_test/8.10.1-3"]
+commit = "50d90aba4d0ae49d671fcbe4ecd91f70acadf5a7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_test/8.10.2-1"]
+commit = "081e13b46edfa403ebe7aec67b55f8b0f3fd9fd4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_test/8.10.3-1"]
+commit = "d6ea4049750a0904f3a260562b0fd9f960cdbb3e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_trace/8.10.1-3"]
+commit = "d375891f946367335771129935f5b76af71daa3c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_trace/8.10.2-1"]
+commit = "4aff273a37aa76d1cfd82f882d90a4ef10a4d240"
+seen = "2026-12-20"
+
+[tags."release/lyrical/tracetools_trace/8.10.3-1"]
+commit = "1c7217245c468c6fff856a2e112cac8fed2fbf80"
+seen = "2026-12-20"

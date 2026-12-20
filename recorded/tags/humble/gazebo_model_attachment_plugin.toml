@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/boeing_gazebo_model_attachement_plugin-release.git"
+
+[tags."release/humble/gazebo_model_attachment_plugin/1.0.3-1"]
+commit = "cc079f21069ec1153fe53b6caf82bccc42038403"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_model_attachment_plugin/1.0.3-2"]
+commit = "4661d877b2fff492a3088b1ab762afcdc66bc0fc"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_model_attachment_plugin_msgs/1.0.3-1"]
+commit = "ca5e84b6e5d9d35cc2750f704a4c069d622df7fa"
+seen = "2026-12-20"
+
+[tags."release/humble/gazebo_model_attachment_plugin_msgs/1.0.3-2"]
+commit = "d6fc5995054bc293323829f89d049f788d3a64ef"
+seen = "2026-12-20"

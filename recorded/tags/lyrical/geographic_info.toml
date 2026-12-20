@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/geographic_info-release.git"
+
+[tags."release/lyrical/geodesy/1.0.6-3"]
+commit = "ff321531e612731505aa2d346ae1df0b94b7e911"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geographic_info/1.0.6-3"]
+commit = "6ee1f254ea9cd88a21d64dfff207c4fc797f8f8a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/geographic_msgs/1.0.6-3"]
+commit = "e2335660b1d098a426ffeee43d8e0fa3453f2e90"
+seen = "2026-12-20"

@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/kuka_external_control_sdk-release.git"
+
+[tags."release/jazzy/kuka_external_control_sdk/2.0.0-1"]
+commit = "da50f8e7f8d64effb64e6af74e035a859909bb54"
+seen = "2026-12-20"
+
+[tags."release/jazzy/kuka_external_control_sdk_examples/2.0.0-1"]
+commit = "aa439674f238e5e7aaafd0a9d3c9ba05b8531ebb"
+seen = "2026-12-20"

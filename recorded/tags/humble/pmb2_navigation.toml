@@ -1,0 +1,301 @@
+url = "https://github.com/ros2-gbp/pmb2_navigation-release.git"
+
+[tags."release/humble/pmb2_2dnav/3.0.2-1"]
+commit = "c4197a1e904310e79a6450e2fca152ee64fad159"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.0.0-1"]
+commit = "6ebb75cd91dc61c2d2e2567564ce5a13a49f515e"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.0.12-1"]
+commit = "8c3fc2c9ecd702f0880589b4b3259c5679888319"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.0.19-1"]
+commit = "97352fb9e145183a6b4f4bc193178090e478ba9d"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.0.20-1"]
+commit = "46a237a8f4748db232d40249cf98a5f97f1d3b87"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.0.21-1"]
+commit = "227bb8e1ce9a92e229ab6d8191e6b9016bd2b08d"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.0.23-1"]
+commit = "57de696b6f1ca8dd2f0adc686ee155dc97060d7c"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.0.3-1"]
+commit = "d0134ae53d0228676acd17ef1149a15d68217bd9"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.0.4-1"]
+commit = "6ac2215601da5f6e25fd0b521be9ace4c1b4cb85"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.0.5-1"]
+commit = "06f83fb2bcac9df9a2fbc1b40a2346144788ebb7"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.0.9-1"]
+commit = "98b9f78bf3e739c6ce87ac20098a1f93dc83b7b0"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.1.1-1"]
+commit = "d64a7663a41b930c311417da1013edf106814522"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.11.0-1"]
+commit = "60e1a5db295da6869318a868f75a910ce5637cba"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.15.0-1"]
+commit = "2181a67ff40257a3ac789779ab181a063190770f"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.17.0-1"]
+commit = "3cd0ac19443428bf55f6bf74dc4c56ebf18bdb90"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.18.2-1"]
+commit = "de52158149799674a07b0006c5d669be8e60491b"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.2.0-1"]
+commit = "ecdc4d10ee3604ef5608c25d532f86a07c533fc4"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.21.0-1"]
+commit = "28e74f7cc749abefcd1184039950e5861985b573"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.21.1-1"]
+commit = "b33e7b491713e6470f38900fc6668c306657f0b9"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.24.1-1"]
+commit = "e21c5df699b76ecba94fb61553064a0c4cb4b35e"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_2dnav/4.5.0-1"]
+commit = "4350207fbf19f458ed4fb922f9b0c8e0b464cb1e"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.0.12-1"]
+commit = "dacf4c2b6879e6a097d9f80d8dbb1e180cf06f81"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.0.19-1"]
+commit = "7812dba01ec02967724aa1246126d7a48cb6c551"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.0.20-1"]
+commit = "fe5343b96f18fae3e528da588ea1a20ef56924d2"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.0.21-1"]
+commit = "12fadd8cdab9a66302a4b7c638c0159e8dfa208c"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.0.23-1"]
+commit = "15184f53685dc6547cbdce5cf62e0d2d4ee16bcb"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.0.3-1"]
+commit = "b29ab89dd7b1ad4b3c2ba55907a13135efa915eb"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.0.4-1"]
+commit = "13e6b23972e103ac633f10b551bfb7c3e7be0e8b"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.0.5-1"]
+commit = "46d8b65a107001bc585ced91ac3041117d7a25de"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.0.9-1"]
+commit = "a2eb7f5a1320e3c1e586f872bcb7de3e53d2fbe6"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.1.1-1"]
+commit = "f99c3f036268edfb135d0731326d800dffacd386"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.11.0-1"]
+commit = "9129ae0c7033316e4e41422915de2ce08126000b"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.15.0-1"]
+commit = "f2fc3c95283438ea3df989fc4e2cca590ef6f558"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.17.0-1"]
+commit = "43eea591f838ee34fe5a51dd323a75f0b90be53d"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.18.2-1"]
+commit = "f6fe8ad6fc833644760b7a6b70e13d89a990d643"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.2.0-1"]
+commit = "0f073aa8cdbc384abca3bca7ffd50fa765b9ca69"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.21.0-1"]
+commit = "7c9969ce21dda8b5de3ae534773fc1097b45193e"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.21.1-1"]
+commit = "30951a884ca4d714748f053c1d14bc8d541d40c1"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.24.1-1"]
+commit = "2b98a8da8baf0e2063b8f0c03f046d7336fd7975"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_laser_sensors/4.5.0-1"]
+commit = "524e6cc76457bec910e76ba5a1bef023a598b2d3"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_maps/3.0.2-1"]
+commit = "785729eb8492e1c1492dda57ba203175b536bf78"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_maps/4.0.0-1"]
+commit = "add41ad51f0826aa8caaba50bdb633af4ef32879"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_maps/4.0.12-1"]
+commit = "ce58a203b2f6253604a23c8432057b3784796b20"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_maps/4.0.3-1"]
+commit = "feecebada4cb31c71df2159d59d825a52e8ce7e9"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_maps/4.0.4-1"]
+commit = "8288d57e7a780a3b71aeb4a4345e09049a722da5"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_maps/4.0.5-1"]
+commit = "db3eaf316954d84d59c09298fa43d2398b73f677"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_maps/4.0.9-1"]
+commit = "895ec25e9eb38321aa619985a3c515b03c2cffc3"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/3.0.2-1"]
+commit = "50f4eac2d750f086a7b4a4bd69f14b6fef4d6454"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.0.0-1"]
+commit = "efd554fc8dc421b287d80a10a0c3b9dc0d9d2667"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.0.12-1"]
+commit = "7ed40fb44de5e2b1e09541d34206bf48b4822e03"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.0.19-1"]
+commit = "87d626d1802ee5d53114bfa00aadf2f92a28ddaa"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.0.20-1"]
+commit = "d08befe7eced5112e9f977e407dd5e2c9e4a6906"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.0.21-1"]
+commit = "13b520c8bca59be8e69f8c9f1a94476e1fc2b25d"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.0.23-1"]
+commit = "d37ebcc50ca105a586429519e9655e2f3649aea9"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.0.3-1"]
+commit = "99b4539fc2c9de945f7418e03677f33b4ac1ab8b"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.0.4-1"]
+commit = "85e193cd5e86de7e8c1de019b0ddae4e21c7812c"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.0.5-1"]
+commit = "56526c136afd96a2b1cca6c2a288bb95480b1059"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.0.9-1"]
+commit = "6f40eff0f9258b7a37fdb45ee0d86a25107ef215"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.1.1-1"]
+commit = "8d37871b0f1f373fb61a98451d08afe7ab8b9cf8"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.11.0-1"]
+commit = "afb2da9c297da01fb878f0c32d66905e0509967a"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.15.0-1"]
+commit = "f97a737550025717273be6512df5ee7f83fb036d"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.17.0-1"]
+commit = "7fd498c3fad6c1f2aa22f75eb699ac66ce0d75f2"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.18.2-1"]
+commit = "d2507d100aaff56894827f7c80106f862af12d8d"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.2.0-1"]
+commit = "563247970b0a2e7fcfd2f7594643c333d54a99ce"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.21.0-1"]
+commit = "3c74455bd6de26d0f38381fa751d14fadc300bd7"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.21.1-1"]
+commit = "ca6cc6183db7b6e2ee58c1cd19499307240e52f1"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.24.1-1"]
+commit = "ced41c272646c921e7f8e59b97ef0d12f74d4d12"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_navigation/4.5.0-1"]
+commit = "621bc60727fce96bb18f749fd97560defcc3d694"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_rgbd_sensors/4.11.0-1"]
+commit = "abdb8cf835041f4f7ea81b6d046bd400ca82c81a"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_rgbd_sensors/4.15.0-1"]
+commit = "3cdffcff6c618ea0c1460f548cd76c526238c603"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_rgbd_sensors/4.17.0-1"]
+commit = "4eb650b3dca5f17189e93efe830407fcc3642894"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_rgbd_sensors/4.18.2-1"]
+commit = "62262bfd7107ec7f3255f76f1b5babafc08c12fc"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_rgbd_sensors/4.21.0-1"]
+commit = "bcd54e8d774c04d8d91dd653f491500e34da705b"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_rgbd_sensors/4.21.1-1"]
+commit = "ece1aba367984d3d38d7c5a1d39b2db8626fb474"
+seen = "2026-12-20"
+
+[tags."release/humble/pmb2_rgbd_sensors/4.24.1-1"]
+commit = "72bb5bac3ff625a97e43b1e51232305d94bf43d2"
+seen = "2026-12-20"

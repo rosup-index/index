@@ -1,0 +1,97 @@
+url = "https://github.com/ros2-gbp/rmw_connextdds-release.git"
+
+[tags."release/humble/rmw_connextdds/0.11.0-1"]
+commit = "daf7c43543710979dbd85f5f3580ba8e72911147"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds/0.11.0-2"]
+commit = "b1d0630ce3873aa378bc3fe11edc6c291e91ded7"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds/0.11.1-1"]
+commit = "166cd22c4178ca7756cbfd53f53bd74a0054cb2f"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds/0.11.1-2"]
+commit = "adea597f0457a24675efb0f9c7a490d001b5fb32"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds/0.11.2-1"]
+commit = "1a5a157accfbdd103f464327319c39f2b2ff4337"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds/0.11.3-1"]
+commit = "e97fdc7c94fc8f8b6164e72290262570ef021701"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds/0.11.5-1"]
+commit = "b8acf6507ebffa8b5a44d2072613f4601121f02b"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds/0.11.6-1"]
+commit = "eb4e92be20bce33c5d8cbbdc802d480bd4650152"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds_common/0.11.0-1"]
+commit = "72ee8641694713cb522bff09df622e163338719f"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds_common/0.11.0-2"]
+commit = "1d5b38f0e8fc7e096b11a42bd54dcb810ab564c4"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds_common/0.11.1-1"]
+commit = "2f2c44fe0c696d2372635ef2fbc4d7b0edc7ef60"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds_common/0.11.1-2"]
+commit = "909d4fc7875ccece0c5fae1868b024ebd4fbf7dd"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds_common/0.11.2-1"]
+commit = "c3f8a08218425d9e865df89ef5448d1c11a1f0fd"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds_common/0.11.3-1"]
+commit = "fb84386556733cdb683f6fe309b72f392880a21d"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds_common/0.11.5-1"]
+commit = "5acbe89358aeb21b54ad6100f8056bdbbaf2cd91"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_connextdds_common/0.11.6-1"]
+commit = "4e93a168f5fb7e077a53abfad0546272b0d66aa1"
+seen = "2026-12-20"
+
+[tags."release/humble/rti_connext_dds_cmake_module/0.11.0-1"]
+commit = "6bf2fbbb56aa089cbc85bae3c4d89531ade94ca1"
+seen = "2026-12-20"
+
+[tags."release/humble/rti_connext_dds_cmake_module/0.11.0-2"]
+commit = "31347c30cf82d6ecc31b1be41a4d681ba509f75f"
+seen = "2026-12-20"
+
+[tags."release/humble/rti_connext_dds_cmake_module/0.11.1-1"]
+commit = "53deff4f727e74616c68dc4e574b3af605718e82"
+seen = "2026-12-20"
+
+[tags."release/humble/rti_connext_dds_cmake_module/0.11.1-2"]
+commit = "37d473555cc192d4e5b2e3b1db707d74e0fc4d47"
+seen = "2026-12-20"
+
+[tags."release/humble/rti_connext_dds_cmake_module/0.11.2-1"]
+commit = "7de650893dd3e31263b5b679bc45f853e84fa853"
+seen = "2026-12-20"
+
+[tags."release/humble/rti_connext_dds_cmake_module/0.11.3-1"]
+commit = "3d84ea521f8e6ae558da41bd22435e731b93893a"
+seen = "2026-12-20"
+
+[tags."release/humble/rti_connext_dds_cmake_module/0.11.5-1"]
+commit = "37ec006574ca78f133a4f48f26a93c79e2550004"
+seen = "2026-12-20"
+
+[tags."release/humble/rti_connext_dds_cmake_module/0.11.6-1"]
+commit = "7c353bf957d25029b83dd7feb5999429644f4116"
+seen = "2026-12-20"

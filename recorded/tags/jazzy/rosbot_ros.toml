@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/rosbot_ros-release.git"
+
+[tags."release/jazzy/rosbot/0.18.6-1"]
+commit = "939bdfbb1e794be354442bd8ae90ff401018d723"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot/1.0.0-1"]
+commit = "5482d681d9261e169338201510d37573ad8acf8f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot/1.1.1-1"]
+commit = "d0c83be280cde2af798dbd98c3f88fdf4a5bcd10"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_bringup/0.18.6-1"]
+commit = "1986a5d994a01e3dd62f7d3ebbfe4e3d2cec7acd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_bringup/1.0.0-1"]
+commit = "cb83e48a90d213b25052a70741b43d062629b524"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_bringup/1.1.1-1"]
+commit = "a15f852816dc64eb883458d9c517caeb98783333"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_controller/0.18.6-1"]
+commit = "30700c7774f0dcaabd5615153fea694d6daa8725"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_controller/1.0.0-1"]
+commit = "ff8d38bc62331f4215bae178b212a83a70c88e4c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_controller/1.1.1-1"]
+commit = "88ffa74a3ba83348169a95831fe3372c61e55856"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_description/0.18.6-1"]
+commit = "89cd12a29ee59048aeaf1679c17187aef8d33656"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_description/1.0.0-1"]
+commit = "831b40cfde8d3d0a18891e46aa9d0f11b1336130"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_description/1.1.1-1"]
+commit = "06b9cfaeccc36ccafdfd9add9628dce3e89b14c1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_gazebo/0.18.6-1"]
+commit = "3512e71c0e5a1cb995f257b436d0af1702dbbaa6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_gazebo/1.0.0-1"]
+commit = "c1b01f97e221909dffcc95496dfaa43fef95876a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_gazebo/1.1.1-1"]
+commit = "6b904a7697b5f86375e6022f0de15174042be7d1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_hardware_interfaces/0.18.6-1"]
+commit = "55328bef8de9665e8c65bdb33a9aeb08d291eccd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_hardware_interfaces/1.0.0-1"]
+commit = "2c1d83cb0821a7673b89ac44ef23eb71a4619d11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_hardware_interfaces/1.1.1-1"]
+commit = "14130b9ffc42f84b7cc315fb5665c5a6b15733ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_joy/0.18.6-1"]
+commit = "138227dfe3dd8edd23f490b5cd870076d94ac706"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_joy/1.0.0-1"]
+commit = "ef190b125b1dd0ea9ac6f5fbd322f7892b86ed22"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_joy/1.1.1-1"]
+commit = "2f962e342d0124030c207c89fc9da6ae9d334e41"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_localization/0.18.6-1"]
+commit = "15800ecf100d66c69fa16acf15f6004f6ba9b3ae"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_localization/1.0.0-1"]
+commit = "13a3322bf33b798239ae7e8e5311485d5abceec0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_localization/1.1.1-1"]
+commit = "510b66e9eeb8519583984cdc56040e004b06f160"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_moveit/0.18.6-1"]
+commit = "c270508f5e69cd1659a6b6dd03b29f4ba12df384"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_moveit/1.0.0-1"]
+commit = "0d2002fff0ed415e42344b787ff0055c365e7df0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_moveit/1.1.1-1"]
+commit = "945aa997fcec7653a3031287b294c54de962cfe7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_utils/0.18.6-1"]
+commit = "dfe556ffb4da82fe5b31b6d2e0bb6b30cdb1e462"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_utils/1.0.0-1"]
+commit = "8eb673bf55c9c4e26f0667acca51a2628fde816f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rosbot_utils/1.1.1-1"]
+commit = "14fbced78f6e7c0b65bf646043594b69c121ff2a"
+seen = "2026-12-20"

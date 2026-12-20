@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/point_cloud_transport_plugins-release.git"
+
+[tags."release/kilted/draco_point_cloud_transport/5.0.1-2"]
+commit = "d97740c291141bc6f9e1c2ddb7964b7a24f6d160"
+seen = "2026-12-20"
+
+[tags."release/kilted/draco_point_cloud_transport/5.0.2-1"]
+commit = "5dcc0a6396bcede5837afcb92b196b4c612d73f8"
+seen = "2026-12-20"
+
+[tags."release/kilted/draco_point_cloud_transport/5.0.3-1"]
+commit = "56b62faf57bb95e6439e272e93a2c6532f99f13c"
+seen = "2026-12-20"
+
+[tags."release/kilted/draco_point_cloud_transport/5.0.4-1"]
+commit = "f877dd3810cf6e877876a4986eead6380bba0375"
+seen = "2026-12-20"
+
+[tags."release/kilted/draco_point_cloud_transport/5.0.5-1"]
+commit = "30a02f944a938513d2ae5447c62aa64770d02744"
+seen = "2026-12-20"
+
+[tags."release/kilted/draco_point_cloud_transport/5.0.5-2"]
+commit = "fb73bf49542dcc9e7c8b0165acc35acda82b8a41"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_interfaces/5.0.1-2"]
+commit = "fe870e5a68db402cc77d3c4e87011a7cfc5c2fea"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_interfaces/5.0.2-1"]
+commit = "bd4c585e42335fd1bf2ba9886f3be244dc119837"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_interfaces/5.0.3-1"]
+commit = "3a5e86b8f1177c0aa64b12a78e5c2b849e700b36"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_interfaces/5.0.4-1"]
+commit = "033f95baedd89a875b00cab440b299fd0f5e44a9"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_interfaces/5.0.5-1"]
+commit = "87846d8cd6819e996ea25f01ed946d5a6dc298f0"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_interfaces/5.0.5-2"]
+commit = "4f5140b4371269b2a04f70349d812a3812322ec2"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_transport_plugins/5.0.1-2"]
+commit = "adae32af2ff1a56024c91458f149e3d1fcd9cdb8"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_transport_plugins/5.0.2-1"]
+commit = "33bc474646e86ce02118d0b56b67f1d06d0f6eef"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_transport_plugins/5.0.3-1"]
+commit = "8bee24854fb296b4778eaddddae102ae73cf9dc5"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_transport_plugins/5.0.4-1"]
+commit = "37fd94252951eed4d611e6816bcf1009c7b948d2"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_transport_plugins/5.0.5-1"]
+commit = "c4c224c82af4b6888acf8e116982df1976437705"
+seen = "2026-12-20"
+
+[tags."release/kilted/point_cloud_transport_plugins/5.0.5-2"]
+commit = "7b50c092dcb02b2719236c2a24125fc45cbd3053"
+seen = "2026-12-20"
+
+[tags."release/kilted/zlib_point_cloud_transport/5.0.1-2"]
+commit = "0ba291e7b24470e20f37d95d915cb07e9831602f"
+seen = "2026-12-20"
+
+[tags."release/kilted/zlib_point_cloud_transport/5.0.2-1"]
+commit = "4f3233e170fbdd8723dba5dd389b99ec909fced9"
+seen = "2026-12-20"
+
+[tags."release/kilted/zlib_point_cloud_transport/5.0.3-1"]
+commit = "e98293cef8773abf212226cee763e5c916e73353"
+seen = "2026-12-20"
+
+[tags."release/kilted/zlib_point_cloud_transport/5.0.4-1"]
+commit = "d9ed7fbb97d84cfe38326576f5411882a8a9371f"
+seen = "2026-12-20"
+
+[tags."release/kilted/zlib_point_cloud_transport/5.0.5-1"]
+commit = "8ce970430990e17e57f30756506d83391a156edc"
+seen = "2026-12-20"
+
+[tags."release/kilted/zlib_point_cloud_transport/5.0.5-2"]
+commit = "b5dd0a1d2649c790c591d66c0b1b0bc380d7b36f"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_point_cloud_transport/5.0.1-2"]
+commit = "2104bf52b9d37f4e84e325b64eb2f58df4e34019"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_point_cloud_transport/5.0.2-1"]
+commit = "d95b71893f7a7153d4f9af8f6ee92e87a3072e07"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_point_cloud_transport/5.0.3-1"]
+commit = "44ef0bdcbe85055b6ef7ae905b4268eeaaf4c05b"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_point_cloud_transport/5.0.4-1"]
+commit = "656193d36a46231fc475504a49db894b7666ab29"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_point_cloud_transport/5.0.5-1"]
+commit = "b6cafb8963854b6ab5053b3caaf6359e7f52c89c"
+seen = "2026-12-20"
+
+[tags."release/kilted/zstd_point_cloud_transport/5.0.5-2"]
+commit = "f4f2ac908a56304d1b8b4c83372e26224f0d7a9f"
+seen = "2026-12-20"

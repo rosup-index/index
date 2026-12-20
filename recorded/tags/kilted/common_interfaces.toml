@@ -1,0 +1,209 @@
+url = "https://github.com/ros2-gbp/common_interfaces-release.git"
+
+[tags."release/kilted/actionlib_msgs/5.5.0-2"]
+commit = "6417a8ca75b0655a088bc71bb26d8c0fdf9a6325"
+seen = "2026-12-20"
+
+[tags."release/kilted/actionlib_msgs/5.5.1-1"]
+commit = "c6f4c85d15fa5fb8115c43ff3fc69ab2b7348beb"
+seen = "2026-12-20"
+
+[tags."release/kilted/actionlib_msgs/5.5.2-1"]
+commit = "711d3ae8f9cdbcab5c35adce72a362843d8cba15"
+seen = "2026-12-20"
+
+[tags."release/kilted/actionlib_msgs/5.5.3-1"]
+commit = "2fca231613903c320c12d9230d6e4d3934d21552"
+seen = "2026-12-20"
+
+[tags."release/kilted/common_interfaces/5.5.0-2"]
+commit = "860a8e3520901cf5109c01c4c9ef4ed0627bad90"
+seen = "2026-12-20"
+
+[tags."release/kilted/common_interfaces/5.5.1-1"]
+commit = "1934286aa3fe350aa1810e0d1872e8cb0d848aef"
+seen = "2026-12-20"
+
+[tags."release/kilted/common_interfaces/5.5.2-1"]
+commit = "2efd3af594fbd3a0e76c2518fd89414ad1c573cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/common_interfaces/5.5.3-1"]
+commit = "e750c107b357f19ad5fad419c1c6b890115bf6c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_msgs/5.5.0-2"]
+commit = "9bdfa231ce544bc0090e7de67b9cee957786c17e"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_msgs/5.5.1-1"]
+commit = "20368f056dc0d0c9ebfb78fd94e1617b2c6e43ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_msgs/5.5.2-1"]
+commit = "4ae676cece04e8f2bac8ee05c35c16b1807efb36"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_msgs/5.5.3-1"]
+commit = "fcee257a36391941a4a25aa76d1a7bea916f0f0d"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry_msgs/5.5.0-2"]
+commit = "893bf8b2bc5ab1d774bb0c0e27dd08bd7c64feb3"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry_msgs/5.5.1-1"]
+commit = "17a89bae2b3aabdeb2b31bc3ad79cf23195fd311"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry_msgs/5.5.2-1"]
+commit = "f67cb71c9a2cbb1758e0f8fad9795ed85eb9c52f"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry_msgs/5.5.3-1"]
+commit = "30ba169ff7f2ec44740a1f5e65778a0efce243b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav_msgs/5.5.0-2"]
+commit = "5c464505d0cbe0bc41e8f3a9d8e533d00379719e"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav_msgs/5.5.1-1"]
+commit = "58918cf74ba599b6c8e82e667dda643bd60d7aa3"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav_msgs/5.5.2-1"]
+commit = "33dc4405c86573f99351709a0fd6b6427d185eeb"
+seen = "2026-12-20"
+
+[tags."release/kilted/nav_msgs/5.5.3-1"]
+commit = "4277f062ef12672daaa8a1abdf706755787d8034"
+seen = "2026-12-20"
+
+[tags."release/kilted/sensor_msgs/5.5.0-2"]
+commit = "b48723a6221288b8597eb6d49d5300b436ab23b7"
+seen = "2026-12-20"
+
+[tags."release/kilted/sensor_msgs/5.5.1-1"]
+commit = "b2c12951f96dce9d2ba4d42dd73c7097ffd385ff"
+seen = "2026-12-20"
+
+[tags."release/kilted/sensor_msgs/5.5.2-1"]
+commit = "d513e9532238d148fceab78189811f33132f42cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/sensor_msgs/5.5.3-1"]
+commit = "15d609b8267acdcda18cb8e9235add1320815f5f"
+seen = "2026-12-20"
+
+[tags."release/kilted/sensor_msgs_py/5.5.0-2"]
+commit = "1a22bddc76abfe52f6fc9ca7d48d00a7ebc1d6e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/sensor_msgs_py/5.5.1-1"]
+commit = "08612cbe90c6e38193420de306d88431f1217ed9"
+seen = "2026-12-20"
+
+[tags."release/kilted/sensor_msgs_py/5.5.2-1"]
+commit = "fb785c8278506a6cd104ed4de98d22ddafa29e82"
+seen = "2026-12-20"
+
+[tags."release/kilted/sensor_msgs_py/5.5.3-1"]
+commit = "fc067146fa0060709ac3761c757da2437af9f088"
+seen = "2026-12-20"
+
+[tags."release/kilted/shape_msgs/5.5.0-2"]
+commit = "cc20afc201d32980d274a0a7c3b2883d945b3933"
+seen = "2026-12-20"
+
+[tags."release/kilted/shape_msgs/5.5.1-1"]
+commit = "ef5fed1f5678a55362b26bb2848e2c85fc4117f5"
+seen = "2026-12-20"
+
+[tags."release/kilted/shape_msgs/5.5.2-1"]
+commit = "4c515e61615ba007357b9a4df767af89cddf0a6c"
+seen = "2026-12-20"
+
+[tags."release/kilted/shape_msgs/5.5.3-1"]
+commit = "ab92c5601ab4b7dd60b4546c5a9a19af496fe964"
+seen = "2026-12-20"
+
+[tags."release/kilted/std_msgs/5.5.0-2"]
+commit = "5d5ceedf055a5b2bc202f74e4bf6bc5e15ca2e62"
+seen = "2026-12-20"
+
+[tags."release/kilted/std_msgs/5.5.1-1"]
+commit = "68e51f0ad8522d1e73c9d4fa3b07686f28910cb9"
+seen = "2026-12-20"
+
+[tags."release/kilted/std_msgs/5.5.2-1"]
+commit = "57e7cf348e9fe33d097ec01eb054f775bb9fba91"
+seen = "2026-12-20"
+
+[tags."release/kilted/std_msgs/5.5.3-1"]
+commit = "d6f05f8660f69b264f049aa496fa62dcbb0e63de"
+seen = "2026-12-20"
+
+[tags."release/kilted/std_srvs/5.5.0-2"]
+commit = "326dbbe1a6e14b0ce02d574547bd7770d2e4d175"
+seen = "2026-12-20"
+
+[tags."release/kilted/std_srvs/5.5.1-1"]
+commit = "5c9f7abbe3c0f3d7a73dc08ce36a38102e06bdf3"
+seen = "2026-12-20"
+
+[tags."release/kilted/std_srvs/5.5.2-1"]
+commit = "2fe8a7d5237b1c4dab4fe290e1788d194a6b29d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/std_srvs/5.5.3-1"]
+commit = "8a0027abf25034c0e05cfad55a0a44831420884c"
+seen = "2026-12-20"
+
+[tags."release/kilted/stereo_msgs/5.5.0-2"]
+commit = "529ba8a0d2c82f7eb28e36391607daa03c5fb288"
+seen = "2026-12-20"
+
+[tags."release/kilted/stereo_msgs/5.5.1-1"]
+commit = "adc555a9c859f65a4069f9e9bde1adaf729e3bb7"
+seen = "2026-12-20"
+
+[tags."release/kilted/stereo_msgs/5.5.2-1"]
+commit = "c30dfc0fdcf1aa41bb152dbb84c77ee3186efa20"
+seen = "2026-12-20"
+
+[tags."release/kilted/stereo_msgs/5.5.3-1"]
+commit = "c2373adaa8370b12694cd5ad916edcb1b9881ac5"
+seen = "2026-12-20"
+
+[tags."release/kilted/trajectory_msgs/5.5.0-2"]
+commit = "9466700269c5a0e87d8efe5e31340a7c6c5c7c67"
+seen = "2026-12-20"
+
+[tags."release/kilted/trajectory_msgs/5.5.1-1"]
+commit = "5f15b3c50b2d8b805c3365f8cba5c9fac41146da"
+seen = "2026-12-20"
+
+[tags."release/kilted/trajectory_msgs/5.5.2-1"]
+commit = "6a00f373ebae17e0f2de4bbd83ae46223afd04a5"
+seen = "2026-12-20"
+
+[tags."release/kilted/trajectory_msgs/5.5.3-1"]
+commit = "eeaaf1f34562d73c3a18ab5c7b142f1ac5a32404"
+seen = "2026-12-20"
+
+[tags."release/kilted/visualization_msgs/5.5.0-2"]
+commit = "77d1d6aa73ec943abaac08dbdad32614f7cba6d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/visualization_msgs/5.5.1-1"]
+commit = "4922c6e0feeadf677c53b7499074fea0c1d6d8e5"
+seen = "2026-12-20"
+
+[tags."release/kilted/visualization_msgs/5.5.2-1"]
+commit = "91d0d51b9b2e8d41e03569b6bb00013f3ad113ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/visualization_msgs/5.5.3-1"]
+commit = "366f1acaeebb08abbd90e8656720f84ae821fe47"
+seen = "2026-12-20"

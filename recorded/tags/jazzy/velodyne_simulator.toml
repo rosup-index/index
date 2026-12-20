@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/velodyne_simulator-release.git"
+
+[tags."release/jazzy/velodyne_description/2.0.3-4"]
+commit = "6c81fe14afd36e842acd1c8017cf8bad4be1b7ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_description/2.0.4-1"]
+commit = "91a9e18e5cce0e4c64a5d4419e7b0ab226c37ea1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_gazebo_plugins/2.0.3-4"]
+commit = "b222a126f184cb5576c83c2160991304727f5506"
+seen = "2026-12-20"
+
+[tags."release/jazzy/velodyne_simulator/2.0.3-4"]
+commit = "b06e73cc29075cbe9a2823e2a4e66f3f7954e987"
+seen = "2026-12-20"

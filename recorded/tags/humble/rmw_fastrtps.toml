@@ -1,0 +1,133 @@
+url = "https://github.com/ros2-gbp/rmw_fastrtps-release.git"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.1-2"]
+commit = "33e6b49e67a75b0e813315b7189d3b182a769b80"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.10-1"]
+commit = "6b944fe72ca17d8f840a3bd5f1e3a186090bba8c"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.11-1"]
+commit = "70c4ad249134e13c198cbf29a9440dd31f6d8d69"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.2-1"]
+commit = "5cfbea66f3a8c228a0580ab95d393b93751e5482"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.3-1"]
+commit = "963cb67d248f666bafa4b52e2cf04e25db75cd89"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.4-1"]
+commit = "d81ca3ead0049a075232210edac568cbb28e58bd"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.5-1"]
+commit = "c287e9f7f8e51815ed707ba2ed953d4f18165c45"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.6-1"]
+commit = "9d596f75bd371b95682edfdfea69515169e01452"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.7-1"]
+commit = "6b92070ed0af2c5ac6d34f379016427019f4339f"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.8-1"]
+commit = "9ee2676aaab09c64a0590e31663f690ac3127332"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_cpp/6.2.9-1"]
+commit = "9a206133fabe377abc5f6aa7da5ad3bb3136dc98"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.1-2"]
+commit = "89bb5f564017027ae989cddec7e7915aa13a2a97"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.10-1"]
+commit = "85f4e4cc5ceb0e0f870d01423aef817b1dd969c9"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.11-1"]
+commit = "43a7a18f43a7aa057b8656187e466ab796395809"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.2-1"]
+commit = "741bb9db874a26f50ddcf79e4c8d1f312204ed27"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.3-1"]
+commit = "c134df9e329ee5e345387d00bf420e2f5f51d376"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.4-1"]
+commit = "595ac10d2a47a154b5094a2287c37b836e6d57a7"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.5-1"]
+commit = "c6617f33808c51ea489410decebb88fcf490aa1e"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.6-1"]
+commit = "919e84fa187bb68f667fb41d894a393573874f0b"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.7-1"]
+commit = "f5f3d89b96e70887d1cecf53d70038282b25c609"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.8-1"]
+commit = "3b9fe619f79c848c311b9ae73d239cf59bc1c78a"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_dynamic_cpp/6.2.9-1"]
+commit = "f54f40f641d2914b5892784953a4f566dbc03aac"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.1-2"]
+commit = "4913a756a9d149aba730b0207a8d1de05f19b462"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.10-1"]
+commit = "bdb5c2302ca5e858c110cf9d62d18479878f5b64"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.11-1"]
+commit = "92baf27ad1b6d937d1fced939b8f27c89ec0365c"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.2-1"]
+commit = "a99737f3160c731fe46d3cc8e88b4891fa833005"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.3-1"]
+commit = "4033d551a396b04cca06f77a3b5f0cccaeb617e5"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.4-1"]
+commit = "38008a7464fc2d91d015bd63d0192897ea41aa82"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.5-1"]
+commit = "4e7a4b1762340c38323a655f5292ff5420387504"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.6-1"]
+commit = "84e19fe0fb9a5b084fc23badb9ad815111b093a1"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.7-1"]
+commit = "09934ed50e193a04f06f3f8bfd51c5a5d8c309dc"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.8-1"]
+commit = "fbe404944ce8da6d2d3de90cb5ed3b75e9f61392"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_fastrtps_shared_cpp/6.2.9-1"]
+commit = "8907862ae9899c84f98915d53271175be4f93b7c"
+seen = "2026-12-20"

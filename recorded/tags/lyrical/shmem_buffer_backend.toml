@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/shmem_buffer_backend-release.git"
+
+[tags."release/lyrical/shared_buffer/0.1.0-1"]
+commit = "2d8aefdbc100776909e98b971da619fab2199067"
+seen = "2026-12-20"
+
+[tags."release/lyrical/shared_buffer_backend/0.1.0-1"]
+commit = "2167c10181a181deb9f73c8dc2eb14a4330afba2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/shared_buffer_backend_msgs/0.1.0-1"]
+commit = "5eb6ebfd033ef06acf2e63b3dca700514b52f4c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/shared_buffer_backend_py/0.1.0-1"]
+commit = "34edd34b273b4e0bec3cb4538033a9b846a018ce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/shmem_buffer/0.1.1-1"]
+commit = "4b8f8e2691d5c29823d36e8d8c5f2af13f08b547"
+seen = "2026-12-20"
+
+[tags."release/lyrical/shmem_buffer_backend/0.1.1-1"]
+commit = "024610e42baa2f6c7c9bce18d3e1654b76d4c70c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/shmem_buffer_backend_msgs/0.1.1-1"]
+commit = "436f712bacb73de3444810c4c33e8d4f7e565900"
+seen = "2026-12-20"
+
+[tags."release/lyrical/shmem_buffer_backend_py/0.1.1-1"]
+commit = "c64cc391acac92f1409a1468e17bffdd50e7dd74"
+seen = "2026-12-20"

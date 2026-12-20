@@ -1,0 +1,357 @@
+url = "https://github.com/ros2-gbp/mavros-release.git"
+
+[tags."release/humble/libmavconn/2.1.0-3"]
+commit = "a49afad8df2ecfa044d233cceed8826e0d4e7e47"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.10.0-1"]
+commit = "5fa77e4e6671ad3f3505dc5413df754488e3e9df"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.10.1-1"]
+commit = "d468807402233c2863f4696f2425b902d17ad453"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.11.0-1"]
+commit = "e57db61647002890414a85a4b80afc38cf50b979"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.12.0-1"]
+commit = "6646d9f269f0d6f25993fc8533a1c4eca394bd6d"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.13.0-1"]
+commit = "19f3f150d538712f91a71f1c949720da510c5d54"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.14.0-1"]
+commit = "73d2f60a57935c7d169e250b9eade2c989968888"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.15.0-1"]
+commit = "2a0fbdbe6cbf5d65d178370f2604fdfaed136357"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.15.1-1"]
+commit = "51ddef4e77b7961a52051e2cb79cb4bc19bce54c"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.16.0-1"]
+commit = "91ec1616406fd1d4b10bda98d1b4adcf0bb3afa1"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.17.0-1"]
+commit = "2a52eb79988c4ed76c38024c976a6bbcfeae352a"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.18.0-1"]
+commit = "16eaba61f635671f404979b87b5c5ed4205acccc"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.2.0-1"]
+commit = "07385e5e6691b9ac2049c4a8557f9fa8bdbf084b"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.3.0-1"]
+commit = "aac341decce0b97d74b1837a1b20cb668e7bfe2c"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.4.0-1"]
+commit = "67f155a0ab835a6ab7563261d9d7ddd3206779db"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.5.0-1"]
+commit = "a44973ff8a05c56ba0211d0a97e9966807486986"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.6.0-1"]
+commit = "c1c62e64261498f68d3f2f9f1e2afaf935c46c15"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.7.0-1"]
+commit = "c0b4bbbe921f210c4fec9cb48b5c0b095d7e6622"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.8.0-1"]
+commit = "09536fb6fcd650644f6da74096ab76ef75ab760a"
+seen = "2026-12-20"
+
+[tags."release/humble/libmavconn/2.9.0-1"]
+commit = "7e2bc1c369ffe7a0ca26588da0a28ddc47cc0ec9"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.1.0-3"]
+commit = "370a8f5cf406d80da97f7ac8355e355ba170aa99"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.10.0-1"]
+commit = "0579606a7ee9a76f76a34885c6d891b65e46186d"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.10.1-1"]
+commit = "5c968c713d4c752fbae52a2f303c987084ea4e8b"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.11.0-1"]
+commit = "d3b33c369af62204a0527e73176490198e32a7ea"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.12.0-1"]
+commit = "4d1eaf81a50958ef461d76393d22a3259ea2e801"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.13.0-1"]
+commit = "15f0dd08eaa985637ea9d77b2bf2de1079921b7d"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.14.0-1"]
+commit = "bcfad5bade334aa13b14121a7fa3db42654d7190"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.15.0-1"]
+commit = "576ed12a90bc9f66ec2d6c4aed9edac40cc7fa19"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.15.1-1"]
+commit = "4999bbe30ef5f24f808767a599b7a3a91341cfbf"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.16.0-1"]
+commit = "b089cdb08b461c5baed4dd13922db7851c231b1d"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.17.0-1"]
+commit = "554ae0f2ed1dff14e43ac2da78f33e959af539ba"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.18.0-1"]
+commit = "147420b3f5668ce5dc1b48a9f220f5be7fddb373"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.2.0-1"]
+commit = "f82d3eeaefb6a32ee31e7148863f25cbc5832e86"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.3.0-1"]
+commit = "03a5571a0787f65e73ec2a41beb4eba822016850"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.4.0-1"]
+commit = "e2ad77afaf7f0794286c29ceef19bf2393b31aef"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.5.0-1"]
+commit = "f912b406e1f95fe351d42410a5874b7fa612c9bc"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.6.0-1"]
+commit = "3517368618276c102a3b1142a2bd9323e4965105"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.7.0-1"]
+commit = "4c6bc7ef0fb6f726b1d8fe1dce08d42d290dedb4"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.8.0-1"]
+commit = "2fcc0427deac9f0fd1f9472ccd1b2ab3a69e2196"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros/2.9.0-1"]
+commit = "180176e826d88411ffdfc91e7d3e279b387ba537"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_examples/2.13.0-1"]
+commit = "3b24837b07ec0bbc6dc554a5996387b7003549ba"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_examples/2.14.0-1"]
+commit = "8d1f5f6b23f291c84e204fef1c6a9631fa63ad9d"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_examples/2.15.0-1"]
+commit = "5aa04742d7952aecbf1f3b16955f1cfe007c24b1"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_examples/2.15.1-1"]
+commit = "6d5508f81c74e8c218caebb5166e153a921ab6c5"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_examples/2.16.0-1"]
+commit = "b0b9ea93a3209e6b1e02716fa6aa1c918d8cdf41"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_examples/2.17.0-1"]
+commit = "fe29021780107fb9d96f607238163968f6c8741a"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_examples/2.18.0-1"]
+commit = "ff6e3d41b0a75c6ed0552e9334022c5f2d84f8da"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.1.0-3"]
+commit = "c568c4b9640fbdeba0fdc280270c9ff0202f632a"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.10.0-1"]
+commit = "64b5f4be6d0fa518ddab6b52767c1d79cdbf09a6"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.10.1-1"]
+commit = "5786536a062b07d29fb1188e9a6668f943609d33"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.11.0-1"]
+commit = "95bcb8f31eea710696c0bc7ba984d5d16a007ee6"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.12.0-1"]
+commit = "36beb0e47376ae5b4b28d93417db97948d9cd7fd"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.13.0-1"]
+commit = "4f2f4cb5d25b66cacfbc13343e881ce51565202a"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.14.0-1"]
+commit = "c196cc36fc624045d8fc1311ca09c385617dba1f"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.15.0-1"]
+commit = "e6d9d496b5a0b31ab183920ce8499bc10df87700"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.15.1-1"]
+commit = "c4d43d53d6fa25d22225be80bd1c069313d577e8"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.16.0-1"]
+commit = "d2edfcce163cac467ce51f8f1a368965f40ea59d"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.17.0-1"]
+commit = "39a2466dff2eb91429ec7c5908d22384b0365a87"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.18.0-1"]
+commit = "918ee45614d1a52dd46530ea02dbf3a38fa86020"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.2.0-1"]
+commit = "5438a72db81b61fb5800f4164db77c0f614107d6"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.3.0-1"]
+commit = "10dac3507ec17109d63b33b59466f04f9fa48fb5"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.4.0-1"]
+commit = "73c502393352f83f37a6f0768ce87520f4dc9046"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.5.0-1"]
+commit = "4e25130719471756be400f301da99c70fa86a299"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.6.0-1"]
+commit = "f559bf78cd0f00988cf117ae2944219ff264c04c"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.7.0-1"]
+commit = "39639a4355d0fd93991046cdae4eeb8c125eb705"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.8.0-1"]
+commit = "fda1646416804cc8a6f6eecf392ff00b1e88a781"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_extras/2.9.0-1"]
+commit = "a364a8f739498bd721c86b65e6cd54d149ff63c4"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.1.0-3"]
+commit = "a63693fa170881d3e5c4b55931f1772d2375cdd9"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.10.0-1"]
+commit = "076e28d603f81827540a0c451623481316cb317c"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.10.1-1"]
+commit = "3b4251f18658e91022945ee93c2e795c5d196bbe"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.11.0-1"]
+commit = "836702904eabca8321ce6287909ce08d80eaf4ae"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.12.0-1"]
+commit = "24ac4b52772f57cda41a38742d8172b58371f475"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.13.0-1"]
+commit = "5283d699a123a50aad254b937d2f9cb1a2aa3f2d"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.14.0-1"]
+commit = "d65bc38417643728504ac417218d1bd666628357"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.15.0-1"]
+commit = "66655d963b4661387a12eaa642cfdcac23fa9985"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.15.1-1"]
+commit = "dfc00665034f0ee74f791f4ebfd52273d7640208"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.16.0-1"]
+commit = "97cf12aa760c0661a59a68e20d36456c23c06a6b"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.17.0-1"]
+commit = "b4cccf36b199bf839d9fe0b93911d36abe83a43c"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.18.0-1"]
+commit = "282f2728928d0d1f56d8e12c618363ae89add86d"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.2.0-1"]
+commit = "90f0b76a5f97eb51e14f5e2a73896dce50a219de"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.3.0-1"]
+commit = "72c86e21a935b5b2a0f4ce0669daccfcb1e5dac9"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.4.0-1"]
+commit = "797941ee3d0ab13f7c1533fe9ec9f36e6f4adc31"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.5.0-1"]
+commit = "8954436f65e6f002a8d0e7526ad4e28321c6cf48"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.6.0-1"]
+commit = "4d0f18a141c8b18bbdcd57f14df20f8f2b39ffbc"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.7.0-1"]
+commit = "405637ae03e901de4e598a01e75924f560795b59"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.8.0-1"]
+commit = "2c7cf08fafab8887706f9e2425fd6c72c0f9d09d"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_msgs/2.9.0-1"]
+commit = "6023d608ed87ca91d6ccaf2731af4c04e8f268c0"
+seen = "2026-12-20"
+
+[tags."release/humble/mavros_px4_events/2.18.0-1"]
+commit = "27e913590e6bab9992bc7f975ff2da834fd6e66d"
+seen = "2026-12-20"
+
+[tags."release/humble/test_mavros/2.18.0-1"]
+commit = "0b6491061221c2da93898d850bf4628535ddb695"
+seen = "2026-12-20"

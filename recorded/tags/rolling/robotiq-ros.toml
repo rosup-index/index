@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/robotiq-ros-release.git"
+
+[tags."release/rolling/robotiq_controllers/1.4.1-1"]
+commit = "14c9650f60e9e0388787b7ea648890f83b9ec5e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/robotiq_description/1.4.1-1"]
+commit = "b4a12bc22502a485dc21cc0a67bcdfd68462b7be"
+seen = "2026-12-20"
+
+[tags."release/rolling/robotiq_driver/1.4.1-1"]
+commit = "29cbac1b6a2ba6e308a678be274be5bbbc423f1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/robotiq_grippers_sdk_vendor/1.4.1-1"]
+commit = "4212186ca3dba1e02304ae0e05e2b8bab9c607dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/robotiq_msgs/1.4.1-1"]
+commit = "fc8c06d2815590144f61009c947317c3198d7a98"
+seen = "2026-12-20"
+
+[tags."release/rolling/robotiq_tactile_sdk_vendor/1.4.1-1"]
+commit = "796e710829f599cee53e6ee9f5930db091df3393"
+seen = "2026-12-20"
+
+[tags."release/rolling/robotiq_test_support/1.4.1-1"]
+commit = "302e4772781f06623d275cb29836113590c72622"
+seen = "2026-12-20"
+
+[tags."release/rolling/robotiq_tsf/1.4.1-1"]
+commit = "112232dc5a942aae698575cab1dfa8c555cbccee"
+seen = "2026-12-20"

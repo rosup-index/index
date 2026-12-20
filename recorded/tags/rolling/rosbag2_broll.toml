@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/rosbag2_broll-release.git"
+
+[tags."release/rolling/broll/0.1.0-1"]
+commit = "e91404f991a4a59491d4e3d41bf403b605554573"
+seen = "2026-12-20"
+
+[tags."release/rolling/broll/0.1.0-2"]
+commit = "06b5e3c79c99dfd2fdd0cefa8407f2e249638002"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2_storage_broll/0.1.0-1"]
+commit = "f2c0e1d7a99bae163e64f7b84c075f351806ae12"
+seen = "2026-12-20"
+
+[tags."release/rolling/rosbag2_storage_broll/0.1.0-2"]
+commit = "94341ca819047feae9aac285a3d1374ac85b18b2"
+seen = "2026-12-20"

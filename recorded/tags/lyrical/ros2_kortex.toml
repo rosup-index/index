@@ -1,0 +1,29 @@
+url = "https://github.com/ros2-gbp/ros2_kortex-release.git"
+
+[tags."release/lyrical/kinova_gen3_6dof_robotiq_2f_85_moveit_config/0.2.5-4"]
+commit = "c438ef6cbffff2037637b99e2219fe63b3079031"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kinova_gen3_7dof_robotiq_2f_85_moveit_config/0.2.5-4"]
+commit = "aa6fa42f8a9e8104b03a6303272b4c4e1283982c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kinova_gen3_lite_moveit_config/0.2.5-4"]
+commit = "740e536372172224370a74100aac4c234a742714"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kortex_api/0.2.5-4"]
+commit = "c25ab1b1d7f02fd60d57d84cf233be6921e30e40"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kortex_bringup/0.2.5-4"]
+commit = "8e34beb3bf75181948e8f2bd60adaf19147b5ddd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kortex_description/0.2.5-4"]
+commit = "eea678eac81db9267753ac10fafa95962715c829"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kortex_driver/0.2.5-4"]
+commit = "fbe9485d2bab71bd87d1c619a3a151d82e77aff7"
+seen = "2026-12-20"

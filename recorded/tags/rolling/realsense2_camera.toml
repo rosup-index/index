@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/realsense-ros-release.git"
+
+[tags."release/rolling/realsense2_camera/4.54.1-1"]
+commit = "51c4647a15bb997d6da8bd4caa3da4bf7acb16e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera/4.56.4-1"]
+commit = "f8859c8b5750a35f5f772871824e356e56e4903f"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera/4.56.4-2"]
+commit = "14bd6de49c00587b28599a603841db044efb99f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera/4.56.4-3"]
+commit = "b767b0d44fd7020b0aec1b0a7fbd0a99492f76fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera/4.57.7-1"]
+commit = "cffca57b120c1fcb02a2677cd1cec3a707095ccc"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera/4.57.7-2"]
+commit = "3d19323166b09c0dc7dd2bb1af66517c61e596b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera/4.58.3-1"]
+commit = "5d7df4fabc72b06af72d3ad2423531a85aac8a46"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera/4.58.4-1"]
+commit = "6f29f90edc823111e7e9400468c3697d97a2ec12"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera/4.59.1-1"]
+commit = "28dcfb29d6bf033ce7e72b00dc5348d9a77fa331"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera/4.59.2-1"]
+commit = "375b54449a9c358f56dd9ae1af4d46188b09832c"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera_msgs/4.54.1-1"]
+commit = "6c44e111680a2138f16fd0ca8abcabbf212778fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera_msgs/4.56.4-1"]
+commit = "d862c95c608a28cc76f0a7548a630e3dd8cadd25"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera_msgs/4.56.4-2"]
+commit = "d375fb0ff3c2d9924d16181afa7a78ad8706d903"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera_msgs/4.56.4-3"]
+commit = "4b79bbd5692921c574e9e36a307137e707e07495"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera_msgs/4.57.7-1"]
+commit = "9f989e34916a0e04e5aae34e19ec2e06c2962ad3"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera_msgs/4.57.7-2"]
+commit = "d02c47751ea8186f332fb72cb0742e9724579364"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera_msgs/4.58.3-1"]
+commit = "8cbb6d179327ac39d6979f499b63d9d74b45dce9"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera_msgs/4.58.4-1"]
+commit = "772fb98207cca79e991f9c4155d78bed1765c684"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera_msgs/4.59.1-1"]
+commit = "011d291a8246a6566f9dd7b3228350a08d46dbbf"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_camera_msgs/4.59.2-1"]
+commit = "b5ac7de338130ce71e48e53d35bb5e11b09d0d3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_description/4.54.1-1"]
+commit = "dc37f0599d47032fbd444a146efdcf69425e1c1f"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_description/4.56.4-1"]
+commit = "0ea646ec85995b7e22421314b81c343f984dec5b"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_description/4.56.4-2"]
+commit = "5d26fda5594961d1af5e98a8274decf35d27b709"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_description/4.56.4-3"]
+commit = "f47c184c599f923ee34e4dc4977155ee0f3b7803"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_description/4.57.7-1"]
+commit = "88eca4759ca0041dce1ebf92ccfa23d6673307b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_description/4.57.7-2"]
+commit = "7cfb133379bb78745a3668341d045492ecd4474b"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_description/4.58.3-1"]
+commit = "445db662c8b8dad2220426223ff13910bd6cab30"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_description/4.58.4-1"]
+commit = "648a1e648bd8b4472dd5a34e14337a5b10584f9a"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_description/4.59.1-1"]
+commit = "74c542e4ff1a08e208994810d7a485d6dedafa97"
+seen = "2026-12-20"
+
+[tags."release/rolling/realsense2_description/4.59.2-1"]
+commit = "e769feeb9131de1aff8c49657350e2f7677d0c3d"
+seen = "2026-12-20"

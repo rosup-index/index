@@ -1,0 +1,753 @@
+url = "https://github.com/ros2-gbp/generate_parameter_library-release.git"
+
+[tags."release/rolling/cmake_generate_parameter_module_example/0.3.7-1"]
+commit = "229bf79d7326ced2dfa2e6479f1fa8eea041cce4"
+seen = "2026-12-20"
+
+[tags."release/rolling/cmake_generate_parameter_module_example/0.3.7-2"]
+commit = "b79a2bc594602720de44db4b63b6da00d6771a87"
+seen = "2026-12-20"
+
+[tags."release/rolling/cmake_generate_parameter_module_example/0.3.7-3"]
+commit = "de0ff5a6c256b369374add7523475603e78733f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/cmake_generate_parameter_module_example/0.3.8-1"]
+commit = "35eeb2dbfa9f34a085f0e1aaca8caa37aa180518"
+seen = "2026-12-20"
+
+[tags."release/rolling/cmake_generate_parameter_module_example/0.3.8-2"]
+commit = "d9a7396a48611e7ba384fea05727b866b8c6b921"
+seen = "2026-12-20"
+
+[tags."release/rolling/cmake_generate_parameter_module_example/0.3.8-3"]
+commit = "9fd41b460ee9bbb3e861e0b8199a8e6fc3639832"
+seen = "2026-12-20"
+
+[tags."release/rolling/cmake_generate_parameter_module_example/0.3.9-1"]
+commit = "85f986b8c10406287c584b998fa4909e7af50511"
+seen = "2026-12-20"
+
+[tags."release/rolling/cmake_generate_parameter_module_example/0.4.0-1"]
+commit = "e5dcdc482b78de632e32b4cb336461b63eb65209"
+seen = "2026-12-20"
+
+[tags."release/rolling/cmake_generate_parameter_module_example/0.5.0-1"]
+commit = "c4dd5f504447fb5064899f4cc26043286bca4f57"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.1.0-1"]
+commit = "66b5c2c1a1917e7f8c9bad5215fd031ad1cddf8c"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.1.0-2"]
+commit = "01d57094790a55dbbad8be6354a1385c2a948132"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.0-1"]
+commit = "dcbb64d86e0b30a33cca59f2e571cf52c7012c96"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.1-1"]
+commit = "06115834536797aa29c29ccb80f599debeb795ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.2-1"]
+commit = "1b3de763a16009e1856405b935caa368e41a117e"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.2-2"]
+commit = "0d03dc21accabe0d3ba1aaa3e80e24c01ff1b97b"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.3-1"]
+commit = "ca638942c077ccc1019b97fdc1c55fbbd5da1b23"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.3-2"]
+commit = "764090a87250bc8b598826343c029b512f2a94c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.4-1"]
+commit = "46785711d63921a9b3d1e9bde5ae3d9188ff73cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.5-1"]
+commit = "d3afe1948b8912f074e0ef6a9e590563c41a112e"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.5-2"]
+commit = "9ce1dac9a25868f5b24d55b87701bdb7eda913fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.6-1"]
+commit = "1fda2d56e4a169bdfad4fe7ba6b6c66ac53aa1d3"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.7-1"]
+commit = "6c7bbad226e4bca330a7d76af8368932f101151f"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.2.8-1"]
+commit = "82696889f41fc33cc2d3ca94d572a6dfbf899023"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.0-1"]
+commit = "f43dda8b84aa34d6be467dfae011a354634cc51b"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.1-1"]
+commit = "c0a71bebabfd3db3ddbbcedc815225a21d82c41f"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.1-2"]
+commit = "8b0d1e91855bc7a9f609909c4bcc49f55daebf77"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.1-3"]
+commit = "28a82e24630b09145d57ab0394a3e6fbdd807043"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.2-1"]
+commit = "69b8ce1c91b8dc2c40729be001891617071c6487"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.3-1"]
+commit = "14cab9f3baff37c2f85890b35c6966055dde3f67"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.4-1"]
+commit = "e1be871be22a7649d754cc4d2b4b9494c6082dea"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.5-1"]
+commit = "88f4aeb2199776c54d26277315ab48a625ea6973"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.6-1"]
+commit = "8549eafe9250492e0597714b62f1845825fdb6fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.7-1"]
+commit = "b72b612add387c33a7b3e9d6211795480d6b3793"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.7-2"]
+commit = "7587a70de7590271823c81581ed785b8a7c15480"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.7-3"]
+commit = "e5b844e013c7d72d12c10694546cf8ad9d1edbb7"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.8-1"]
+commit = "ccfd54d0505a83e4bd761e4e35e383827fe6e1c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.8-2"]
+commit = "d2d4ec8fc8b913e36e695d9de8e457d339a93b2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.8-3"]
+commit = "380ed9e0a0282e8bfc90367bbf20657902646799"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.3.9-1"]
+commit = "1853c17212645ce6838d4cdecf286befaa268c31"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.4.0-1"]
+commit = "d1c831d511f5926231c7cf5962c6b4d0a064f5cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.5.0-1"]
+commit = "dd456696eefc545005674c1865d51a042898ef66"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.6.0-1"]
+commit = "95ad4b2d7e4901cc2a244697755e9812701109d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.7.0-1"]
+commit = "d1a2d63176afe326cc2de96966ad59041ca114f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.8.0-1"]
+commit = "419e8a35444a74e71e27b58ba4fe5526a8a081ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/0.8.0-2"]
+commit = "1b6369863cd19cf8ca137e486ae0e07aa95f19c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/1.0.1-1"]
+commit = "ee482e72f17f8db226b6b0461505146ecc1c58ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/1.1.0-1"]
+commit = "ba1a9e22fc10dbd22fb64be9bc1f2006194174b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/1.2.0-1"]
+commit = "0483fc485ead5efda3d84a5909f2973a5fbdf742"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/1.3.0-1"]
+commit = "5ece3a5c5c42d3d6c707b41e72eaedd75250add2"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/1.3.1-1"]
+commit = "44e951c90f6286cca30bc01dfaa8420f2504a908"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/1.4.0-1"]
+commit = "6dff6bb0c0d733a7138701060d1aa1d799b6c7c7"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/1.5.0-1"]
+commit = "c2a0d23ec069ce6af71a59bb4201c1bd7a972b70"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library/1.5.0-2"]
+commit = "784bd6c9e42d70e361759705731884ed1ead86a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.1.0-1"]
+commit = "054be38248744eaff4226c3596669eb6e8088219"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.1.0-2"]
+commit = "4cc8d86f57082c45ef6267ed3dbcf7ea577f1e71"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.0-1"]
+commit = "51c9d4a76bb6a27475a1dfcf2b983a65467d2514"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.1-1"]
+commit = "cd1583d4a35c8bb7a1b755d02a5f64d88d69f4f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.2-1"]
+commit = "88202d3e4962c5a9639014e33df7f37535d68c6c"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.2-2"]
+commit = "6ab4c95e1632f874d0cb1a6a086d18ba6bb068d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.3-1"]
+commit = "e84bebb4f827a0ddd4cc19dee2f8089c5f34a629"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.3-2"]
+commit = "8613c1484bf15207f2c22bf6eb4cc5834649e24c"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.4-1"]
+commit = "164d8cd074473e8855cc3894d8ca0e88a0651047"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.5-1"]
+commit = "99c169814b93b2ffaad1900d9d41c21e37a350db"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.5-2"]
+commit = "f9e9680ad1c857b2205e8120e8bc45168f5b3d91"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.6-1"]
+commit = "287b5379f57e7af0dc3ee0e587fb089d94babd92"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.7-1"]
+commit = "9cc6de929458b9a7ed1ed31a3a4b24141ccf2ed1"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.2.8-1"]
+commit = "e4c4504f5b44894df0a9bb219db600e69192f34c"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.0-1"]
+commit = "7439a51a2a86a641101c64cacf8813a49034ac7b"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.1-1"]
+commit = "97549ad3395de90be3a352aa15a8f07f52df2907"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.1-2"]
+commit = "476a70f39bf36b7f553da82f0464b5aa93d856ce"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.1-3"]
+commit = "1de9bbb3a4e4e0921d6d2a2eeec95b8b48bca203"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.2-1"]
+commit = "687589c9a20a6ad809f612e613e53de4eb8cea23"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.3-1"]
+commit = "0201fed549885ba412119a88f86687814e51e2ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.4-1"]
+commit = "be48912cab81a6f87de48ee85db80408f9954330"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.5-1"]
+commit = "d85d7428c6c49a0f7979b637cf1aa423d1539aa6"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.6-1"]
+commit = "28c2d8178fa5f05881a8deecc331570214a68c72"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.7-1"]
+commit = "4a0ced03ba82f8f9c029aa28e5bacb7fb092d1a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.7-2"]
+commit = "73ebd951694798a49715307f02da7c44fc6f14b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.7-3"]
+commit = "5ba7cbfb955bd0607cd1032666e3cbc79c1037e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.8-1"]
+commit = "147cf9a90931ac1753944e6be6135d52b4f0f303"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.8-2"]
+commit = "bd06acce1ce4e8da9f4e56e0fd535be69290abcc"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.8-3"]
+commit = "521a41bf987af9060c240d049986641cf34bd0a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.3.9-1"]
+commit = "80a3219b4055cdf797361d2f7c1de2024c1aa671"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.4.0-1"]
+commit = "eaafb57e566916b554002aee1efb150660b2570e"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example/0.5.0-1"]
+commit = "f3b42a7fe7fd589b4f7f809230037b8e1307a547"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example_external/0.4.0-1"]
+commit = "310de35b1bcad540e8ca46573626d410872c02ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_example_external/0.5.0-1"]
+commit = "e10ef88232a48bd739e0d5e6168b9f108288ff06"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.1.0-1"]
+commit = "ca77f455bfad2e28870845e0438fd0a9485784e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.1.0-2"]
+commit = "d5912bb8e8aca1c6fc7086d94e0150e642e806c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.0-1"]
+commit = "77a766e975cbf53879bfeaa3d9d5d92e004e5d78"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.1-1"]
+commit = "b5e48ca9f512fbc64574ede6826a9b54df4db9af"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.2-1"]
+commit = "be4f7edeefc4739314232a94f8dce3d3899f728c"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.2-2"]
+commit = "4d2a2520347a1e13b0296632355a671a4d0cdaff"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.3-1"]
+commit = "cd4a206aff4a43bd7c5e38a81e1ab88a58197292"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.3-2"]
+commit = "12bc6c777eb7e532ba74d7ebf2d2fbc25dd62c2f"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.4-1"]
+commit = "55e984c85d5a35ecdee2cca6e185227190675c28"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.5-1"]
+commit = "cdabbaf79d36ef8a6f515baddb972958d4323683"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.5-2"]
+commit = "5e17a64c10fc59e1a53a53a5b65a33ac61443d88"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.6-1"]
+commit = "8040cf5b781f8e12eb679d5336b6f67ad98a2e5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.7-1"]
+commit = "6b5c58169511d8f7ab7f14e15eb6e32ea65893b3"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.2.8-1"]
+commit = "4f61a6c6927a909269f556e41f59fc39920b85b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.0-1"]
+commit = "7adb1931215c4513095b93fd7826451b95692b26"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.1-1"]
+commit = "4a7a83f7410ee241f3f0abc83b41f25dfac0b52d"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.1-2"]
+commit = "a711f3623b8382ecb041afb1479a57a095665f1f"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.1-3"]
+commit = "9a8bcd57894b25935dc3bfbc3f451b1ad1eac864"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.2-1"]
+commit = "c63989160c92bfbc71a6d4db06c2b68c3edb3954"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.3-1"]
+commit = "027189c746d703169fc84dcbaf459b1dbbf4c861"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.4-1"]
+commit = "35bc220217cb76335f288992a2f1b0882dabb22e"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.5-1"]
+commit = "9f0c0ca7baba5e68b55e0b9334d958e3d972651d"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.6-1"]
+commit = "8752eca8fa9facf64b58208ce432afadc34fd696"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.7-1"]
+commit = "e5617c28294761f38dd06352fdd12ec37b82726b"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.7-2"]
+commit = "83c0ba381f7b1eb4f076af9f0c19356354fd7acf"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.7-3"]
+commit = "881240d25681e2a3827409f543536466e4bfc6c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.8-1"]
+commit = "e3875d1579918be82e94f86451a670868a7103e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.8-2"]
+commit = "cfe94d215e99d0c5406f134432618efe58aac814"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.8-3"]
+commit = "2daa59544a87b3efa82707b77b996214e43fe259"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.3.9-1"]
+commit = "c61a9bfa39ec793709dc3cad2ac0eb739f85f5a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.4.0-1"]
+commit = "ec2ff8e161527f49eafc74053b0e85c2f9bb1130"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.5.0-1"]
+commit = "a92d9b99dc5db90c1a44250778f564a525c347cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.6.0-1"]
+commit = "7ebb579d5ef3b2f5a47590d0c0fbd3c87b563b55"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.7.0-1"]
+commit = "1c51394b5ead211b75081fbbbb6dd74a5b0b216c"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.8.0-1"]
+commit = "919eacbc4c05b9cf4f469486fd1daf975d85fb12"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/0.8.0-2"]
+commit = "4abf065764cbcef37ae53e8011e1f80f5798fc66"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/1.0.1-1"]
+commit = "2d003eed4fa456689d1e3538c6557721dc33875d"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/1.1.0-1"]
+commit = "7bcc7216914d9927120a1967da13b5eaa4d48816"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/1.2.0-1"]
+commit = "0c08785562af05a96faa5cb1038330f2fddeef07"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/1.3.0-1"]
+commit = "0bac4e69bbb429943598817d092d6ad3c8a18540"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/1.3.1-1"]
+commit = "059840e427d2fd8fb952c452056d3d6df2d2c054"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/1.4.0-1"]
+commit = "4050b92b9f599bdaf6f013ffb4124a6592a1e875"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/1.5.0-1"]
+commit = "0072e8717b4b2ec488ae030b60b2aad3876adf00"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_py/1.5.0-2"]
+commit = "a856549bf43f1c0730b01988f327e8dcfa8597d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_runtime_cpp/1.5.0-1"]
+commit = "6a784c775bcbf5c7c532c8c7aeee0257909a6f9c"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_runtime_cpp/1.5.0-2"]
+commit = "7509237f2b24750046d26402636a39743a7149f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_runtime_py/1.5.0-1"]
+commit = "ff5d0f8f72360f2335014413607c8eefb2c508dc"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_library_runtime_py/1.5.0-2"]
+commit = "2fff250dc73ee171d77e8e88e269a68c359ef165"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.3.4-1"]
+commit = "766f84416b3796a10b644e7b15dd10119dd54ae8"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.3.5-1"]
+commit = "43549c56bb2d8d0165a273567ebca948f5f182e5"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.3.6-1"]
+commit = "244966fb65654b28e96e7fec86da4216ce42d868"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.3.7-1"]
+commit = "75ff0599d8c94e63e42f2f28a4093c6171d96360"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.3.7-2"]
+commit = "fb704672c3192b64d028ec7e6ec7025487cd4b2e"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.3.7-3"]
+commit = "7261509f6ad23e230e0aa814d693b79374810284"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.3.8-1"]
+commit = "c6a374da6408d28a2ba50dbae941cb8373ebcffa"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.3.8-2"]
+commit = "1fbb42ba1f057b34eb6ffb714ba04c169eb2eccb"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.3.8-3"]
+commit = "9cc2325f63634db9965e347430e91d30465bbc82"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.3.9-1"]
+commit = "3971b7c5c6709ad5efda4c50bb7b9bc8b56fbc23"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.4.0-1"]
+commit = "5fc59f8fa9881aa66f1566602677af60010ad18b"
+seen = "2026-12-20"
+
+[tags."release/rolling/generate_parameter_module_example/0.5.0-1"]
+commit = "97a2f802731d8c9e34156c7489f1f7dc8aa1a7bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.0-1"]
+commit = "dc76235b4330741f17023ac6c7677ed046e993b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.1-1"]
+commit = "8e0386144c05ab348cfb2b5cd741a5ef2a71dcc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.2-1"]
+commit = "83bfbb8230fd1af095f0a1072687b11beca63e25"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.2-2"]
+commit = "1095a7ea1523636ec6a5bc58074767a2ea973b3a"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.3-1"]
+commit = "ac1237fc438e0ec191b5dfc717ad6abc50f4f203"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.3-2"]
+commit = "eae4546a855c2c7ef91d5d3ca34b0abb5fc2c81b"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.4-1"]
+commit = "4819bc6b392c57236f9af0387008f578ea8b0694"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.5-1"]
+commit = "c590b8606a502a165bc92ebe411cda80d115bbe3"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.5-2"]
+commit = "ff6d41f1cfaa20f590b34d6b08a952e1101631eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.6-1"]
+commit = "59ae076723d94aa0a82175fb7071d311e227f92a"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.7-1"]
+commit = "f081dab431e7149eb714472020d3a756e82fb08a"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.2.8-1"]
+commit = "29de04d83ded682739c5ea92460efe172c41e551"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.0-1"]
+commit = "e7c327291539c0f4daa0a3cee9bcabd4b63d768f"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.1-1"]
+commit = "c8a379e313501ad3afe937ae28f23bc4d22d6270"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.1-2"]
+commit = "6b506564ccf25f8de95029a8839c4a560365d58d"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.1-3"]
+commit = "8ba2c7f4f754484a66015111be5f8a656a0247bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.2-1"]
+commit = "87c2b3fa04784881871d106ccbd48d9a03617715"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.3-1"]
+commit = "db3c586385d9c774a33611e6dd79f97993e41a88"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.4-1"]
+commit = "4e2c37a97faddb88c9e4c11f88f127288b3fca93"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.5-1"]
+commit = "1f76da25ed3df6a82f6f686919a8b78dd6c8c8d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.6-1"]
+commit = "775b2fb25351e03b01c72220f79a82e4f644cdfb"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.7-1"]
+commit = "b08c8df4aca502488ef4f2a9ed69562dde9b4523"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.7-2"]
+commit = "005bf3a1a1cc4dac490cd90c8cb5ab76d0be7e46"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.7-3"]
+commit = "143a2e373003391bc0b1d28e9c916facc6102eeb"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.8-1"]
+commit = "6f14ad01260e84bb6434d9dcbc17ecdde6a8fd0a"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.8-2"]
+commit = "1761da7315acafaaf0dc069fb166435ac2ddc9df"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.8-3"]
+commit = "bf881491b34e30670849b57e5c49382c52c72b6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.3.9-1"]
+commit = "ca9db0d179599716b0a08b74711ee4b28f136b65"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.4.0-1"]
+commit = "422cc24fb021ca62f1a03751c48b1a9b3e50ba6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.5.0-1"]
+commit = "55e4b960beb3d39e178c4907a8a6f0b47a989be7"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.6.0-1"]
+commit = "24c826dd18ac980223572352b13c7fd34669e647"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.7.0-1"]
+commit = "7fd6224e379a69793fe0649fd6635c0a47ba65cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.8.0-1"]
+commit = "e67ef95dfa4ab0f1787a1bcebaf54a74f1537a3b"
+seen = "2026-12-20"
+
+[tags."release/rolling/parameter_traits/0.8.0-2"]
+commit = "cfab71e41f2703e68683fc7f9fef2b9944f2fb5b"
+seen = "2026-12-20"
+
+[tags."release/rolling/tcb_span/0.2.0-1"]
+commit = "02b094e0ffe9a4e0e2f1f46996fc869569e3605c"
+seen = "2026-12-20"
+
+[tags."release/rolling/tcb_span/0.2.1-1"]
+commit = "e42ece13bc7ca1070838c3fa63fb8dcc1b2a63b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/tcb_span/0.2.2-1"]
+commit = "d192ff7651188923f10e3a9f0f27c9eab454af6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/tcb_span/0.2.2-2"]
+commit = "29ec10199a2353499bc8746c03ea43c5395d37f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/tcb_span/0.2.3-1"]
+commit = "69d0d9e431f52f30e9571592db6b42011b73d863"
+seen = "2026-12-20"
+
+[tags."release/rolling/tcb_span/0.2.3-2"]
+commit = "f9307f8fd680fcc7c6f40b6f82b6ab56632208e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/tcb_span/0.2.4-1"]
+commit = "c06054691b47afb82e70c486e6e8b425a28e3623"
+seen = "2026-12-20"

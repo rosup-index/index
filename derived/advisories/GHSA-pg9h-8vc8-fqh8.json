@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-pg9h-8vc8-fqh8",
+  "modified": "2026-12-01T08:29:04Z",
+  "published": "2026-12-01T08:29:04Z",
+  "summary": "TypeLookup exception replies exhaust the default reader history and block valid replies",
+  "details": "### Summary\r\n\r\nFast DDS 3.6.2 does not remove a received TypeLookup reply from the built-in\r\nreader history when `reply.header().remoteEx()` is not `REMOTE_EX_OK`. A remote,\r\nauthenticated DDS participant can repeatedly send target-addressed exception\r\nreplies until the default TypeLookup reply reader retains 1001 changes. A later\r\nvalid reply then remains pending at its sender and is not processed by the\r\nvictim.\r\n\r\nI reproduced this between separate Docker network namespaces over UDPv4 with DDS\r\nSecurity enabled. The governance configuration rejects unauthenticated\r\nparticipants, enables join access control, and encrypts discovery, liveliness,\r\nand RTPS traffic. The sender and victim use distinct PKI identities and signed\r\npermissions. A matched run of 1100 `REMOTE_EX_OK` replies under the same settings\r\nleaves both histories empty.\r\n\r\n### Details\r\n\r\n## Affected versions\r\n\r\n- Runtime confirmed: Fast DDS 3.6.2 (`39303846fb8534ef69fa65f9fa4bcc9e6a7c995a`)\r\n- Source confirmed: supported releases 3.6.2, 3.2.5, 2.14.7, and 2.6.12\r\n- Fast DDS 2.14.7 has related request/reply early-return paths, but its TypeLookup\r\n  client/server endpoints are disabled by default. The primary report is the\r\n  default-enabled 3.x reply path.\r\n\r\n## Root cause\r\n\r\n`src/cpp/fastdds/builtin/type_lookup_service/TypeLookupReplyListener.cpp`\r\nreturns at the non-OK exception check before the common\r\n`reader->get_history()->remove_change(change)` call.\r\n\r\nEvery successfully received change should be released exactly once, including a\r\nreply that is intentionally ignored.\r\n\r\n## Suggested fix\r\n\r\nEnsure the cache change is removed exactly once on every exit path. For example,\r\nmove cleanup before the non-OK return or use a scope guard around the listener's\r\nprocessing. Regression tests should cover non-OK replies at and beyond the 1001\r\ncache boundary and confirm that a following valid reply is accepted.\r\n\r\n## Disclosure and AI assistance\r\n\r\nI plan to follow the repository's coordinated-disclosure policy and will not\r\npublish details before a fix is released or 90 days have passed after submission,\r\nunless we agree otherwise.\r\n\r\nAI tools helped with source navigation, test-harness drafting, adversarial review,\r\nand editing. I reproduced the issue locally, checked the referenced code paths and\r\ncontrols, and take responsibility for the report. This final text must be\r\npersonally reviewed before submission.\r\n\r\nReporter: Satoru Kanno  \r\nGMO CONNECT, Inc. / GMO Internet Group\r\n\r\n\r\n### Proof of concept\r\n\r\n## Reproduction\r\n\r\nBuild the attached `typelookup_cross_process_security_poc.cpp` against the pinned\r\n3.6.2 build, then run one `victim` process and one `sender` process in separate\r\nnetwork namespaces. The attached runner performs this in researcher-owned Docker\r\ncontainers with UDPv4 and strict DDS Security settings.\r\n\r\nAttack run:\r\n\r\n```text\r\nrole=victim\r\nsecurity_enabled=true\r\nnormal_control=false\r\nretained_after_exceptions=1001\r\n\r\nrole=sender\r\nsecurity_enabled=true\r\nnormal_control=false\r\nsent_exception_replies=1001\r\ncontrol_sent=true\r\nsender_pending_after_control=1\r\n```\r\n\r\nMatched normal control:\r\n\r\n```text\r\nrole=victim\r\nsecurity_enabled=true\r\nnormal_control=true\r\nretained_after_exceptions=0\r\n\r\nrole=sender\r\nsecurity_enabled=true\r\nnormal_control=true\r\nsent_exception_replies=1100\r\ncontrol_sent=true\r\nsender_pending_after_control=0\r\n```\r\n\r\n### Impact\r\n\r\n## Impact\r\n\r\nThe demonstrated impact is availability loss for incoming TypeLookup replies.\r\nThe process remains alive, and statically typed pub/sub is not claimed to fail.\r\nDisconnecting the retaining writer or restarting the participant releases the\r\nretained changes.\r\n\r\nProvisional severity: **Medium, CVSS 3.1 4.3**\r\n`CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L`.\r\n\r\n`PR:L` reflects the tested security-enabled scenario: the attacker is an\r\nauthenticated participant permitted to join the secured domain. I am not\r\nclaiming `PR:N` based only on a DDS Security-disabled open domain.\r\n\r\n## Known limitation of the applied fix / Mitigation\r\n\r\nThe fix guarantees that every received TypeLookup sample is released from the builtin reader history exactly once, on all exit paths, so the reported permanent retention no longer happens. It does not make the TypeLookup service resistant to abuse by an authenticated peer.\r\n\r\nFast DDS (>3.x, <=3.6.3) implements only the non-secure TypeLookup endpoints. The secure TypeLookup endpoints defined by the DDS-Security specification are not implemented, so the service has no per-endpoint access control: any participant that passes authentication and is allowed to join the domain can write to the request and reply topics of every other participant in it. As a result, a malicious authenticated participant can still degrade the service by flooding it with well-formed requests or replies.\r\n\r\nUnlike the reported issue, the effect is transient and self-recovering, and its solution passes through the implementation of TypeLookup Service secure endpoints defined in DDS Security Standard 1.2, which is in the Fast DDS long roadmap. \r\n\r\nThe mitigation consists of:\r\n\r\n- Disabling the TypeLookup service when remote type discovery is not needed, which is usually the case in restricted networks with Security enabled. This can be easily achieved by setting the `fastdds.type_propagation` property to `disabled` or `registration_only`. \r\n- Enable DDS Security authentication and access control. This is the main control available today. Remote TypeLookup endpoints are matched only after the authentication handshake completes. That is, an unauthenticated participant is never matched and its samples are discarded by the reader, so it cannot reach the service. `allow_unauthenticated_participants` must not be set to TRUE and join access control must be enabled. \r\n\r\n\r\n\r\n\r\n\r\n",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "fastdds"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.2.6, 3.6.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-pg9h-8vc8-fqh8"
+    }
+  ]
+}

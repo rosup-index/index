@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/kompass-release.git"
+
+[tags."release/lyrical/kompass/0.4.1-3"]
+commit = "07f6c299b0cdac0f9a28a3ea96d8bd1b2d432c9b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kompass/0.6.0-1"]
+commit = "d47bb69010f5d37eae39f6c9980af72dafa7531a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kompass/0.8.0-1"]
+commit = "b80b591c4f6f4e94427014339ef7cd5304f56840"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kompass_interfaces/0.4.1-3"]
+commit = "b20a5e6525462ca1ebd4f7c2d8f8fc605316f0df"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kompass_interfaces/0.6.0-1"]
+commit = "df77cdce878dca9df3519c3e3c0fb1addc7cfcec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/kompass_interfaces/0.8.0-1"]
+commit = "9f5d53e4c65d4e56b5a01d38b1b2d9f9df35643e"
+seen = "2026-12-20"

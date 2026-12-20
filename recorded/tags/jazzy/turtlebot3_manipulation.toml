@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/turtlebot3_manipulation-release.git"
+
+[tags."release/jazzy/turtlebot3_manipulation/2.2.1-1"]
+commit = "cf58abe21b1e92723c9f2a32400c823253a747c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_manipulation_bringup/2.2.1-1"]
+commit = "be6895e6137d1599800d271ebe841c7c8864a055"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_manipulation_cartographer/2.2.1-1"]
+commit = "b3d3359b655b858fd140d0cb45ac629ee8f0543b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_manipulation_description/2.2.1-1"]
+commit = "a5bd57f4df04a31c5de270322b6ff41f8c1c0dc4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_manipulation_hardware/2.2.1-1"]
+commit = "df44428928872ef765b00f9b233f725e1cc76878"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_manipulation_moveit_config/2.2.1-1"]
+commit = "12c908e2e0e0140cb73a03d81e578821f5c5ca54"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_manipulation_navigation2/2.2.1-1"]
+commit = "2391730325dfe6c7f6ce0104314277e1380f20c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_manipulation_teleop/2.2.1-1"]
+commit = "f73a2d16abb1315d3915275ef3eff08ef13d90cb"
+seen = "2026-12-20"

@@ -1,0 +1,845 @@
+url = "https://github.com/ros2-gbp/nebula-release.git"
+
+[tags."release/humble/continental_msgs/1.0.0-1"]
+commit = "e51ddeeafcbfb2c0236146c426b1ef4b9534a630"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_msgs/1.1.1-1"]
+commit = "af4c303924c5fcc76414bcfbf3a20a96ed6bd7ce"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_msgs/1.2.0-1"]
+commit = "755b217e9e4310b572c10ce711aa22dfcba76153"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_msgs/1.3.1-1"]
+commit = "95a20c99a3f04abdfa0e9b0295e367bc5a9cf475"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_msgs/1.4.0-1"]
+commit = "f1815b7761a7bec1db3f9071ba016269e050ebd8"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_msgs/1.5.0-1"]
+commit = "94d4be42283cf8ce03b43432710b47d3549f3194"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_msgs/1.6.0-1"]
+commit = "fe100edb6320d6f68bc8af091560ee26d4f101e6"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_srvs/1.0.0-1"]
+commit = "23a6971c905ef38ecadeffa9b5f257a7f0b6fdb0"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_srvs/1.1.1-1"]
+commit = "43e7bd4982e21bfa1767a272a0c4f5e991d5c370"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_srvs/1.2.0-1"]
+commit = "2bc1b6e3082753035496083300f82428e878f838"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_srvs/1.3.1-1"]
+commit = "704a0c2e44d13631b77d1def2fceb9417775245d"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_srvs/1.4.0-1"]
+commit = "18434e6231c93d580fbf781c80820cd2f5d15802"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_srvs/1.5.0-1"]
+commit = "3becbd0441ad1c7113239132412a3ea3692d3131"
+seen = "2026-12-20"
+
+[tags."release/humble/continental_srvs/1.6.0-1"]
+commit = "5b3f0c1b42665986da70c9b4d4d16d4ddfae34d4"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula/1.0.0-1"]
+commit = "dc2bfa8399a18ed64da3d6d911a25bd9564c4f85"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula/1.1.1-1"]
+commit = "48998b38c65b7fef8a4c5074acbce126b6c03ec8"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula/1.2.0-1"]
+commit = "b89a4f5e920aa18b5d68d1b6c736bce7819c020d"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula/1.3.1-1"]
+commit = "a3e4f7a6ba67600d096faae8fc5a3e7b5b8630cf"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula/1.4.0-1"]
+commit = "f430cc57c2f30e347fb8f5fa21f23e71f4cab75a"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula/1.5.0-1"]
+commit = "5f4ebcdae98f1de95ee3c60b3069432af784971e"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula/1.6.0-1"]
+commit = "033aaa8d870a92b3123ffd6d72b51cb039b56629"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental/1.0.0-1"]
+commit = "fe1dd2c2de64ab938b2edcc59bedb9e3a2a86aa8"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental/1.1.1-1"]
+commit = "403e700495611a1c664625b34292fe110d0aa8a5"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental/1.2.0-1"]
+commit = "1adf431ce6c97f723a13554c904788794412e00e"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental/1.3.1-1"]
+commit = "cc416a919ca24224fe0969e94016d0bd16d016d5"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental/1.4.0-1"]
+commit = "684ee4753ac0bd9ec5b80d772ed1fe951baa77c6"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental/1.5.0-1"]
+commit = "59490692577ab5810d771e0e92801ab0d67a0fe7"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental/1.6.0-1"]
+commit = "1de070e6e78bbf51d4dcd3f5ee02d5ae650e4526"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_common/1.0.0-1"]
+commit = "7e3fe61a0f2c8c5a9f9fa8152bd0cce874a627f4"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_common/1.1.1-1"]
+commit = "fde85144f0b595500d744f515b8750fb993938e1"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_common/1.2.0-1"]
+commit = "f45e70b5f1f8614e0b23816b4d83491fe041bb72"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_common/1.3.1-1"]
+commit = "63b024f4028879b37556e0d355c7a34940bed139"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_common/1.4.0-1"]
+commit = "c1c64582cef683c1b16816c64c6c1408bb0fb8d0"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_common/1.5.0-1"]
+commit = "63ddc0b61c9a6d64e330c5e0651df6f747e366b8"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_common/1.6.0-1"]
+commit = "1c96cfbbfcc4fc68f8f0afe6a48e9654aac82f0f"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_decoders/1.0.0-1"]
+commit = "f6392ed67b0315bf95bf3a8cac7060ed0d703e74"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_decoders/1.1.1-1"]
+commit = "2cc8702b059b3311cf30934675caa1149679f687"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_decoders/1.2.0-1"]
+commit = "b6a783a7cee792633843a21c8418c1f0e4b34da2"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_decoders/1.3.1-1"]
+commit = "777bbce72f1235e143c0929a645a69372f08a447"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_decoders/1.4.0-1"]
+commit = "c72a019c1432d41372501d25d00a33f19df17789"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_decoders/1.5.0-1"]
+commit = "514b052b7e3e669027cdabe7e0f564733fbd0f75"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_decoders/1.6.0-1"]
+commit = "f7f0f1fe069ce70b8f7e183fdec315a6662c3b7c"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_hw_interfaces/1.0.0-1"]
+commit = "575c9a90e115eeb00624a4aaa7e37899c0249365"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_hw_interfaces/1.1.1-1"]
+commit = "4fcbff9497f05aef846c68cbd56d575ad5393d21"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_hw_interfaces/1.2.0-1"]
+commit = "ad6d484b4b9da94ccfe3c1d4065101082554593f"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_hw_interfaces/1.3.1-1"]
+commit = "f6520da728f08d45490e5d1db62e2bad6e435deb"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_hw_interfaces/1.4.0-1"]
+commit = "1c27c18f7c29b44f310b69f26efc3a96a65cc6d9"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_hw_interfaces/1.5.0-1"]
+commit = "22148ed6df9e10ebdc9083e9a9b9a601d4ab3f0e"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_continental_hw_interfaces/1.6.0-1"]
+commit = "df34ed3ca8e6b160558abc34c65af45767f570a1"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_common/1.0.0-1"]
+commit = "81d4ae3a01fdf6a3f5e699c7b2a5aca183393b23"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_common/1.1.1-1"]
+commit = "2af097972ff2a178456999a02643e9f4a10c2542"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_common/1.2.0-1"]
+commit = "64c8b45f3aed09aa0dacd27ec513717e340358d9"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_common/1.3.1-1"]
+commit = "6f929fa3158fa6ad563f1f976c3176973704b101"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_common/1.4.0-1"]
+commit = "00c80f22df0d7d87d40ea09cdc4dccd76b9f92e8"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_common/1.5.0-1"]
+commit = "3c12d2cebb5d1425edf1be6607ebdef25b50e854"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_common/1.6.0-1"]
+commit = "91766e31c6f46a6cda027911c4a2afadfb932b19"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_decoders/1.0.0-1"]
+commit = "ed33c7c895a55bbe3998f3ca0e79dcb5c7ea25bc"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_decoders/1.1.1-1"]
+commit = "8e8c50660bac514cef65c95cc00e22efc0046b7a"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_decoders/1.2.0-1"]
+commit = "8a5a46d596a33975d04f245318e0321c723cf422"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_decoders/1.3.1-1"]
+commit = "82e323dadf405cc6de284a5829c218f28a10b791"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_decoders/1.4.0-1"]
+commit = "caace7557bc06a6bee791d378f9a276d4cc6dceb"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_decoders/1.5.0-1"]
+commit = "d2ccabc3b458502572e3268cb5a557b364cca078"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_decoders/1.6.0-1"]
+commit = "13e973bcea98a2111fa50a67c118f0b047ef10a3"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_hw_interfaces/1.0.0-1"]
+commit = "5a447d1a374bed20e23a2d688671085541d2b693"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_hw_interfaces/1.1.1-1"]
+commit = "05be2ddacf0c8c49da2057ed27309a65a14c7855"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_hw_interfaces/1.2.0-1"]
+commit = "df53f91dc65bc8369bcf1efedc9d22409932e7d3"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_hw_interfaces/1.3.1-1"]
+commit = "573fc29142f5e8318af488998d257756f5298e8e"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_hw_interfaces/1.4.0-1"]
+commit = "31c87d268c05fcc3af0c0e65c4801fb521889dc2"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_hw_interfaces/1.5.0-1"]
+commit = "ac9d94f1b5677e4e467f9f0956c53fdc73c43f1b"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_hw_interfaces/1.6.0-1"]
+commit = "b3656ccd11fa3369c2a206a113a4c8323853465e"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_ros/1.0.0-1"]
+commit = "dce8adb5d183fba3192b97fa5b975df0974ecf16"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_ros/1.1.1-1"]
+commit = "10a576f8c1b2c40c21ae76729dc7edd5fcc48c80"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_ros/1.2.0-1"]
+commit = "5b3e13ff6f3d0dbf61411e9fce172e98a2ec7233"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_ros/1.3.1-1"]
+commit = "184ddb9f0bc3bd1afea2dcd996d528dc5fefb4f1"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_ros/1.4.0-1"]
+commit = "28ccbd164929e2601fd9fa05b694a43742b10627"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_ros/1.5.0-1"]
+commit = "9e57b0ff0e1f0f98d2ec27334d3bd3b6d9dfc61e"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_core_ros/1.6.0-1"]
+commit = "976b577f0645874a470e5396990a02c3442b817a"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai/1.0.0-1"]
+commit = "d11e808f1e9c0d01b1cdf59910abd75d995c1343"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai/1.1.1-1"]
+commit = "fe220fb2b818d6c0f08fa70d1c4576a2a65ca72e"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai/1.2.0-1"]
+commit = "f7c127c527687f85b376829ec4e09d22e092a547"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai/1.3.1-1"]
+commit = "93ffb0f31e20ae81cc0130d5a7128a84f4770317"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai/1.4.0-1"]
+commit = "b5d05a6e82fda6acd5dd9428b4f10fc6805c0661"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai/1.5.0-1"]
+commit = "3ac82e5c5d37d02f3c863622dc1db6aefe465860"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai/1.6.0-1"]
+commit = "f1cc6b62240fd3577b0bd918fac23c9e63f49b2b"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_common/1.0.0-1"]
+commit = "11cea2e46ae774806e9ef7402b95bf0a7ab8b863"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_common/1.1.1-1"]
+commit = "68649d6c213e3399746ef44d363721aa04de3c9e"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_common/1.2.0-1"]
+commit = "a1dba79ad29769276beac0faa04273743b901f22"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_common/1.3.1-1"]
+commit = "7814d011089c19fc8adfb9af67404b8cd5db954c"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_common/1.4.0-1"]
+commit = "466de078fa07f3c575c3cd3776ac551d90a76e5c"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_common/1.5.0-1"]
+commit = "7b47f18787b3905c9a06754bcc460a17249f3260"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_common/1.6.0-1"]
+commit = "8ae69bedb9e6502a833b56d30ce863498a6a7f61"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_decoders/1.0.0-1"]
+commit = "2e7113c77d20f5e94d4bd93a894f774e604e23c3"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_decoders/1.1.1-1"]
+commit = "dd2b9707ac1a6fdadbaa6851e9f7eb1e535d7242"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_decoders/1.2.0-1"]
+commit = "5782921bf07f71daecc474fab6bad1f45b3ebaf6"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_decoders/1.3.1-1"]
+commit = "e5c18afa352e4700bcffeff2630a25ce357f7492"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_decoders/1.4.0-1"]
+commit = "35b7bf142283d3c1fbcf9200731f3aee7f26cd6f"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_decoders/1.5.0-1"]
+commit = "a21497e7da5e63e009f439c2c2906cd78dec0b9b"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_decoders/1.6.0-1"]
+commit = "8dad6f7da8ebbae21883db7a330073a8a51769ae"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_hw_interfaces/1.0.0-1"]
+commit = "13adddf7e64df0d5b8c7f8d8fd374ac79e888a01"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_hw_interfaces/1.1.1-1"]
+commit = "2cc163a1328bfce7131c475069986325c9b19de9"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_hw_interfaces/1.2.0-1"]
+commit = "7bca8b28f58c6475374fbff53b7c7d460d2c7d9b"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_hw_interfaces/1.3.1-1"]
+commit = "76800a7b3a64b2f495831bcabd74e8e92a6f4657"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_hw_interfaces/1.4.0-1"]
+commit = "451cc5ff247d6ab1ce415a6841314c5bfbc6140d"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_hw_interfaces/1.5.0-1"]
+commit = "2ff9dd674165934b02fadd84a2a2cda798432261"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_hesai_hw_interfaces/1.6.0-1"]
+commit = "2acddc106a6325dcf7c610980c925eab788ff847"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_msgs/1.0.0-1"]
+commit = "cdfaacfcc81070876e95afaf05cc8a5880d752e2"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_msgs/1.1.1-1"]
+commit = "90a4a00417d4e91f4e9d674bd2983f8242851547"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_msgs/1.2.0-1"]
+commit = "31a3276bdedda55597c84155b7bead14f801861b"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_msgs/1.3.1-1"]
+commit = "a73d0abdc8ecf86dcef3e369ae56f3dde0023eb0"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_msgs/1.4.0-1"]
+commit = "8b035a9b42c53ec71e8675e8f157160f72eaa312"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_msgs/1.5.0-1"]
+commit = "5a93bbc67e8aee833c283aae5b94ba2cb408cb16"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_msgs/1.6.0-1"]
+commit = "6cf07c74c71515d937a186473009db3e0df8fa49"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_py/1.6.0-1"]
+commit = "0578e7c7e4661129ad9f620200039b5fd83b7b70"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense/1.0.0-1"]
+commit = "f66b1e92ebabbdc9866743573e505b022673f1e2"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense/1.1.1-1"]
+commit = "f807c2f98ac10d20425eed9e0db0f3c86bb35427"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense/1.2.0-1"]
+commit = "57a900fb8c6cead3bc980c8f91865f3308f07df9"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense/1.3.1-1"]
+commit = "ccbc2621d3ee166121ada07d9b01977ca0afcde5"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense/1.4.0-1"]
+commit = "e7f0e5bfda0ff5f22914d3d3f905f6fab332ca9b"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense/1.5.0-1"]
+commit = "633bdf8c1347c6c8786cd8eb3319f61c6d8b63d9"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense/1.6.0-1"]
+commit = "a87a07f9bf5d887ef313c770fb3788ac1ddc79cf"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_common/1.0.0-1"]
+commit = "8c582b62b4b124fbc22da1f04c36204ac2105439"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_common/1.1.1-1"]
+commit = "d7ab5036b01c4ac9a575f203cbe0c75730c9bae9"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_common/1.2.0-1"]
+commit = "0255022a59f19b33fcbf59787c067b177956209c"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_common/1.3.1-1"]
+commit = "a8d2b4660a104fc5671f2e86962254abf1e686b3"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_common/1.4.0-1"]
+commit = "791dba3652d0af22f85e018152510de5da985925"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_common/1.5.0-1"]
+commit = "625eee588470b1c95e77a2f8bcc6aee279af2e93"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_common/1.6.0-1"]
+commit = "9cdfb60f77d2392244c8b66999d0ff413853850b"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_decoders/1.0.0-1"]
+commit = "1474a880d6bf0fca20d81194ef3a51a4f94ecba3"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_decoders/1.1.1-1"]
+commit = "43ebb3aa927057d04af7b16ef2a14db983a69025"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_decoders/1.2.0-1"]
+commit = "091bb432afe4df3cfb22f43ab794ef03b23b16ac"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_decoders/1.3.1-1"]
+commit = "31a4742bf198070d590eabf1529110da0110365e"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_decoders/1.4.0-1"]
+commit = "f4fab8718de808400a86adbc29bb1b01443fcf02"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_decoders/1.5.0-1"]
+commit = "2b2f0e2f85d118e9d7102348fe22c2ee5a17bbe1"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_decoders/1.6.0-1"]
+commit = "f4d6f48ae82abe02a1686a64f0053050b1400452"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_hw_interfaces/1.0.0-1"]
+commit = "176194c3fcec35dfb50b292062ded316ad94eaf3"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_hw_interfaces/1.1.1-1"]
+commit = "2639d0fdd52de4486957ceaf25ef188f6c944230"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_hw_interfaces/1.2.0-1"]
+commit = "888abf13be11c604efced409759be42b9c525a74"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_hw_interfaces/1.3.1-1"]
+commit = "e8a7a4417d6da8003cb36389ab5281a7555cb819"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_hw_interfaces/1.4.0-1"]
+commit = "afe7381c6fdd4adabcd43633ff1947bdd734f214"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_hw_interfaces/1.5.0-1"]
+commit = "953c8e68f8f0bde2351190502bc1eb1258532e08"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_robosense_hw_interfaces/1.6.0-1"]
+commit = "0a8880fa4a86bd1cb201f3ffc748d9364064fcc7"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample/1.0.0-1"]
+commit = "406a41e1bdd7817caf83d48ed558ea23334d0532"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample/1.1.1-1"]
+commit = "9a555ae67cd58240c30736dcbda4b4df94274add"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample/1.2.0-1"]
+commit = "b6f473eae0b2a4d1c7558a6ce249c5856541ab7f"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample/1.3.1-1"]
+commit = "69b1b2e0512afd401858d2704486d70b2d9a96d7"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample/1.4.0-1"]
+commit = "92f04399fec99f479910b88569970a7681225037"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample/1.5.0-1"]
+commit = "8ce56eef4eae866a58cdb7c17b6c96bd6e0fb609"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample/1.6.0-1"]
+commit = "e1443f058bcec0a9f837583d1557f0353b4a5da4"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_common/1.0.0-1"]
+commit = "a7ce96cfe735a30097013cf8fa28b34ef6048c27"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_common/1.1.1-1"]
+commit = "9996857459e405db47e58ca0bf48460fead624a9"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_common/1.2.0-1"]
+commit = "0f1b4ed56c0f1a36dc8560b83dcd38f7834d4f67"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_common/1.3.1-1"]
+commit = "f23bfab16e97dc7a4ef24c5561fdb98db5604470"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_common/1.4.0-1"]
+commit = "cce437ae1ead64793101f0ce7ed5a52862bd9d96"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_common/1.5.0-1"]
+commit = "63370374e557f548a5a82c1dcacc53ce688db0a4"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_common/1.6.0-1"]
+commit = "c64c46986a515cd2cda6bbaa381c576176af81d5"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_decoders/1.0.0-1"]
+commit = "70f4ebacdf91ff31a5804bbe25aa9e49b119818d"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_decoders/1.1.1-1"]
+commit = "7a4a94f7ab4f95e375305cbcb6aa634c3c0287ba"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_decoders/1.2.0-1"]
+commit = "01e2f82794bf8194e060573a522a44c4d8edc012"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_decoders/1.3.1-1"]
+commit = "61ca6ecd6c10da61fae9943ab61e9475e768362d"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_decoders/1.4.0-1"]
+commit = "5780d29b05eff9e15c8d59ca66d6a9ea19c5782d"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_decoders/1.5.0-1"]
+commit = "d9f86615c792379be0f7b690d81379a08c3068b2"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_decoders/1.6.0-1"]
+commit = "f1d6dbefddba6f971a112ade4133cdcf1042f6c6"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_hw_interfaces/1.0.0-1"]
+commit = "192c32676b5fa3dbca70b72ba627ffdc8128e834"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_hw_interfaces/1.1.1-1"]
+commit = "7266c49f4c972f004ae35893779b2f61740976a7"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_hw_interfaces/1.2.0-1"]
+commit = "0d697240a7439cd60f527471060ef8f76562dae2"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_hw_interfaces/1.3.1-1"]
+commit = "2ec2464f945cc1817084e260561113f3b6faa476"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_hw_interfaces/1.4.0-1"]
+commit = "e3c01c7a7d80b2a8d95025ef3b6fb7245ebbee50"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_hw_interfaces/1.5.0-1"]
+commit = "d65cdb7ff22af9f6c6141767ec809d223062dadb"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_sample_hw_interfaces/1.6.0-1"]
+commit = "d564992b444598ad76c6db50c0fed776fec61779"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne/1.0.0-1"]
+commit = "75b62d8697c783c1ccbfb513ef02a6d9aaa31570"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne/1.1.1-1"]
+commit = "3bf8ac91d2bd14f56d814ebb134456c535c7b9c3"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne/1.2.0-1"]
+commit = "d358c74a3e226a6dfb49fb0f6a5625370216f1a4"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne/1.3.1-1"]
+commit = "2394ff2ade20586abbc8f553bd8f29abb861c245"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne/1.4.0-1"]
+commit = "90947a04ec9b3249ac7ceaa1817752245296c7ca"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne/1.5.0-1"]
+commit = "d4d3e45c1686df123c40b4167e14e15cb643d019"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne/1.6.0-1"]
+commit = "99a16af4824b594b05c1c47e0b8b9a7fb2c09fe7"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_common/1.0.0-1"]
+commit = "2b5fac83c6d60e148ffeeb8691e56fac7814a7fa"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_common/1.1.1-1"]
+commit = "c2bcca8aa2fc212c607f0ee2cbeb10647aec1be9"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_common/1.2.0-1"]
+commit = "d03a7c5a83564c721da7e06e7ca58973aad366f4"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_common/1.3.1-1"]
+commit = "7883920b77136b64d2fc40b38995a2453c0ffd59"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_common/1.4.0-1"]
+commit = "85e07c261f5505f8cf52c6d87d6de9a115785a6f"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_common/1.5.0-1"]
+commit = "ba515c055fae690dbc625c649b587a0a5477756e"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_common/1.6.0-1"]
+commit = "4517794d9a83ea81a4290ab321db90a921558504"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_decoders/1.0.0-1"]
+commit = "2e1aba98e37b32e5a9fef3adabb555bf3192a287"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_decoders/1.1.1-1"]
+commit = "cd84e94aae7834ca6ecc83d012e6327e1d3c0d44"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_decoders/1.2.0-1"]
+commit = "a5ed040597f266f9beca80bd01989a39c329be21"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_decoders/1.3.1-1"]
+commit = "bc7c091cba45852d57314682c6e23edf1bc5af47"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_decoders/1.4.0-1"]
+commit = "5dbf72fe876e89efd5b46bdd4da9dd2ea6fbe0a4"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_decoders/1.5.0-1"]
+commit = "e6960f523f18ce10f7630bdf1b1bc593cd359fa5"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_decoders/1.6.0-1"]
+commit = "214299d9180981dac86ec4d78ae8aec827f8e3d7"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_hw_interfaces/1.0.0-1"]
+commit = "b7fb19238de1a81ddda7a2552dc31ef366e723d7"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_hw_interfaces/1.1.1-1"]
+commit = "8a96622305339685585c77c1a6dde7a21530cb0f"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_hw_interfaces/1.2.0-1"]
+commit = "669391e05faf34d0b124961e9f31979b8e29b393"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_hw_interfaces/1.3.1-1"]
+commit = "41b9de34d55e7354215a4b99f996212981a923cf"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_hw_interfaces/1.4.0-1"]
+commit = "a60be81cce6f2f213fe97ff86a5522999029d04a"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_hw_interfaces/1.5.0-1"]
+commit = "be1bcc19ca4bfb5c76dff964ca060f553a433726"
+seen = "2026-12-20"
+
+[tags."release/humble/nebula_velodyne_hw_interfaces/1.6.0-1"]
+commit = "ecc1b8a1d69ef4ca504af91d950df43b7912b723"
+seen = "2026-12-20"
+
+[tags."release/humble/pandar_msgs/1.0.0-1"]
+commit = "ca51420fd021a8db4c87ad01afd8b86f924da69b"
+seen = "2026-12-20"
+
+[tags."release/humble/pandar_msgs/1.1.1-1"]
+commit = "ba37d5ad526eccdce8e8ae88dc3683ce1879979f"
+seen = "2026-12-20"
+
+[tags."release/humble/pandar_msgs/1.2.0-1"]
+commit = "c597e82590521e79e4e22cfd96518257fa59a2f7"
+seen = "2026-12-20"
+
+[tags."release/humble/pandar_msgs/1.3.1-1"]
+commit = "665d539d470b715b49dfd38b64018f125a74cca7"
+seen = "2026-12-20"
+
+[tags."release/humble/pandar_msgs/1.4.0-1"]
+commit = "703fc3ae315f4292338611a5f35214c8e3c638cc"
+seen = "2026-12-20"
+
+[tags."release/humble/pandar_msgs/1.5.0-1"]
+commit = "2e212d4bcecc5e9530a978d984f931f8a8a06425"
+seen = "2026-12-20"
+
+[tags."release/humble/pandar_msgs/1.6.0-1"]
+commit = "8fb2085db03dadc630ca764d94e1ee2de60a8c14"
+seen = "2026-12-20"
+
+[tags."release/humble/robosense_msgs/1.0.0-1"]
+commit = "6df844dec98e433d17d783ec5170dbe6d6ed466e"
+seen = "2026-12-20"
+
+[tags."release/humble/robosense_msgs/1.1.1-1"]
+commit = "71ff526a3dfd254aca660eb58e56898c1ee2795c"
+seen = "2026-12-20"
+
+[tags."release/humble/robosense_msgs/1.2.0-1"]
+commit = "fad24b9ca44320336c5536f9d3a692a7e20ca7dc"
+seen = "2026-12-20"
+
+[tags."release/humble/robosense_msgs/1.3.1-1"]
+commit = "f325882c32f18801efdbc0eecc18780dd0e91168"
+seen = "2026-12-20"
+
+[tags."release/humble/robosense_msgs/1.4.0-1"]
+commit = "fdcf3cbadf39732e95f0b43660744b603bc46cae"
+seen = "2026-12-20"
+
+[tags."release/humble/robosense_msgs/1.5.0-1"]
+commit = "da1533ac4732ab2bfa5daa6867f598ca38bbcf6b"
+seen = "2026-12-20"
+
+[tags."release/humble/robosense_msgs/1.6.0-1"]
+commit = "65447878b72b1833e4f4a8970b42b62d22c5b865"
+seen = "2026-12-20"

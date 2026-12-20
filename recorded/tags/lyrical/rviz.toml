@@ -1,0 +1,253 @@
+url = "https://github.com/ros2-gbp/rviz-release.git"
+
+[tags."release/lyrical/rviz2/15.2.2-3"]
+commit = "831984796d8ec1b8ff31bb90b3798c084d31a467"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz2/15.2.3-1"]
+commit = "9b9e8da94944e8ce9b6e194c2b317fb577df26f4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz2/15.2.4-1"]
+commit = "3820720baa1107280fdedef2b6295cc9a0940690"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz2/15.2.5-1"]
+commit = "3173a80615ecd6976e50dcdf55f4c3dc30282042"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz2/15.2.6-1"]
+commit = "97eac46d20e25e9350cf32b9cc1fa9ced264ccc2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz2/15.2.7-1"]
+commit = "b151a5869fece0b942f8daf1dd63203707937601"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz2/15.3.0-1"]
+commit = "088fe36f1856967ec0d03e4a2257769e45dc1ea0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz2/15.3.1-1"]
+commit = "0b535719eef163cd4ff8772ca61e91a341b609da"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz2/15.3.2-1"]
+commit = "2f3faee31dcebf82f83802a19f7ddc8ec42f2ec9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_common/15.2.2-3"]
+commit = "c7ad27a1fb4304531bec82a82af26d0794f4132b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_common/15.2.3-1"]
+commit = "cfcc57f1882eb4f10aed9edd54e69e8fa8ba4b45"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_common/15.2.4-1"]
+commit = "622763ba6779822c40b240c5c14128a5cfee1bb7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_common/15.2.5-1"]
+commit = "13248e7c32923bb911a0c92ac0576d1520b33e23"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_common/15.2.6-1"]
+commit = "005b6a001c3efa66447cc294cfe637f3da48fc62"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_common/15.2.7-1"]
+commit = "dbecc06c35d8be2b668d10ac9c64ff00fa4bb398"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_common/15.3.0-1"]
+commit = "40032e5755581e79cf66b7a0cacf8a267f62fdd6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_common/15.3.1-1"]
+commit = "3080628524f42ee100c787dc7c439b1e90bd565c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_common/15.3.2-1"]
+commit = "06cf87519707b58b8de76b738b9567c592cb5c31"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_default_plugins/15.2.2-3"]
+commit = "d4101dc10f38e07ae447286e60a05f0426c7f856"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_default_plugins/15.2.3-1"]
+commit = "834aaf53f8b3abfb386df1957e57016f269f8daa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_default_plugins/15.2.4-1"]
+commit = "bced10ae907a3cf7bfa8dc3ac184fe17cb8683f9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_default_plugins/15.2.5-1"]
+commit = "6fdf5ef0197213dcdfb2d6b6e7e7c6ead86a7fae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_default_plugins/15.2.6-1"]
+commit = "ab4fc5b3c53814d3c3cb45161ea6aa5a5a069cd9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_default_plugins/15.2.7-1"]
+commit = "4dc18b03edd5f9df6427f2fdaa596433294c3363"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_default_plugins/15.3.0-1"]
+commit = "2b7940cd71f34c7a7a20aa531c14cd0eb410f815"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_default_plugins/15.3.1-1"]
+commit = "c6fbd63c5e08c54d5d98b9fa3ac15529ef0f9928"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_default_plugins/15.3.2-1"]
+commit = "ffda22e612b4def8d846bb91867f1fa33d8793e4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_ogre_vendor/15.2.2-3"]
+commit = "f84ac9655dafc61cc0fd411d1052eb1b6395be13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_ogre_vendor/15.2.3-1"]
+commit = "5109c3cf0a9833e7ce08a8d6f5e022d9b012f5ab"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_ogre_vendor/15.2.4-1"]
+commit = "7193bf13fa8dcb3fa8b4a59a5952a8048b0d8ed2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_ogre_vendor/15.2.5-1"]
+commit = "23760f12d1d02899176500459ad4c5a552a6a1c4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_ogre_vendor/15.2.6-1"]
+commit = "3a60771808f77fab0c1bc17bd517541b50a3e501"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_ogre_vendor/15.2.7-1"]
+commit = "c0638e0e3864fe48a48b61cf72ee126c81f2a4b7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_ogre_vendor/15.3.0-1"]
+commit = "99324dfc9f6e76ca3766d9aa263ec37ab5e9dc33"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_ogre_vendor/15.3.1-1"]
+commit = "e4146f45f81fc66ada51491dc3ece8c81c791d9d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_ogre_vendor/15.3.2-1"]
+commit = "3ddf792c3e90b9758b6301f8bb4cbe3e51a65541"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering/15.2.2-3"]
+commit = "e3e0c1c049c4b7fef519fc4852af2e8a4143730e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering/15.2.3-1"]
+commit = "09291bd96adf6ca21a6b3b4f0a26df8f3c2fe323"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering/15.2.4-1"]
+commit = "cf65ae1b1ae2ef1c344d8fb39e2e4f8d689ed39b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering/15.2.5-1"]
+commit = "04d869fa3d0a5498b9eba751836bbb4348738b16"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering/15.2.6-1"]
+commit = "4560c5c00f3291a816d0357481b441c2fd71af65"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering/15.2.7-1"]
+commit = "e51056545380fab2f9e19e1cb0d1a17691474122"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering/15.3.0-1"]
+commit = "ab1a4673ad879ac7669dc1b13878ff4fbb278aca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering/15.3.1-1"]
+commit = "4faf4218e3f98af05f91bb21a65f43e1e07695cc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering/15.3.2-1"]
+commit = "ea855b4aa9dbd1d9206d018c9dd38183d5f5495e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering_tests/15.2.2-3"]
+commit = "bd1208e74f273bd3a75c4f74bc8242e49096ab15"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering_tests/15.2.3-1"]
+commit = "eaba9819a94348301a1376090301041c700bedac"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering_tests/15.2.4-1"]
+commit = "233f8773f4ca5e08124aefafbfc543dc06405586"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering_tests/15.2.5-1"]
+commit = "153bc7eb51a2108164fc3fd81bbdb1e394a08227"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering_tests/15.2.6-1"]
+commit = "2c3c89088930862eac05065e1fcbdb0ab71d8e51"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering_tests/15.2.7-1"]
+commit = "7a697a624d929ffae1dadeb76bc946d5b47fde5e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering_tests/15.3.0-1"]
+commit = "5df27f9ff60bec588a2aaab2656bfe5affc70e93"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering_tests/15.3.1-1"]
+commit = "e736bca8d84dac9d64e0dd88a1f03844b5f5af57"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_rendering_tests/15.3.2-1"]
+commit = "2963403abd199ccf1b09ad6b06da141c8a2a871c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_visual_testing_framework/15.2.2-3"]
+commit = "f5a0703ffa3b1e193e05ba12ad96b78f46035b51"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_visual_testing_framework/15.2.3-1"]
+commit = "f1812e272e5d29f27ce4f314f277759ece091bc9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_visual_testing_framework/15.2.4-1"]
+commit = "9879eb2af7fd39fb25d55ed0beb6a3e76124b383"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_visual_testing_framework/15.2.5-1"]
+commit = "80e29b29bf8e5f12fafcdc9dab3b08fd800f49ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_visual_testing_framework/15.2.6-1"]
+commit = "3559611625c13ad2d7fa9a66ed4112aa0d7e1018"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_visual_testing_framework/15.2.7-1"]
+commit = "e8a89f747f5486b0a62b932fd7505369b0c9c086"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_visual_testing_framework/15.3.0-1"]
+commit = "7af4115e22e4ff3fb877d05659c4085a8f97136b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_visual_testing_framework/15.3.1-1"]
+commit = "a6b15a73e628d81c97de8cf6f098a93f423a4ffc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_visual_testing_framework/15.3.2-1"]
+commit = "2c987c8192ab919ab0e8e6906da324e82a8ce202"
+seen = "2026-12-20"

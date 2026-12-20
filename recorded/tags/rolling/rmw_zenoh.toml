@@ -1,0 +1,261 @@
+url = "https://github.com/ros2-gbp/rmw_zenoh-release.git"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.10.0-1"]
+commit = "d7602c32b40fa31e7a8b156306fe7802ce7723da"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.10.1-1"]
+commit = "7547838688a840ad33b81790c859b3d4ca6ce953"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.10.2-1"]
+commit = "e982291c02d0cc24785325d96bda31abd55528af"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.10.3-1"]
+commit = "2e01b449a1f8b4b94a68ff4a5392170ed4180f8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.10.3-2"]
+commit = "30fcd87ff43da9b3460c4e584b09767de48332b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.11.0-1"]
+commit = "b7d5db3976cd7f6f86bd22605b9cec39a5495802"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.12.0-1"]
+commit = "3c15909469ed2ee4b5eee09567840ff1e8236f17"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.13.0-1"]
+commit = "57f5aba08a2936a737287ee69940ca97e7038faf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.14.0-1"]
+commit = "88ac32520d584880e59d5a85bf30290b8b7401d0"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.14.1-1"]
+commit = "33b02477299ae5f5016aa75d8194742baefd165a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.14.2-1"]
+commit = "c0481c70b37f8c68c397e0443fe825e14c67fbcd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.3.0-1"]
+commit = "c7f1904998ca818091a093c1ddfa575ee7a73117"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.3.1-1"]
+commit = "75d9808971d5ed3374d8e390920278355715f827"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.4.0-1"]
+commit = "0dd65bb1ca333a1c729293967c79969e4b48066d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.5.0-1"]
+commit = "f5231c9c4e72c448726411fc3d1ae506e178a77d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.6.0-1"]
+commit = "c1e0f0e145c9bd23b63dbbe0b67e32dd908b9b20"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.7.0-1"]
+commit = "f76623da8369c4f3c2a3b989dc2b689b3bc18c1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.7.1-1"]
+commit = "49536ea2c295fe2551e2d11a18297346530294a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.8.0-1"]
+commit = "ccde153d94dbaaf8f9a459b4d563c983ee647974"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.8.1-1"]
+commit = "b2708284175635d41a373dc55ff136b07b49c120"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.8.2-1"]
+commit = "62b4d83d17e74110d8bc1d45bb5e78aaa21e2a66"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.9.0-1"]
+commit = "08c3370cf9fd10712addf737c225da4199e8e962"
+seen = "2026-12-20"
+
+[tags."release/rolling/rmw_zenoh_cpp/0.9.1-1"]
+commit = "b349e378734b06a849a7884635848f151910d913"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.10.0-1"]
+commit = "3b551e8394f7f0675380e97b5d7bcdf405bf21c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.10.1-1"]
+commit = "0a9ccf176ee923622225a74db3ca8d4ab3496806"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.10.2-1"]
+commit = "bf0583fa13d081a60e7aeb13c38765133b29b559"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.10.3-1"]
+commit = "d28d979b94a4c93c415a539da64b08a4206fe716"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.10.3-2"]
+commit = "95bae9e2040b3c5c1f0d1ca50d1ab9b46619dda5"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.11.0-1"]
+commit = "137e53f08c85814c1329f48e26e2727ebf407bf4"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.12.0-1"]
+commit = "0b1cf5688c8e8f27c8b6c1fbbf695336dff4a4bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.13.0-1"]
+commit = "9a2ab0b083cd03765c335aebc1bcbe076bf286a9"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.14.0-1"]
+commit = "18529761ee05e449dfe20a0268a613e54bc5d3e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.14.1-1"]
+commit = "6a6292606595ebd0f8b9e0203964f621db01217e"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.14.2-1"]
+commit = "991f39c5a7f1b97f15cb423bf1fce045bb2832a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.3.0-1"]
+commit = "29957aba3780de3dc0ee3a698aeb8001e3412099"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.3.1-1"]
+commit = "38dca581a5214b99a3113d7cd9c55d36e394fa49"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.4.0-1"]
+commit = "ec047596ec5c05dd6d904260b8293b2106f9506e"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.5.0-1"]
+commit = "04dd41b527ebaf223e083a0e948a0812a4857261"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.6.0-1"]
+commit = "a9d4b8d8ddde7dc41286e2123bef7da7d3e6fffe"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.7.0-1"]
+commit = "a08b7e1edc0339f835254b3e6a9201c69debc216"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.7.1-1"]
+commit = "768af383ed4611980ff7f9bf699c49ffee4b92df"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.8.0-1"]
+commit = "e292ce7cc93c50f1a5df30d3358dcc3d54a660c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.8.1-1"]
+commit = "e7a420bcca0fddd4d773ff16da476ce1a573e3a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.8.2-1"]
+commit = "4f1c3e6aa8d6d4ee5b812a3ef768a13eb8c9871f"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.9.0-1"]
+commit = "38f04ad4d33def344fef1346af574fbe501564bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_cpp_vendor/0.9.1-1"]
+commit = "aebad62e7aa71b216f94474ff7683f683c053cda"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.10.0-1"]
+commit = "b748db4fb6de354c860350c9e2a9b3abb795b1ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.10.1-1"]
+commit = "2b91f35133fd8f5f7815df0e57248cc3caa25b4d"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.10.2-1"]
+commit = "04bd8a7da90a4ac73110124eb15b08d03d6d01cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.10.3-1"]
+commit = "01b8de0a3f85aa8a2fccc0b6c20f83f5940c2a8a"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.10.3-2"]
+commit = "138c42dc7108aba0d794d493c25f2f32c8f8fcfa"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.11.0-1"]
+commit = "84a9b4931a0ec7eca189062562ca13b039adb524"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.12.0-1"]
+commit = "031a40616332d5c24e103c49041d181732263a71"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.13.0-1"]
+commit = "2b421b23b28ef3a93827b55a4073e387595dbb31"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.14.0-1"]
+commit = "fde243d6d7c791a328f68db1f4405e4b2657a4ab"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.14.1-1"]
+commit = "a781f5cd8a6407226f9e1c59dd8c6b739dd4fbeb"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.14.2-1"]
+commit = "5b28043b36632e071318620148164853dc9a2e0d"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.6.0-1"]
+commit = "1957fd8c17c89f684ec3dd26f22d6fb67bead49a"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.7.0-1"]
+commit = "512128e507ec8e95998f3fdebd585bf399ea950f"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.7.1-1"]
+commit = "9e88e7360d65a60728632871267ff1103c79617c"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.8.0-1"]
+commit = "39a3855632106ee319a08335687533f9f9203a76"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.8.1-1"]
+commit = "369f29c2141a687115d89df2103ed810bf43b5b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.8.2-1"]
+commit = "10f45f275061d3003217589008212d5f135b1377"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.9.0-1"]
+commit = "df8129f160f7270944e7558d9b6939f6b08fe9cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/zenoh_security_tools/0.9.1-1"]
+commit = "cd22ebf612fb6d17aa0299d00cfc01aff6e18142"
+seen = "2026-12-20"

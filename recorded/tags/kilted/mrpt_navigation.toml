@@ -1,0 +1,389 @@
+url = "https://github.com/ros2-gbp/mrpt_navigation-release.git"
+
+[tags."release/kilted/mrpt_map_server/2.2.1-2"]
+commit = "f01c58b13e4935c271b9af5905e5561e8db24a54"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_map_server/2.2.3-1"]
+commit = "269b70dc441ba9253262345dff775359c6105fc0"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_map_server/2.2.4-1"]
+commit = "a6b3031006567804c921cc5c87c1a67db9008643"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_map_server/2.3.0-1"]
+commit = "96210b80f7914736731e4a88428a30915d41794d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_map_server/2.3.1-1"]
+commit = "c59cae20578ab9cf1f7385b7f2ab96207b8acac7"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_map_server/2.4.0-1"]
+commit = "5b48f6ecc0a819cd8a90a361e969c0af4dfb10c8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_map_server/2.6.0-1"]
+commit = "893990dae2efc288c81ad42572171af9cb303d9a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_map_server/2.7.0-1"]
+commit = "1d36bf4c4821d960fff086ba2c76a76632e4ea26"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_map_server/2.8.0-1"]
+commit = "99a23af9e69094c41c372432d0e5f9f33c298a24"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_map_server/2.9.0-1"]
+commit = "9be26aa0a7bdc767aa6c59bc4a39f296e0d2aa86"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_msgs_bridge/2.2.1-2"]
+commit = "d6606188b81b9ba088587aba60c5f21368ab1878"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_msgs_bridge/2.2.3-1"]
+commit = "3ff3052d859753f76be708d8698e0a7123fda2ce"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_msgs_bridge/2.2.4-1"]
+commit = "2e3a80644ca07f85274bc7ab82d8c8e72d62dba8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_msgs_bridge/2.3.0-1"]
+commit = "1117a5b105a47e36b7f58bd93ea9bf2abbe2f449"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_msgs_bridge/2.3.1-1"]
+commit = "5413bedc3fd038421962432754dc0a2dd0316d6e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_msgs_bridge/2.4.0-1"]
+commit = "5a3c77525a4b1ae5bc72cb741b852a2e9db0229d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_msgs_bridge/2.6.0-1"]
+commit = "d8b990ffe2831f0223977e7adbb4c3cfbf5ed505"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_msgs_bridge/2.7.0-1"]
+commit = "561e4c0b735613ffc2989e9a81f27099f173df47"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_msgs_bridge/2.8.0-1"]
+commit = "ca4c31bd2945f679cca2be25fba15a209a9d3915"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_msgs_bridge/2.9.0-1"]
+commit = "175ec1fade4405016d4e6c5125be4821aef88202"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_nav_interfaces/2.2.1-2"]
+commit = "90ef61fde51d748dbeb9394c464173b714c0248d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_nav_interfaces/2.2.3-1"]
+commit = "3041cc1cea3530f29159f558c2576f77222c9348"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_nav_interfaces/2.2.4-1"]
+commit = "87757cab6c7e7d198a03c5a113db24fffc094139"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_nav_interfaces/2.3.0-1"]
+commit = "5b2c932d2a15e177b67a443cc277945aacc03627"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_nav_interfaces/2.3.1-1"]
+commit = "1a0eccb5a6f5c62ce2757975811673375e26b450"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_nav_interfaces/2.4.0-1"]
+commit = "aaeb33c7d909e721a89dfb025f72c3c4b701dc97"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_nav_interfaces/2.6.0-1"]
+commit = "b5fb2b5a3f61f3c83ef0bd5cee7421c2ff7d70bb"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_nav_interfaces/2.7.0-1"]
+commit = "6c581c751a40a736ec42addf3fb2a57f9df1ea6f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_nav_interfaces/2.8.0-1"]
+commit = "a8e3756f7ef48ce023e1a11f75890eea37ccf25f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_nav_interfaces/2.9.0-1"]
+commit = "8d4d07ff73c53b048e47e699532dae1707a90daf"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_navigation/2.2.1-2"]
+commit = "f421ef9b38cfc92ba697667925e749a09340d81e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_navigation/2.2.3-1"]
+commit = "d04e7680db02261c707d9fc424531fee048bd839"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_navigation/2.2.4-1"]
+commit = "0f22dd6697b85d2a9599e5c551807c815c1a6492"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_navigation/2.3.0-1"]
+commit = "3f9fa5db116774fe2e1083b05eff507647a64451"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_navigation/2.3.1-1"]
+commit = "be307e2198e606165a970888e1772d42ed64a2cc"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_navigation/2.4.0-1"]
+commit = "78b02cdf4800966c0cca0b740a43e3167c2e86d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_navigation/2.6.0-1"]
+commit = "d6850b6d095c983eec0b74b675f59286f92ab797"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_navigation/2.7.0-1"]
+commit = "b381da527adaa56359ec005ac3deddc92d182518"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_navigation/2.8.0-1"]
+commit = "ec0f7cf530ca14d5328d43301e595764849b1d0b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_navigation/2.9.0-1"]
+commit = "5d4301652265b82fe45689cf7ea8611e279ae12d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pf_localization/2.2.1-2"]
+commit = "6e2442d8d6ffab47001cce4a242421bffc6c109c"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pf_localization/2.2.3-1"]
+commit = "f8542767b9ddeb546e5688c2d511ae92d83dcc17"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pf_localization/2.2.4-1"]
+commit = "c1576ccf114cf09a98de911e063505dd40154f63"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pf_localization/2.3.0-1"]
+commit = "1378b01b74d8b116ff176e6affad66806b9be612"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pf_localization/2.3.1-1"]
+commit = "03bf9535d28a96d7bf7a050fb4d6d42b9270feec"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pf_localization/2.4.0-1"]
+commit = "11892f448c58ef54445bbd3bd6e71185ad11a9fe"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pf_localization/2.6.0-1"]
+commit = "06fb09af07bdc23519d943324ddd3e195bebc48f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pf_localization/2.7.0-1"]
+commit = "10896f255beabeb8bf26a36bc5041630a82f40ab"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pf_localization/2.8.0-1"]
+commit = "0d4bba5c0f3a25ae8137ae2df1dd4393ed6e09fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pf_localization/2.9.0-1"]
+commit = "d2c82a742193d59b7a057ea5aedf7f962cb90153"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pointcloud_pipeline/2.2.1-2"]
+commit = "f07b4eb52ed847cc053653c66eaf89dc4f592351"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pointcloud_pipeline/2.2.3-1"]
+commit = "4eeff20b20aa8426d9e3a6f1e018278981940483"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pointcloud_pipeline/2.2.4-1"]
+commit = "349d8da2dda88c822a693e6cadb95c21d9ce0adc"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pointcloud_pipeline/2.3.0-1"]
+commit = "dc0e84b22f281085a1ff81f7c7d7c23af9bfe6de"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pointcloud_pipeline/2.3.1-1"]
+commit = "627cbec434f928400d4ea950622a6509a8200aa4"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pointcloud_pipeline/2.4.0-1"]
+commit = "a54cac536f40c7e1ab8c80b7c6fea74d1a2ae5e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pointcloud_pipeline/2.6.0-1"]
+commit = "20de86fc2e3c009f7fff9fdaa59486f518da6397"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pointcloud_pipeline/2.7.0-1"]
+commit = "97ed023a0415f26559e88fb3842686f86bbd598c"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pointcloud_pipeline/2.8.0-1"]
+commit = "fcf9b0b919188ccf2e9d99eb89af247dfdbdca4b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_pointcloud_pipeline/2.9.0-1"]
+commit = "a7b8e39f6b808211c0f16ace94340231eec84ff9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_rawlog/2.2.1-2"]
+commit = "55f7b1f174a1e5e417deb66f4f773b6ab39e9e7f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_rawlog/2.2.3-1"]
+commit = "b7fa091333acf09a6326a6b660b38d7553b4f95d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_rawlog/2.2.4-1"]
+commit = "84342268a944583fe505335c18f84e226a512660"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_reactivenav2d/2.2.1-2"]
+commit = "e1ba38ffbf2987df5ec1e203705b8748c851e98f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_reactivenav2d/2.2.3-1"]
+commit = "bad18b8526e15f1bc9616d3e5b746ffaeab08e5e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_reactivenav2d/2.2.4-1"]
+commit = "d93f17dc365776c7f00e92bb3a880d3d93d2fbbf"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_reactivenav2d/2.3.0-1"]
+commit = "2acfb84edebc11c07baccd8fd7e015fe38ca9ad6"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_reactivenav2d/2.3.1-1"]
+commit = "e94199c24e8a52d19788f1a65ca0b5132e68b152"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_reactivenav2d/2.4.0-1"]
+commit = "a1c3882390a194572fa97fc3353bb9df09ab915f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_reactivenav2d/2.6.0-1"]
+commit = "2a252c9da790f9da2aefe5093148f4c6d16698bf"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_reactivenav2d/2.7.0-1"]
+commit = "9400a533dcc8b3602f0b86954a25eb060e6a6e38"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_reactivenav2d/2.8.0-1"]
+commit = "e0e7e81939f310d7ce8bca069c85cfd424e097ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_reactivenav2d/2.9.0-1"]
+commit = "ac56367f5400c20a469b79e769e808365bcec598"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tps_astar_planner/2.2.1-2"]
+commit = "20edb37a64929f2ba81a6117a5b109d266b2495e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tps_astar_planner/2.2.3-1"]
+commit = "b9cb4ea7ed74851ae78961796332d87c95b1f0fd"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tps_astar_planner/2.2.4-1"]
+commit = "c860c936c3e6bac53326575a852a81ce61e3f0f3"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tps_astar_planner/2.3.0-1"]
+commit = "1756431202e95ae3de966cda1bcfe9b996437eef"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tps_astar_planner/2.3.1-1"]
+commit = "db2a2794400178e14c509715d1651d5e1b5ec518"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tps_astar_planner/2.4.0-1"]
+commit = "b179b7e11b733137b1592e993604238e6edd9256"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tps_astar_planner/2.6.0-1"]
+commit = "b12a997548637bfdf24e44f3b81db434bb9fbbc8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tps_astar_planner/2.7.0-1"]
+commit = "5740a64d6846c04ec4c0d39b475551644421d79b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tps_astar_planner/2.8.0-1"]
+commit = "a741528425c16785d6dc371b94f7483cc85cd9fb"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tps_astar_planner/2.9.0-1"]
+commit = "83251d0aa53dea97308370a2fa8d3294cd03a996"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_trajectory_follower/2.6.0-1"]
+commit = "11d2ee83c9c62472224c05bad4371765e3e8da4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_trajectory_follower/2.7.0-1"]
+commit = "a211abe90780c917210228c47337341e736b11d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_trajectory_follower/2.8.0-1"]
+commit = "1678492f2bf6105a650e3a21c3ecc9729800a307"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_trajectory_follower/2.9.0-1"]
+commit = "d15c718e93d7cb9d50d93cef34c6d0b138bdadfb"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tutorials/2.2.1-2"]
+commit = "928a8db56d5b7608a0a889cd9ce3c17a2f41ac50"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tutorials/2.2.3-1"]
+commit = "36bee29af206a57cdbf67d7c6ac76e4d211df19b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tutorials/2.2.4-1"]
+commit = "0e098c626d55865f99796dbff7260097bec43de3"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tutorials/2.3.0-1"]
+commit = "785687bb28ece68556beb81f8699ca98f24e303f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tutorials/2.3.1-1"]
+commit = "b38789196736f84fdfb0e2d0b9da2e60f1c0a7a9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tutorials/2.4.0-1"]
+commit = "c4dcb15f01f5cd7cb5f3ee7da9d4fbcd39e5df63"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tutorials/2.6.0-1"]
+commit = "13ec84330c3f01177bbfe11d50f4f34c5253e922"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tutorials/2.7.0-1"]
+commit = "33972980cf364d963487edfc1e56aeb753fbd9f0"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tutorials/2.8.0-1"]
+commit = "d631800aeaf85060438d5f8eaa20bb178f5bc6fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/mrpt_tutorials/2.9.0-1"]
+commit = "6ebba24ac8570f68927e50c31dfdaae6f93e9061"
+seen = "2026-12-20"

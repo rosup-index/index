@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/nodl-release.git"
+
+[tags."release/rolling/ament_nodl/2.0.2-1"]
+commit = "433dc3eb6cb058e27b2023a5c5b9a6ea383f3432"
+seen = "2026-12-20"
+
+[tags."release/rolling/ament_nodl/2.0.3-1"]
+commit = "40e43f9a0c0edf14be7a2201f1e3b5ee568dc49a"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl/2.0.2-1"]
+commit = "c27b89e56f064c40e663636a42660332ce8fad4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl/2.0.3-1"]
+commit = "b86b9819951ae4aed7cd4fbd3c9563cc1d3ab622"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_common_interfaces/2.0.2-1"]
+commit = "08f26f9280fa7d543f713867928174128a5dd2e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_common_interfaces/2.0.3-1"]
+commit = "64bf927167cf3fdb6f184069ee4920434289d5b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_conformance/2.0.2-1"]
+commit = "dc09c397125ca1e4fb528e881a352be8323cb34a"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_conformance/2.0.3-1"]
+commit = "070e6a5e58b2e9076f755082d1fce5a025e7aec7"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_docgen/2.0.2-1"]
+commit = "d186cc7bfa664d847fe3c961828eae6c32aed585"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_docgen/2.0.3-1"]
+commit = "9a7e03bc6306123770f358851e4b555ad9249aea"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_generator_cpp/2.0.2-1"]
+commit = "649ff12da677a88bb60820325acd16b1c64f810b"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_generator_cpp/2.0.3-1"]
+commit = "e774eb1c6530316b9c0f6b410a65e00d8354c22b"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_observe/2.0.2-1"]
+commit = "12953ebf92da344787b257007f3357b5460f2555"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_observe/2.0.3-1"]
+commit = "45f58f2f8bb24b1dbb523697394f81be0599b4df"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_python/0.1.0-2"]
+commit = "5f95b8770df73e49f6bedc70225831dc443f78eb"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_python/0.3.1-1"]
+commit = "0c0959167d6ccaed2283c69159d1bb1d38115ee4"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_python/0.3.1-2"]
+commit = "8f138c921050429998a5c444412dbf54f7d5f080"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_python/0.3.1-3"]
+commit = "6a2a7c99f26605df924e83deef3ed92d4dda6ffe"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_python/0.3.1-4"]
+commit = "b699bd8f49e8cd26b642940300bdecdc79a5a2c7"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_python/0.3.1-5"]
+commit = "77d7fe9b324fd5f6786089fe9183a2daac1c452f"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_schema/2.0.2-1"]
+commit = "a0757f24d21da4d0174c590816c44ba4fe65f907"
+seen = "2026-12-20"
+
+[tags."release/rolling/nodl_schema/2.0.3-1"]
+commit = "b2083e66bdcd74dd080c2391206a19f4ef48d067"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2nodl/0.1.0-2"]
+commit = "914596b210efbc1d0ef3417407036790cc924fc3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2nodl/0.3.1-1"]
+commit = "91931a68c6f78bea2a07cced904531196f5fbf29"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2nodl/0.3.1-2"]
+commit = "c82aba01a6bc94c05ea16982ab6fb43c7b40a0fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2nodl/0.3.1-3"]
+commit = "f1ca9d4cd93fc031693427dbc0f271f32b6726a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2nodl/0.3.1-4"]
+commit = "e7ccd416d4eae2bb0408574b5bf305bbb730a9e2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2nodl/0.3.1-5"]
+commit = "2679a9a8576b1a19e2959239ab15a56d9d528a53"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2nodl/2.0.2-1"]
+commit = "9d8d126129538a02407a89a5cd1380cf1baee57a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ros2nodl/2.0.3-1"]
+commit = "a95634ce29798385ecdb4a7cc9f2bb95dc3725b4"
+seen = "2026-12-20"

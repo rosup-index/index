@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/grid_map-release.git"
+
+[tags."release/humble/grid_map/2.0.0-1"]
+commit = "9c1ea34ea38a73c47279277bd6cedbbb32893497"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map/2.0.1-1"]
+commit = "b679e148ed8eb0ed91236579e2260f5b21635b99"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_cmake_helpers/2.0.0-1"]
+commit = "f1f8c547f0b1cb9aeb50e8b9b43168b76d45b208"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_cmake_helpers/2.0.1-1"]
+commit = "a1008e6cb821ff1c651eb3795c6ef582b768b3a1"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_core/2.0.0-1"]
+commit = "273a92a5cb488aa723dd82352d011d4c8702a090"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_core/2.0.1-1"]
+commit = "412d2d8c583331aee30b78a50853d7d6757bc3c1"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_costmap_2d/2.0.0-1"]
+commit = "a302bf64183dc130fe669a18d24b89a99bb5b033"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_costmap_2d/2.0.1-1"]
+commit = "752a4b61a850df2f674449a25fe9406fc75143a4"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_cv/2.0.0-1"]
+commit = "2c235251fc87a70d3b2e91c70a2c679cd6bcde48"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_cv/2.0.1-1"]
+commit = "b5bc4afaf9e8efcfbd9a589be38697f50c34c1e0"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_demos/2.0.0-1"]
+commit = "5e32652f29617cf63c9ed26d43bfaadee92a2364"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_demos/2.0.1-1"]
+commit = "d54e4ca82d960b980f81e5d7b0cb80d4474e549a"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_filters/2.0.0-1"]
+commit = "6d182651e54752bd7328e659b65d77a410b084f8"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_filters/2.0.1-1"]
+commit = "c0a975d996ba945f90ef7974a743d5fe1d503fe5"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_loader/2.0.0-1"]
+commit = "00f897848b122523aad09b8c55942f91374d40f1"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_loader/2.0.1-1"]
+commit = "b8a520f0962c66d82374f09e40fa1b6c392b4833"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_msgs/2.0.0-1"]
+commit = "8329a3daa12ecb2905f12514b50e2d8effbecee9"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_msgs/2.0.1-1"]
+commit = "008eff2d557ad22aa3b22e93bb0e635eedcf2027"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_octomap/2.0.0-1"]
+commit = "c079e3ef5ca99c0814990afbc569128c079c7f1d"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_octomap/2.0.1-1"]
+commit = "8bf24e5a1695b47733682e1294e140cab1d8ee70"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_pcl/2.0.0-1"]
+commit = "eebe7f87183ae900ca424235b28714c6c0223f93"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_pcl/2.0.1-1"]
+commit = "192e81a0d8600e2c9b64c700372ed84a583dbf84"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_ros/2.0.0-1"]
+commit = "3944da3ed2ddb58b795eb89a13e10a879de99039"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_ros/2.0.1-1"]
+commit = "52dd7d12ce7d22283cf8cc8fbf7b9b69c77b97e2"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_rviz_plugin/2.0.0-1"]
+commit = "ac4adfc89899ca73bdc22c90b0771a363ecf01b4"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_rviz_plugin/2.0.1-1"]
+commit = "ff2c25d6598b534e3c0c95ee1dba147b3f22db5c"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_sdf/2.0.0-1"]
+commit = "cebad462ccfc54949dca6a3d7a1e081d76e5adca"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_sdf/2.0.1-1"]
+commit = "f7b980253f874b202a586f7931a8a8289a86f844"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_visualization/2.0.0-1"]
+commit = "73256b79cea5c2f6f2e7ca87b79e11bbf6373731"
+seen = "2026-12-20"
+
+[tags."release/humble/grid_map_visualization/2.0.1-1"]
+commit = "e29e7b262d6948f003fee712fd6a488ad09cc60b"
+seen = "2026-12-20"

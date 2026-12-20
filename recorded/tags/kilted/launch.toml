@@ -1,0 +1,289 @@
+url = "https://github.com/ros2-gbp/launch-release.git"
+
+[tags."release/kilted/launch/3.8.1-2"]
+commit = "f8fc91be7b977f11c55c6c694bb9dd922de48cf4"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.10-1"]
+commit = "fd860870fe0c3c86f44d6a678c67d8c1cf579774"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.2-1"]
+commit = "ff7ccc0f2606d170c24d890cca7c84050cc044a3"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.3-1"]
+commit = "0f235a0ea02ee16c59c131922f389b057c55a315"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.4-1"]
+commit = "dd9ac15e09b46b4fdba095f6c7c3ddf91d4c5ada"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.5-1"]
+commit = "39643a60f8af2a685c2975d477c900d174134594"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.5-2"]
+commit = "017440b2b8e22eafaeed798cc7407ad5fd133344"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.5-3"]
+commit = "a6827f703a6ef0dd5357bd08f4cbd13220615dfa"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.6-1"]
+commit = "dea7fa9c4585d91a5d7868c1eea38c0ba40daa96"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.7-1"]
+commit = "7fccf6d7278ee87d9340dc522bee009fd0d1880b"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.8-1"]
+commit = "b2743d30cf88e35edfb28f2c7035042dbded78d2"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch/3.8.9-1"]
+commit = "e1e939afcbce5e291d501f63f173a9d6dacdf68f"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.1-2"]
+commit = "32ffbc39210270c641bab69b6958dc20eff101e4"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.10-1"]
+commit = "bca168e64177f98451553711c68d7a5e8890536b"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.2-1"]
+commit = "b622976c82260020e2de7d2b49c5207313e0e874"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.3-1"]
+commit = "cfd96d8698e37dbdc02d1d98957f2994f38e0be6"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.4-1"]
+commit = "cfb2cd22dd2eceac4b9f71f988aabe9adbcb57a9"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.5-1"]
+commit = "5f7e229dec44d15261c6a4f3cc3c02834217d144"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.5-2"]
+commit = "750a7385b41af14886ed1d2043dc87e72b82f875"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.5-3"]
+commit = "34aac2125d1f61c48731ca036e5a03fe87eccc2a"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.6-1"]
+commit = "8276b9509d2cdeeaf1b70300a2ce4c22dc8621ff"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.7-1"]
+commit = "33aa46edf97d4d14eceebcddea066dde45e2471a"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.8-1"]
+commit = "da4d7e5d6ff2590bd3113a89f602f9dcb5546c0e"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_pytest/3.8.9-1"]
+commit = "14b78f4fa76fe6fee1caad0f1f56e795926c971d"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.1-2"]
+commit = "e800de77caaee8d82691e41d29b21287fefd1bde"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.10-1"]
+commit = "96e6748b830d65f599038b3929c5943947560698"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.2-1"]
+commit = "238ff87ed251e1617c05024065ab26ffa75d7f18"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.3-1"]
+commit = "57ba5afe9eec0cf66f84d36bc9a1c38044f18aa9"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.4-1"]
+commit = "e1c9c1b237e465ce57f5f1322f86d5bbfe34bb48"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.5-1"]
+commit = "91e3cecdce231e46d7c4dac74a5164e32f60ecd2"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.5-2"]
+commit = "82ca7e544be0b51c762d63ca64e974114740e79f"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.5-3"]
+commit = "02c583811e75c0bbc5a4f4684758ae125f4a5e77"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.6-1"]
+commit = "5ed7784b32468878b5bdf81a5c0b6af438eea98a"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.7-1"]
+commit = "b28c38f255e72b74c6067f38149b19313a87c004"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.8-1"]
+commit = "3a179db797bfa499c3785333fd3b94c03d864df3"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing/3.8.9-1"]
+commit = "01581ee5d82ce31c553e1a1b5611b16bf53a750a"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.1-2"]
+commit = "bc3df5ae665d0e0ca04d8665d6b1174d153e9804"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.10-1"]
+commit = "61fd8a075d2cd6b0ff927e80ee2ca34e76036834"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.2-1"]
+commit = "113733ddec152b25da69729c1779013fe4eb8214"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.3-1"]
+commit = "38b3e329847719636dea05fcad4129c747e05c8b"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.4-1"]
+commit = "f4b1c67f526162be3a1378cff73c03cd8c33ed79"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.5-1"]
+commit = "0632d6b453dcf226464b16be8f41332f82200f45"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.5-2"]
+commit = "3ef5dfd68335bdf6497558e3a350d6dd350efe04"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.5-3"]
+commit = "f2c1aeb4953726d9e4186060f8340e1f526fe5ff"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.6-1"]
+commit = "73b12dc5126780f3047cb58886909a6eff3eb834"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.7-1"]
+commit = "37ce7673e8a60588b5fa4bd497c895a630c8bff9"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.8-1"]
+commit = "b1abc71af3daadc0f7c63818c2cde4bae165861a"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_ament_cmake/3.8.9-1"]
+commit = "b25f710b368ac75aac9fac34bb255f7a22f0b38e"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.1-2"]
+commit = "2fb62c4a7d1390ccf527105a25ec5678abb20675"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.10-1"]
+commit = "ddf2fcf9e07851d33541297b2f0a609b31c398ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.2-1"]
+commit = "dda76f5a7b2c304d4c0c53a94c26e6b384bf6dfe"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.3-1"]
+commit = "02ece2dc332598fecf001409c7f9c14bb8cdfdfb"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.4-1"]
+commit = "32982655c3cc9fba10b31ebc7551085d82581ba0"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.5-1"]
+commit = "3b56fdf251e329cb66db2dea661cbcd21ed7fc90"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.5-2"]
+commit = "aee75527612fe8c3332f705142a96adbb4bd9437"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.5-3"]
+commit = "79e13e864d5d7f0b079f5218f56e94286a2a114e"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.6-1"]
+commit = "429400dac6a914b825b6058fb300f4db0dd718ad"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.7-1"]
+commit = "d220e2ef0f791da87ceec51a6d48cb0b58eed79f"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.8-1"]
+commit = "a211e9ef66e186271c060047dda399b62406ce7d"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_xml/3.8.9-1"]
+commit = "28aa26de8867dcbd09d3ecdfef00f1d7a9e90238"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.1-2"]
+commit = "e65914b5d0996aceaefdfaa39f238c1c081a0a72"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.10-1"]
+commit = "97467de645f7401837b8b41d028101df99e7f83d"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.2-1"]
+commit = "3d579f55628095d51b3da65d0aa08854669b87e6"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.3-1"]
+commit = "175bda48da424b9fd9ea9fec9ef43c90759307ff"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.4-1"]
+commit = "aeff5afa40b5c11ceb9b42a8e5a40fcceb978af7"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.5-1"]
+commit = "53117a98a57e5cfab16efb724286d46bd1fe350b"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.5-2"]
+commit = "b49973c8f9a86f1821b02d3200ac1a7060fd3775"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.5-3"]
+commit = "d1d70e4534df2ad76fe21565f550bc47ef53b6b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.6-1"]
+commit = "f53d7e1b668a018a29d6d8bea9d7714b59e43adb"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.7-1"]
+commit = "1955f510d14d63a086341016abdd79abffcc3e45"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.8-1"]
+commit = "a0050533863516b45817029b9c7c270ff89297f7"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_yaml/3.8.9-1"]
+commit = "2b6e209b3bf1a4d553353f3905593aea13602df9"
+seen = "2026-12-20"

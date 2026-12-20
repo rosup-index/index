@@ -1,0 +1,25 @@
+url = "https://github.com/clearpath-gbp/ewellix_lift_common-release.git"
+
+[tags."release/humble/ewellix_description/0.1.1-1"]
+commit = "91d239c4587c1bcd2aea434512a7be498450947b"
+seen = "2026-12-20"
+
+[tags."release/humble/ewellix_interfaces/0.1.1-1"]
+commit = "4c449b25efd1b9cab9c6f66d9f4fddfa39dd212f"
+seen = "2026-12-20"
+
+[tags."release/humble/ewellix_lift_common/0.1.1-1"]
+commit = "ae7a9de6a05a41a42527fb311570b7e9dbaebe1e"
+seen = "2026-12-20"
+
+[tags."release/humble/ewellix_moveit_config/0.1.1-1"]
+commit = "cff5736477e3a9c11f07542d7a196ccd4a7d6edf"
+seen = "2026-12-20"
+
+[tags."release/humble/ewellix_sim/0.1.1-1"]
+commit = "1a19171496aaf1822a2e6eda6b5f5052f59ad933"
+seen = "2026-12-20"
+
+[tags."release/humble/ewellix_viz/0.1.1-1"]
+commit = "b67cae28fdc853e68a57408a4b6b338dd5f9d027"
+seen = "2026-12-20"

@@ -1,0 +1,321 @@
+url = "https://github.com/ros2-gbp/turtlebot3-release.git"
+
+[tags."release/jazzy/turtlebot3/2.2.8-1"]
+commit = "b8dc75055d28ab7150d6853e1042e7bb532e0a69"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3/2.2.9-1"]
+commit = "ab75235a98c1169ad8c33ff454cecbea7de63cab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3/2.3.1-1"]
+commit = "abd40211e34d94a96aaa3c0de361e5df21df0ce2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3/2.3.2-1"]
+commit = "4e600b045005822425dc5fefee0172d68f60e104"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3/2.3.3-1"]
+commit = "90edeaa3cdc7f9dff51e9d945fcdd9efe8d162b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3/2.3.4-1"]
+commit = "b3d97d26dd8eb829b9513902805459849cccbaf0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3/2.3.6-1"]
+commit = "7548fa2578b4ac340d5efecd61729917f2a7d6d6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3/2.3.7-1"]
+commit = "8f255795ddc90fd25cd9e2e18579398c091795d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3/2.4.0-1"]
+commit = "1f2feacdbebe8bff4a620b44a1d3b7509505c749"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3/2.4.1-1"]
+commit = "67fcbe4a3b1e2d488e2d2d0b411ef815fedac87b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_bringup/2.2.8-1"]
+commit = "4944f3d86bb5153f1c8bf2120e07630550fc7eb0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_bringup/2.2.9-1"]
+commit = "16fe580064e96e566c4ae0261b8370757f65bdfe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_bringup/2.3.1-1"]
+commit = "9a8cecbce81629cc0dbecb01bee69810f372b527"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_bringup/2.3.2-1"]
+commit = "a4742b3a4a21661a2c81870c0a3cd531f17173d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_bringup/2.3.3-1"]
+commit = "dfcd2a26f4eeced96fc5b4c686599756e07e9a14"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_bringup/2.3.4-1"]
+commit = "af72bf0d35fbd08dc94b8e8c041635513f69d64e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_bringup/2.3.6-1"]
+commit = "3c52079103a0421dd8fa01f8926af6509cbcf671"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_bringup/2.3.7-1"]
+commit = "89c449e9c6ad8c617ad608c4a20b8f3642c04adb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_bringup/2.4.0-1"]
+commit = "59b79208b4beb9c942faa0faed810370b19590d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_bringup/2.4.1-1"]
+commit = "ddfe334e490035aa5a4a3a972b51812e725f32a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_cartographer/2.2.8-1"]
+commit = "f7c388e1e42e201c370a3eeff1922566151bcaf3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_cartographer/2.2.9-1"]
+commit = "669f7a053cab1e81987c61a1f168ffab0a5f5690"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_cartographer/2.3.1-1"]
+commit = "500ce74971730bd8f99fa12af16b3efc2e8ae50a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_cartographer/2.3.2-1"]
+commit = "5033b7b593319187b875ee1c050b41ca7a9277fe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_cartographer/2.3.3-1"]
+commit = "41a5976ea387149e18bf7fe7b6ccacc66a3473e9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_cartographer/2.3.4-1"]
+commit = "6a9c749aebb048fed1f2f79e4a354572b968b81f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_cartographer/2.3.6-1"]
+commit = "032bdc52b5c2a38c497a8b550092c87abbb853b4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_cartographer/2.3.7-1"]
+commit = "e8801f41e049d6854cdc966864929d67c7aea449"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_cartographer/2.4.0-1"]
+commit = "8ab592a022140272aa57db2d08098f36c4e6459c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_cartographer/2.4.1-1"]
+commit = "0de5cfcebbfc3d2a7833709181939ad39afdaeb3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_description/2.2.8-1"]
+commit = "bb11319e53a8a0394e21407b6a8b0a35de43bb13"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_description/2.2.9-1"]
+commit = "d599059aeff7fea19e9b625ed7da94565c50cfa6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_description/2.3.1-1"]
+commit = "efe4f895bae2b3be2cbe39ecb34a635da2988cd8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_description/2.3.2-1"]
+commit = "03aaeedab4bb977e504dcdff945b795073603d43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_description/2.3.3-1"]
+commit = "21eb1b75d6675b5f481827e6f7c2cbd7d09aac4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_description/2.3.4-1"]
+commit = "9d5773a0503da1b8f2cb7f2410addc30f50c5bc2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_description/2.3.6-1"]
+commit = "2cc6071a8a73745879392059c575b2237f5eb9c3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_description/2.3.7-1"]
+commit = "8b5d16af2424a55c0195b8fad5a605db6a1ce8d7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_description/2.4.0-1"]
+commit = "074a4f59f2f55da88e20df1e69b9d0f21c8b2490"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_description/2.4.1-1"]
+commit = "35878b5e47ee28db70475d57be876efb5e398f47"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_example/2.2.8-1"]
+commit = "24b4b6f56e466c6ce7d591e9cdc9fb5ae4133bf6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_example/2.2.9-1"]
+commit = "4519a4596083090288b2c916050967a7ad3988b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_example/2.3.1-1"]
+commit = "8c76e47cd63a35225c606a6a533e8093c2a3be4b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_example/2.3.2-1"]
+commit = "a9a566a8d9bb2620c09055a9c3c655b6bd5d1516"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_example/2.3.3-1"]
+commit = "3680413018374a32d7c2b916442afb805124e552"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_example/2.3.4-1"]
+commit = "eb397da8f186f4fd208990f130fee3212e6f3c6c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_example/2.3.6-1"]
+commit = "dce44027dff91f79439387eb2b143f48a0b6a246"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_example/2.3.7-1"]
+commit = "919fdace20de8122175473268ffaa12d9c6688c7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_example/2.4.0-1"]
+commit = "60d94d8919c586d418410ba3e64129d91deef863"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_example/2.4.1-1"]
+commit = "30fe27f80105408f6c6a1eb08e2c388c96fb19ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_navigation2/2.2.8-1"]
+commit = "737730648ea91099c4162264b6461eb519db5de2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_navigation2/2.2.9-1"]
+commit = "c8cfce6b9e72fc3380a7e28464a52440a2471ea7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_navigation2/2.3.1-1"]
+commit = "d27743df3568b91347d21e679ec4cd4cb54426ef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_navigation2/2.3.2-1"]
+commit = "3abcacdcf1b78bc33be8c07e288b8eab9683dc5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_navigation2/2.3.3-1"]
+commit = "d5bc0bab7689758bf7ae4ab25ab8dd64982f560d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_navigation2/2.3.4-1"]
+commit = "5061795d26224ba05548156d9a375a627f06f117"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_navigation2/2.3.6-1"]
+commit = "ab92349c98be4ac8c5a2dea5764ca9110d7725f4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_navigation2/2.3.7-1"]
+commit = "ee10e39fd694be4a673f24c6ed7196caf5d2a5d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_navigation2/2.4.0-1"]
+commit = "78a6dd2b9a233b067235f8710fae2082a331c9ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_navigation2/2.4.1-1"]
+commit = "a9009a16407a1f86951066b3c0080b2c910c453f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_node/2.2.8-1"]
+commit = "b00dcce002e1b7fca29121c20ea62f7e7582bdd4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_node/2.2.9-1"]
+commit = "ec3b08cd351c47eaf0a98980131a23a2b6aacdb3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_node/2.3.1-1"]
+commit = "d681fdc627caf0387fa8b6f944be29f2a2f8ecf1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_node/2.3.2-1"]
+commit = "fda2e4c79aa8d63f9c60f1ed0bef29cafa423dd0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_node/2.3.3-1"]
+commit = "afd28a482c216ccf6ee7fb9220eba6be0e7b6341"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_node/2.3.4-1"]
+commit = "3c9bf6f6c40384ae9176a98f72e7b2adac776551"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_node/2.3.6-1"]
+commit = "73b67a5df543e3297eb561f30ea6c2eebee75731"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_node/2.3.7-1"]
+commit = "d525da9af9930dd970cd8106aa0854a1c0873395"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_node/2.4.0-1"]
+commit = "873bd4c4f5528719acb4252fba7a4786df6b3f2d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_node/2.4.1-1"]
+commit = "6d2d5ccba90a26602e10041fab65e0af08418e87"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_teleop/2.2.8-1"]
+commit = "edc3e66508af6f9779ed0179ea7dc3c77cfb4d3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_teleop/2.2.9-1"]
+commit = "946bed07a470ed097283d9a693f8982af02eceed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_teleop/2.3.1-1"]
+commit = "2c0d5a821c346eabd2f7dc97bc031bcb905db61e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_teleop/2.3.2-1"]
+commit = "71d547290035e20ef0cc974f3d3455e621868081"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_teleop/2.3.3-1"]
+commit = "424ff17a0e08eff838e16238c8d191431997df43"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_teleop/2.3.4-1"]
+commit = "1ca67224f714c66a34cc4070019c94f4e380cc18"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_teleop/2.3.6-1"]
+commit = "97cf56067f951b2b4a3ee7e351a50b2bb2170635"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_teleop/2.3.7-1"]
+commit = "c43b54ef734d4be084fe085735e0a40518a8d8a6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_teleop/2.4.0-1"]
+commit = "78bfdf9f77e68f66d2613882ecf60e9f9ddefb17"
+seen = "2026-12-20"
+
+[tags."release/jazzy/turtlebot3_teleop/2.4.1-1"]
+commit = "3fccab2e86c08950c85d01315d0390d96f1366a4"
+seen = "2026-12-20"

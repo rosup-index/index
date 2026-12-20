@@ -1,0 +1,145 @@
+url = "https://github.com/ros2-gbp/diagnostics-release.git"
+
+[tags."release/kilted/diagnostic_aggregator/4.3.4-1"]
+commit = "4316f0126f0828625c8a7da7f8553a447dceaa35"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_aggregator/4.3.4-2"]
+commit = "65446f208502264eb9ea2cf69fa0f78f52a31857"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_aggregator/4.3.5-1"]
+commit = "deddd588016e4de3fff23b9987cde613f4d25716"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_aggregator/4.3.6-1"]
+commit = "7dc7b4d3be08ba64fbf7ff19d3c6d3dafc956fa3"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_aggregator/4.3.7-1"]
+commit = "037ad3bee5873ce5626b34df79f11a1743282b29"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_aggregator/4.4.3-2"]
+commit = "7d72aa43521129e0d11063dd1590b23241558c90"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_common_diagnostics/4.3.4-1"]
+commit = "b09f4e3be0e98192172924b28915628bad7b95e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_common_diagnostics/4.3.4-2"]
+commit = "ef773d212c2888dee45e594886f8fb07fe90680b"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_common_diagnostics/4.3.5-1"]
+commit = "3669b2610c099d8810e8aedf352bd680314f22e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_common_diagnostics/4.3.6-1"]
+commit = "6a0fd857464767390e6276c8fcacdab8e7f30c09"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_common_diagnostics/4.3.7-1"]
+commit = "7a377ade9cb7e70dbe9c67c84c0b04005e16bf21"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_common_diagnostics/4.4.3-2"]
+commit = "cf6fd4efa31fb024b0abd6be66f120ad8d903ecd"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_remote_logging/4.3.4-1"]
+commit = "b3677295dc5fb49e525f3206bb710970ab3a1b2d"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_remote_logging/4.3.4-2"]
+commit = "aebc055ade7c8be3882594f1b8ba71945d5c9acc"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_remote_logging/4.3.5-1"]
+commit = "883ef53b6e83b36acc5fc8de2377b40375c45685"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_remote_logging/4.3.6-1"]
+commit = "0903ff6f96dea065d9f9d4c79f0357c08c2e17fb"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_remote_logging/4.3.7-1"]
+commit = "5a126bbed6306afd2d7bf86535ddd65a7a9858b5"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_remote_logging/4.4.3-2"]
+commit = "29746dd78430892fc8702e69d1e7c9d0faf279a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_updater/4.3.4-1"]
+commit = "9664da38d18b7a3b9be488179414bb2cd6037c12"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_updater/4.3.4-2"]
+commit = "c93f14791f6a2031e283bbfbcdf27a12ebfed28a"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_updater/4.3.5-1"]
+commit = "e104bcb6348d10424f1193d0442179c3838ceb5a"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_updater/4.3.6-1"]
+commit = "4c4bc8c084c2b9d348c2108f5ee80fb3cc032189"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_updater/4.3.7-1"]
+commit = "240780f9d301660db10cf24a9223042516f884db"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostic_updater/4.4.3-2"]
+commit = "47dfc9e8c6e0b62a0f90882fec48c91ce3696ad3"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostics/4.3.4-1"]
+commit = "c90658d8f0f14d9850d6559db80e51f2ef984e71"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostics/4.3.4-2"]
+commit = "55635ba5b1019efd7b253ad63395dce3bba7ba5a"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostics/4.3.5-1"]
+commit = "c69e6bafb5d9893818aec7bfa78389acd2c6dac5"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostics/4.3.6-1"]
+commit = "6093ebbae3434c38785d4bebe588df161d4d5927"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostics/4.3.7-1"]
+commit = "a682909db7622dd693e74b2992b89f588f816402"
+seen = "2026-12-20"
+
+[tags."release/kilted/diagnostics/4.4.3-2"]
+commit = "de996b996b58211cf32ad96162ba567b5a930423"
+seen = "2026-12-20"
+
+[tags."release/kilted/self_test/4.3.4-1"]
+commit = "e98ee4aeb8797f4d940612f3dce3413956b0fb41"
+seen = "2026-12-20"
+
+[tags."release/kilted/self_test/4.3.4-2"]
+commit = "c8f7cf82dd9dba82848f1ed17a5d217df97bcb24"
+seen = "2026-12-20"
+
+[tags."release/kilted/self_test/4.3.5-1"]
+commit = "fd742806aed091815e2fb42c830ffb27a1ee445c"
+seen = "2026-12-20"
+
+[tags."release/kilted/self_test/4.3.6-1"]
+commit = "1d661d1e14bef7df070dec31dc3943cef889653e"
+seen = "2026-12-20"
+
+[tags."release/kilted/self_test/4.3.7-1"]
+commit = "d026c8d453d26235b200dab6faa50af522dc8754"
+seen = "2026-12-20"
+
+[tags."release/kilted/self_test/4.4.3-2"]
+commit = "55b8a76a0e234f8bb190176309ff1a418a94baee"
+seen = "2026-12-20"

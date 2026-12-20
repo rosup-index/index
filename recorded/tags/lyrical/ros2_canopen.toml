@@ -1,0 +1,105 @@
+url = "https://github.com/ros2-gbp/ros2_canopen-release.git"
+
+[tags."release/lyrical/canopen/0.3.2-3"]
+commit = "ce8a1d69aea5bb5dfcaae9f7e90b0c6598949e77"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen/0.3.4-1"]
+commit = "ea4d3edf7c40517d12b25364235502fc484c3c1c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_402_driver/0.3.2-3"]
+commit = "46cdfa0c3c3ca2c2a604aa2acba083f5a154caf2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_402_driver/0.3.4-1"]
+commit = "5d97bd65b46a6bcc8a208a258977ed2f150146b4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_base_driver/0.3.2-3"]
+commit = "45a48572aaa6006f1b3f7be94f0377b8eab9b1d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_base_driver/0.3.4-1"]
+commit = "1e4edc57296687e7d767295e31c7ba7d26f7b8ec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_core/0.3.2-3"]
+commit = "c1b6e59ff9c820e989c34945071fde8bea01328f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_core/0.3.4-1"]
+commit = "a8e31b2c24f7d0ef054cd19bf277fa7717949054"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_fake_slaves/0.3.2-3"]
+commit = "530899423364ae1189b4811d6124b79af0efdfb0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_fake_slaves/0.3.4-1"]
+commit = "caba2d44641f2a2e6285cd17a437580bb90d2dff"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_interfaces/0.3.2-3"]
+commit = "76dcfa7a5e852d3ccb7a1fe36fc8574f26597b01"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_interfaces/0.3.4-1"]
+commit = "27a79120e19a7c9e2965e432039a77df6cd452db"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_master_driver/0.3.2-3"]
+commit = "54dd7a2291b16786fb3c139f46d728c650314cdf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_master_driver/0.3.4-1"]
+commit = "d5f7fce2612194da3cd4bba399a69c03886270eb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_proxy_driver/0.3.2-3"]
+commit = "4a35b014a70a7bdd122fd5b2e76291765f33264d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_proxy_driver/0.3.4-1"]
+commit = "796728cf3ebd63c6d85d5a95ed5b3873d91c8086"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_ros2_control/0.3.2-3"]
+commit = "d8ca3ab5c73907699ee7da63eb7c819b7041a07b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_ros2_control/0.3.4-1"]
+commit = "42029baf3b9b979eac0995c3878d4fe171bb84fd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_ros2_controllers/0.3.2-3"]
+commit = "2ff24d8245148b6c5aa7c43eab2fd00e89fbb04b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_ros2_controllers/0.3.4-1"]
+commit = "1139e12bd6717319a3c7cb73a866e85be2087e80"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_tests/0.3.2-3"]
+commit = "6fd0a044616433319be7ef272578536d239b2e50"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_tests/0.3.4-1"]
+commit = "c2f3a9b56e8683cfd661fae03ad9ac3a6d67c3ce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_utils/0.3.2-3"]
+commit = "d6385cb6dadab35772ab45d84b2fa086f4bc877a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/canopen_utils/0.3.4-1"]
+commit = "94dfdae6e2a4104b0b8a53e5599861284613dac5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lely_core_libraries/0.3.2-3"]
+commit = "ffa065e420e669ca86141616e3f5bf609f60b1c8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/lely_core_libraries/0.3.4-1"]
+commit = "1fed573e3a707d9117150ebb40386127097812c2"
+seen = "2026-12-20"

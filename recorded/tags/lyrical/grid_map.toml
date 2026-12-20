@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/grid_map-release.git"
+
+[tags."release/lyrical/grid_map/2.5.0-1"]
+commit = "a5a5dd45ad9f8f75ff78a5dfc0a2f8a20b50370a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map/2.5.1-1"]
+commit = "5d394ccdf4a39cde7f67fc7be41ea9c1b0fb38ce"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_cmake_helpers/2.5.0-1"]
+commit = "eb0d938c3ea011947ac395b8233608e8232b8983"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_cmake_helpers/2.5.1-1"]
+commit = "33ba66686eb2d291b3b5022b0d2b9f345027080e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_core/2.5.0-1"]
+commit = "bea9b0253b41dc1147c2f7684366877a83c983b7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_core/2.5.1-1"]
+commit = "a9ff4d43a97518abfeeb33d67cd09b5afdc98c04"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_costmap_2d/2.5.0-1"]
+commit = "1daf431b9dd28bfb323ebfd8402d67b1fce92104"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_costmap_2d/2.5.1-1"]
+commit = "647f24d4e0845029cd87a4eb1f3cb02842b8846a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_cv/2.5.0-1"]
+commit = "749aa26c5935d9ba2a8f754a5238851a2fa57bea"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_cv/2.5.1-1"]
+commit = "29f83fd669cd1774ab50ef518868efc1552f74cf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_demos/2.5.0-1"]
+commit = "f6e97694453fe228accb252efdd17bc7df03e6bd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_demos/2.5.1-1"]
+commit = "e8e6904e754dc4efc9359faeb736f60e78083791"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_filters/2.5.0-1"]
+commit = "e0f7adab8aba078e1b571a7f95938af705a721cb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_filters/2.5.1-1"]
+commit = "b9b16c133da0a9fb66c3125490388a1f82042bef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_loader/2.5.0-1"]
+commit = "e021171e215cbb026f7a5ecb99292a8a0c544e97"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_loader/2.5.1-1"]
+commit = "c533fe1b9ee23c03121bd1a8b8bc9d7b3214ec95"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_msgs/2.5.0-1"]
+commit = "be657e1779dd1d75e286b484ee6ca0fa54dd6f1a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_msgs/2.5.1-1"]
+commit = "f4be2fdd74ce156ac2285445fe42f69e7b9c0f28"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_octomap/2.5.0-1"]
+commit = "78700552d8b97666ae564f9e8832fc09ee61f2ca"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_octomap/2.5.1-1"]
+commit = "575e7dc39be53d9c683321a225c2e60baaf0198f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_pcl/2.5.0-1"]
+commit = "421fddd54fab76c7c90b464bb885ed86f15c64a1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_pcl/2.5.1-1"]
+commit = "97a40e66fd6e3082086bc6fc973b1782ffbc0e34"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_ros/2.5.0-1"]
+commit = "e40a92a2776a12d6df2fd532c6419d106495f70c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_ros/2.5.1-1"]
+commit = "ae7cd6dfa0ce94f1b7aa727f869a0b667fff525d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_rviz_plugin/2.5.0-1"]
+commit = "46eb2fff463426e77982f5fc9658cbb680fc43ef"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_rviz_plugin/2.5.1-1"]
+commit = "37d30a7a096c5baa4a2be68f1289af9a9b083bdf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_sdf/2.5.0-1"]
+commit = "63be23fb8c375530e7dd3282b7f9ee2137566b2b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_sdf/2.5.1-1"]
+commit = "4fb0f1f8545682f3fde5f88826ef02f67ec4495e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_visualization/2.5.0-1"]
+commit = "f44595c987e990a26172365297a27c98e6d5ad34"
+seen = "2026-12-20"
+
+[tags."release/lyrical/grid_map_visualization/2.5.1-1"]
+commit = "941f26174486b10b82610cf3bd85856bd6b841f9"
+seen = "2026-12-20"

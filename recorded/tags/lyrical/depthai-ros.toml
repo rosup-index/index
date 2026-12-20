@@ -1,0 +1,57 @@
+url = "https://github.com/luxonis/depthai-ros-release.git"
+
+[tags."release/lyrical/depthai-ros/3.4.0-1"]
+commit = "1ef171d098e2f84f707b104ce2027bf8425d0615"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai-ros/3.5.0-1"]
+commit = "a2889efe746194df20af0db3e20956138008c621"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_bridge/3.4.0-1"]
+commit = "fd8e0fa7ce95ae0feb331146d3caf073eeb17aec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_bridge/3.5.0-1"]
+commit = "5f7c7b30cbee5d9d85bb3f47dd7c931c9b5ca5b4"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_descriptions/3.4.0-1"]
+commit = "4eb5b8998be10d49d48b01d59cbc19623c418086"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_descriptions/3.5.0-1"]
+commit = "1f2ec6cef6ca14bca3d3d4cf51c2ad0a23136915"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_examples/3.4.0-1"]
+commit = "d3f275c676ac7abb86b97dc4be2c5d1178f66117"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_examples/3.5.0-1"]
+commit = "f142281185a8698558f228e640694dcd25ebfa00"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_filters/3.4.0-1"]
+commit = "5d74528a91a4f70a5d4c199fe2f3871ca7ac3b64"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_filters/3.5.0-1"]
+commit = "bc881adfc00dfa20841a5b4f0e3280d7ca2a15fa"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_ros_driver/3.4.0-1"]
+commit = "80e84e3aa2fd124810b8f44d8c47f9900a1a740e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_ros_driver/3.5.0-1"]
+commit = "c9786cb00fe480b1c6507ec0e8b186a3b892d52a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_ros_msgs/3.4.0-1"]
+commit = "ec930e4ce0d14994cfba570ea353a94aa0e349f9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/depthai_ros_msgs/3.5.0-1"]
+commit = "4a75d4bdd9459c71da1e03e69e73875a310f6b07"
+seen = "2026-12-20"

@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/play_motion_builder-release.git"
+
+[tags."release/lyrical/play_motion_builder/1.4.1-3"]
+commit = "b5028b8a7fd65945bbde0b95638169e35df2aa18"
+seen = "2026-12-20"
+
+[tags."release/lyrical/play_motion_builder_msgs/1.4.1-3"]
+commit = "d444e23516d5871eec3c429ffa565265d4eb74bd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_play_motion_builder/1.4.1-3"]
+commit = "1da6e1d245dedeee7c1614d390a9aa948a4b1774"
+seen = "2026-12-20"

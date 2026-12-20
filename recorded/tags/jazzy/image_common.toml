@@ -1,0 +1,129 @@
+url = "https://github.com/ros2-gbp/image_common-release.git"
+
+[tags."release/jazzy/camera_calibration_parsers/5.1.2-2"]
+commit = "1e02aafe78c454927fbf61287975441df12317d5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration_parsers/5.1.3-1"]
+commit = "9767db5fa6c93064c7cbfa1617333262dcabc882"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration_parsers/5.1.4-1"]
+commit = "07de0f00f55464e3c3ddbb662d24eed0e6b29281"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration_parsers/5.1.5-1"]
+commit = "8b64dabf6e56f139849ed3d8b8c723e5ec996a19"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration_parsers/5.1.6-1"]
+commit = "14e4281c2e89504f2c0f83e77ded9942409a8409"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration_parsers/5.1.7-1"]
+commit = "116dc270a80ab1228c8edfe1aee7919a1dd31a49"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_calibration_parsers/5.1.8-1"]
+commit = "382725323f7c9a455a0d61658035c07db87fa35d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager/5.1.2-2"]
+commit = "1ffa4cb57842cca84642c10d1ae54d6a071c2f49"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager/5.1.3-1"]
+commit = "0dfbb4692dc87e3eb23432fa36f48adb893358ee"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager/5.1.4-1"]
+commit = "0b086b5ef41dc07dc764a3fad18f09cd87471ddb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager/5.1.5-1"]
+commit = "d475413faa4f253a1e804a0ca86f0f62d01c96f8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager/5.1.6-1"]
+commit = "657c646f0d41415dae1d2af7c753b88319d1a827"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager/5.1.7-1"]
+commit = "ea03dc79eccc8ed76d7d46f2edcb17897de92dcc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager/5.1.8-1"]
+commit = "c4496d5035838cfab76517769de2639cb0ee8bf8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager_py/5.1.5-1"]
+commit = "d1bf04c88ae7cabb5107089e83e7677dfbac9c10"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager_py/5.1.6-1"]
+commit = "ecc0fe011367f5173d214f9e48374f944199f54b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager_py/5.1.7-1"]
+commit = "3915bfbe3d1b3f9d1bbede3567256e1d91c59adb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/camera_info_manager_py/5.1.8-1"]
+commit = "d2622e073b1c723faf0de5a589de535ed50f0106"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_common/5.1.2-2"]
+commit = "3a011de71083d7698953098c470918e0e0233070"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_common/5.1.3-1"]
+commit = "caafab736ef381d8edfe0ce806e69a5f46a84945"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_common/5.1.4-1"]
+commit = "acc5e443a8ef4111b48a5adf86e358873e77eba0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_common/5.1.5-1"]
+commit = "76283482ae60c3dd95e253b267edc8554463ee44"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_common/5.1.6-1"]
+commit = "d9ada7e597175e0410818311bc502f03ed37e52d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_common/5.1.7-1"]
+commit = "33ac7a7ef989e9151eb89eb7cfc1f8d662aae402"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_common/5.1.8-1"]
+commit = "a9308a400ee026516c4d5bcc27c32930cdbd674f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_transport/5.1.2-2"]
+commit = "d180ff0b8ea207ec87be5d3f6ef70582bab4d5b1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_transport/5.1.3-1"]
+commit = "996556cc51148763dfdf9cced4335394a36ec12c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_transport/5.1.4-1"]
+commit = "d1ebdfe1ed0dc2c90d16fa624fc21fe23bce6122"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_transport/5.1.5-1"]
+commit = "ada3bac85d428ddb955725bfddffa0347513c603"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_transport/5.1.6-1"]
+commit = "5b60d327eeebeb35a45dbc3f7370b6a42758facf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_transport/5.1.7-1"]
+commit = "c52695be6877d9039eaa92736cd3d9fe2f5315e8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/image_transport/5.1.8-1"]
+commit = "e8db471ebb7b38a6d74b533bf00faf9c4edacf51"
+seen = "2026-12-20"

@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/googletest-release.git"
+
+[tags."release/humble/gmock_vendor/1.10.9004-4"]
+commit = "ab62b3034dfc250f9a0fa0e6ee5d847d382a51de"
+seen = "2026-12-20"
+
+[tags."release/humble/gmock_vendor/1.10.9006-1"]
+commit = "95010f7c5dbb39a9f44961881545fd989650db2c"
+seen = "2026-12-20"
+
+[tags."release/humble/gtest_vendor/1.10.9004-4"]
+commit = "20131d7c09d8ddecdce7342c7bc482da0dabca48"
+seen = "2026-12-20"
+
+[tags."release/humble/gtest_vendor/1.10.9006-1"]
+commit = "f403d629bdb20e62250d950af6edcc1e935a16ba"
+seen = "2026-12-20"

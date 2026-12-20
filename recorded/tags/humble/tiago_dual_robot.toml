@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/tiago_dual_robot-release.git"
+
+[tags."release/humble/tiago_dual_bringup/3.1.2-1"]
+commit = "158589339913f4de6bbcecc4eb563876a75a87a9"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_dual_controller_configuration/3.1.2-1"]
+commit = "d9360ad3c61d0149e96b99f656543476f260ac99"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_dual_description/3.1.2-1"]
+commit = "af2b5cbafd1ff00f836af852184e1a3a2a0d55b8"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_dual_robot/3.1.2-1"]
+commit = "d911b8a16ac86a2acb6ef766b50b2a39690ae38b"
+seen = "2026-12-20"

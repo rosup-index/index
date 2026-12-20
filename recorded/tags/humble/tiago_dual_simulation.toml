@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/tiago_dual_simulation-release.git"
+
+[tags."release/humble/tiago_dual_gazebo/4.13.0-1"]
+commit = "2b2d354d1ba7d54cde53ba03a48498f077f8f2b5"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_dual_gazebo/4.14.0-1"]
+commit = "283d5f2f5f7511da8d2fa6d7f0fbd08cbaa197c7"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_dual_simulation/4.13.0-1"]
+commit = "2d73f03ece141a3344877dcc428a9303d4dee338"
+seen = "2026-12-20"
+
+[tags."release/humble/tiago_dual_simulation/4.14.0-1"]
+commit = "368d57aa8c320c4de051b178a8fa48832e9d133d"
+seen = "2026-12-20"

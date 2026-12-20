@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/gps_umd-release.git"
+
+[tags."release/lyrical/gps_msgs/2.1.2-3"]
+commit = "8688ff0dee91ea7a684de1e113fb4829a219185c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_msgs/2.1.2-4"]
+commit = "0c60bd6628a11b5feb45eaad93be007246aa0c9b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_msgs/3.0.0-1"]
+commit = "0e2afcaccada99ec63ae1825e527a8b6163950f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_msgs/3.1.0-1"]
+commit = "4d3881bc4ec19a928d78b2084ee478e45d653b6f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_msgs/3.1.1-1"]
+commit = "ff12171a78ce22d00bc3ba2f334ed74a63b5be4f"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_msgs/4.0.0-1"]
+commit = "e4f70a1b4a317555e3fc1a7cd319d83a4f9da4f3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_msgs/4.1.0-1"]
+commit = "79c98683209796eae768b9d5fbc25f409a96c5b3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_tools/2.1.2-3"]
+commit = "33b5d4d48b9ceaff0eb769535c051d44aac5e1b5"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_tools/2.1.2-4"]
+commit = "ec0c4284da8712ba80c3f876a3bf767c10dc15ae"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_tools/3.0.0-1"]
+commit = "f418a68d5a8fe1c95c07326c3600377e0b963cc8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_tools/3.1.0-1"]
+commit = "04a47b5e833b262daeab91bff0cb6b7341203d88"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_tools/3.1.1-1"]
+commit = "b45db8386dfd7e3f206e07f9c3d5120b974a08b7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_tools/4.0.0-1"]
+commit = "b1096f5704edab88e58df9e2796393a72f3c529a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_tools/4.1.0-1"]
+commit = "bbd129b3fd136ef96d8befb77b0eb649c77e6502"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_umd/2.1.2-3"]
+commit = "e02b0196ec58527c14620715dac87a85d8076e9e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_umd/2.1.2-4"]
+commit = "b62fcca45e36f84d03c6909e40dd6ff12b9886dc"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_umd/3.0.0-1"]
+commit = "dc324f6b4a79ed83fd2bf8158eea7ca0d4e76cdb"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_umd/3.1.0-1"]
+commit = "4cfc9962e171e25935de539a88d20ca6e04ae095"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_umd/3.1.1-1"]
+commit = "7cefdff8d7dbc60906e69e759e9059d86f32a58e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_umd/4.0.0-1"]
+commit = "4e2eb451c8f249213c41d04518eaab48a608d169"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gps_umd/4.1.0-1"]
+commit = "3508cc667bc54bb2c498d499bcb6a934cc63fc34"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpsd_client/2.1.2-3"]
+commit = "6e5a9de52ded84f36b720ce6372c375bbd46bc17"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpsd_client/2.1.2-4"]
+commit = "a5f1bad15e4a2fa9b91206c7bd7f58708e80aeaf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpsd_client/3.0.0-1"]
+commit = "83962d875dc84d225738ba702bf3c7da8b3ead69"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpsd_client/3.1.0-1"]
+commit = "f1029e6dab76aa62bad7f12c41faa40612509f03"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpsd_client/3.1.1-1"]
+commit = "9a4b561a4c3f4bea488857cd61f4c3b2c841f4e0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpsd_client/4.0.0-1"]
+commit = "bca197a4c92160aec868b6a9127eccdc5d5f88ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/gpsd_client/4.1.0-1"]
+commit = "76184ff1c4fe6fe2111fcd83c95e98c7b661a76a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_gnss_skyview/4.1.0-1"]
+commit = "ffee661707a9124392a9ff92b1d69009a175dcc6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_gps_skyview/4.0.0-1"]
+commit = "104afbbce6088aeb14e5a763342a85453862da98"
+seen = "2026-12-20"

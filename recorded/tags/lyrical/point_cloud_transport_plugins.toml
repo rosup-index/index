@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/point_cloud_transport_plugins-release.git"
+
+[tags."release/lyrical/draco_point_cloud_transport/6.1.0-3"]
+commit = "50e3267af4856fa561609b109edff9d5d8b0e66a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/draco_point_cloud_transport/6.2.0-1"]
+commit = "e18ae55853c2de8c692919ad7e2e138243d3ee25"
+seen = "2026-12-20"
+
+[tags."release/lyrical/point_cloud_interfaces/6.1.0-3"]
+commit = "6c10f7a84e197979f07875cb43cbd6fa65dbe480"
+seen = "2026-12-20"
+
+[tags."release/lyrical/point_cloud_interfaces/6.2.0-1"]
+commit = "61e839add93f049842a30a330933f4b041b0563c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/point_cloud_transport_plugins/6.1.0-3"]
+commit = "c20c052a77b79e25eea890133ec81427cff8fba9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/point_cloud_transport_plugins/6.2.0-1"]
+commit = "bfa56ff2a1d58f378e2f525b2d6e5bb4be1823d9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/zlib_point_cloud_transport/6.1.0-3"]
+commit = "99f0148ade2fc447a26ad05e85e2914c04e8064d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/zlib_point_cloud_transport/6.2.0-1"]
+commit = "986069f2d04fadf9ffab269a1850290807deb83a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/zstd_point_cloud_transport/6.1.0-3"]
+commit = "5bcbd7d25d4609e58d67def8d36cbc9861342675"
+seen = "2026-12-20"
+
+[tags."release/lyrical/zstd_point_cloud_transport/6.2.0-1"]
+commit = "949bf86dda19f038684ac55759c7e5ea60914b04"
+seen = "2026-12-20"

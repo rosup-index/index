@@ -1,0 +1,117 @@
+url = "https://github.com/ros2-gbp/rmw_int2dds-release.git"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.0-2"]
+commit = "aef7f9cabd50176760e0bcb302bf1b482927c2da"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.0-3"]
+commit = "6e949538cc53c3f9563feba678a8883e5c086a4a"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.1-1"]
+commit = "d92d065ea02672cdc9d0e8906c6a50ec3e59533f"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.1-2"]
+commit = "bfd18d30f3f662c3e6404540886b62e52bc08ec7"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.3-1"]
+commit = "11831824094e059c586c419d30fa7bb1e595cb7c"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.4-1"]
+commit = "8f9356128353f4b8f69a51e947c98b8dc8a63a5b"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.4-2"]
+commit = "fd46b64fbf0208c4bb0bde9b8b926423df8ee625"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.5-1"]
+commit = "8aa704a97b4930c4a70ef02bb044e3d2514dd171"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.6-1"]
+commit = "bc3f9675c5ac957ec4258419e429a30ab9d30d03"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.7-1"]
+commit = "00cf3bb7c52cb015e30aa79ebb64313e6fed6cc3"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/0.1.8-1"]
+commit = "989b20c8ff24ce6e9a72c4585e02f900a9efce46"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/1.0.0-1"]
+commit = "2d0f156065543e55b31757d1ec8fff70245a9884"
+seen = "2026-12-20"
+
+[tags."release/humble/int2dds_ffi_vendor/1.0.1-1"]
+commit = "93f06faca273a9f3c0ba3ac6a3e16e1f108b5a1e"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.0-2"]
+commit = "49ee78e2e64712b1f4abb63020198d9eea874f8c"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.0-3"]
+commit = "fb8c72afef3cd907bac4f664b3676422c66d189e"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.1-1"]
+commit = "568f1315023f072fb0eaf93d2662afa28bc8bb13"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.1-2"]
+commit = "655289b2b9ec8bda551ef17ee3e0ce9d93b03bd2"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.3-1"]
+commit = "d3b3f2098b0109e1fcb44276acd7547440995dd7"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.4-1"]
+commit = "5fa6724131cf664e5699930360648e9708602cfd"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.4-2"]
+commit = "49ae79903e04266a1d2fd6a34572cffbe72d9e46"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.5-1"]
+commit = "1cee4e8a8ddf361f258354bed2b58688c317311d"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.6-1"]
+commit = "42d0830f1fbd92b536c381379db939a1a149938a"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.7-1"]
+commit = "d307a090500a4c8e6df8ceab13f6b07df4ad818b"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/0.1.8-1"]
+commit = "c4f22a503c427920c5376c12d79f1cb3418e69a6"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/1.0.0-1"]
+commit = "a77cdc502107ca40ba3a38ad2b13660622aff028"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_cpp/1.0.1-1"]
+commit = "65071d21d02b7255b92843788438e04b5a31d385"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_validation/0.1.0-2"]
+commit = "34d4fc718ed56c037253dd9678afb040f1ae32bf"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_validation/0.1.0-3"]
+commit = "5355194c4bf9bdc5c7a7ad34079042f8a674aef7"
+seen = "2026-12-20"
+
+[tags."release/humble/rmw_int2dds_validation/0.1.1-1"]
+commit = "c7b205beb466acc5aef5d9ec8e1cf8bbb2b91585"
+seen = "2026-12-20"

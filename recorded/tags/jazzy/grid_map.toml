@@ -1,0 +1,241 @@
+url = "https://github.com/ros2-gbp/grid_map-release.git"
+
+[tags."release/jazzy/grid_map/2.2.0-1"]
+commit = "19690009ed1768c25a09a4c60d40a8ded52f3878"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map/2.2.1-1"]
+commit = "c4c8d7d869576b9898ef238db0090aef31061cf8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map/2.2.2-1"]
+commit = "1c2f67b1a16c5b1db4d6f02a972da3c168986878"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map/2.2.2-2"]
+commit = "7bb531f5c0c1fcd9778ef8866846f29ecee1b41a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_cmake_helpers/2.2.0-1"]
+commit = "c3a95c8f659224e8936b341b52398b6841a69393"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_cmake_helpers/2.2.1-1"]
+commit = "0f240b1733b0441414a578bb1c46208d9a8fe5f6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_cmake_helpers/2.2.2-1"]
+commit = "599fe25199fb98888d269a65ec6aab7194ae118b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_cmake_helpers/2.2.2-2"]
+commit = "4b8ff9647e72899368ea353603c4919c527f4ee0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_core/2.2.0-1"]
+commit = "62a7d5dbc8dac1525797c562015107125df608b5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_core/2.2.1-1"]
+commit = "5e13872806c4477dcca299a9f0abe847586d0d4a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_core/2.2.2-1"]
+commit = "cd706aa7eab2cd1b149ab4c44839198579608278"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_core/2.2.2-2"]
+commit = "a583346c7f6b3cccb4774bcf90b77eda78f599c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_costmap_2d/2.2.0-1"]
+commit = "65bc27b037f4843e56e43c3e2ef87584e9e73bf2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_costmap_2d/2.2.1-1"]
+commit = "9e8c9b2815d58b6cd48d9b82f81cfcd0d935a086"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_costmap_2d/2.2.2-1"]
+commit = "e09c2220eefca966f91d4740ae309c2df5c0efba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_costmap_2d/2.2.2-2"]
+commit = "612795a1b1eefefa79d8aed3b411805a510e4c40"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_cv/2.2.0-1"]
+commit = "6504315ac27f69868585f914363ea1a1f345f250"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_cv/2.2.1-1"]
+commit = "14983347cc1c79ed9cbe8f7e45352bb3b0393e55"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_cv/2.2.2-1"]
+commit = "18ce6002969faeb59477c515fb167409b027454b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_cv/2.2.2-2"]
+commit = "a7354681f2217c85529e501c600aaff789d4a69c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_demos/2.2.0-1"]
+commit = "f8ef8b26e250de7ad625a5cfbde7d95e4ee82690"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_demos/2.2.1-1"]
+commit = "bf90f26f2f8fa1ac3490be05293f3b0f4ea2bdc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_demos/2.2.2-1"]
+commit = "3149ec036fa925a4a8167dc09a3e3f1401693d4c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_demos/2.2.2-2"]
+commit = "ce8556edd6bf2436ef56072568e3bcbf58d673cc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_filters/2.2.0-1"]
+commit = "f94980e5405c1ba21c7187f3b17629d6c9b0a04a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_filters/2.2.1-1"]
+commit = "6055e5515a3cd66c19fc539a23a0831de8982933"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_filters/2.2.2-1"]
+commit = "c76fec750c506ba4c58898e7b8576faba5c875b0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_filters/2.2.2-2"]
+commit = "480819c025e859881ac27b67ffbc3a5ffb340751"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_loader/2.2.0-1"]
+commit = "4501f5bc538250bd4dc4b016ba952b05b243039f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_loader/2.2.1-1"]
+commit = "145f2b7800caee1ed542fa74ddbd0e104b29d46e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_loader/2.2.2-1"]
+commit = "3c41aabcb54ecd7564e7bee62a77310024841e12"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_loader/2.2.2-2"]
+commit = "f01b792b7689d8e2c4da0f47093077aaab19cea2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_msgs/2.2.0-1"]
+commit = "478b56d5d15f3b27dc7cb9f8bb1101d66bcb9d8d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_msgs/2.2.1-1"]
+commit = "92210bb81eca4bb3a73f8be07eab7f8690d736e5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_msgs/2.2.2-1"]
+commit = "38997b18181a18d0180db71fc4d9055837560665"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_msgs/2.2.2-2"]
+commit = "68a9c5d7b5171a2a11f0c1dd0f93d8b31b3391da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_octomap/2.2.0-1"]
+commit = "5ade9fc283da6134d112a0bddee5344a7b707aeb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_octomap/2.2.1-1"]
+commit = "e418cf2566bf803d7cc2fd6a775bc28e2f9c58b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_octomap/2.2.2-1"]
+commit = "27839f5418adbcd9e7ac5d6806a6c3d231a5a39b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_octomap/2.2.2-2"]
+commit = "61be4b62033e0023239e9a19b303975c424737eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_pcl/2.2.0-1"]
+commit = "5b1b36c2655838e289e1f927ac0a2e5075f5ff93"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_pcl/2.2.1-1"]
+commit = "3bd1742e3255fe02e0e02162a9cd8ff9b2c7a9ec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_pcl/2.2.2-1"]
+commit = "2f9b68f598672d4517f164d72e9c58e06ca1431d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_pcl/2.2.2-2"]
+commit = "7a1fcd91cf6469ca3b6a7b57070d0e3c7803f661"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_ros/2.2.0-1"]
+commit = "d89403d076f057c0b23285d8d5a13d75a823f1e7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_ros/2.2.1-1"]
+commit = "f70d27e6c64ba3ecd60b033ace3698faf5e7cb8f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_ros/2.2.2-1"]
+commit = "90afc65e89abf04839b5798d6f7edc6926e3a22c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_ros/2.2.2-2"]
+commit = "ea57633adc4813e43b149c619e8bf0cf715d9002"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_rviz_plugin/2.2.0-1"]
+commit = "b347fa11e021fd9fc2e74c93f3e58ef9080afc72"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_rviz_plugin/2.2.1-1"]
+commit = "02f1d99eea7e81af00e87dfbedff31e04508c719"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_rviz_plugin/2.2.2-1"]
+commit = "12bd3ef6d11a02e6c42cf949ba382d6dfec4caf3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_rviz_plugin/2.2.2-2"]
+commit = "7e1706efd31fd865fcad938cbe2619321bd19cdc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_sdf/2.2.0-1"]
+commit = "e0edb03fc06d1afe46a6f68f735c12b588073966"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_sdf/2.2.1-1"]
+commit = "ff472659e39598451123fe9a640014f6c163c820"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_sdf/2.2.2-1"]
+commit = "10d87648d7ff77365c2f95c4f3e1e173c2e4e440"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_sdf/2.2.2-2"]
+commit = "60671c158c7cd6353a02a8db40f3b5eb91789555"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_visualization/2.2.0-1"]
+commit = "0d0cdbb5cadab70f2faa0856516fb16dc550064f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_visualization/2.2.1-1"]
+commit = "1706f2928051ed1451478c8eaea355fea24aa11e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_visualization/2.2.2-1"]
+commit = "e1869801807d214797396bb9f6c2d9fbcd286e5d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/grid_map_visualization/2.2.2-2"]
+commit = "cf3eaf5bd5eec8e918e3980fbebd7b413e567b8c"
+seen = "2026-12-20"

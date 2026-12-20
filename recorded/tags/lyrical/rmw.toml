@@ -1,0 +1,61 @@
+url = "https://github.com/ros2-gbp/rmw-release.git"
+
+[tags."release/lyrical/rmw/7.10.1-5"]
+commit = "8f59f2668a184cd399bd76fd85bfb6236d9d07ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw/7.10.2-1"]
+commit = "932e6ef0312fdc3c395377f25bb9b402872fb00d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw/7.10.2-2"]
+commit = "d2fc133558db18396240cb601c0ee6ae8466cbe1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw/7.10.2-3"]
+commit = "c10c47552c23384cee1e389bad22c04593e8a5ab"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw/7.10.3-1"]
+commit = "55969a87a396da67443472deb7bdc9592722d0da"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_implementation_cmake/7.10.1-5"]
+commit = "ef1903ec2c511d559ec35cf4c0e5483979795a6c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_implementation_cmake/7.10.2-1"]
+commit = "8347120cbd5fb69f0c4f017b8166cc19ca926ad7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_implementation_cmake/7.10.2-2"]
+commit = "a025e7bf395d71eceb38d734c878553e73803e59"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_implementation_cmake/7.10.2-3"]
+commit = "efc9cfd7d2bd685b24028bf697a62f78cb9e19b0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_implementation_cmake/7.10.3-1"]
+commit = "9dd61dea6e6f89169c2df102b5d2966b17897bec"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_security_common/7.10.1-5"]
+commit = "926810994b31d0bf8dfaf464b382731940971520"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_security_common/7.10.2-1"]
+commit = "54a46d09340aa425216101629304fa8fefdee9f2"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_security_common/7.10.2-2"]
+commit = "346861233edab00d12957b5ff40495a0fc05b70d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_security_common/7.10.2-3"]
+commit = "fa687cde2f13fdabab6b154378fc6785febd2d64"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_security_common/7.10.3-1"]
+commit = "35e61d4d4b52cec5c6720d88eedfc431f5506b7e"
+seen = "2026-12-20"

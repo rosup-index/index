@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/rospy_message_converter-release.git"
+
+[tags."release/jazzy/rclpy_message_converter/2.0.1-4"]
+commit = "5e7b6eadffc924bce02c147aaee115e21b564fc8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclpy_message_converter_msgs/2.0.1-4"]
+commit = "68ed7f2459595f5a2b9727448de4484a0452e459"
+seen = "2026-12-20"

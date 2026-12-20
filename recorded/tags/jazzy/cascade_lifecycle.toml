@@ -1,0 +1,29 @@
+url = "https://github.com/ros2-gbp/cascade_lifecycle-release.git"
+
+[tags."release/jazzy/cascade_lifecycle_msgs/2.0.0-2"]
+commit = "545036c9a46bd1a542280f389d8a1e904cd219fa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cascade_lifecycle_msgs/2.0.0-3"]
+commit = "e35b5bf7ac2a267a9aecddd6564b9894af3486ba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cascade_lifecycle_msgs/2.0.7-1"]
+commit = "efae6912bfc3c5a3a8e11019a508d14bc2de2da1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclcpp_cascade_lifecycle/2.0.0-2"]
+commit = "c6b311bca5f6bbaba2fd5f5f98c68f26e3594638"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclcpp_cascade_lifecycle/2.0.0-3"]
+commit = "b02a414997b15108b97f68abd3bd0afd12b86d8a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclcpp_cascade_lifecycle/2.0.7-1"]
+commit = "caa4763373ca404186941c3f5956768bf0112e58"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rclpy_cascade_lifecycle/2.0.7-1"]
+commit = "2e693392b36217515dc52b26f2d73efb2b138b63"
+seen = "2026-12-20"

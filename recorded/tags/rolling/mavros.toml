@@ -1,0 +1,453 @@
+url = "https://github.com/ros2-gbp/mavros-release.git"
+
+[tags."release/rolling/libmavconn/2.0.3-1"]
+commit = "d5f8a6d63f93080ac9dde6d1cafdf261bdf2d1a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.0.4-1"]
+commit = "b0f29ca9a1d97a53318f23b37fd8b91b1d90f802"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.0.5-1"]
+commit = "cf7c547de8c60f3b98e80b658c2d49d6df618371"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.1.0-1"]
+commit = "7226e34f9b797c7eb28a7417f6b92db4b4845dea"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.1.0-2"]
+commit = "9d7b721d63af6f652e5d9bfdd458043b7063d4c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.10.0-1"]
+commit = "a48637ecbe87b91d159f09b02afdf6897ba5b9e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.10.1-1"]
+commit = "4275712c35bf6a3f1be6342b7417e01840edefe2"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.11.0-1"]
+commit = "0b9e92c09d1122747cece744f0fd347a7c2c28df"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.12.0-1"]
+commit = "1eb46544700c3f6e0fd6362b1be9e7e3a0658031"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.13.0-1"]
+commit = "54d3c11897fdb79648926d5b7bb4840caa68e17c"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.14.0-1"]
+commit = "324ba9829586d61b0eb2b22638443c41d907bede"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.14.0-2"]
+commit = "67127c74a10262cb8c5671e25cbe3fa78c8e6e53"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.15.0-1"]
+commit = "ef4a9ee56d5381dd1ec2ec4fea481235896babcf"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.15.1-1"]
+commit = "67f5037aa9fca7013cd1dc629f1f98e27579d200"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.16.0-1"]
+commit = "de7e268d7cbd8c8529089152c379d53d355178a3"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.17.0-1"]
+commit = "3cfcaffaafc8d03ed00fe7bc106302f4e49579db"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.18.0-1"]
+commit = "3f35255a3449c67bdbb734069d12fad8479eb8cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.2.0-1"]
+commit = "717c9d40510ba5b8a0ebddafdeea20b55a547219"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.3.0-1"]
+commit = "158869926e72d27ed6b21fd4971ad9488016d9a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.4.0-1"]
+commit = "9c7c0b2b8a9a80fca125a2de1f1e05b6bde0b3b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.4.0-2"]
+commit = "0360afabf936f2a8fbb3453adf6081f8819d4b15"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.6.0-1"]
+commit = "8ab0bd75920f45addf064abbf431b38eba37625a"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.6.0-2"]
+commit = "9e31dd6878ae54ac16cd59e40b79489ec4ebf256"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.7.0-1"]
+commit = "137b508bbb5f7541ac99814de90f799584dabee4"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.8.0-1"]
+commit = "b6360985c2e0b1561ea57a3feef7248b04a9d187"
+seen = "2026-12-20"
+
+[tags."release/rolling/libmavconn/2.9.0-1"]
+commit = "b4cfb64141ac82243108e4202ec042cc49d61797"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.0.3-1"]
+commit = "8e8d987bd44626fd348ba042f289ad0f56896ff9"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.0.4-1"]
+commit = "697b0d5bfcc0e89fe0f9deaa6612f55e59320736"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.0.5-1"]
+commit = "fd7a4552e3d1c6dda9dc1053ac2c2228177a910a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.1.0-1"]
+commit = "c1d252906de78c1aa9c043a0322e4b246bd9192c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.1.0-2"]
+commit = "b5740395895af207e8cd81932194e33d2c2bf102"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.10.0-1"]
+commit = "059a7f10f8470ceb9173f470ad789db8de575452"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.10.1-1"]
+commit = "f2d51aac484cd63ce0fc0c653db117f4926cf119"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.11.0-1"]
+commit = "6f0ebe968c3f58f3b48e5791757481417b39333d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.12.0-1"]
+commit = "c5bff0c9ed357f4f2efbb741ef2793a69b0cebb7"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.13.0-1"]
+commit = "08ee8ff1e12ded5846d1ce2a3cf24410517f9d65"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.14.0-1"]
+commit = "03c82f1c4d9aba19551a192d105f4422cbd451e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.14.0-2"]
+commit = "384adc54d6cfdb1ab9ca13d0776044d2470652ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.15.0-1"]
+commit = "3604c85404a8d5782552bdbff495a84b7585448e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.15.1-1"]
+commit = "d3e0230f169e8650b9a0f420edf97ba363ca9ec6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.16.0-1"]
+commit = "d9441a3c3e63c9e6033462a7dfec1ede4c7fd202"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.17.0-1"]
+commit = "ec46d9d971e7656921e296ef5ceeb474ad268a1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.18.0-1"]
+commit = "d34b1e7454991b9b176f3ca813d609585a744a2c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.2.0-1"]
+commit = "1472822d200922ac1ff3a5180a8e7be18504703b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.3.0-1"]
+commit = "463bd726bff833c357608cad768b74cb1e390056"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.4.0-1"]
+commit = "37bd4ea2e203c5d5a92ff7aeb1e1758d6c8cdcbc"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.4.0-2"]
+commit = "2de49e95ae8e85abfd762d5fba756e22837f37a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.6.0-1"]
+commit = "98dd1e74abf1c642234f7d66a2cbded54cce665c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.6.0-2"]
+commit = "2b2e6dc5df3411c30ec49d9686be01845d7f737a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.7.0-1"]
+commit = "fdf0827e8e49ba8f5f6ce267bcb0e4a13215db46"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.8.0-1"]
+commit = "4f9e1008e8d0b613f49c0a83781d31a9255aaa8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros/2.9.0-1"]
+commit = "c6ecb5e6a5492d148e2fc5bc641d748aeef31e27"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_examples/2.13.0-1"]
+commit = "bd083979da648b31fc4a90f77989f6dbf3a1f100"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_examples/2.14.0-1"]
+commit = "bca25cd221c15a3ecf314c206daa8d632871be22"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_examples/2.14.0-2"]
+commit = "2a0db24ea17d7b03ff13cc051de66a0c1f5d5958"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_examples/2.15.0-1"]
+commit = "f7a8976e9e481e75dcec0a7f6f9f4fc282d882f5"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_examples/2.15.1-1"]
+commit = "0aa99b296cab4c7eccbf9cbfde13d44b193baf59"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_examples/2.16.0-1"]
+commit = "3c87a12f65886dd8e4cb35fdbc9414ef72710dfb"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_examples/2.17.0-1"]
+commit = "80e9431571ebb90d60150a22c40dc323411a2872"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_examples/2.18.0-1"]
+commit = "542265cfbecbd1c70f9cd2a9b57365472f320421"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.0.4-1"]
+commit = "8631f83b1c192058023a889c2f67bb401a933120"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.0.5-1"]
+commit = "f06388a244a05dcb569409f626f29b8fbd5b9687"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.1.0-1"]
+commit = "854b4301957191394c4ed32cb4447003a1c68dbf"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.1.0-2"]
+commit = "7a89fadffcbf8f84e14799f712b85870c9a3f6a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.10.0-1"]
+commit = "0fbfcbd653dda99d935e4179f75a5843d85680aa"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.10.1-1"]
+commit = "4c7733e1dcdeeeca0d8dcc86c5caf270a5ca8f2c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.11.0-1"]
+commit = "2a5b110616f873df7094b5da1e784bdfac12799e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.12.0-1"]
+commit = "a7d3c26a2acf55b26add11b2d1a3b01dd19531bb"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.13.0-1"]
+commit = "b1f252530d44166acb5f3a5bf00a4c92055a4de2"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.14.0-1"]
+commit = "b336a71aed01f3c3823a5ad515e7cc80cc8fa8a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.14.0-2"]
+commit = "49a535404851e5eeeb5593ffaa4a2f044a49128e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.15.0-1"]
+commit = "75c6e76bb37afb338e91d8662274b4d3af41ba64"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.15.1-1"]
+commit = "1a87007ad4f33f589490c80bbcbe273f106861bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.16.0-1"]
+commit = "4586080036659a1ffd95b700eb967dcbbb8e5ef7"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.17.0-1"]
+commit = "946a8367ca07de0eedd4d370c092df8fa78555c9"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.18.0-1"]
+commit = "584218d80c48133f401d8bcd173f0f5845b724a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.2.0-1"]
+commit = "07d5640f6c32c790e738a2283af49be3a042ffd9"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.3.0-1"]
+commit = "bf014e7f9230f6c1becd48b23e4c1a804586a0d7"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.4.0-1"]
+commit = "64ba79bac99af2cc4125e7a5b8df5693b18b14d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.4.0-2"]
+commit = "77a47b990ab2decb14541b8799699c028638323a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.6.0-1"]
+commit = "6c2dc5dfb5d45dcf79052d3917577f1f05eaa262"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.6.0-2"]
+commit = "e72ffe0223641f69c965e923a61da8581536b376"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.7.0-1"]
+commit = "7e7ef59f5f14b2d6770ed9b9764e7599d4ca27f2"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.8.0-1"]
+commit = "f5d44e45e407f1ec4f7b1acfc72902b2c58dfed7"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_extras/2.9.0-1"]
+commit = "9a95489a9cb9169f873e4e76d3f87d33bb6a3517"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.0.3-1"]
+commit = "951fdc8a96dbdb5fed73167f28652daa9b7b8f7d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.0.4-1"]
+commit = "3fc15d8db209b93bcb7a445ae822ac7e72a30ab1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.0.5-1"]
+commit = "b57a500d8edf62b569bf73efd1d959fc718d5870"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.1.0-1"]
+commit = "d60f2458dd09f50e39ff3e75cfed45378845bfce"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.1.0-2"]
+commit = "64e0974469b517abe7e68ca37aaeed75447c471e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.10.0-1"]
+commit = "eb464504c3385aa58a540377d864b6d97160ece3"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.10.1-1"]
+commit = "538ecca5ea9a362b8794e81fa344c8a52231b353"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.11.0-1"]
+commit = "c47e8bb3fe49985168723a5f582b316528c1635a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.12.0-1"]
+commit = "b8fa3bbd33fb66861af85f645b5ba8d405b39a01"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.13.0-1"]
+commit = "649c21156d8b4c3e866e7f38486831949a413e42"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.14.0-1"]
+commit = "5ebdd9ffabaaa64a0050efbeb10d9a919082e6f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.14.0-2"]
+commit = "624235146b0dd127d399b6c7ca29d56a4923f118"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.15.0-1"]
+commit = "bbcb3e9d3125cdbb69330479899fa135e63fd46b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.15.1-1"]
+commit = "622089e501f7190b06ae07025d2b2938fed0d7e7"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.16.0-1"]
+commit = "ed6619e99aa1b188c981851df066b6a84804fa2d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.17.0-1"]
+commit = "9305304bd93b5a30caa177b44b5de35a9699e52d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.18.0-1"]
+commit = "9bc85bf05d1d203b297d3982df231c1512535361"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.2.0-1"]
+commit = "d364763838dca85aea4dd7d68895fce4f737125a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.3.0-1"]
+commit = "ed304b2cb5bd8e890c610c14bb7cd94d4cf7e2ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.4.0-1"]
+commit = "64aef02d6909167b901f05420bc22a68226c8731"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.4.0-2"]
+commit = "0d3ccd1bb5d0ef697be23d8dcf243adb8f84b386"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.6.0-1"]
+commit = "04ae9374b09033be7eabc5944c509a158c0c7f7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.6.0-2"]
+commit = "7ab06753d461a63b58673cbb307dc40b261fbc4d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.7.0-1"]
+commit = "7141f63f970e5cea291f6e24f5013831ffaa22d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.8.0-1"]
+commit = "98c65be6302c0ca9ffa9d627c43f1a8747119386"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_msgs/2.9.0-1"]
+commit = "5c966a31df4e36aac68e1f16022a31c089c21512"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavros_px4_events/2.18.0-1"]
+commit = "ea2b6cf071d41b1488b41fc3a68feef35edda1a6"
+seen = "2026-12-20"
+
+[tags."release/rolling/test_mavros/2.18.0-1"]
+commit = "da55944f8094b15fadfa5ce0d7196bb0e9f6c739"
+seen = "2026-12-20"

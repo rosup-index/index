@@ -1,0 +1,97 @@
+url = "https://github.com/robot-control-frame/rcf_ros2-release.git"
+
+[tags."release/jazzy/rcf/0.0.1-1"]
+commit = "295f642b407007b733f986e6c9d1a065b5425cca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf/0.0.2-1"]
+commit = "fddb2a3d9a5536d372f2727bdda1b8e713884c7d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf/0.0.3-1"]
+commit = "60652bd22fab42b20c03f4001991f1567fa04e66"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_common/0.0.1-1"]
+commit = "ad57d8d907ea1ba68e9b68b94486d3cdfb7cce04"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_common/0.0.2-1"]
+commit = "9184a8aa36d2b98c44fd2ee9bb2b13e81e23b231"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_common/0.0.3-1"]
+commit = "1439b6415e7f4b85a7dfb0bae5aa6b10a64a85ca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_fake_driver/0.0.1-1"]
+commit = "966d69bf10adf35c8fd9f59344edfdcc78ce0dbd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_fake_driver/0.0.2-1"]
+commit = "abcae2676a46f021267637ac424740e5bb9d502e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_fake_driver/0.0.3-1"]
+commit = "2238934f6ae86e8fd430a851c4e20caea584d763"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_hardware_interface/0.0.1-1"]
+commit = "51ffeedbfcc5f6f1250ceec822848205a29352eb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_hardware_interface/0.0.2-1"]
+commit = "2fe2a4bf5988c3b38a4c17d3a28b9c68136de0ef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_hardware_interface/0.0.3-1"]
+commit = "d2968034c0b19ffde715a75d68de71f814d65c29"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_joint_limits_interface/0.0.1-1"]
+commit = "f1c49403ab8711790b5047236a6d47702d774d11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_joint_limits_interface/0.0.2-1"]
+commit = "925ecd4e41171de7ce41df68df19af568de23d8c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_joint_limits_interface/0.0.3-1"]
+commit = "84c4096c53b17cb5d14af0e29c28331f440e7def"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_standard_driver_interface/0.0.1-1"]
+commit = "e274611b5c0bb49430f99eb1e780c3091e5056ad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_standard_driver_interface/0.0.2-1"]
+commit = "f4810b49a5fd5c7c1585384fe444cd612ddcb902"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_standard_driver_interface/0.0.3-1"]
+commit = "feecbd36b2e55ac566a4fb6a86afff3f3e92a607"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_standard_hardware/0.0.1-1"]
+commit = "ec8fb81a5f1402f2a64275dde96c6418c6ac7e3d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_standard_hardware/0.0.2-1"]
+commit = "658a9d92df958dd2cb2870f13cfaa80128eb32a7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_standard_hardware/0.0.3-1"]
+commit = "980ad425613cb168fb693c50c71663bcae66b938"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_transmission_interface/0.0.1-1"]
+commit = "f0c4a82815fb89262cd9c8d16887450eba268f49"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_transmission_interface/0.0.2-1"]
+commit = "739322d1ca703a912b7d913648b341ac97c5475b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/rcf_transmission_interface/0.0.3-1"]
+commit = "895a93a266e8b34ab128c2ce75acec2cb6e76bae"
+seen = "2026-12-20"

@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/vision_opencv-release.git"
+
+[tags."release/humble/cv_bridge/3.0.3-2"]
+commit = "a2d4b5fe3c5c5cf79b7e1e3aad411dd320f2a585"
+seen = "2026-12-20"
+
+[tags."release/humble/cv_bridge/3.2.0-1"]
+commit = "51d80aa41935632a9b28354bd2d90ede39f09279"
+seen = "2026-12-20"
+
+[tags."release/humble/cv_bridge/3.2.1-1"]
+commit = "60cdf474334fe326efc60de14b0f150ec4844b97"
+seen = "2026-12-20"
+
+[tags."release/humble/image_geometry/3.0.3-2"]
+commit = "20108a2378b1d69c20940e5c4e3daa11ed6b8c82"
+seen = "2026-12-20"
+
+[tags."release/humble/image_geometry/3.2.0-1"]
+commit = "463a512a9018023ddc884959c8596c41aa5a436d"
+seen = "2026-12-20"
+
+[tags."release/humble/image_geometry/3.2.1-1"]
+commit = "9e4572e523dd493d437b2eb19222a795dce032b3"
+seen = "2026-12-20"
+
+[tags."release/humble/vision_opencv/3.0.3-2"]
+commit = "26e1aeff6fdbeef559ae17e094c12b646b978ed5"
+seen = "2026-12-20"
+
+[tags."release/humble/vision_opencv/3.2.0-1"]
+commit = "945c7d253f3a8ce2c254c89ff22b73bcc3965e29"
+seen = "2026-12-20"
+
+[tags."release/humble/vision_opencv/3.2.1-1"]
+commit = "8364932004c41f4adb1aa21eb65acdb98f723557"
+seen = "2026-12-20"

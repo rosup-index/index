@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/graph_monitor-release.git"
+
+[tags."release/lyrical/rmw_stats_shim/0.2.3-3"]
+commit = "d71f8526ac8243579582130ec3e286314078450e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosgraph_monitor/0.2.3-3"]
+commit = "8795271f1216cf0ab3b75d36cdab245fccd2d0ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rosgraph_monitor_msgs/0.2.3-3"]
+commit = "1fd4c454ecea8ed22a3b5db9e7960948d6e0c1b2"
+seen = "2026-12-20"

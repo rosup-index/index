@@ -1,0 +1,113 @@
+url = "https://github.com/ros2-gbp/webots_ros2-release.git"
+
+[tags."release/kilted/webots_ros2/2025.0.0-2"]
+commit = "db1b9425f1ba55e62aa837457f447b1fac9352c8"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2/2025.0.1-1"]
+commit = "b37c403615be9476bbd8f2da09687b7c66b74d18"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_control/2025.0.0-2"]
+commit = "a35e3e6fd365302005c1fa12abfc8713cbb31c4d"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_control/2025.0.1-1"]
+commit = "6041c5f24e64f269aaacd5c3d8dafe4099138399"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_crazyflie/2025.0.0-2"]
+commit = "d6c1fa0f3168e7dccfef31ab0b77d0f4bc340be9"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_crazyflie/2025.0.1-1"]
+commit = "7fe6feb0a1f87e9aaadf7c2a4e9d48bd0bcc8c1e"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_driver/2025.0.0-2"]
+commit = "89ef7ef508c64f9631bc8e0d723fd012cfbe77b2"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_driver/2025.0.1-1"]
+commit = "7a044ad39dd065d64493e41f6931c4a4d59110f3"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_epuck/2025.0.0-2"]
+commit = "9222ebbcdb61fe3af56457cf92f2356b0fadf4a0"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_epuck/2025.0.1-1"]
+commit = "b060eaf2584e99c1e4faa9ad056cfdc418b0a3b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_husarion/2025.0.0-2"]
+commit = "28e27173f48852b8ceb8efdec2c32b0ec3ba717f"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_husarion/2025.0.1-1"]
+commit = "bb414725025b9a874821d57e62d005157297fe90"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_importer/2025.0.0-2"]
+commit = "b18b0c1163e5ce7192972881dd2bf096a5fc865f"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_importer/2025.0.1-1"]
+commit = "1afac81561b012fcaabe0e9d3f746761e964c8a9"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_mavic/2025.0.0-2"]
+commit = "71a2c356011896fd097979202cc6dc48a2282ecc"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_mavic/2025.0.1-1"]
+commit = "ff03203e4dbbeded0bded4ef1c973e0e99d3d6b7"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_msgs/2025.0.0-2"]
+commit = "21b82d9d9ca046df6391af4a5f8c0d486d7af3fc"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_msgs/2025.0.1-1"]
+commit = "c265cda74d68406c4b6ca5262470ba79ed83f82c"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_tesla/2025.0.0-2"]
+commit = "6df7e39a31a93c11d71da185c7a939d9ce529d84"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_tesla/2025.0.1-1"]
+commit = "ce7832742984b8447b999aa1cd32ff24c39b3181"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_tests/2025.0.0-2"]
+commit = "1cafd3d8eb39424adbe5ef798928fee63708254c"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_tests/2025.0.1-1"]
+commit = "d016a4ee0762dcd60e2780fb7635f373e2014ccf"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_tiago/2025.0.0-2"]
+commit = "a166c63a76447a47cb2b208b07fa64e502c141c8"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_tiago/2025.0.1-1"]
+commit = "2f93850a4b356093cb86622d4cd2ee7f2f62d946"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_turtlebot/2025.0.0-2"]
+commit = "803ad5b8fb97621be8cfa832c583fecc7be329cd"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_turtlebot/2025.0.1-1"]
+commit = "a7463b2575f58d1f314e216baddf4b8a226a8a2b"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_universal_robot/2025.0.0-2"]
+commit = "26311e2c6d88cc73271fc470871873eee5e70850"
+seen = "2026-12-20"
+
+[tags."release/kilted/webots_ros2_universal_robot/2025.0.1-1"]
+commit = "7aab380d3332c5317d33cdaf0575ee4b53fb8607"
+seen = "2026-12-20"

@@ -1,0 +1,57 @@
+url = "https://github.com/ros2-gbp/moveit_resources-release.git"
+
+[tags."release/kilted/dual_arm_panda_moveit_config/3.1.0-2"]
+commit = "0923f9da5305c106f3a3edd43e2b77564ca39977"
+seen = "2026-12-20"
+
+[tags."release/kilted/dual_arm_panda_moveit_config/3.1.1-1"]
+commit = "e6e027a9902460da1dfa4ffc53a746ce00c9d1e8"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources/3.1.0-2"]
+commit = "8716dd02fb0c06542a08f24380ea04885b073af9"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources/3.1.1-1"]
+commit = "8fbda21f930e2ec71aaee8d2084f847c7bb17c76"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources_fanuc_description/3.1.0-2"]
+commit = "984da787082d42c78d2fd56006bd94df47dc9bb8"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources_fanuc_description/3.1.1-1"]
+commit = "6ae0d26ec3faf38dad5fbc0865d1d011789515b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources_fanuc_moveit_config/3.1.0-2"]
+commit = "756029c9f56c03919dc67a5ed5cba7491d081550"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources_fanuc_moveit_config/3.1.1-1"]
+commit = "167720a90b780a3f0e27f22c1fd9020243c47fda"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources_panda_description/3.1.0-2"]
+commit = "bdc57efd3d73063bc6170351787d474bee106368"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources_panda_description/3.1.1-1"]
+commit = "5345e29e11358a65cc66075b45e47fed50a14514"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources_panda_moveit_config/3.1.0-2"]
+commit = "eb717020b5c5028d5a21eb65a7789c21d05c7d78"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources_panda_moveit_config/3.1.1-1"]
+commit = "619fe9cbbe8a026d8ec09ae5807c56497986b024"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources_pr2_description/3.1.0-2"]
+commit = "1ece47c8675dc1e5cbf1d8a426b2602ce859067a"
+seen = "2026-12-20"
+
+[tags."release/kilted/moveit_resources_pr2_description/3.1.1-1"]
+commit = "8b7419a2272743439604fd9ec28bb0a9edc37747"
+seen = "2026-12-20"

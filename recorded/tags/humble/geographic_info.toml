@@ -1,0 +1,37 @@
+url = "https://github.com/ros2-gbp/geographic_info-release.git"
+
+[tags."release/humble/geodesy/1.0.4-6"]
+commit = "11acab53f22ee85bbc9edc4cae9ace445088a6de"
+seen = "2026-12-20"
+
+[tags."release/humble/geodesy/1.0.5-1"]
+commit = "ba352401ce446570092644129d86b95d31ec0e76"
+seen = "2026-12-20"
+
+[tags."release/humble/geodesy/1.0.6-1"]
+commit = "a02a9219427f2c7f404dd0099e72df45d8b7d318"
+seen = "2026-12-20"
+
+[tags."release/humble/geographic_info/1.0.4-6"]
+commit = "c0c16be172b51e14ba033f85f8ab8174301ba8da"
+seen = "2026-12-20"
+
+[tags."release/humble/geographic_info/1.0.5-1"]
+commit = "924c314208409dca9ad32eedf3d4f195225b574b"
+seen = "2026-12-20"
+
+[tags."release/humble/geographic_info/1.0.6-1"]
+commit = "ec36cdf23aea940117b32f682a98e83e889cc848"
+seen = "2026-12-20"
+
+[tags."release/humble/geographic_msgs/1.0.4-6"]
+commit = "c2f1026e765c1830dfc3d56fb8c97e65f5ff086e"
+seen = "2026-12-20"
+
+[tags."release/humble/geographic_msgs/1.0.5-1"]
+commit = "ed9b7130c3967d641c03aab58bb8dbc85d6bd734"
+seen = "2026-12-20"
+
+[tags."release/humble/geographic_msgs/1.0.6-1"]
+commit = "673af723faf75ec59118d4360d6aae833ccfb003"
+seen = "2026-12-20"

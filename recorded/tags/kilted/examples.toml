@@ -1,0 +1,441 @@
+url = "https://github.com/ros2-gbp/examples-release.git"
+
+[tags."release/kilted/examples_rclcpp_async_client/0.20.4-2"]
+commit = "cb1c83d331c0bb8a7e3435d28cd5c6f4ad129180"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_async_client/0.20.5-1"]
+commit = "4305368753810c9b8e695407b9bd6963ec68a6c0"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_async_client/0.20.6-1"]
+commit = "cc8e6d6a1c8e90be187e204a6998364c3ec98668"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_async_client/0.20.6-2"]
+commit = "ccceb0f0fab5b7621dabbc495f8031ff08ae91b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_async_client/0.20.7-1"]
+commit = "26cdf1e99a8371c8cc1979ad5314ae04a04c4e69"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_cbg_executor/0.20.4-2"]
+commit = "d4d856ea26ea26285eac76173a46cbdf19932ca7"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_cbg_executor/0.20.5-1"]
+commit = "3bc8c311e5e9aefb646bd55e9950874bf6dc1de9"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_cbg_executor/0.20.6-1"]
+commit = "e4af67993469310653de8c43d585b7890218f1ba"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_cbg_executor/0.20.6-2"]
+commit = "67fad5ff3b34d91ac2018575ce64c058af61cd2c"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_cbg_executor/0.20.7-1"]
+commit = "a4ceeb028987f5c5b9356b6240e51916f45c85da"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_action_client/0.20.4-2"]
+commit = "cb66ae429bd2f45b0545dd94420817acdd67e2ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_action_client/0.20.5-1"]
+commit = "7240caec3e1cac5df0cb69202b34ca316a818989"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_action_client/0.20.6-1"]
+commit = "da0d16ffdd1caae980c191536ceac6f04233cb3b"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_action_client/0.20.6-2"]
+commit = "0f9ab0b5c8b9b14107a34d5a284849c05a0073e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_action_client/0.20.7-1"]
+commit = "019b1819e4b48919c8c62b2af739c3ab390293e4"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_action_server/0.20.4-2"]
+commit = "e1e28b6e858c95be5a6530fd0c7c3be2d7e7437d"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_action_server/0.20.5-1"]
+commit = "381b7a8a3b9ff2adec376c3e9a2977c9f36fcf72"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_action_server/0.20.6-1"]
+commit = "10355255efc315e86f470c411703d17cf93fbc99"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_action_server/0.20.6-2"]
+commit = "508b655416579b2d23a3dd016d58e18b97533bde"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_action_server/0.20.7-1"]
+commit = "b431cd29d411b8cb7209529d974672b8b3dba9da"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_client/0.20.4-2"]
+commit = "68e260a586aa98ded65b30fd516bcc4616b61e4e"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_client/0.20.5-1"]
+commit = "d1fff40e23e1775dda3eae4986d8f171bb664243"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_client/0.20.6-1"]
+commit = "8e8267cec2c073a6956fe71a251cc4775182f50d"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_client/0.20.6-2"]
+commit = "62b6db8581331fc712a0cc5ba40a91b87e534828"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_client/0.20.7-1"]
+commit = "7e07459cb881aa523a009e7bfcf2cb8ca175c122"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_composition/0.20.4-2"]
+commit = "fc13172215616195bccdccbf01251d0817c8c91a"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_composition/0.20.5-1"]
+commit = "becb584359bedd732e414a9476ab945ef255d02f"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_composition/0.20.6-1"]
+commit = "5988cfeda5d96746b1713be134f4a63517cfe4b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_composition/0.20.6-2"]
+commit = "33593aa5593e9c0e6510b669013855790bb6c850"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_composition/0.20.7-1"]
+commit = "914e58f2884ab4fd9c81048048900e26aa134010"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_publisher/0.20.4-2"]
+commit = "0986c7224ea74107da083007873be1a336c6410f"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_publisher/0.20.5-1"]
+commit = "b4b00b962216ac7e6d2ec5be30fc6d227b19b86a"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_publisher/0.20.6-1"]
+commit = "60d91cc315f17d2a21aefa669a5bd2e983d05d60"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_publisher/0.20.6-2"]
+commit = "bb6d7191d665e2adc9faa3028fcf80630d77d1d0"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_publisher/0.20.7-1"]
+commit = "863af757cf649fe750de6b9bfea5e41e986ef429"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_service/0.20.4-2"]
+commit = "9e776b651668dd9e56b4db227db3992c9b1f893a"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_service/0.20.5-1"]
+commit = "febf89788431b3471376ec5d5158624d45bf5918"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_service/0.20.6-1"]
+commit = "608cc658cb80f309372012b8af40bc1499bc00be"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_service/0.20.6-2"]
+commit = "866cdd38db21790822dfaceb285ff666db369e2b"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_service/0.20.7-1"]
+commit = "c40c3345c4204031f35910e4dc2bc91a10493319"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_subscriber/0.20.4-2"]
+commit = "bca0c4806c7154937f11d7b76991210004850702"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_subscriber/0.20.5-1"]
+commit = "96cc0c80991c95f8ee576f65191c16d5346cb198"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_subscriber/0.20.6-1"]
+commit = "713a0dd928ccdcb1764aebcec005b6192d0a9e35"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_subscriber/0.20.6-2"]
+commit = "fd3b76d36b5d62b748bfcf6d45af3b37e379a613"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_subscriber/0.20.7-1"]
+commit = "a0eed114f687d465a28ad8ab02b3c4963384547d"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_timer/0.20.4-2"]
+commit = "36dbd72abaacfaeb1dc7c777cf9d6223448b245c"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_timer/0.20.5-1"]
+commit = "4d5ff61e6e09fdafd83788dc9cd957dcf42db0b5"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_timer/0.20.6-1"]
+commit = "0ed8c86c4f8446a0793da3fdb18c19c6ee715cae"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_timer/0.20.6-2"]
+commit = "bc50e3a0a51e6d4528da13ce555d3ee202fea78c"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_minimal_timer/0.20.7-1"]
+commit = "5ff64f380371dd873986bdebcfa89e2e563bbe5d"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_multithreaded_executor/0.20.4-2"]
+commit = "5e7cb18d97efbf497c8e7b65f0124e09f36fa95e"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_multithreaded_executor/0.20.5-1"]
+commit = "0bf84b0c2e6b9f4023b8a75e44274a12f61b4485"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_multithreaded_executor/0.20.6-1"]
+commit = "3f4d6f8a0b2f52b1fe1fca2c959a27f33febedda"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_multithreaded_executor/0.20.6-2"]
+commit = "14a441dc7806da31dc18d92e12877d29c7b0813f"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_multithreaded_executor/0.20.7-1"]
+commit = "74a8001d6fe18ec5c2492c620bab9d650d31b548"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_wait_set/0.20.4-2"]
+commit = "49fcc3f3674c7beb0a1441786c38575ab2adce51"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_wait_set/0.20.5-1"]
+commit = "e2e401950bcfdd1ac9d95fd5144b20b856cd1def"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_wait_set/0.20.6-1"]
+commit = "6272c27602910054d47e2a11d4b687cfb8d305ea"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_wait_set/0.20.6-2"]
+commit = "1e3b8142e3b2160b238a590009c23393f03b7112"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclcpp_wait_set/0.20.7-1"]
+commit = "311eb0b7e2d92a19fe87712eed7d094792ed43e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_executors/0.20.4-2"]
+commit = "ac2037909f7cc375e64ad282511ac2c2411df1b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_executors/0.20.5-1"]
+commit = "59dad98d87b16c1fb0ef2b9c3e90d77c5a3ce5cb"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_executors/0.20.6-1"]
+commit = "fa9b79946ba67e4e0d04d5a7b12912f10806bf1d"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_executors/0.20.6-2"]
+commit = "55a8d4ba0e26cc2d3b19c0aea9172e6f26bb0839"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_executors/0.20.7-1"]
+commit = "ccca88786ab8c3b06987551b0e61a62392b7a90b"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_guard_conditions/0.20.4-2"]
+commit = "6fa3c4b66b2e1a4f0b3085518107236a7eade296"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_guard_conditions/0.20.5-1"]
+commit = "df629c1d029f957e470d969b519663cf2ab265d6"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_guard_conditions/0.20.6-1"]
+commit = "6986ded7fde5edc1eeae821ecd161604277d3b90"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_guard_conditions/0.20.6-2"]
+commit = "72bd68e2bc4870f8c9595d8f6dda569943ed9b32"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_guard_conditions/0.20.7-1"]
+commit = "339256750b03f68ddad8c8120d0b59c7ec842450"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_action_client/0.20.4-2"]
+commit = "c644290476a9798685bc482e4136643e00eb0e93"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_action_client/0.20.5-1"]
+commit = "ef95efdb8ad946ac1ab3b1c9cf094fe947a77f2e"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_action_client/0.20.6-1"]
+commit = "5f1f6479d845fca39bccf3f82ba35c4e055f0b0c"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_action_client/0.20.6-2"]
+commit = "b2eb00d7d75fd97a4a1b09eceab9eb9ff47afea5"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_action_client/0.20.7-1"]
+commit = "3889eb4072440f1eb58b5401a77c34de0aa1fff1"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_action_server/0.20.4-2"]
+commit = "d4da72067a56b65d6b68b8c67686cdf26d68fcee"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_action_server/0.20.5-1"]
+commit = "8c4ba05862e58fa566c4c9f97a639121a1db89b6"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_action_server/0.20.6-1"]
+commit = "12af14eb5aec728231ae693b94635a38e08706f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_action_server/0.20.6-2"]
+commit = "90735a97296fb86f47fa3e5fc147ce58c993af7e"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_action_server/0.20.7-1"]
+commit = "7e7acd6d3592fb8235089a225a98826b881bd240"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_client/0.20.4-2"]
+commit = "faefcfb9c6e9fd5b7beac8cbf6a9440095e335d4"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_client/0.20.5-1"]
+commit = "04c66f5c1a965e5a4dd3bed327f37d4c4a3cb105"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_client/0.20.6-1"]
+commit = "74065386339091bd607076507504e530a410f39a"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_client/0.20.6-2"]
+commit = "e8b9c1c84f93c02b435aa2ea3d366fe739ef5af3"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_client/0.20.7-1"]
+commit = "d0b6a4ab4bc999769710132e54c29fc133bbc7f1"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_publisher/0.20.4-2"]
+commit = "26399a5bbe0d83c288b4d91cf09ea21b220b42c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_publisher/0.20.5-1"]
+commit = "a78c3ad6f6e7a5e077ffc2896d3b183e248e4eca"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_publisher/0.20.6-1"]
+commit = "31a1b0ed3b10df47022cf612cf5690b116b3fea6"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_publisher/0.20.6-2"]
+commit = "76782f96885fb55fd7ce76e4421e966469d0968c"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_publisher/0.20.7-1"]
+commit = "ba012b149dc2d2d9c2d1c62a64f2d1b3bdf78767"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_service/0.20.4-2"]
+commit = "c3e48b4e56de11c97ff85deabb3900785efca8bd"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_service/0.20.5-1"]
+commit = "6e697d57d2df007e0eb30aec21b826d0900369e8"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_service/0.20.6-1"]
+commit = "7eae40980b826b31eb2530865c666898b8bd8cfc"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_service/0.20.6-2"]
+commit = "d26561660b2b71a79fe477bea43a6f3cc70ec1b0"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_service/0.20.7-1"]
+commit = "816363f38045859adabdabe145f7d6204c57abcf"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_subscriber/0.20.4-2"]
+commit = "b42b12b7f1e675f4aa54567d9cd2c02ded20b80a"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_subscriber/0.20.5-1"]
+commit = "d73822cec9d7dddf75b848712b751d37a2b7b918"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_subscriber/0.20.6-1"]
+commit = "ab5f65a09aacf21a59795b5ef9d02ab086fa1231"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_subscriber/0.20.6-2"]
+commit = "08786c9d7ee9a1cabb9fab2fa5fe08a436d63641"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_minimal_subscriber/0.20.7-1"]
+commit = "bf5623757f46ddb27fb1fb1be71ddd808e2db6d9"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_pointcloud_publisher/0.20.4-2"]
+commit = "ef35c40558d12e2ca7b118ece00ff1ceff33341b"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_pointcloud_publisher/0.20.5-1"]
+commit = "c049d9ec6b0f30503ef455f51b75ef2ec6438686"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_pointcloud_publisher/0.20.6-1"]
+commit = "237284951a28fdcb43b455ebf6bc34d491547df7"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_pointcloud_publisher/0.20.6-2"]
+commit = "e268d18edae3bcf7418a80acfc739609e54efaf1"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_rclpy_pointcloud_publisher/0.20.7-1"]
+commit = "48b1a275bd4378844bc10e1ac3d6d77e805336ed"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_examples/0.20.4-2"]
+commit = "faa91a81b5834895d0aabc2164ad6182a78d7367"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_examples/0.20.5-1"]
+commit = "19982d8a24302e8ee107838df3d01df58146fd80"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_examples/0.20.6-1"]
+commit = "297ae7199d41e9fa8e7dccb3cf7a1abe3847d3de"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_examples/0.20.6-2"]
+commit = "c2f8247f65858a6636cb1530e83cf404e45238fa"
+seen = "2026-12-20"
+
+[tags."release/kilted/launch_testing_examples/0.20.7-1"]
+commit = "09424056973c90f7e5f5667efc725c4a2ed676eb"
+seen = "2026-12-20"

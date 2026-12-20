@@ -1,0 +1,257 @@
+url = "https://github.com/MOCAP4ROS2-Project/mocap4r2-release.git"
+
+[tags."release/humble/mocap4r2_control/0.0.3-1"]
+commit = "1407698fa93522b18fae07f4d05bd41fa7682eba"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control/0.0.5-1"]
+commit = "61e982fdea2a91287e65327bded128b1c7c2bae5"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control/0.0.5-2"]
+commit = "9b9d4c70c620ab8c060bab6070719d035b2bb660"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control/0.0.5-3"]
+commit = "23544e5f9e4602fcfce11b207a8e35db2dcc4a0b"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control/0.0.6-1"]
+commit = "d912262c2d807929bb4158765c3fe82b78b9253e"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control/0.0.7-1"]
+commit = "5705205c336a3155e98561916d3080ae73b6ee22"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control/2.0.0-1"]
+commit = "c1ad7dabc70c8b111c008b7918e9dcbe09efdea5"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control_msgs/0.0.3-1"]
+commit = "4a16e25f0f962d8f5e955e96d5f78acec8330f11"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control_msgs/0.0.5-1"]
+commit = "765af7a157b7d54ad90c2500a1b9252074069f96"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control_msgs/0.0.5-2"]
+commit = "b46b4257f8fad87ebe01a31deb86b5efafab52a7"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control_msgs/0.0.5-3"]
+commit = "2417dcd523310bc69779369fea3d4557b054fa87"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control_msgs/0.0.6-1"]
+commit = "316acd5f6a936dea4ac5b7757fd37f0a1ece20c0"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_control_msgs/0.0.7-1"]
+commit = "1a797134189cd88a129af503e84800310c97eb6c"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_dummy_driver/0.0.7-1"]
+commit = "c0e7cc2c85e443c4beb3cd5256392d3daf5b8b65"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_gt_tools/2.0.0-1"]
+commit = "c6e2a28e8d3389c14ff7439ebd399ca5f77538df"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_publisher/0.0.3-1"]
+commit = "3d64fc38b2a9fff7e0b365e4611f5ddc03667687"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_publisher/0.0.5-1"]
+commit = "bd4a2b559680ac283fc80e07d98d28de0565e0e2"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_publisher/0.0.5-2"]
+commit = "dbb87da26e8cb0a9e174f8c9d0b5990d68618732"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_publisher/0.0.5-3"]
+commit = "840c473deb0cd532ccbe2a470d9834cbdc486d89"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_publisher/0.0.6-1"]
+commit = "826b5176bd2bdfc2c3011448175145688515365a"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_publisher/0.0.7-1"]
+commit = "4a00cbdea7206cadecd0bfdbe5c735e2458dd649"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz/0.0.3-1"]
+commit = "5671fc4009d4e7d51d5fa2534718994cbdc80701"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz/0.0.5-1"]
+commit = "48f5f00aeeb73820e0b6357d6ece3f66ee7ed490"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz/0.0.5-2"]
+commit = "f7c0e5e12d9d75d185f24ccb3345c5e5f882cd02"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz/0.0.5-3"]
+commit = "bcc51d8b0cabb7d3c7a603cd58e24a4014c5f9df"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz/0.0.6-1"]
+commit = "6e71bab810ccad29a99e37cdf9a03a29b053c7a3"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz/0.0.7-1"]
+commit = "4009b1f15ce6e03e2e4c8135493424667ec8c2d1"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz/2.0.0-1"]
+commit = "e5ed1a77bbbc2366dd20c2d1ffe351007f0161ac"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz_srvs/0.0.3-1"]
+commit = "2b9db9bdd7062062ce667cadb6fd12556f87c5e6"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz_srvs/0.0.5-1"]
+commit = "a48ce9f4a0138b1cf98b7f213a9694dc6a5e1f84"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz_srvs/0.0.5-2"]
+commit = "2fc61b18d9c5e638c2ab3e326dc9d018d88cf4a1"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz_srvs/0.0.5-3"]
+commit = "d0ca205bf3e5105fe2355cd8360ed443a2d41fe7"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz_srvs/0.0.6-1"]
+commit = "ee2756c1cdd3221f701a49995f9c265157ce9243"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_marker_viz_srvs/0.0.7-1"]
+commit = "b2f050039eedc9e9a35fbde6db5be8694e7e5850"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_motion_tools/2.0.0-1"]
+commit = "deb894364130f1513c9f76133b5a2fa33655808e"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt/0.0.3-1"]
+commit = "3331dfaf29505cb7f1d55f2b3dcbde4def069221"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt/0.0.5-1"]
+commit = "8b953b6f3da9b4e2b5d4402feac85f8b161970ce"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt/0.0.5-2"]
+commit = "f5d4ce96edef90516a30588dac0091d1c3993c14"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt/0.0.5-3"]
+commit = "14993062b81a7e976841ef8e518858e2437f9259"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt/0.0.6-1"]
+commit = "0b017fa59ea1ba563b50cec6dd3efc50ea61f532"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt/0.0.7-1"]
+commit = "853ea5aaed973f159a550229010e271f48d6b04b"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt/2.0.0-1"]
+commit = "7581b39db4edaaa0878ad3cf4132577bcd962f5a"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt_msgs/0.0.3-1"]
+commit = "e943cac86c087e73c7066aef638fa6b104ca76f0"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt_msgs/0.0.5-1"]
+commit = "058e18e139cc67c27be5d36e0a35b8963966e56b"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt_msgs/0.0.5-2"]
+commit = "d44c3eb7e0ff59d3c8374ec4e327c376d16b41ec"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt_msgs/0.0.5-3"]
+commit = "5d86743f4d66d75b3d2f64b221fc9c0cb2b30ccd"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt_msgs/0.0.6-1"]
+commit = "35c290b4a23200dcad7753ddf9d5bc3441fd4f8c"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_robot_gt_msgs/0.0.7-1"]
+commit = "182e59edd487d177a9cbe24dcd882825b574eddf"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_sim_driver/2.0.0-1"]
+commit = "4f4692b9f8c5dacdf40dc1c3dc8d899d93daa16f"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap4r2_tools/2.0.0-1"]
+commit = "c658b50c4150b6d70c9d4ce95cbd7afb25730a47"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap_control/0.0.2-1"]
+commit = "4c10929302daab725a0c29280a5cfbb66790ae62"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap_control_msgs/0.0.2-1"]
+commit = "a39c91cd39038f49f43ae0cb16515e60bcfa4967"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap_marker_publisher/0.0.2-1"]
+commit = "d5356a580b828ff51e1a7e4a2c3e92bbc62c1630"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap_marker_viz/0.0.2-1"]
+commit = "ff0a2b63cea1e4a22d2213c2e3b26c78c628fa90"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap_marker_viz_srvs/0.0.2-1"]
+commit = "058630c592faf2744cbb0d7cc4c65de8f934ead8"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap_robot_gt/0.0.2-1"]
+commit = "cf9df8e63a3bbdefa2824336c53434df7cbc8443"
+seen = "2026-12-20"
+
+[tags."release/humble/mocap_robot_gt_msgs/0.0.2-1"]
+commit = "b9bd020ba790d6c7622433cc807f819fa3c4e27a"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_mocap4r2_control/0.0.3-1"]
+commit = "a1cd52f7587f86b55d805c4d8d05391c7e5ec189"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_mocap4r2_control/0.0.5-1"]
+commit = "92453ffd53a7af65f5c8a81829277f3a968262f2"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_mocap4r2_control/0.0.5-2"]
+commit = "878766361f251fdc8a62cf164fdb6b791358b8bc"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_mocap4r2_control/0.0.5-3"]
+commit = "ee16f0798ef2c3457243cf748fc1feebbaca3f00"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_mocap4r2_control/0.0.6-1"]
+commit = "4015b69a5264755ffa7db8707fe84fb7b9c642c9"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_mocap4r2_control/0.0.7-1"]
+commit = "a17431dad65ba6d49fb1c6cf4146b51790d944b5"
+seen = "2026-12-20"
+
+[tags."release/humble/rqt_mocap_control/0.0.2-1"]
+commit = "382ab12a37141312944ac3c3ad45151c7c225d4d"
+seen = "2026-12-20"

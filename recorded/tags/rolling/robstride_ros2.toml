@@ -1,0 +1,65 @@
+url = "https://github.com/ros2-gbp/robstride_ros2-release.git"
+
+[tags."release/rolling/robstride_driver/0.1.1-1"]
+commit = "c03036a11acbca69b207ee8df0e3435eed81a6a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_driver/0.1.2-1"]
+commit = "71cc172c4c2bc1deaed2aea643e18a64415e4d25"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_driver/0.2.0-1"]
+commit = "c07fcf5c987d4b7327a163b68fbff5c46c76254d"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_driver/0.3.0-1"]
+commit = "0d58a02b5df258b114e1ab6c752846191f6b6db3"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_examples/0.1.1-1"]
+commit = "a4afa905cc3cc91daa9329122e7fb6ec735c00cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_examples/0.1.2-1"]
+commit = "3ddce6cdd56f728582156a1743d697cc151b8c5b"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_examples/0.2.0-1"]
+commit = "b9de64a86c217650846b056f2f7d0d72d97b9ece"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_examples/0.3.0-1"]
+commit = "83adde33f204b751fc68501eee69b2000fe28f9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_ros2/0.1.1-1"]
+commit = "30512185468ef44a9650c9c677b3b7b19981b4b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_ros2/0.1.2-1"]
+commit = "a47afd9f52175628dbf385f139a3f3823003a3ae"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_ros2/0.2.0-1"]
+commit = "13c66d1b712299999f7849cdf3d9691ccce6af72"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_ros2/0.3.0-1"]
+commit = "19bdf8865e9fa8448789a6232194aa6439c4702f"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_ros2_control/0.1.1-1"]
+commit = "a019703486653c9e6705aafa87ede28868e22053"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_ros2_control/0.1.2-1"]
+commit = "cc15d5fbc235ce67ff7b0a50f398fc584163ab7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_ros2_control/0.2.0-1"]
+commit = "76f62f22bf98871647741f06e9eceb39342fee1d"
+seen = "2026-12-20"
+
+[tags."release/rolling/robstride_ros2_control/0.3.0-1"]
+commit = "9170602fbe1015d0995909fd2dccc0c1cf698c23"
+seen = "2026-12-20"

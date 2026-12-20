@@ -1,0 +1,365 @@
+url = "https://github.com/ros2-gbp/ros2_canopen-release.git"
+
+[tags."release/jazzy/canopen/0.2.9-2"]
+commit = "f7ef32f1dd37b628c0f9fc1dc09a07d0367a0a2f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen/0.3.0-1"]
+commit = "5b1151a1ab5c40fa09298209a39394f61211976d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen/0.3.1-1"]
+commit = "86cf5e1f0c27fdd0a2ea408586d7120229d2653e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen/0.3.2-1"]
+commit = "4d28f5dfbff66812fafbd3f349dc47546363f996"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen/0.3.3-1"]
+commit = "7613d0188a10e9abaf7174ec33d2e36d9ed51c06"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen/0.3.3-2"]
+commit = "5ccf5289e827348ed159fd14ced5b44cdeaaefec"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen/0.3.4-1"]
+commit = "d253db9579c0b4c2083adbd9a54e3403dc096262"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_402_driver/0.2.9-2"]
+commit = "101f303cc30684d76e09bbfbfb90a6cdcebc361b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_402_driver/0.3.0-1"]
+commit = "9039e401b7545c8295a6b136b012af48af226abd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_402_driver/0.3.1-1"]
+commit = "64717a754543d8328fd9075c51a8db7ddcebb968"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_402_driver/0.3.2-1"]
+commit = "1b566218b2b56423ba3e11d0db220798b8a005d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_402_driver/0.3.3-1"]
+commit = "51cbc94b756250e0d9f92e72de47552324feb06a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_402_driver/0.3.3-2"]
+commit = "053b1cf86664cf21ff2dd268c9555f4e589492a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_402_driver/0.3.4-1"]
+commit = "d926a3c459b839255f5549144744c99b37976531"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_base_driver/0.2.9-2"]
+commit = "ef623be7c9fcfa9e325e4a05fcdb0cfda9904565"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_base_driver/0.3.0-1"]
+commit = "2cdf9ae29ca7bcc7f4e9326da01c7e5a146b84ed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_base_driver/0.3.1-1"]
+commit = "d7ab092a44b08da9065d5cef6391bf8a235f98e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_base_driver/0.3.2-1"]
+commit = "ffa6d9c4275c308a5c587a1071900c33fc255d78"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_base_driver/0.3.3-1"]
+commit = "b6892ff3de58157ce1a74b6b696a828d51500cbc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_base_driver/0.3.3-2"]
+commit = "269ef81738e17377f75a3349d56eaf8d9aead8f0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_base_driver/0.3.4-1"]
+commit = "f01f8e1324312d295a598a9753bf15fb6e57704d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_core/0.2.9-2"]
+commit = "4121a85cba89840b28dfa6a7a0737946e3418555"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_core/0.3.0-1"]
+commit = "f7a444124f57d4375a631b51a070a3d7265696aa"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_core/0.3.1-1"]
+commit = "f74395ad367e4f8758698f4a577e34059f2edad3"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_core/0.3.2-1"]
+commit = "e89c71d10e257a8d204e94ab73ef648617b1cc05"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_core/0.3.3-1"]
+commit = "b6c8a48fe9b4f157f0ce1a9893083652b5c4cf07"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_core/0.3.3-2"]
+commit = "717f7ff5e555982032da0e3b8b607a8eea8c07f7"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_core/0.3.4-1"]
+commit = "0c0d2087496d384c854b13ceed237c4ccfc777b9"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_fake_slaves/0.2.9-2"]
+commit = "19e6ce4bc36465f2bbd2b6a8c359391d8cd8d166"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_fake_slaves/0.3.0-1"]
+commit = "7d8ad44d51f881c9a14c280f58bda643348d76c8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_fake_slaves/0.3.1-1"]
+commit = "ce2e44c96b607aa641217d261bcfea07b7a3662f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_fake_slaves/0.3.2-1"]
+commit = "e826e833def071a97d9d99b510e5d56e12f00e7a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_fake_slaves/0.3.3-1"]
+commit = "bf6e1bf653a21ee762dce50b64288e539f63a83b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_fake_slaves/0.3.3-2"]
+commit = "b50f878de9527720548d57d087abd07a7cd65b67"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_fake_slaves/0.3.4-1"]
+commit = "4e86d9757faf221f30327e79bb6ca78a53e302a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_interfaces/0.2.9-2"]
+commit = "45c79d4c66a246d9b5b6f71e9c79865e1be15b27"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_interfaces/0.3.0-1"]
+commit = "b6ee0e1ca55255e238c022cacdcc972fdb8673d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_interfaces/0.3.1-1"]
+commit = "c271ea6daf3f93e00cfca2a2c7e6d91958c3d2a4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_interfaces/0.3.2-1"]
+commit = "f0b29f9af348aabd435d85840b8f524eb3a0a4c6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_interfaces/0.3.3-1"]
+commit = "721a401aa1539ba0495305f5a9e07b8b43c7e612"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_interfaces/0.3.3-2"]
+commit = "f1cae90121ac252c9c967c56af20b22701505707"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_interfaces/0.3.4-1"]
+commit = "ee532a4406e1ae9ea900e88ee28e1da0d239b9ff"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_master_driver/0.2.9-2"]
+commit = "f879ab2ee6a9a8d8fa4f75531daaff0d1f07375e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_master_driver/0.3.0-1"]
+commit = "832dfe865e3e25811dbd8c3cf9455732b0384dfb"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_master_driver/0.3.1-1"]
+commit = "885fbb61f24ef1322c726e5378896806ed8576d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_master_driver/0.3.2-1"]
+commit = "2d851091752d6c90c053205cf757e1008c38c905"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_master_driver/0.3.3-1"]
+commit = "9a9df716d8f4feb3e16d9bd57e09d17d324be9ce"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_master_driver/0.3.3-2"]
+commit = "c5b8658a9750886697d89882e3a909bd8b9ffb01"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_master_driver/0.3.4-1"]
+commit = "05e2ebb2351d74773ecbb61bc2ada84cb202ce9f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_proxy_driver/0.2.9-2"]
+commit = "d5c0e9c04f634b1cada8a043355ee09a13fd294e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_proxy_driver/0.3.0-1"]
+commit = "0c35a2b739fc0c41c4b1908d31424b8c97eb747e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_proxy_driver/0.3.1-1"]
+commit = "6ad412aec93bde6da8ba2e884dfb0c9677068d62"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_proxy_driver/0.3.2-1"]
+commit = "5f43f00ebca6a86b8bc986b0fc45183cf5ce39ab"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_proxy_driver/0.3.3-1"]
+commit = "8f139eee1cc09889a55c9902e8752e733e018bf5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_proxy_driver/0.3.3-2"]
+commit = "c4d29a4f0637771bc0315933be3f552394787dc6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_proxy_driver/0.3.4-1"]
+commit = "2ad22009bf16bfe388961dcea233cb2c8bd62b23"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_control/0.2.9-2"]
+commit = "522659d64c9f9607958b6d52d4ea7da431e48a05"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_control/0.3.0-1"]
+commit = "23c52b31794b7c2c25f919218538035719797d6a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_control/0.3.1-1"]
+commit = "2eb029ff857df8aad2beb19c545fda62d6c422ed"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_control/0.3.2-1"]
+commit = "257f5b2f4a352426d228db0530001e960e196203"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_control/0.3.3-1"]
+commit = "ab48cb23d14687680a72cc1bc3791e1ca5c24690"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_control/0.3.3-2"]
+commit = "f4e92dd7985f82df1b83f821610d60d538105087"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_control/0.3.4-1"]
+commit = "145edc5f68f4f73ef6729b2c85138be04698e3c4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_controllers/0.2.9-2"]
+commit = "c38699e89e1eab1a0d1984daf277c82f7e7a0a12"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_controllers/0.3.0-1"]
+commit = "79054ac81c0db7f308843bfd2eabb56a14ee777c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_controllers/0.3.1-1"]
+commit = "730e83c87d1b533b3f0064498c25372953c1b622"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_controllers/0.3.2-1"]
+commit = "dd3d05750435573cef6ad00f55f7fdd452830675"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_controllers/0.3.3-1"]
+commit = "a551f294a205d6c4d9044b6ad86c41fe281dd911"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_controllers/0.3.3-2"]
+commit = "8c2ee5705111e40b1ad9011ffbb8ca6d67f59875"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_ros2_controllers/0.3.4-1"]
+commit = "eb1c52702e9b5a3e2d509ad02737a1ce0d219b7a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_tests/0.2.9-2"]
+commit = "245f785040107d7d95abbf1f3939c2638ec8024e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_tests/0.3.0-1"]
+commit = "d931cd48bb3b072738e9b82c7d9aca50be4b60a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_tests/0.3.1-1"]
+commit = "6cf9adbb6d1425cbb902aaae5c0b53c705f3ad5c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_tests/0.3.2-1"]
+commit = "1a122e445c41a117d07820136eb0c1a175f32f08"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_tests/0.3.3-1"]
+commit = "383263c2eb02181abbd28a978e6928602a9703a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_tests/0.3.3-2"]
+commit = "83742b47d02cd18d43218ae3526441ba8fea3fbd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_tests/0.3.4-1"]
+commit = "b27992040fe689229e5d35c9cc201c070e2c1db4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_utils/0.2.9-2"]
+commit = "181beef157c2ca0a620517759160ed38a96b752b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_utils/0.3.0-1"]
+commit = "cce17436a954a6cc4f75083dd1e6e71265fcabf8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_utils/0.3.1-1"]
+commit = "8859a03fd2a0ee71d708682e4d3e96344e11e8c5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_utils/0.3.2-1"]
+commit = "788a53f9294957336a5b7cfada61916d26205758"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_utils/0.3.3-1"]
+commit = "7a94cfbae61db603a621658ff2db62dd5e4e14b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_utils/0.3.3-2"]
+commit = "c1d6064ab86b55d095cfa9c1ebbcbc58c9e34b86"
+seen = "2026-12-20"
+
+[tags."release/jazzy/canopen_utils/0.3.4-1"]
+commit = "c4173d4c35e48a2d413aa6cd01b542049e5f9dba"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lely_core_libraries/0.2.9-2"]
+commit = "a2c52c6ab8e6405d6c61adb8ba3633c923bd4dd5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lely_core_libraries/0.3.0-1"]
+commit = "2049236b38c980fe697e024b385254a72e048ce0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lely_core_libraries/0.3.1-1"]
+commit = "19dd187eae9412a5cc705df60b35bf80a7320a50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lely_core_libraries/0.3.2-1"]
+commit = "31c261b076b0fd3b72b52c59e60f82e9ccebd29c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lely_core_libraries/0.3.3-1"]
+commit = "3c25caf28d82f1b8118f6d61d45512ab22004232"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lely_core_libraries/0.3.3-2"]
+commit = "ea0851ca298a999310919ff250e35bbc44497f67"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lely_core_libraries/0.3.4-1"]
+commit = "631b9806b82cd9037326a1e4d2f178aa0a656a0e"
+seen = "2026-12-20"

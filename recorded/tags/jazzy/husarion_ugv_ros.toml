@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/husarion_ugv_ros-release.git"
+
+[tags."release/jazzy/husarion_ugv_description/2.3.1-1"]
+commit = "ba37a0621e24e806ba7f942569bd682c268fcd50"
+seen = "2026-12-20"
+
+[tags."release/jazzy/husarion_ugv_description/2.3.2-1"]
+commit = "ba7e5474da89609d34b5c0e6ba378beb072e98b4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/husarion_ugv_msgs/2.3.1-1"]
+commit = "da3c1ccea7bcb212b4c9e09ef1241862995c961d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/husarion_ugv_msgs/2.3.2-1"]
+commit = "ecb00649160c7eb9e818ec01bae8b1bba421b3f0"
+seen = "2026-12-20"

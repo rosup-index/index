@@ -1,0 +1,145 @@
+url = "https://github.com/ros2-gbp/rclcpp-release.git"
+
+[tags."release/lyrical/rclcpp/31.0.3-3"]
+commit = "c1ee6c5e5112e5728f3ec735b72bf3a5a90e90c0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp/32.0.0-1"]
+commit = "57c63a6518db59ef9449a0568b86c7fb9f912724"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp/32.0.1-1"]
+commit = "12934097d2487baf170f90276423b2675efc44a7"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp/32.0.2-1"]
+commit = "396c1fba7e03e1dfa5a70773ba66a935996d4511"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp/32.0.3-1"]
+commit = "e55c1f06438e929c9db8c139bd6378a49775115d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp/32.0.4-1"]
+commit = "828b42923c89b2528589fa22e2fb979f242be77a"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp/32.0.5-1"]
+commit = "164ff9d58bbc97cf2ae518143c09d77066cc4b8d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp/32.0.6-1"]
+commit = "77c6011890f83d845d48ca466f292da3cce0bc06"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp/32.0.7-1"]
+commit = "e4a505f0829e5b554821447b507f20769c48c7e9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_action/31.0.3-3"]
+commit = "46a5469e2976bfb3508a98254da0ba83d28a1872"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_action/32.0.0-1"]
+commit = "b0c6a3f962239c3736f6d6820d2d8904f69547a1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_action/32.0.1-1"]
+commit = "43cf32f2f4078c6123f4c909fa9f3ee298d70c13"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_action/32.0.2-1"]
+commit = "0ed801221c1ded4e8ef55afb048df5fb7f98cc2c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_action/32.0.3-1"]
+commit = "b91db7a367e7c237919104fc14a9cdf9c6ced207"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_action/32.0.4-1"]
+commit = "d2dcdc6046133eeef75deb73a25d50c1595b4dc1"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_action/32.0.5-1"]
+commit = "c7cf17d8dec9a4a2279efb110028097776468627"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_action/32.0.6-1"]
+commit = "2bbf9d397fbac44a6f8ee186796274cb31d402ad"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_action/32.0.7-1"]
+commit = "3fe0fdd5dd3be695258a32f66a5c45cbdb679c6b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_components/31.0.3-3"]
+commit = "0fc6f8d190274b3a2ca0ba87c00b8c365c1951ba"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_components/32.0.0-1"]
+commit = "422d048f47c260b7b663627a99e4b7c0b723b914"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_components/32.0.1-1"]
+commit = "01a176ff7af84f06f7f269f95afc1e1cade6b0c3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_components/32.0.2-1"]
+commit = "3be6f083322c427c0171aac02bc7e7df0ddac89d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_components/32.0.3-1"]
+commit = "d34a5e7603277f2a4b3bb654836fa464a5746b45"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_components/32.0.4-1"]
+commit = "3450875db7469a866b0d97df4d0d772149ebbdcf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_components/32.0.5-1"]
+commit = "a312d364710071e8160d9b4a1c7cb3681cf39ec3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_components/32.0.6-1"]
+commit = "7c1282286eed159c03e5996482e30cbc2d00f297"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_components/32.0.7-1"]
+commit = "07cf2d98c32846f60788134a3e7f80e93a25ee39"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_lifecycle/31.0.3-3"]
+commit = "415cdb709d07f642d8eb532bfc4ab147e1006dd8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_lifecycle/32.0.0-1"]
+commit = "ef57f7eda6c5a188cce3daf32f1557e2b808a487"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_lifecycle/32.0.1-1"]
+commit = "124af5891168bfbcdfcbb136748574b96d429785"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_lifecycle/32.0.2-1"]
+commit = "706aa628a4fc31f206fa86d6681710dc4bff790d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_lifecycle/32.0.3-1"]
+commit = "41aca712650f595bb9e37bf13595a45fc3fb3551"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_lifecycle/32.0.4-1"]
+commit = "3bdb67435a963022059e7c081754822f0cfba1e8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_lifecycle/32.0.5-1"]
+commit = "6654fcb854a52c036ffea82a7c159290fae9ac88"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_lifecycle/32.0.6-1"]
+commit = "64e22b8bc157a07f6b3e51c3633e0ea2afd2075c"
+seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_lifecycle/32.0.7-1"]
+commit = "3058e81a41c377c41487a8d98fc122a140aa878d"
+seen = "2026-12-20"

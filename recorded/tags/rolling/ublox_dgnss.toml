@@ -1,0 +1,745 @@
+url = "https://github.com/ros2-gbp/ublox_dgnss-release.git"
+
+[tags."release/rolling/ntrip_client_node/0.4.2-1"]
+commit = "bd7544870516d4f7eac7ae1543123d8939775191"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.4.3-1"]
+commit = "e74bcbe3db4e8e71536df9b681fa04898bc0f880"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.4.4-1"]
+commit = "60e4430023a278430f1a305f9470c0bce7d26d30"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.0-1"]
+commit = "a845e97faf29820c67337167b17f0267d0d5faa5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.1-1"]
+commit = "bc60254323c6c968fef6df52bdf738e415f4e055"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.2-1"]
+commit = "b67005938457c974211ab40b19259a576d3b17f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.2-2"]
+commit = "f44033af121dadf41e79c155da0e0360cf01c732"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.3-1"]
+commit = "9b9db0855d7f842a8c11150f760e419ecd78d47d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.4-1"]
+commit = "700c34d212c43282a1c8d49b94455450c05686d5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.4-2"]
+commit = "73191048b8f17191d0a47a5cc8c5d63530cdec3d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.4-3"]
+commit = "334b5665b085aa1ecdb9b687f3504e5e730e17ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.5-1"]
+commit = "51330e29b23090e60fae3e512f884c2bf63e0682"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.5-2"]
+commit = "0f7f3a74f28d9d4aa9ac3e0b297a064162d123b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.5-3"]
+commit = "809a8872611ee38570223274f28cd9aba015eeed"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.5-4"]
+commit = "d774edcd0eee0625900bd77ecab662b9ae7dfb96"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.6-1"]
+commit = "d4e3d4066139956432d92078017fd61539e40009"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.7-1"]
+commit = "813be516346a06e1e52dd7236b486df151677b2f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.5.8-1"]
+commit = "4741b37894d8a54ffa92a886b74d27aeacca5f21"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.6.1-1"]
+commit = "540f521628d01f1c836bd6a4e511d84594c3b60b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.7.0-1"]
+commit = "747899f481268c625126be9c63fb687e86e906f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.7.1-1"]
+commit = "a2240a4b8ad23cf570a06198c89b8a73b022e9da"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.7.2-1"]
+commit = "3beb010f2014b36ffe03555e8d450423c9df2645"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.7.3-1"]
+commit = "baab81ca89dc3020e2d034a3bf86727c563135b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.7.4-1"]
+commit = "c3d6ea76813daaf8ed107db37e58afca26fb77cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.7.4-2"]
+commit = "858565d8fe190b314b02947796dc8bd984bbc933"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.7.5-1"]
+commit = "2b536a4ae4210fd173ad7c98eea5a4d381c80d34"
+seen = "2026-12-20"
+
+[tags."release/rolling/ntrip_client_node/0.7.6-1"]
+commit = "9b4213aafacfb7dc674c2f66e2a669d123fadbe2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.3.3-1"]
+commit = "664569e3b90635ebd974f0de664c5473bf0bcfcf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.3.3-2"]
+commit = "c1a9d8c4c9a7f58cb2b1103139f5514b3f743083"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.3.5-1"]
+commit = "40aee962f5e3bcad917878e9b0d5d4dabd831917"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.3.5-2"]
+commit = "671ef995c22561f76bc895fa2aa9975eb36d783c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.3.5-3"]
+commit = "79591fe45cd8f5ea6e690533fe3caf0756ac110d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.3.5-4"]
+commit = "05f1dec878fc0e914ecfbcd27529e13b99a62b8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.4.2-1"]
+commit = "73446606842d79d5115831498462e3f0928a92c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.4.3-1"]
+commit = "a54514ede7ea3f97240de13ac98e0b4e33bf0f54"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.4.4-1"]
+commit = "dcdc45e020e77fefd15be34a5ba4b3e7a027e2d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.0-1"]
+commit = "71ab5f42b99ea2f19aba7d25a5a6c8c239141a88"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.1-1"]
+commit = "1371f34e87f82debd8616f40983a7d84f77f31bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.2-1"]
+commit = "01817caf946d2b7434f74e329a98682684a91ab0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.2-2"]
+commit = "176c5f91a9a645e2c2e565a6f3d657f68603f2ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.3-1"]
+commit = "bff93c47d5c2d066be278b8d207ee821b12d6c3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.4-1"]
+commit = "c4ab3036be84ec995a2020f2615eca4bd5c86d7a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.4-2"]
+commit = "ebbff2584523ea7cd65e8754d42bac6ab4b5a478"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.4-3"]
+commit = "6431c7a1d8a563222cefc51eb7380985f8f6a11d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.5-1"]
+commit = "6c8b7ef9f972acb517b7f8b652c696c8c52b77b5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.5-2"]
+commit = "5c89e72b92b652a8b1338ad34445fab493ce2ba5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.5-3"]
+commit = "aa6e2e3bade500d81791c16e760d1d780f26310d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.5-4"]
+commit = "f0323f198d4e6565b164bbc81639a39e4cddae02"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.6-1"]
+commit = "fd40dafde03be354764b22b8bf551aeed4251edb"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.7-1"]
+commit = "1aa88456945c093060b11bc11089fa894798d9cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.5.8-1"]
+commit = "2d85a4f2109aaabf6aff984b67b86269f3796d58"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.6.1-1"]
+commit = "d3d03ea55e5f7f01f2f48e4b56aaa45092844b4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.7.0-1"]
+commit = "7e0d460fb70b4b94724178b36473e2430d817edd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.7.1-1"]
+commit = "0946fc8c5b47d50acab5256ab9e893f38d6c9a84"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.7.2-1"]
+commit = "83a0ec8c18bd56729820d5995b5c06a16ddbb958"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.7.3-1"]
+commit = "96a1e7a574cd768872faf127f47754702679d180"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.7.4-1"]
+commit = "4904b393245e684172e5e33565f1d6ba7b845021"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.7.4-2"]
+commit = "4ac58f0e15815ac4c75b76a4bf18a38b6a8ab8d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.7.5-1"]
+commit = "f33895a28397087b70e7053f649c411a1a43ec7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss/0.7.6-1"]
+commit = "6bdba2cb2d9a728a3fb8cc7f1675db507307192f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.3.3-1"]
+commit = "69d5fd55087b99d037df28f4522df4766e1788f8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.3.3-2"]
+commit = "76ca8b2082ce6b4fbfeff9dfe3bd8548a2f3109f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.3.5-1"]
+commit = "033137406a493a8cc50856c75a16ff8e04be3792"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.3.5-2"]
+commit = "23e57c1d5a65751b5c019ff915cbc49d60d6c5b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.3.5-3"]
+commit = "2f611c388049f067c93a3e43b39addaf3cb2520f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.3.5-4"]
+commit = "d684ab31b53726c2207a32e811196dd5eb6009d1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.4.2-1"]
+commit = "af66dfa4ce177d94ba9771043febd32e65ded37a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.4.3-1"]
+commit = "8eae6909ff1b7bae1326e6c2ccd6fd741e0d1e3f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.4.4-1"]
+commit = "565cf347c7cc808b2208b1a66d1d4d0067b59bcf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.0-1"]
+commit = "9afe3a783aca905ddad9f9cbafd50082ad6161cd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.1-1"]
+commit = "5c9cba655d3f874747f2a021345c0b394cfb5d5e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.2-1"]
+commit = "f6d7b82fc3533af1a1c134af28c1c7e396ae0595"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.2-2"]
+commit = "a77eb615339a2f91d1595e6240a68b7eba9255ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.3-1"]
+commit = "ad01b5e5889d404ecd9716510323c3f4e206c7e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.4-1"]
+commit = "65777e28cc07a89120b7044d1669403ac48e21a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.4-2"]
+commit = "416126d098d1a53d4451ad7ebea29f19a47599b9"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.4-3"]
+commit = "4c76784260b737068b80dae7577304571f1dc9e4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.5-1"]
+commit = "57cbc85b08ed21d0687d9329434c346c078c8947"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.5-2"]
+commit = "86a69a4a769167849dc67a37508f4ae063a6894b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.5-3"]
+commit = "d8f27698547cdaeb5f77bbd06847e0b5877e9a2c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.5-4"]
+commit = "df832047692bfeae64be4e3605a96c7392ee7e5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.6-1"]
+commit = "1588c084a87e3ed23893d10baa3cb1ee05fbc2fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.7-1"]
+commit = "7790c9253aae769b78fa5da25f389f5930ecddc6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.5.8-1"]
+commit = "ef128b564112a30555047fef2a38aed3d94273b4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.6.1-1"]
+commit = "98cff9e60a13a1016d005438c20aa06f795a19be"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.7.0-1"]
+commit = "f029e2a2c992856d09607ed026d37931b4532967"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.7.1-1"]
+commit = "a60083fcf053b6477d60155bf159ccded19eaa59"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.7.2-1"]
+commit = "a86239c1e6c02cf55a57216b89b1f1cb1f97db6d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.7.3-1"]
+commit = "4593b97f2e6504f72b46dd3a9674d918611942fb"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.7.4-1"]
+commit = "9dbfb0dc779e9161fcedfde67e470c96ccd0a3e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.7.4-2"]
+commit = "c326386c64696200eca31ed034579cf379de8f82"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.7.5-1"]
+commit = "c10586fb64d8fd5b965cb0b7f1ce7a6e41c0dba8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_dgnss_node/0.7.6-1"]
+commit = "4882718e44c06d85cde2722f155f27e03abb6b6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.4.2-1"]
+commit = "425a7f8cd0f1fc01ba6090e7dc1b337701194bbf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.4.3-1"]
+commit = "293b5e9a2dff5f3cc5fc5f795557f9fe757aef78"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.4.4-1"]
+commit = "f3bf406df5ba1a9f1e3db904e10f0d3d825ae138"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.0-1"]
+commit = "b48b7fe66d2d009b28649c65a3d42b59456bc6db"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.1-1"]
+commit = "7fb11012498b9df5e1ec9cb6720081202b1651ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.2-1"]
+commit = "321c897106ed80e83f21302578c4d07d1409d9ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.2-2"]
+commit = "b48132ed4ffca560fe015125c38e8014beb2792b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.3-1"]
+commit = "6e4e6fa37b6afe04c3cbefd85b6f28cd566a01f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.4-1"]
+commit = "af9cd5f9424a583ce8f3df1e19618a423c16baad"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.4-2"]
+commit = "3c59f62053942892b1eef62b1a4a6b20a938cc12"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.4-3"]
+commit = "c5aaa4d8850a201ba92a53f163be27d220693766"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.5-1"]
+commit = "e0d559b80d415f4bbe43a5c3ba847408d3173ba3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.5-2"]
+commit = "2e2def116fbfb3463bbe6711da5b9aaa698f3ef8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.5-3"]
+commit = "8f0449f3296fdc9f7496462f8610c5727998612a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.5-4"]
+commit = "b576a89e7a6f787f87fa293eb90075e57b008438"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.6-1"]
+commit = "2caab37f8f5e4625c1ff2ace8dada773aa8bd8e3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.7-1"]
+commit = "e4901e5e25abfebae6205bea51edf7be34b860bc"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.5.8-1"]
+commit = "2ad3992e397b5d758d306480e4e52326727e805d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.6.1-1"]
+commit = "1167dcb8f8d959dc09068a29ecc6217b6a21c282"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.7.0-1"]
+commit = "68c61764a60049a9cf621b21506fda0b8c6a57bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.7.1-1"]
+commit = "4587251d88a4a0171ef464c50a0725f25f375254"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.7.2-1"]
+commit = "2a6a2a2e57cffbdeb51fceb7c1529e73fbc76895"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.7.3-1"]
+commit = "4c844fc390dd6b2066b19aa675a873d966cd39ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.7.4-1"]
+commit = "3a2a95403acf82970e5d10763304e8e9e69f0b3c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.7.4-2"]
+commit = "c4f7f2cfe5ad19b802ff36ed1fa01e681da4aa05"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.7.5-1"]
+commit = "78bae14cc27453e5088183913f8a9e4d9bb7f52c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_nav_sat_fix_hp_node/0.7.6-1"]
+commit = "9226594edcd3d6e5bce1d7ba8ac44c01642c6773"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.3.3-1"]
+commit = "5aac620c1452999851b9b42501f16033a14e9f26"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.3.3-2"]
+commit = "fae05523d3866079f05c0bc39771067458215f36"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.3.5-1"]
+commit = "9b681306944c709ec2f4b7188ff48cd040cf5251"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.3.5-2"]
+commit = "662eb3d914178e3315f31d1f0e0cb883141c8bab"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.3.5-3"]
+commit = "dc665b21e16e0a2cb9ba50ca8b879450c5b55bee"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.3.5-4"]
+commit = "3a648ed5ed3e7e24f202ac1479ff0b849e14aa0f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.4.2-1"]
+commit = "d861807190cc5017ddd2e575b02d9ea09f4b69c8"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.4.3-1"]
+commit = "2c44db4e6d930cc2393f10ad57ac1359b31a9d00"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.4.4-1"]
+commit = "8de7dc5a6c74d878101afdb49d37ec49906f48c1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.0-1"]
+commit = "a1761690fed095705c1c34d170bd1707957dae6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.1-1"]
+commit = "eee4c338fc80eafe0890913b57599ddd4c9552e1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.2-1"]
+commit = "250634bbcd11117565a3694d56060add03704671"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.2-2"]
+commit = "edbd2c9446b1d22de89cc04ffdce72be11895ee0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.3-1"]
+commit = "e27d90efec07126bf1a61a720c6154848d0d5b5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.4-1"]
+commit = "16d8ddf5d3761b9682d96b2fa5767ff1be08b7fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.4-2"]
+commit = "330d98e87faf62a91f9e3db338028e26a3c74299"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.4-3"]
+commit = "e3f786b8ea17f9da389701a51e3045f5beb6d3ac"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.5-1"]
+commit = "cb27d9d01a6a714c8bf5496ca6d7e53a45cf2c9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.5-2"]
+commit = "80de6b87c1c45d55ff005ddde457fc141b1d5916"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.5-3"]
+commit = "7917a07c4fca205cd3ae43f8f75c34392b02fbbe"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.5-4"]
+commit = "f9dbf950749b632694853d489bdd9cdf0c6e9741"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.6-1"]
+commit = "3857ebff31882101b76f56e4f90c8c00aafcc993"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.7-1"]
+commit = "a5d23d97c21bd4374b8b0d3a1b09fcbe21f89511"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.5.8-1"]
+commit = "738107af2dcd98c22c3854c0accd7d04bc3aea52"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.6.1-1"]
+commit = "203454d9fdc6e195f693c94f161c8fe142e6123d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.7.0-1"]
+commit = "79a8c02e7f28aeb0babd0e8762e5aa39c7ee854e"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.7.1-1"]
+commit = "d27eff3bdcc57c7cd5c7d530b9a30f42ece3027d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.7.2-1"]
+commit = "e63a0e3c1f0d62935a3c5c1dd3e4775a14306923"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.7.3-1"]
+commit = "960c2f61bfff11a0b5d8c8935f757e7582d17155"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.7.4-1"]
+commit = "5809cfa5c18a92f721bd5caa1936855d9a299c76"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.7.4-2"]
+commit = "233e0990c2958d26083ae0f02b48d38f674b67f7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.7.5-1"]
+commit = "983183b7e78cd547d50d1c4b76c070727adfd5f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_interfaces/0.7.6-1"]
+commit = "12a04c8439bd7233eb628a59f3bc42edbbcb2cbf"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.3.3-1"]
+commit = "57f3e426f6f8a8d79a0e941ff473eced40ab58c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.3.3-2"]
+commit = "e9e8c15fae164cffe4fc14915afcee8fadd5ef21"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.3.5-1"]
+commit = "ec6aa74661f205ffe4190a21f0c8a0e4cf10c7fc"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.3.5-2"]
+commit = "bce80dea9367968721a73c1b5de85b38ae5bf5f1"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.3.5-3"]
+commit = "56228a758c65ddd5a9cad7c4a493db4b01684e9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.3.5-4"]
+commit = "6ed90226447e078f522568fa42d0669c12ea85a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.4.2-1"]
+commit = "1884a709e8b1588ebf8e40a75402df30a9251569"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.4.3-1"]
+commit = "509651689601721cf2be474173109b50b190440a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.4.4-1"]
+commit = "ec6401ca8b54b717e112fa73fd14c367df65b6f3"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.0-1"]
+commit = "107e2ad82d77e77d966c06c3224cb6f23fcfa907"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.1-1"]
+commit = "0ecba97c72abb5f8d05ee7aa62a5edfeff2548b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.2-1"]
+commit = "7aa4aeefe10fba8e72f8731bc0015f80d3ffef9f"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.2-2"]
+commit = "0aa7d6eb45fb850253962b44d6f5ad82c4e2a083"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.3-1"]
+commit = "36e6296bc35b94c9026f69460103b362c00a6e1c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.4-1"]
+commit = "592f37594f2a2712ecfa914566330e8a016041b7"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.4-2"]
+commit = "06b30086f655b0d8d051f3a395d5de473aa49a4b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.4-3"]
+commit = "0eb04908f7f05950b61aff53693fe06d625ee0b2"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.5-1"]
+commit = "8bc738e6730a432bb95d108a6b5a3bbe2e98963b"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.5-2"]
+commit = "8467f64ffc3b4aa81208c73d9dcb2020ba9d7a11"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.5-3"]
+commit = "2649c51b98737e40a7397847dce31831ce74339a"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.5-4"]
+commit = "14156e77b6122698534c665c0f00cfc661f04c6c"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.6-1"]
+commit = "855027cc122ca007f2134c88d499867990abfef4"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.7-1"]
+commit = "c89d9f975b6fe4cc717aa028f970c917a53493dd"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.5.8-1"]
+commit = "cd08f77a2d434ad25cacf681d0d6e1feb7bc9a24"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.6.1-1"]
+commit = "e9eaa9ff811179e3a79d420da3d6b171fad99bcc"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.7.0-1"]
+commit = "02f876cc27019df00789929d9791cb8697fc1fe6"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.7.1-1"]
+commit = "515c0f4c6ffa0831333e33e3d42d76a1382a9e68"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.7.2-1"]
+commit = "5d36cb0ffa38faa3ce2325298575bf53cbdf2d17"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.7.3-1"]
+commit = "43bddc31d62be09bfa629517a390363c0a755c56"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.7.4-1"]
+commit = "14cb4c2f62812ab99f5b99ba9beeb4ef76db1281"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.7.4-2"]
+commit = "6c6d905e4873504d237315c236bb2715e1c33b5d"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.7.5-1"]
+commit = "4b52f0bf8cff79620462b14658baf06cced5dbee"
+seen = "2026-12-20"
+
+[tags."release/rolling/ublox_ubx_msgs/0.7.6-1"]
+commit = "a9d44ef63065bd07fdfeeec313a2a8cc26a8ed61"
+seen = "2026-12-20"

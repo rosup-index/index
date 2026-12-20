@@ -1,0 +1,269 @@
+url = "https://github.com/introlab/rtabmap_ros-release.git"
+
+[tags."release/kilted/rtabmap_conversions/0.22.0-1"]
+commit = "dcb3d91b8e226541c5e2adcabf72fab458f25519"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_conversions/0.22.0-2"]
+commit = "4e66480a6e4c056f60838e7e3f4fed0fe710a255"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_conversions/0.22.1-1"]
+commit = "da80aaa233c47ffecf10685f98ab8e4246be1c42"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_conversions/0.23.13-1"]
+commit = "e345c61feafb55263dc2b3348420b3c5f4bddd66"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_conversions/0.23.7-1"]
+commit = "fca21e915583e702274df297ee511d6ded470c9e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_costmap_plugins/0.23.13-1"]
+commit = "dad2063387b82919ba9108ecc3571ec03621d892"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_costmap_plugins/0.23.7-1"]
+commit = "a7f323352ebe20c1007c0c3183e2949f67fd3e6c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_demos/0.22.0-1"]
+commit = "bca223dcd2cb21794048ae1970831ad0634af04d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_demos/0.22.0-2"]
+commit = "3552c4d543ece7734ec9bbab0d1678b4ad113090"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_demos/0.22.1-1"]
+commit = "69641934633f84aa076af877c86bdd8dd76d5f1e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_demos/0.23.13-1"]
+commit = "defe1a5521f9b169b8971fe3a8be5f987cb9b392"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_demos/0.23.7-1"]
+commit = "c42ee1556f4f7367d02147f83d8a31b6f810bbc3"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_examples/0.22.0-1"]
+commit = "5bedcc003f3c582b1bb519795ced69e576d14560"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_examples/0.22.0-2"]
+commit = "e2828833588b8f87c96780d7b59e796bf7fa76e0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_examples/0.22.1-1"]
+commit = "907bb69a0ad511eef690132cac1d969e09d95726"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_examples/0.23.13-1"]
+commit = "136ed1a6a5e732ec707b98b0aa76db6f9878efe8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_examples/0.23.7-1"]
+commit = "23f8a349a0f0e5dd43bc586d9ff0577eae34941e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_launch/0.22.0-1"]
+commit = "6036d1d3457c87a8364c8afae21c62e7ce247cca"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_launch/0.22.0-2"]
+commit = "68b3ed94254a842e03307b7aab3238426d646d83"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_launch/0.22.1-1"]
+commit = "e2476f10505d558721b9854a16e3ae3f6e29cb32"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_launch/0.23.13-1"]
+commit = "219d409f3feeace4db93f85a69ba6172090e914a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_launch/0.23.7-1"]
+commit = "4fa5c2101db29784571a5b3f30997caefccae217"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_msgs/0.22.0-1"]
+commit = "78e63a43ba69ed1e19431ffb3b163a58d7c3de72"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_msgs/0.22.0-2"]
+commit = "71c4cf9b3a59b0ff1fe8102867dc6bff6994398a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_msgs/0.22.1-1"]
+commit = "5f99ac6af07ff1977312a7873197f53774c8341a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_msgs/0.23.13-1"]
+commit = "03e785288f27e2920bfd5d67ff99198a88a1f347"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_msgs/0.23.7-1"]
+commit = "52cb99a35e8f1a73969452135b99990ea6112813"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_odom/0.22.0-1"]
+commit = "b2e58e44253c12ace28cd03f07c16ddb1bf30d79"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_odom/0.22.0-2"]
+commit = "4c7a9966de4740f485fa1a7e13994b7ae5a5ec35"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_odom/0.22.1-1"]
+commit = "c52aed266fad20bb39c7cece76ae16ea2fc5c467"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_odom/0.23.13-1"]
+commit = "4106d94738754e7916541c3349f347ccea2ede5e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_odom/0.23.7-1"]
+commit = "943908378740eded4231c0e3e55b6ad7fd090ef2"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_python/0.22.0-1"]
+commit = "6d908c2d8bbe49314e587a88459089cc7a6817b5"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_python/0.22.0-2"]
+commit = "1053dc2b2e88fe57b62cbb5b78678d835e4c721d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_python/0.22.1-1"]
+commit = "99bcd4c51e11116f94fca4eebb3a13058acdfc51"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_python/0.23.13-1"]
+commit = "770a15282dec2e67391335e1e9a5b9ebdf335f9c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_python/0.23.7-1"]
+commit = "3e69f05b536f94c8ec6fd1f5ea4a706842faf0b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_ros/0.22.0-1"]
+commit = "a16d5a16d2803099e5c85e85e295337e88e41ef0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_ros/0.22.0-2"]
+commit = "6e9a32156639b62a899ed5200ca3e8e05f488f79"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_ros/0.22.1-1"]
+commit = "ec7c7e2662ea6a9a2ea7385d7543a41e194deedb"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_ros/0.23.13-1"]
+commit = "5e421b281a5dd819e3c43f52faa3bcfb189c60fb"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_ros/0.23.7-1"]
+commit = "a08a4cd9bf3297236cce1338c904ccc30dfcd55f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_rviz_plugins/0.22.0-1"]
+commit = "202148c384f16b5e4a78506f26c69c217bb5190a"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_rviz_plugins/0.22.0-2"]
+commit = "d6808c24709a02daccacd77e27df895644314b35"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_rviz_plugins/0.22.1-1"]
+commit = "fa57536f1056ee24e75121d60ac499623cf7223b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_rviz_plugins/0.23.13-1"]
+commit = "23b0e8990eed04b1ac3a091e41089f4ce9a9124d"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_rviz_plugins/0.23.7-1"]
+commit = "6cfa0780f64bc551f26fba27e07f42f73f46bbb4"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_slam/0.22.0-1"]
+commit = "d4d173e186e4243e9be55afc95cc8377fad0dc32"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_slam/0.22.0-2"]
+commit = "65d7f04d04622d787204f27454710ccf9acdc97c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_slam/0.22.1-1"]
+commit = "22f337a5498843e36e2f3198458f1f1a65e6f82c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_slam/0.23.13-1"]
+commit = "4bbfc1e3941ec173f58e90f0c414eae4c93497f8"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_slam/0.23.7-1"]
+commit = "62aefdd42ff809a9aefd42a4224b27dc15647add"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_sync/0.22.0-1"]
+commit = "1df319835add77ea692ffe4115f066e32c18cd7e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_sync/0.22.0-2"]
+commit = "ecaeafc15edc227f5f6bf909c382f9ed834e91ae"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_sync/0.22.1-1"]
+commit = "95114f5b9c427f070e0af52143d4c5ec58b46b38"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_sync/0.23.13-1"]
+commit = "39afc62d28adc1fca2084c5990b8e28055f28473"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_sync/0.23.7-1"]
+commit = "ff584cae812dcbecd4a7f35479d1e9f54727007b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_util/0.22.0-1"]
+commit = "1ade0fc5984d2f8e10664a1b3e3d9600da76260c"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_util/0.22.0-2"]
+commit = "8982e33bbf23a21cfc3b8654ddc7b6e06648b52e"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_util/0.22.1-1"]
+commit = "8d8b17b2eeafda556443b8b507372a45a1e60ec9"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_util/0.23.13-1"]
+commit = "6f17ba898a005b12c51be04a2a2c687981e7f024"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_util/0.23.7-1"]
+commit = "fb5731ab1d288a5482c46981503a2cce4e750dd0"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_viz/0.22.0-1"]
+commit = "993bafc2e8d2c5feacefd9c8fa43d9591b9cda9b"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_viz/0.22.0-2"]
+commit = "006cee465602207ff2db7f656372f37ad7a0eb62"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_viz/0.22.1-1"]
+commit = "c8ddbaea48469b990b1f49e691f0b862e896c7d6"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_viz/0.23.13-1"]
+commit = "d88a4ae34e7cf6ee0dfdf62bc8fce44cd8eb443f"
+seen = "2026-12-20"
+
+[tags."release/kilted/rtabmap_viz/0.23.7-1"]
+commit = "61fd75e9cd3d01aec47ddec803b45ad720b37eb7"
+seen = "2026-12-20"

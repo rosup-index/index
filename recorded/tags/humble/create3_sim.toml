@@ -1,0 +1,97 @@
+url = "https://github.com/ros2-gbp/create3_sim-release.git"
+
+[tags."release/humble/irobot_create_common_bringup/2.0.0-1"]
+commit = "bf975765079327aa7e626b0eb0b87a334bbf87f4"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_common_bringup/2.1.0-1"]
+commit = "b43101e013f16a56b715673f52c21eac8ad12862"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_control/2.0.0-1"]
+commit = "3a748b2696e22427127b8792153ced90af5132fd"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_control/2.1.0-1"]
+commit = "133e0cb689065a272c7f8fca52d362dadef11b06"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_description/2.0.0-1"]
+commit = "9292ad3c2eaf0ce9cbaebe72669e5c020588f17b"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_description/2.1.0-1"]
+commit = "64db3547c71f928563ffefd1d697eeaa3ef92024"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_gazebo_bringup/2.0.0-1"]
+commit = "1980d125ca7665accd8a8fcd0d55b62de104b4b4"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_gazebo_bringup/2.1.0-1"]
+commit = "259863f06f25276e6ca057d2ee6fda336315e71c"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_gazebo_plugins/2.0.0-1"]
+commit = "c81b5b4cb373869234d91c294a918b2be8aea8fd"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_gazebo_plugins/2.1.0-1"]
+commit = "dece935213b3017928a8b52ee4bb5921d15455d2"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_gazebo_sim/2.0.0-1"]
+commit = "3b9ac56a422e490f49ec8a0a2ef68a7a5c2904db"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_gazebo_sim/2.1.0-1"]
+commit = "bc45aad6a7d767cd72d2ee6a1ff0de4b0a3da4df"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_ignition_bringup/2.0.0-1"]
+commit = "b69242d5a3b06539594285caa3dc61e85d3e5e31"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_ignition_bringup/2.1.0-1"]
+commit = "a788c6fecf32e7cb05a0b4eee5964f186f337f55"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_ignition_plugins/2.0.0-1"]
+commit = "0cc8d9767ece5e4a03f272e77ffca79244e1c500"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_ignition_plugins/2.1.0-1"]
+commit = "e77a9379a76de9d670509144c93b97c34047628d"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_ignition_sim/2.0.0-1"]
+commit = "2d264005a54c0a1c901852ed4d0b6cb6bf39488d"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_ignition_sim/2.1.0-1"]
+commit = "2c60dc17da1dac2d7941778ac31c17db1688f4c2"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_ignition_toolbox/2.0.0-1"]
+commit = "f3fc2ef9a9a93589d532979d1c8e8766e442cbfb"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_ignition_toolbox/2.1.0-1"]
+commit = "51ee88435f72c2c0551a0a9812baf260267bd5ef"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_nodes/2.0.0-1"]
+commit = "127ccfc39409c44fc7f51ee26407ca8e895a686c"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_nodes/2.1.0-1"]
+commit = "2b7b267706218bfcfd2103af5cdb589a165cccf1"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_toolbox/2.0.0-1"]
+commit = "6d0b17149ecab9736cf88730017c10eff313c074"
+seen = "2026-12-20"
+
+[tags."release/humble/irobot_create_toolbox/2.1.0-1"]
+commit = "0d9cbf3c3eb2bee3283f48fdeff9cf6537fdaa18"
+seen = "2026-12-20"

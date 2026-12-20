@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/iceoryx-release.git"
+
+[tags."release/humble/iceoryx_binding_c/2.0.2-3"]
+commit = "c8d75f192b95ed273101f74c680a219c27571d88"
+seen = "2026-12-20"
+
+[tags."release/humble/iceoryx_binding_c/2.0.3-1"]
+commit = "bc2897bc0a42c55af6c15bacf1ae69ff50bd3fdf"
+seen = "2026-12-20"
+
+[tags."release/humble/iceoryx_binding_c/2.0.5-1"]
+commit = "f8b5985115fdd92947f814e081e425a411c27173"
+seen = "2026-12-20"
+
+[tags."release/humble/iceoryx_hoofs/2.0.2-3"]
+commit = "9603c027cf9c5901cdfa3449f9a69855ddbf05fb"
+seen = "2026-12-20"
+
+[tags."release/humble/iceoryx_hoofs/2.0.3-1"]
+commit = "e52463eea86c8e709b55cd50f19ea23e4c678307"
+seen = "2026-12-20"
+
+[tags."release/humble/iceoryx_hoofs/2.0.5-1"]
+commit = "a0edde7d68649631be7d42b81ec9ddbabf2c011a"
+seen = "2026-12-20"
+
+[tags."release/humble/iceoryx_introspection/2.0.5-1"]
+commit = "d7ecb8fb19c0b514b7f38ac4a04a245274fe996c"
+seen = "2026-12-20"
+
+[tags."release/humble/iceoryx_posh/2.0.2-3"]
+commit = "81042e40314243c3aa8ac9858e1a0196ffb52fd6"
+seen = "2026-12-20"
+
+[tags."release/humble/iceoryx_posh/2.0.3-1"]
+commit = "1079f9e4c5dfd231deec2eb3953e4c0cc99fb591"
+seen = "2026-12-20"
+
+[tags."release/humble/iceoryx_posh/2.0.5-1"]
+commit = "a96da2aaa266afcc0770354748563169c33b414f"
+seen = "2026-12-20"

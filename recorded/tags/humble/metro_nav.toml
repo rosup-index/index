@@ -1,0 +1,17 @@
+url = "https://github.com/ros2-gbp/metro_nav-release.git"
+
+[tags."release/humble/base2d_kinematics/0.2.0-1"]
+commit = "596fe0db3224aae00523fd21607a9ea171f5a6b7"
+seen = "2026-12-20"
+
+[tags."release/humble/base2d_kinematics_msgs/0.2.0-1"]
+commit = "bd769df3b94e921f84aeba82cc2d1c6505c5c253"
+seen = "2026-12-20"
+
+[tags."release/humble/kinematics_2d/0.1.0-1"]
+commit = "bc53aa647a8ab9d3d0454d32979e685466d8c184"
+seen = "2026-12-20"
+
+[tags."release/humble/kinematics_2d_msgs/0.1.0-1"]
+commit = "13652dc3add5ba40d88f153bc3d9042debfeacb2"
+seen = "2026-12-20"

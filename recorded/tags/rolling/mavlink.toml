@@ -1,0 +1,125 @@
+url = "https://github.com/ros2-gbp/mavlink-gbp-release.git"
+
+[tags."release/rolling/mavlink/2021.10.10-1"]
+commit = "7177ec36ac6b4896ea69059a9581a487b11f29ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2021.11.11-1"]
+commit = "d7ddf73f71ee93f8b82dcf4b03d100d0d656a04c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2021.12.12-1"]
+commit = "fbf761dea1a23c985511a7d24ddfc5ea3780e411"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2021.5.5-1"]
+commit = "7562050b95bd98bfb54006e64cab9c32159437bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2021.6.6-1"]
+commit = "33fd32d25f42dce4496928e4cc63a76c38df6026"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2021.9.9-1"]
+commit = "d0dbe0d3edabc26305797eba4a89360b5c40a65b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2022.1.5-1"]
+commit = "1d9e9777f4ab168fbb2f3622a4cce7bd910ca861"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2022.12.30-1"]
+commit = "02b6c759ccf28f2b45c848a9964b62c582cc1155"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2022.12.30-2"]
+commit = "dabd7ef5f1dec22572c8404d0233f9324a5f492e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2022.2.2-1"]
+commit = "71c474023c18ca442bce83c1cc3de0cd5ab539bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2022.2.2-2"]
+commit = "b258c961932a1757d655e5301fca3fafeb2a3d6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2022.6.27-1"]
+commit = "4500b9047b363d593c9b52ba7a1b8974d14a2d45"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2022.8.8-1"]
+commit = "39d529ad4e3fc01eb9bb4f56c4f330df2bc29554"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2023.6.6-1"]
+commit = "50e113863a988e370a042eff4b2fbdf257fef664"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2023.9.9-1"]
+commit = "85c83851454207dd4cb5e14669da09c2626fa764"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2023.9.9-2"]
+commit = "8e44501f93c9254da3269741cd7757435b9b272f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2024.10.10-1"]
+commit = "bdedc4d0be4909c6577364582f114b4a0153454a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2024.3.3-1"]
+commit = "3c5b59cd479e5b5f07cfcef5c491fe3855521bc2"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2024.6.6-1"]
+commit = "31ee30cca1dfb58f7dd100c83114e9a982fa462b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2025.12.12-1"]
+commit = "9c462959922f60d900844ec5c2c6f3807a35969f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2025.5.5-1"]
+commit = "a4ecb791e1244ff24a7c756b5f6bdd17caefec12"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2025.6.6-1"]
+commit = "12a822c6b0ca7311d7bfd80a83c5706c2e4a4574"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2025.9.9-1"]
+commit = "c2112c69927d52534270b5e3870fd35b4a0b3c1c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2026.11.11-1"]
+commit = "f94dbe4838bca073f11c4726c25e0dfc34dd5724"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2026.12.12-1"]
+commit = "683d77b8a3fab80addb5f25000c4f078d824eb00"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2026.3.3-1"]
+commit = "f0bdd50c278132e4df2d9bf9ec2b7087dd951d6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2026.3.3-2"]
+commit = "fbaa3838c3af3f2a070c7ebc1e11da75aa97cfca"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2026.6.19-1"]
+commit = "c837f11b8da951cb2a52564019cd35d2d72cf17b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2026.6.6-1"]
+commit = "894316e8f214133ea0a8dc2c9df63dbd6e82ad3a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2026.8.8-1"]
+commit = "65568c4be9af54d810cea9dda193ed35ca42ce23"
+seen = "2026-12-20"
+
+[tags."release/rolling/mavlink/2026.9.9-1"]
+commit = "4e38deb39224ca8a37b5188afcfe2c241fab1ff6"
+seen = "2026-12-20"

@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/dynamic_message_introspection-release.git"
+
+[tags."release/kilted/dynmsg/1.1.0-1"]
+commit = "799cd0afa7b8268500a0ed7eafe627322ed2f440"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynmsg_demo/1.1.0-1"]
+commit = "26e60f1f51e7a7200b6f4ba50e3c91fdec2548c6"
+seen = "2026-12-20"
+
+[tags."release/kilted/dynmsg_msgs/1.1.0-1"]
+commit = "1bec01eaac32f3a5a03ab141ae62a75e47d70400"
+seen = "2026-12-20"

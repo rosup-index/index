@@ -1,0 +1,33 @@
+url = "https://github.com/DataspeedInc-release/dbw_ros-release.git"
+
+[tags."release/lyrical/ds_dbw/2.4.0-1"]
+commit = "9e47f4e0798e31d70f18a5fe549d267afef44a0e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ds_dbw/2.4.4-1"]
+commit = "7af8053adc55da665ea4006e75c197e736d3aaaf"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ds_dbw_can/2.4.0-1"]
+commit = "cfd92a62b2040e2452fd8bcbe4f654f9f0bea714"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ds_dbw_can/2.4.4-1"]
+commit = "9f9a56af3ca579e4738b26afb7d61defa2529c78"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ds_dbw_joystick_demo/2.4.0-1"]
+commit = "b0cd159022895d20e252561b72e29fab0114ad42"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ds_dbw_joystick_demo/2.4.4-1"]
+commit = "6844cde09fa7773672db46c2f2947c460c1301cd"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ds_dbw_msgs/2.4.0-1"]
+commit = "1c3651797be969b9d763759a7713f6a9ed2be98b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ds_dbw_msgs/2.4.4-1"]
+commit = "4fde0d0b6a1bc6725b7ffbc98a7a0fd7271a4b89"
+seen = "2026-12-20"

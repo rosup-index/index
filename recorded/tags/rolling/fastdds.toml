@@ -1,0 +1,213 @@
+url = "https://github.com/ros2-gbp/fastdds-release.git"
+
+[tags."release/rolling/fastdds/3.1.2-1"]
+commit = "e93be723c369f71da3527f885af4884b3c806dc7"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.1.2-2"]
+commit = "ecbacef7ac91e3485b4ed455c2f425e5061d573a"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.2.0-1"]
+commit = "1e7731b59030d248fb40cb489758384077510fc5"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.2.1-1"]
+commit = "91bc36ea8420fbdc214fb153fc8a2ce50fee157b"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.2.2-1"]
+commit = "550b9eae4f8affdbfd76a8e45652ef9acdb96602"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.2.3-1"]
+commit = "7014c44174dfa4aa7b21b94eeb3f90488d5dcd3e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.4.1-1"]
+commit = "5b3cf809dc8233976e38f80f1810d476d7387864"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.4.2-1"]
+commit = "9f21b4c90c4d529c4d1d123fb21192b5f1411761"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.6.0-1"]
+commit = "5e7d304e1d7546399352407fdb973a046fab5513"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.6.1-1"]
+commit = "ef7078b2e9e635f4c0fedc654bbbd7ff727dd771"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.6.1-2"]
+commit = "ad22379aa5e8b3e3bf6289faa79ebe9a44806099"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.6.2-1"]
+commit = "6fde5c7393f0d709e60f4c62fe64ee148c86170d"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.6.3-1"]
+commit = "59dd9bb2da8fd619daccdd5c94fc19ac4d6cd3d6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastdds/3.6.3-2"]
+commit = "6c77602c2272acaacb48da3c0d64aa6401e1f3e6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.0.0-4"]
+commit = "d1a01dcb9514d65b03ff3eca00cc95ef5ab6647a"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.0.0-5"]
+commit = "9ab113ea987d15ae334282a4438c963d855047ee"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.0.0-6"]
+commit = "794edf256fb00b3fb23afb4d4311c9afdcccde08"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.0.0-7"]
+commit = "d62bb15a8cc4b405abd91049fc3f28f1cf7f1037"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.1.1-1"]
+commit = "6ac9ef97049480a0f4f62543c3e3adccf6b233f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.10.0-1"]
+commit = "4504d8896d84e9c9103d9f51961d237f201ee15d"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.10.1-1"]
+commit = "57bbde99931362c75f2a97a69d893c5abd174e90"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.11.0-1"]
+commit = "c086729faca2733549b670de97ddf360b0273492"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.11.1-1"]
+commit = "ce2c1cefc5b508e6f313fb77398d0d364065e38e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.11.2-1"]
+commit = "19e1aaa21b1cc53f1e66e18ce0c4e9800052ca3b"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.12.1-1"]
+commit = "31966c2040283a79c4e0d37dcecd807681ae891a"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.13.2-1"]
+commit = "d7d8a4ce90899906344c8bd17797077bf5622457"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.13.2-2"]
+commit = "f5e25a658ed406e98d5945dd4cfc2ca5f0083736"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.13.2-3"]
+commit = "166505200d5a5201cd464751aac01fe588cb6781"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.13.3-1"]
+commit = "221944012385a1b395c061c9d2b9cf1e51d38da3"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.14.0-1"]
+commit = "68a4c88d9b1950c92f133f8bc9a501696c070666"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.14.1-1"]
+commit = "fe7bb783e2f8b7035d20eb49fe5240ed9ad6e833"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.14.2-1"]
+commit = "470d0a9a23bd24bac60e63d79b39c34f483a755c"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.14.3-1"]
+commit = "9d6f48dc2ecfe0bc33d20f96717755d11826616f"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.14.4-1"]
+commit = "b227ea7f1a99d4e9a34efc21262ef1524e47d9c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.3.0-1"]
+commit = "fc6fe3551a27d470a0891d588acfc02ac4ab887e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.3.1-1"]
+commit = "390ee9ac1bd7c0cbfe5ff259395ad3ed2c324204"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.3.1-2"]
+commit = "53900009c4f59910af22c31fe5aec14b5c316ecb"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.3.4-1"]
+commit = "4839b4d5a33d4a61cede323f9a85ea045b786669"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.3.4-2"]
+commit = "96feef9148df511c167dbdeac94a1f8c02220814"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.3.4-3"]
+commit = "4562c3bd8b176eba67ac8210d880a7030b9f56a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.3.4-4"]
+commit = "5c11ccd951cf983ba459505396da1f722ed5570f"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.3.4-5"]
+commit = "4e0ae0be7d694605360558169c6ef804874e9ce6"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.6.0-1"]
+commit = "3ffab11bd5eddeb788e525b8cd3b9d36165a906e"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.6.0-2"]
+commit = "f43d46c4e6e0b420eea9b5ab447697862a5f3b73"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.6.0-3"]
+commit = "86bd4682863f7b78904e50d032cde8633827d737"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.7.1-1"]
+commit = "c131e964b503b99f6751be26d423ccc9f682cb30"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.8.0-1"]
+commit = "058880f34d1d46e205a69008a155a2587ee2ab35"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.8.1-1"]
+commit = "11defd1eb5f9ca474e2f8f51ea9814c1de72e8ef"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.9.0-1"]
+commit = "024954e06424033372c6adc2600073cccb9c2350"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.9.1-1"]
+commit = "15f142e40c1e2fc0faab3da2dcd891acc7f5ca94"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.9.1-2"]
+commit = "82e56e51e5e37d6450acdcff2c6139830ea2de44"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.9.1-3"]
+commit = "a06c5a0eef3d5c498e10dc286d1512538836a5c4"
+seen = "2026-12-20"
+
+[tags."release/rolling/fastrtps/2.9.1-4"]
+commit = "24c6b48d4541230c205b5d932a5830be9727cc34"
+seen = "2026-12-20"

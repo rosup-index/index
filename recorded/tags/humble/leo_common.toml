@@ -1,0 +1,145 @@
+url = "https://github.com/ros2-gbp/leo_common-release.git"
+
+[tags."release/humble/leo/1.0.2-1"]
+commit = "b82c5c0e29d797f0c49957d98c5311d6cda7fadb"
+seen = "2026-12-20"
+
+[tags."release/humble/leo/1.0.3-1"]
+commit = "f6e6871001a01b84af6f6cd5efa8750b4beeb373"
+seen = "2026-12-20"
+
+[tags."release/humble/leo/1.1.0-1"]
+commit = "b166697ae47330e8dabbdbff031dae289f48ff51"
+seen = "2026-12-20"
+
+[tags."release/humble/leo/1.2.0-1"]
+commit = "f161d3673d28d5416acbe5debae0d4ad750abe83"
+seen = "2026-12-20"
+
+[tags."release/humble/leo/1.2.1-1"]
+commit = "af7032801547edb75556057385f3f66cefd51f3b"
+seen = "2026-12-20"
+
+[tags."release/humble/leo/1.2.2-1"]
+commit = "263dcd68b32dc8e0e533fd91d93886975f89926c"
+seen = "2026-12-20"
+
+[tags."release/humble/leo/1.2.3-1"]
+commit = "b7dffd8a57efae8e3b55976971a406c0906dea6d"
+seen = "2026-12-20"
+
+[tags."release/humble/leo/1.2.4-1"]
+commit = "8177185a26f485e4ebce60da95454a9752812508"
+seen = "2026-12-20"
+
+[tags."release/humble/leo/1.3.0-1"]
+commit = "e23359eec108d4c4ef7110fa2ccc1a2748ec22c3"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_description/1.0.2-1"]
+commit = "f409c55cd9a26ac027588eacedaf3eaa4d9a83eb"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_description/1.0.3-1"]
+commit = "5c660eb8f711eaa9762aa6fb5952c486465ef6f0"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_description/1.1.0-1"]
+commit = "98cc57ca33c1f0f9c409df5b8f2ca905b977c120"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_description/1.2.0-1"]
+commit = "44c3d5daddef3ff4d5c73c89c896b6ee3295ae43"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_description/1.2.1-1"]
+commit = "23084a65095ec02de29b5fb894117f68f2471fa7"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_description/1.2.2-1"]
+commit = "bdb5d24ee4ac7a6cbd002b7bd933bbcfc07a606d"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_description/1.2.3-1"]
+commit = "c2be9ee21a662785dafac70c495e88b0eaf50dcc"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_description/1.2.4-1"]
+commit = "a563956e2ed5028ff6d90bccb4daa5d97fc707f4"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_description/1.3.0-1"]
+commit = "c0339acfbad532dabb4a6d25c75836635fc3adb6"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_msgs/1.0.2-1"]
+commit = "36226150ec188027db28261d023fe6432fe1c624"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_msgs/1.0.3-1"]
+commit = "a8876b8b5aab7744e0e54a4760297b3f43993da8"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_msgs/1.1.0-1"]
+commit = "81e20ae34b1855e08dc9d9610fe6007928fe6685"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_msgs/1.2.0-1"]
+commit = "7e6237c3297cb8d1f7d95fccc5b1888c27dcafeb"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_msgs/1.2.1-1"]
+commit = "513e23cd18426902c6b35b95523c9d2da7719698"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_msgs/1.2.2-1"]
+commit = "729912e0f54fd6c83e13f7b12d71fa14f7be7389"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_msgs/1.2.3-1"]
+commit = "e7513f88489734579488ecc712c73574215617c3"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_msgs/1.2.4-1"]
+commit = "1560cc0013cb3bf1ff6a50866e4e8659908f6d0e"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_msgs/1.3.0-1"]
+commit = "c043ec7efeb811b70fdd1e2a1657dc67240c3a97"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_teleop/1.0.2-1"]
+commit = "9d3822239291b3ecf733be34585cc4d51de7c5f3"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_teleop/1.0.3-1"]
+commit = "367f1a885c01e835f435320f3ac6d16f0f15670a"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_teleop/1.1.0-1"]
+commit = "4e2e7eb991b8799679addfaf533df66649873fc5"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_teleop/1.2.0-1"]
+commit = "2a3a6cc18ef656aba1e4db3fd230f5b2e4ae4ed7"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_teleop/1.2.1-1"]
+commit = "e5fa562c569465f3531b0f3d7f433f6ee035f0eb"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_teleop/1.2.2-1"]
+commit = "f13a3859222de0865c69e00fc54b9ab885cd7453"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_teleop/1.2.3-1"]
+commit = "2bf3e7e6fca2c3c4b2dce5e2ef1728e68e3c874a"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_teleop/1.2.4-1"]
+commit = "2a4af3099d892ada551dd265bf86c640bf87e573"
+seen = "2026-12-20"
+
+[tags."release/humble/leo_teleop/1.3.0-1"]
+commit = "0baa32a768096ba46fcef3cec5057299bfd7bf51"
+seen = "2026-12-20"

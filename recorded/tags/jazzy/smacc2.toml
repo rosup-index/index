@@ -1,0 +1,329 @@
+url = "https://github.com/robosoft-ai/SMACC2-release.git"
+
+[tags."release/jazzy/backward_global_planner/3.1.0-2"]
+commit = "637a54cb69e1e2d73a0dad72ba7651bd52c9c19f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/backward_local_planner/3.1.0-2"]
+commit = "1a2434f6711ea08276416f9df9d18614fbc26e1b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_foundation_pose/3.1.0-2"]
+commit = "ff8aa28adcf44ac47e405fa5c5a0a424aaafcf4e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_gcalcli/3.1.0-2"]
+commit = "8fa84ca30b0d0c0c280c74bced14cc51f7b4d51a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_generic_sensor/3.1.0-2"]
+commit = "b1a5a6234a6146cae7bdaf5bd293043a670a0809"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_http/3.1.0-2"]
+commit = "de6dd3e501b8a31f1ab91f2d2f98932d74e5f5d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_keyboard/3.0.1-1"]
+commit = "40d09a581eab1dcfc8e58c8b4b931275461d6978"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_keyboard/3.1.0-2"]
+commit = "c3d94e76be940b0cd04a9598d1f04b5dfe6c4047"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_lifecycle_node/3.1.0-2"]
+commit = "faa1c696ac58e08a93e88a7b6b985b90f8389137"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_mission_tracker/3.1.0-2"]
+commit = "a2b07e8e6a9562f313aabee56d4a32801d2ea319"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_modbus_tcp_relay/3.1.0-2"]
+commit = "86557217493ce9a920a4e63f13765f3a88601d5e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_moveit2z/3.0.1-1"]
+commit = "e925af72ea79bf93806ab93d1ad186200cb6f865"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_moveit2z/3.1.0-2"]
+commit = "e0de307151ecf652a542a07107fe697a3eed18f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_nav2z/3.0.1-1"]
+commit = "d1949c3d01f9a83231f5524b95b1edbd13db19d0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_nav2z/3.1.0-2"]
+commit = "4a08dcfe3b12b15ff8013501645e1e75fe0e33da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_px4_mr/3.1.0-2"]
+commit = "e27da6a09be48f837efba35468c4d80b6e3b8c0f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_ros2_timer/3.0.1-1"]
+commit = "2ba540b8aec56f45cff02d75786158968d83a1b6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/cl_ros2_timer/3.1.0-2"]
+commit = "e1190be699db76d4b37170d2f0f414b57d6293b8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/eg_conditional_generator/3.0.1-1"]
+commit = "1810a4b3227530e2144a3bc3147af06461ce6fb4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/eg_conditional_generator/3.1.0-2"]
+commit = "c7c110b90ebf357cf9741b3cf2d3d4c145ba19da"
+seen = "2026-12-20"
+
+[tags."release/jazzy/eg_random_generator/3.0.1-1"]
+commit = "2ada7962261b36c131231f07eb921b1f15587baf"
+seen = "2026-12-20"
+
+[tags."release/jazzy/eg_random_generator/3.1.0-2"]
+commit = "d50690574ae3bbc9c947445f0e87aaa6ee7e42fc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_global_planner/3.1.0-2"]
+commit = "5d09608adeddcb19f886995a6644037d2c20ddd8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/forward_local_planner/3.1.0-2"]
+commit = "83b41247032514e176157fdf5a42bad8982ff44b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/http_client/3.0.1-1"]
+commit = "493f214ca8a2a77ed35d68783c381adc609316e6"
+seen = "2026-12-20"
+
+[tags."release/jazzy/lifecyclenode_client/3.0.1-1"]
+commit = "4fac4381547c2b8307f8faa3337b50b033e0440a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/multirole_sensor_client/3.0.1-1"]
+commit = "76fadc5ef178b00a96b85a3b865df8bf8e963bad"
+seen = "2026-12-20"
+
+[tags."release/jazzy/nav2z_planners_common/3.1.0-2"]
+commit = "5b73ab7d0f96fffd56df34c7c03f05856d2bc047"
+seen = "2026-12-20"
+
+[tags."release/jazzy/pure_spinning_local_planner/3.1.0-2"]
+commit = "01be7fb437e5887dd9d82fe5f7c38046d9a8cb8e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_advanced_recovery_1/3.0.1-1"]
+commit = "0921c15c5698d47564a5f1860614a693b39c0138"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_advanced_recovery_1/3.1.0-2"]
+commit = "ab61a64f6612a3fa53fc10340557bbf964fc8ba2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic/3.0.1-1"]
+commit = "3738156fb130abf9212e58d1099a43efdde2b545"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic/3.1.0-2"]
+commit = "467f0414d23d0544b710549b74f9ae3f6a4156fe"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic_http/3.0.1-1"]
+commit = "28beb9dcd65d17e926bb1ec09d54d4e7c1f9a168"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic_http/3.1.0-2"]
+commit = "8efb67ac90a9a14b6505ab5e0eca73a60a7bb8db"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic_lifecycle/3.0.1-1"]
+commit = "b79faf0e08ace023ae8f2e9ab6db41f93f14f07c"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic_lifecycle/3.1.0-2"]
+commit = "188360d2798353cd075093f752e76ebea2497c1a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic_mode_states/3.0.1-1"]
+commit = "2ae5d3eb865a2c6f8f90dd6fcaf02eacef58d9f8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic_mode_states/3.1.0-2"]
+commit = "86a104c22ee2f0657d388449a7197c61ba70771f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic_performance_trace_1/3.0.1-1"]
+commit = "e0a78255c290b9ac37385b7545705919638506f1"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic_performance_trace_1/3.1.0-2"]
+commit = "55ea0fa002fb5f21908523c942d83cd941d71800"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic_subscribers_performance_test/3.0.1-1"]
+commit = "88eacda23b17cde3ddb2635491ef60f2b50c12a8"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_atomic_subscribers_performance_test/3.1.0-2"]
+commit = "5c02798a4ae6b75a31ef49a6217e6ee75a82e0fd"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_branching/3.0.1-1"]
+commit = "602c603b1fbb258f18433d88b6673285dd510909"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_branching/3.1.0-2"]
+commit = "b0607bdeed0edfed563d94918647fac383218a34"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_cl_gcalcli_test_1/3.1.0-2"]
+commit = "1bad8d171b6bbbf4d3d9ffc94a92c323f5d2880f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_cl_keyboard_unit_test_1/3.0.1-1"]
+commit = "e58452995b91d963a890742343b4697db3942f11"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_cl_keyboard_unit_test_1/3.1.0-2"]
+commit = "b71af1b0d765a983483112c093412e56be841844"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_cl_px4_mr_test_1/3.1.0-2"]
+commit = "171df2dd6283026239a772db88631770ec2cf529"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_cl_px4_mr_test_2/3.1.0-2"]
+commit = "1d1688c116df1154894c786218f3c7438cb6516b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_cl_ros2_timer_unit_test_1/3.0.1-1"]
+commit = "cab802c4b8d409925476ce0570c8e392f3945893"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_cl_ros2_timer_unit_test_1/3.1.0-2"]
+commit = "0400d16149d6aca425e5e374dc24a2e3a6294e71"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_coretest_transition_speed_1/3.0.1-1"]
+commit = "89a96fb36dca9c01814d1f0a99d2dfd704e72f1a"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_coretest_transition_speed_1/3.1.0-2"]
+commit = "0b6f1b339845a02145712fa1ba4821c5c4cb30a0"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_data_sharing_1/3.1.0-2"]
+commit = "9cf88d7086a2b13f0e489dc5f17402bfe5761348"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_data_sharing_2/3.1.0-2"]
+commit = "b32c2b83288224f479f140a87d6d3865ec277b41"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_modbus_tcp_relay_test_1/3.1.0-2"]
+commit = "153f711f2f8a753dcaae035d48e1b0b28691e090"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_multi_stage_1/3.0.1-1"]
+commit = "011fac5499a83f0d1ff2a5846e307daa2ec7b8d2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_multi_stage_1/3.1.0-2"]
+commit = "dc59e53e31b41d7004b9f92eaa1e0b67a25da702"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_multithread_test_1/3.0.1-1"]
+commit = "af0dc2586a1d1e2f90bcd2e579e944dd70e0c437"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_multithread_test_1/3.1.0-2"]
+commit = "abbd78df3c6d05ceb43521dcb46136282ea7c549"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_nav2_gazebo_test_1/3.1.0-2"]
+commit = "e0bb5a4aa5040db6e3f2fad9e4ecf2d2e113a19e"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_pack_ml/3.0.1-1"]
+commit = "52f187d2516cd516deb13a3ec493085ef80c28f2"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_pack_ml/3.1.0-2"]
+commit = "54ddd83b0fc6f23e62f3244e1299569943b55b28"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_panda_cl_moveit2z_cb_inventory/3.0.1-1"]
+commit = "6eb60db95f0757a9c77ce97be176b39d21f46ccc"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_panda_cl_moveit2z_cb_inventory/3.1.0-2"]
+commit = "93dbe7bd7e02cc2f8290dbd33f602a4f379ae26b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_panda_cl_moveit2z_cb_inventory_isaacsim/3.1.0-2"]
+commit = "c06abed58bdbc154d4aca0dd4e539221a4a9d1ef"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_simple_action_client/3.0.1-1"]
+commit = "45f747ff6a1c030175f19824b4aaa4ec746e3bb5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_simple_action_client/3.1.0-2"]
+commit = "d3e15a2e60fff2fc3bb6d8bd876caeef74fe1576"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_three_some/3.0.1-1"]
+commit = "796dff3351436e1e4bfd68a93cae9e49d2edb269"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sm_three_some/3.1.0-2"]
+commit = "6ec69ccba515a6025f937af395876e72a9aa8166"
+seen = "2026-12-20"
+
+[tags."release/jazzy/smacc2/3.0.1-1"]
+commit = "9186c963b725f77e1969d02b45559527a9ff39be"
+seen = "2026-12-20"
+
+[tags."release/jazzy/smacc2/3.1.0-2"]
+commit = "fb830047bdcff42606c483047018c287c983dce4"
+seen = "2026-12-20"
+
+[tags."release/jazzy/smacc2_msgs/3.0.1-1"]
+commit = "c9ef3a19bd44fb91b2e064d1a08971009ec3fe3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/smacc2_msgs/3.1.0-2"]
+commit = "485e24e8158df1a2831992ad1b804131a5076251"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sr_all_events_go/3.0.1-1"]
+commit = "b027d69b1eed68abeba90c30b3ff35bd45babcca"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sr_all_events_go/3.1.0-2"]
+commit = "44607901c0812f6542584ad884b1204ce95c9cac"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sr_conditional/3.0.1-1"]
+commit = "b4ffa91065f9ab27f9705e76a9a536af3ac7db3f"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sr_conditional/3.1.0-2"]
+commit = "f30093178c490519e4f3a7638a4a74a4252ccf9d"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sr_event_countdown/3.0.1-1"]
+commit = "2b927861a3f6e3893515b0c5853fb842b1cb8de5"
+seen = "2026-12-20"
+
+[tags."release/jazzy/sr_event_countdown/3.1.0-2"]
+commit = "55914f719baa22a156386ba0555b6e617dc62159"
+seen = "2026-12-20"
+
+[tags."release/jazzy/undo_path_global_planner/3.1.0-2"]
+commit = "c5afb55474122c9f972295ff3728bf5c63cd7356"
+seen = "2026-12-20"

@@ -1,0 +1,285 @@
+url = "https://github.com/ros2-gbp/kuka_drivers-release.git"
+
+[tags."release/humble/fri_configuration_controller/0.9.0-1"]
+commit = "f2c957f1c9d0cf0b23d0b18dca066fea27f49abb"
+seen = "2026-12-20"
+
+[tags."release/humble/fri_configuration_controller/0.9.1-1"]
+commit = "c56b045dd121b753e7f2a90b0153bec3bb69c12a"
+seen = "2026-12-20"
+
+[tags."release/humble/fri_configuration_controller/0.9.2-1"]
+commit = "033a4cf93e9a9d991f491fcc48ad6b1555a71174"
+seen = "2026-12-20"
+
+[tags."release/humble/fri_configuration_controller/1.0.0-1"]
+commit = "72daaeb81eb653b5f532042d71c5422988fb6950"
+seen = "2026-12-20"
+
+[tags."release/humble/fri_configuration_controller/1.1.0-1"]
+commit = "0c6525709c7b3d05eaf17cfdc21c5bafcb6779b1"
+seen = "2026-12-20"
+
+[tags."release/humble/fri_state_broadcaster/0.9.0-1"]
+commit = "8b71a6398242456abdb168ad4dc758145add947e"
+seen = "2026-12-20"
+
+[tags."release/humble/fri_state_broadcaster/0.9.1-1"]
+commit = "d99c10e88a04188de9567131dc8c1f460ee0df60"
+seen = "2026-12-20"
+
+[tags."release/humble/fri_state_broadcaster/0.9.2-1"]
+commit = "3f6ad8f82712181f5086b90717525f13d7692c18"
+seen = "2026-12-20"
+
+[tags."release/humble/fri_state_broadcaster/1.0.0-1"]
+commit = "337a62c53423c942489d51e69e584053dca4559c"
+seen = "2026-12-20"
+
+[tags."release/humble/fri_state_broadcaster/1.1.0-1"]
+commit = "d51a640fc97ed9cbf42a5c9f191fa9bdc651e3ea"
+seen = "2026-12-20"
+
+[tags."release/humble/iiqka_moveit_example/0.9.0-1"]
+commit = "1b5814827e9f7a7f4b091c54ba2643cc72ea5199"
+seen = "2026-12-20"
+
+[tags."release/humble/iiqka_moveit_example/0.9.1-1"]
+commit = "2ec8158c57762a5b91723a4668a4a01000581419"
+seen = "2026-12-20"
+
+[tags."release/humble/iiqka_moveit_example/0.9.2-1"]
+commit = "4500b9dc434c2b857f03613aac7fc3c59fcc1418"
+seen = "2026-12-20"
+
+[tags."release/humble/iiqka_moveit_example/1.0.0-1"]
+commit = "8e1533cba3aa16f6960af04002a845547426d443"
+seen = "2026-12-20"
+
+[tags."release/humble/joint_group_impedance_controller/0.9.0-1"]
+commit = "faa325ebe8d365f1ff8a44320a4666a89125f78e"
+seen = "2026-12-20"
+
+[tags."release/humble/joint_group_impedance_controller/0.9.1-1"]
+commit = "311fdc2b70c66bbc44e35b805ae3f994aaf511e4"
+seen = "2026-12-20"
+
+[tags."release/humble/joint_group_impedance_controller/0.9.2-1"]
+commit = "684ba2dc7a05ecc0e1d168a62b858e0fea451da6"
+seen = "2026-12-20"
+
+[tags."release/humble/joint_group_impedance_controller/1.0.0-1"]
+commit = "117b3bf28584f3b2e1a053e7237cfc583de61c95"
+seen = "2026-12-20"
+
+[tags."release/humble/joint_group_impedance_controller/1.1.0-1"]
+commit = "73224c5d5190eead5a782aed20fb087813a8b9ba"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_control_mode_handler/0.9.0-1"]
+commit = "21edcee1592b9574bfd37949dcc67f60916bec97"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_control_mode_handler/0.9.1-1"]
+commit = "bce1da6534cee1c60d9b6f35a350fa9821425c5f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_control_mode_handler/0.9.2-1"]
+commit = "260afa18ed12271dd7c0e4d534c300299f71f74f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_control_mode_handler/1.0.0-1"]
+commit = "ed2c7f6088c259b253c508ebfb7cc42a2957e1b1"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_control_mode_handler/1.1.0-1"]
+commit = "6c9007b5143aab3de99a9c4b6589bcc288f51d2b"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_controllers/0.9.0-1"]
+commit = "806ab367e260ed7842c63c8c011a95f94eafc6a8"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_controllers/0.9.1-1"]
+commit = "d0b32192d1dda8c1651dae99ed311612c11cd6d6"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_controllers/0.9.2-1"]
+commit = "21479b92744c277dc37e2c7589937a6f0f289525"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_controllers/1.0.0-1"]
+commit = "689d23728ab0e60ce16d4d66c2178501bca06b50"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_controllers/1.1.0-1"]
+commit = "3f60596de864ffbc1ec8e6b98f536b1e40727559"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_driver_interfaces/0.9.0-1"]
+commit = "ef0f3c92dcb585aaf9d2d30958f5487b4e622f00"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_driver_interfaces/0.9.1-1"]
+commit = "c1d2e40db00514d4e836ef87988e9e5ca8358c1d"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_driver_interfaces/0.9.2-1"]
+commit = "eccde3f3851bff977295b9657f58014122bea1e3"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_driver_interfaces/1.0.0-1"]
+commit = "971ca980f30c2e87501045c9cb83143f8d22de15"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_driver_interfaces/1.1.0-1"]
+commit = "13b45623e890291f34d6e3fd5caadb50da2c5d15"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_drivers/0.9.0-1"]
+commit = "81d9ba228c534429e4fc4fa09f88ace69cbbcbc9"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_drivers/0.9.1-1"]
+commit = "8547b1412976baa4cbed4de977276e53cd16ec82"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_drivers/0.9.2-1"]
+commit = "801e7ddc5ee0d69c726a430d1da5db705995ae30"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_drivers/1.0.0-1"]
+commit = "eefc03f3cc473ddc67a2a92bf2757ff04a1d6666"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_drivers/1.1.0-1"]
+commit = "ecd565d1ac54e46114eb9ed5a5262120f3369a11"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_drivers_core/0.9.0-1"]
+commit = "e928bec54380f210ec4ec8c4cf036001203648a9"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_drivers_core/0.9.1-1"]
+commit = "a3698279512133f75d76b302da124c7c190716d3"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_drivers_core/0.9.2-1"]
+commit = "35889585c70ac1f3ac0d0ac60e8025b6436c0ae0"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_drivers_core/1.0.0-1"]
+commit = "d31c0e560a31ca36c1cfa1fb6f95681c17a8429e"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_drivers_core/1.1.0-1"]
+commit = "194a2dadc3420dc8e9caa69d230ac55af29664fe"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_event_broadcaster/0.9.0-1"]
+commit = "b2815b69228741289cd25dec817ec7d68175d29b"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_event_broadcaster/0.9.1-1"]
+commit = "7c02df7867e4b7d50888628ebaad4e6949a80d11"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_event_broadcaster/0.9.2-1"]
+commit = "fbb8d36cedb73243969087a4297f19b9456013ba"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_event_broadcaster/1.0.0-1"]
+commit = "91884bb40053df61364cb3aa6eaf05aeb271a44f"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_event_broadcaster/1.1.0-1"]
+commit = "df4d0448718c526c80b6c9652b7625b2313ba392"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iiqka_eac_driver/0.9.0-1"]
+commit = "0a13f096f05f676aa19c3b37be14c19ce55783ad"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iiqka_eac_driver/0.9.1-1"]
+commit = "0af900d2dc3a2a4010f745adb65be0998f5e6d8a"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iiqka_eac_driver/0.9.2-1"]
+commit = "1708e8e7da422be81420e3a9d1bde0883f7c6514"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iiqka_eac_driver/1.0.0-1"]
+commit = "8ee76a9ca4338b71371402010cf786321c7ce866"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_iiqka_eac_driver/1.1.0-1"]
+commit = "51215ecb22d73aa21dcede1f125d099060b0f6ae"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kss_message_handler/1.0.0-1"]
+commit = "f544d8926c2588f8e9b5f5ed6f18c03613b049fd"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kss_message_handler/1.1.0-1"]
+commit = "b1c1d218821086d3f713ad4d22d179674c365668"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kss_rsi_driver/0.9.0-1"]
+commit = "4058c8be0bb4ed3649d9bf57d237ddd0386eede5"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kss_rsi_driver/0.9.1-1"]
+commit = "a6628fa83bd480d2e305ca77bc0841fd827d9c22"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_kss_rsi_driver/0.9.2-1"]
+commit = "ba164b9bb279627e4abebeb94e60796bdc2af272"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_rsi_driver/1.0.0-1"]
+commit = "e196c5c605c7e8cf940a62c358b89947def11af8"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_rsi_driver/1.1.0-1"]
+commit = "42c74ab9ff223f10dcdb5abc23aac42bcd4eca55"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_rsi_simulator/0.9.0-1"]
+commit = "94acb67c904f0fd3fc576b0d939be2bb4d830686"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_rsi_simulator/0.9.1-1"]
+commit = "bb7de694140e8b66069398af1a6106e2610b2c4d"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_rsi_simulator/0.9.2-1"]
+commit = "d573ea0cf4e13eecd2959425067925df85adec58"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_rsi_simulator/1.0.0-1"]
+commit = "64d245c5a7a1ad4d508032287b9f1e02299ef535"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_rsi_simulator/1.1.0-1"]
+commit = "f9ea84cb6d66137d61dec250f4ed893aff39c14e"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_sunrise_fri_driver/0.9.0-1"]
+commit = "6f240d9625b0e9294d84e6343d93a65333a635d4"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_sunrise_fri_driver/0.9.1-1"]
+commit = "521114658360b589dec0297ab302a2a61742903c"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_sunrise_fri_driver/0.9.2-1"]
+commit = "6d81aab581c449f433dc9d565ac3ac537602d741"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_sunrise_fri_driver/1.0.0-1"]
+commit = "216d31fc943b8cc02dd1f3dafcb6324b2a35483d"
+seen = "2026-12-20"
+
+[tags."release/humble/kuka_sunrise_fri_driver/1.1.0-1"]
+commit = "362e20454fa4ae3bba66f027c9b8254760660c40"
+seen = "2026-12-20"

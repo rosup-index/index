@@ -1,0 +1,73 @@
+url = "https://github.com/ros2-gbp/cascade_lifecycle-release.git"
+
+[tags."release/rolling/cascade_lifecycle_msgs/1.0.3-1"]
+commit = "6a56c896747f4469118455c9035b6c6966a1ba2a"
+seen = "2026-12-20"
+
+[tags."release/rolling/cascade_lifecycle_msgs/1.0.3-2"]
+commit = "0de845990f5e9e9b85b5c15395538b41f3f56cc4"
+seen = "2026-12-20"
+
+[tags."release/rolling/cascade_lifecycle_msgs/1.0.3-3"]
+commit = "0d6d0eeb8c81b3cc47d329cc06656612d1f0bf6c"
+seen = "2026-12-20"
+
+[tags."release/rolling/cascade_lifecycle_msgs/1.0.3-4"]
+commit = "808e2df5564a64885d3e6a16693ed613d95e6fb2"
+seen = "2026-12-20"
+
+[tags."release/rolling/cascade_lifecycle_msgs/1.0.3-5"]
+commit = "277b23a65cb035b13b730ae03ff29a5c46bc7e02"
+seen = "2026-12-20"
+
+[tags."release/rolling/cascade_lifecycle_msgs/2.0.0-1"]
+commit = "7ad0edb701febd76972bf734e2a8c57c66391308"
+seen = "2026-12-20"
+
+[tags."release/rolling/cascade_lifecycle_msgs/2.0.4-1"]
+commit = "4d9181445ad6380c5e982bbe90fe0239808cac9f"
+seen = "2026-12-20"
+
+[tags."release/rolling/cascade_lifecycle_msgs/2.0.4-2"]
+commit = "ea576703013828c4de716df2086576f30ee9fd2e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rclcpp_cascade_lifecycle/1.0.3-1"]
+commit = "dbacf0136595b8946c36964e577a45bbc5984918"
+seen = "2026-12-20"
+
+[tags."release/rolling/rclcpp_cascade_lifecycle/1.0.3-2"]
+commit = "cce3c9c8285c890fec62a87c7619651cd4be6376"
+seen = "2026-12-20"
+
+[tags."release/rolling/rclcpp_cascade_lifecycle/1.0.3-3"]
+commit = "ea85ce96a9bb985990fc6e39430e0c0f20160ee7"
+seen = "2026-12-20"
+
+[tags."release/rolling/rclcpp_cascade_lifecycle/1.0.3-4"]
+commit = "01c3ef66e88b6799ebbd0982c0a83a3a9e4e446f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rclcpp_cascade_lifecycle/1.0.3-5"]
+commit = "9d65a639084b443498e7857c419c53f34c6e737c"
+seen = "2026-12-20"
+
+[tags."release/rolling/rclcpp_cascade_lifecycle/2.0.0-1"]
+commit = "725ec2485afc1dc88ad80e53ec89d0d77e233125"
+seen = "2026-12-20"
+
+[tags."release/rolling/rclcpp_cascade_lifecycle/2.0.4-1"]
+commit = "19ed935ed403aea2fa8802609ece5f046fed0e90"
+seen = "2026-12-20"
+
+[tags."release/rolling/rclcpp_cascade_lifecycle/2.0.4-2"]
+commit = "c392923161da541b0907630ebac0160efdd31a60"
+seen = "2026-12-20"
+
+[tags."release/rolling/rclpy_cascade_lifecycle/2.0.4-1"]
+commit = "9bfad2e5d801fe1748204574f93811e119673a1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rclpy_cascade_lifecycle/2.0.4-2"]
+commit = "2918da08155b2344dd69538869c05c51759f7b6f"
+seen = "2026-12-20"

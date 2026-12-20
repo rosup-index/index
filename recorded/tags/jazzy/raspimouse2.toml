@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/raspimouse2-release.git"
+
+[tags."release/jazzy/raspimouse/2.0.0-1"]
+commit = "9f19aac7743212d1cd4d39554a797ab4394c2c0b"
+seen = "2026-12-20"
+
+[tags."release/jazzy/raspimouse_msgs/2.0.0-1"]
+commit = "5623e6a63f7c840dee29b4d5335de05e9e10d458"
+seen = "2026-12-20"

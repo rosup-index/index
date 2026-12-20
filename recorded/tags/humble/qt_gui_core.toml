@@ -1,0 +1,193 @@
+url = "https://github.com/ros2-gbp/qt_gui_core-release.git"
+
+[tags."release/humble/qt_dotgraph/2.2.0-2"]
+commit = "a388a3898d73811853f682296888c1b6ee228488"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_dotgraph/2.2.1-1"]
+commit = "d052eb65e0202457680ab7f085ebd68386ff9265"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_dotgraph/2.2.1-2"]
+commit = "28f39d494555e036ba5193f347feaefafb4d9cd1"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_dotgraph/2.2.2-1"]
+commit = "1f44189f82909097fb1f3eff1d5353a77a0502f7"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_dotgraph/2.2.3-1"]
+commit = "1f2977f79cc17e50e55bf6a748db241d2c623b74"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_dotgraph/2.2.3-2"]
+commit = "8586cddafdbc6c9e2cf527cd61d9695e481979ba"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_dotgraph/2.2.4-1"]
+commit = "bdc974461d13e4949f4f59f09d535fc62acf6198"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_dotgraph/2.2.5-1"]
+commit = "eb48e724fd04b2f9fc8039442b87439b58bc389d"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui/2.2.0-2"]
+commit = "eaedb072f48b2e1cfb919570b56eb1e651ca9064"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui/2.2.1-1"]
+commit = "08354ce3ce0bb622af4554d076237887d4bebf77"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui/2.2.1-2"]
+commit = "8d0fa0537bc7a77e9018c350ef355b0a72b44fc5"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui/2.2.2-1"]
+commit = "5d1e8e977034e1f16a42049e90af6d97e99649d2"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui/2.2.3-1"]
+commit = "087ecf337a4258c2442cb984dca3bc806fd24676"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui/2.2.3-2"]
+commit = "ab8e65e0d9f8785f932cd4a7a650d16ddde4ef36"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui/2.2.4-1"]
+commit = "1cb13e6326510152c380df31bff822b41e9ed710"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui/2.2.5-1"]
+commit = "7d2b704bd3c32d8ba79cc27e9729dc3fa2f23b11"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_app/2.2.0-2"]
+commit = "3ee56f427656785fac2d3e4ca4892cff666aa46a"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_app/2.2.1-1"]
+commit = "43326021eadba09102881a1a69f4d5ad01bbf209"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_app/2.2.1-2"]
+commit = "f61de59f727b247ba838ca4d2bca17dafecc38e8"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_app/2.2.2-1"]
+commit = "2681b2fc992d1b2ee75dd653429522085abaa162"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_app/2.2.3-1"]
+commit = "d117fb7b7fc963359a87f33d065a2efdc0971618"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_app/2.2.3-2"]
+commit = "681a205d0902b5a8b72cf7ae83683f9feb1ad48f"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_app/2.2.4-1"]
+commit = "1522a4cc17b99ec9a533876ed6d77572717454b1"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_app/2.2.5-1"]
+commit = "bbb7dcb08c534e24ff54a4969d991561bdf5897a"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_core/2.2.0-2"]
+commit = "2496b140ae9f26a894ff1a6bae5dc80b7a91d937"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_core/2.2.1-1"]
+commit = "2950da83575bd4c798e54beafe9e63d9e11d3470"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_core/2.2.1-2"]
+commit = "b2d1172db4f748ffc2a001cdcada90a2376f1100"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_core/2.2.2-1"]
+commit = "4086adb47d3c943103539bfa43802c4ec9dc4d85"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_core/2.2.3-1"]
+commit = "8176cb14bb61744d67e74baec14c3f4cb60324a1"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_core/2.2.3-2"]
+commit = "c28f98860efa144a8bc187ad4aa33d20c7650e3f"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_core/2.2.4-1"]
+commit = "bf5b9033b5481d983ccaa4d09f7778938e217668"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_core/2.2.5-1"]
+commit = "050d835f4221bcf009e8089a4bb6b7bb56965f4a"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_cpp/2.2.0-2"]
+commit = "9569b1c3ce0858a76b89af349ddc90b4bc649c26"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_cpp/2.2.1-1"]
+commit = "941401d94d513fb3685aadbd3c0cb3c85d21c4b7"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_cpp/2.2.1-2"]
+commit = "423bfe3eab82981f44a385e88a3f9b5d939d486a"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_cpp/2.2.2-1"]
+commit = "f6ba4f606198651cd12d48f938a1a4c621ded8c5"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_cpp/2.2.3-1"]
+commit = "8912ec1a2c3f7d15dda920a2d7a6b04d9c829b0c"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_cpp/2.2.3-2"]
+commit = "e59f89fc5fc8fe80378847975b3aa5985aa6e197"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_cpp/2.2.4-1"]
+commit = "844514ddfa9b7b076ea3a510e46b300eba53babe"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_cpp/2.2.5-1"]
+commit = "ae5fe411f16ab59037f6b74dc2b2c46db932fa65"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_py_common/2.2.0-2"]
+commit = "b9115fbb61f22e980bf80faa0702a769468d18b6"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_py_common/2.2.1-1"]
+commit = "6ff572eaba3b2fe9b6404580c0a82ddb0ed671f1"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_py_common/2.2.1-2"]
+commit = "668c68757076205f9a5d582aceebc36e4d660b28"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_py_common/2.2.2-1"]
+commit = "e5071a5556d2d39c96750e6f91cf543aac04f520"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_py_common/2.2.3-1"]
+commit = "fc47181764d0fc84ca0eacb7a0c293f56fc7972a"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_py_common/2.2.3-2"]
+commit = "723480ab7eb4b81b1389ee44f080392283b13795"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_py_common/2.2.4-1"]
+commit = "fb244778d2e8b4dfeda4ce284dd159d8e33985cf"
+seen = "2026-12-20"
+
+[tags."release/humble/qt_gui_py_common/2.2.5-1"]
+commit = "7b897586bf4691e662c2a7e60708e4b47ad78aea"
+seen = "2026-12-20"

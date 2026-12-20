@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/dynamixel_sdk-release.git"
+
+[tags."release/lyrical/dynamixel_sdk/4.0.3-3"]
+commit = "94b76b9c588f3ac2b887e5d3847fd6919055a06d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamixel_sdk/4.1.0-1"]
+commit = "af77325618c1e15264a5b6220c69c461fbb22ff0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamixel_sdk_custom_interfaces/4.0.3-3"]
+commit = "6ce6f03772eada323908cb7bee33d0d8ab2c3e06"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamixel_sdk_custom_interfaces/4.1.0-1"]
+commit = "14a5f2269954eb27e9f5a780ab12533e7debbe6e"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamixel_sdk_examples/4.0.3-3"]
+commit = "d26d7f314f0f523db270bf008c24fcc781293a56"
+seen = "2026-12-20"
+
+[tags."release/lyrical/dynamixel_sdk_examples/4.1.0-1"]
+commit = "4c6b5987dd6ce567f0e8bd64f783e8485c62140d"
+seen = "2026-12-20"

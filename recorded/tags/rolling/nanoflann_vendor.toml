@@ -1,0 +1,41 @@
+url = "https://github.com/ros2-gbp/nanoflann-release.git"
+
+[tags."release/rolling/nanoflann/1.10.1-1"]
+commit = "72dbbefe7805e1f1a8528ce9e138f78cc36c5689"
+seen = "2026-12-20"
+
+[tags."release/rolling/nanoflann/1.11.0-1"]
+commit = "55dc17ab60a479715987bab4b7f5b45bab9b3c1c"
+seen = "2026-12-20"
+
+[tags."release/rolling/nanoflann/1.12.0-1"]
+commit = "0cd5c77890320b21988c8089ee1239ff21b9ef97"
+seen = "2026-12-20"
+
+[tags."release/rolling/nanoflann_vendor/1.12.1-1"]
+commit = "671a1afcda194f3e368db3c8ca9332779ad84da3"
+seen = "2026-12-20"
+
+[tags."release/rolling/nanoflann_vendor/1.14.0-1"]
+commit = "31d9d9ca53a948a4ae2ea789097eacaa2507c78f"
+seen = "2026-12-20"
+
+[tags."release/rolling/nanoflann_vendor/2.0.0-1"]
+commit = "93ca9c775e927c207e74dd9ed29e97ff9a7b7c1a"
+seen = "2026-12-20"
+
+[tags."release/rolling/nanoflann_vendor/2.0.1-1"]
+commit = "6451b59bd4a892a091344b811bade4e57a36c895"
+seen = "2026-12-20"
+
+[tags."release/rolling/nanoflann_vendor/2.0.2-1"]
+commit = "e3850d50e8b87617a9da8100214734c52153bc5e"
+seen = "2026-12-20"
+
+[tags."release/rolling/nanoflann_vendor/2.1.0-1"]
+commit = "721984a21513569f390f1b7ef3d08e932c1c82a8"
+seen = "2026-12-20"
+
+[tags."release/rolling/nanoflann_vendor/2.1.1-1"]
+commit = "8fd59d05e0f09b2d384c1fedfff516e6b7f0833a"
+seen = "2026-12-20"

@@ -1,0 +1,1101 @@
+url = "https://github.com/ros2-gbp/webots_ros2-release.git"
+
+[tags."release/humble/webots_ros2/1.2.3-1"]
+commit = "50e95d10c8e8b2b9d2d581be8a90dbbfa5a493f1"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2022.1.0-1"]
+commit = "3060606914a4cf42ba522055312dd527b62643aa"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2022.1.0-2"]
+commit = "b63ff28f55a930ddf18cc23834ea384cdd74627a"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2022.1.1-1"]
+commit = "37cb54a7883a322b5e4c190b0aa4f79ec8d8927c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2022.1.2-1"]
+commit = "0c6b6ceb4b7ccbf78bd8411d13dc2430b58eb5c3"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2022.1.2-2"]
+commit = "903d81056a92bc23c8988e596812f043e1bb4006"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2022.1.3-1"]
+commit = "fbbabce09ad3453b2e2cb07854d47de3baa62732"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2022.1.4-1"]
+commit = "f1dce012fdef9f1070545c813782815afcf1c141"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2022.1.4-2"]
+commit = "c149a05a8753560ad7546a8ecd1d4e201e3f1bda"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.0.0-1"]
+commit = "9e6185ca4f0eb4ce036b36941b53000883c9ce47"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.0.0-2"]
+commit = "dfe3a5d252aaf2c049517296c2279928eac5d7bc"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.0.0-3"]
+commit = "55b902b0a00a0cd7c827a2db37eb46b6f9d48109"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.0.1-1"]
+commit = "c5bff5f69b7e6373f36e021b84ce3aacc9610094"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.0.2-1"]
+commit = "3ad8f5f804cbdc5f05742fcc8629914bc163514b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.0.3-1"]
+commit = "f9d5e392ead0326729f846c49b4e2f0bb7070ff2"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.0.4-1"]
+commit = "e3d7ac7162d17d80116574b5cb43af3f19f25fee"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.1.0-1"]
+commit = "231c02e25e7d3e548e26f695b7775de4052af12b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.1.1-1"]
+commit = "0559c693ad3d23fed36c5bb7f3ea348ff41f2f54"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.1.1-2"]
+commit = "add3632311ef3fd181286153760188a5f17e423f"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.1.2-1"]
+commit = "1d9c274370902a11b08599cf967b4b300e432f49"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2023.1.3-1"]
+commit = "926b9381187bc2977f05f58f8cc1e73b80c7cf7d"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2/2025.0.0-2"]
+commit = "9648baf039f9b9a46a765b06fbac2c7b48547e8c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/1.2.3-1"]
+commit = "5770b60ce76e00bab20eb3a2353e9679940d3333"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2022.1.0-1"]
+commit = "2c45442cbac5f223920f2c4d8629b330dde9675c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2022.1.0-2"]
+commit = "38f7f145ad45d440cc7700cc37dc22642398fdec"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2022.1.1-1"]
+commit = "914fc81c0a80121b5df0d13d2f42af1f82d43314"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2022.1.2-1"]
+commit = "6cab42d3d447b668dc7e0db0a8250ddf17f76c8f"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2022.1.2-2"]
+commit = "9af2c1977e19921dcec427d7b5e6a16947b78e54"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2022.1.3-1"]
+commit = "c07db21db26f0ca73aadab9949df07938a24f4e5"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2022.1.4-1"]
+commit = "688b7bb2178ade70d685a74a11317812831cbb2f"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2022.1.4-2"]
+commit = "8c570f481ec8f9cfa5560f58ad797fa27455acca"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.0.0-1"]
+commit = "2f6ea5e8717e1039c0d8c4de3320357718be9b66"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.0.0-2"]
+commit = "339f66e3b6c5051de8e588498e1ea8882027099d"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.0.0-3"]
+commit = "5e6a353eaf998d48329873047ca5565398116e98"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.0.1-1"]
+commit = "c8358799afbdd485876abe574a526bb604e52d6d"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.0.2-1"]
+commit = "3c52591bebe87fd93f0fd86718b9c483d0acc986"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.0.3-1"]
+commit = "316808d70731944eb8e64853570fabbdd5a276fc"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.0.4-1"]
+commit = "0e33153ac000a1945eb62ab4ed3847d12b072f64"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.1.0-1"]
+commit = "603e6a9bb8fa289185ec34e5f4fba9fb26ae3959"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.1.1-1"]
+commit = "843e00fd187f92c51831b441be2df07eb7647f99"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.1.1-2"]
+commit = "6b917534f6bcac087dbf6c48255611b12865feeb"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.1.2-1"]
+commit = "94e49c277d093bc806f60be08c71bd444e730d84"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2023.1.3-1"]
+commit = "fd2b228b4c99d590068b962783c8244b6341e02b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_control/2025.0.0-2"]
+commit = "3dfb824d6536c4ddd48b0ee9f5a54b3bbba4930b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_core/1.2.3-1"]
+commit = "e80bf53d1239e4737d5c0e223a62a47504b19575"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_core/2022.1.0-1"]
+commit = "68da033417582128d55cff15c4bbec24105a691a"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_core/2022.1.0-2"]
+commit = "46958d5e9d7d8331d56b49d6f8112ef77c7b573e"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_core/2022.1.1-1"]
+commit = "f7d77b8ea76e11ec2fccb896614acf100887e8ba"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_core/2022.1.2-1"]
+commit = "2983fcb4b6a68b1d4ce520dbeb368a19f7623f49"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_core/2022.1.2-2"]
+commit = "90c62a7993ea940578d5d7ac3028983df23c055d"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_core/2022.1.3-1"]
+commit = "e8eb89664244cecab332df69cf74d03d8c37eec7"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_core/2022.1.4-1"]
+commit = "3c55243b199e5a27570962273826893a8b6d465b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_core/2022.1.4-2"]
+commit = "c495640606916169bf4e5ac463d988319d076ff2"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_crazyflie/2025.0.0-2"]
+commit = "7b9f02d9bf6416c01cb8d56bcd89e53c5a48b369"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/1.2.3-1"]
+commit = "259a6eed097017a3bd69e6bc638bdfa95211e5f3"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2022.1.0-1"]
+commit = "0a9ecd396b8173e60d3202724bdae810ce354001"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2022.1.0-2"]
+commit = "7766e9f1e0dc0866573279e5fc4a756a28b9f87c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2022.1.1-1"]
+commit = "3d7d37d2b43afeea42c3140c3324c98ed41f58db"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2022.1.2-1"]
+commit = "1684694eb4f8e99b2f778c7f7b9a0eb433f40971"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2022.1.2-2"]
+commit = "52010f70ce13ad62786a20a5f93be19d746996e4"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2022.1.3-1"]
+commit = "a3dfacb2ee2c60f38eda35d3adcf8be424e492bf"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2022.1.4-1"]
+commit = "fc6e4fe4fe25bf41a788a98512a95c6275476a0d"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2022.1.4-2"]
+commit = "fcb6ba947e85e9b03f7edc503519446e7dd615eb"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.0.0-1"]
+commit = "802777b3cff7bfbc45bbfbd4373228dcd3017a4b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.0.0-2"]
+commit = "2a7da4ff964964460894bfc75c1ebc2cb3f11ca4"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.0.0-3"]
+commit = "163534b25b51f087c82c9e2827f4d97f465dc587"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.0.1-1"]
+commit = "b860f5b6f72349cfe0e93cf2ccc343d4dbb8d998"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.0.2-1"]
+commit = "d7d0d9437171397f5246ea5fde233d01bb345e75"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.0.3-1"]
+commit = "d11aa4486b89948f4ffe07874d16458284c2124a"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.0.4-1"]
+commit = "beaf45c30dd675c4f784e54f88abdf07dce9bf3a"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.1.0-1"]
+commit = "87fb3a3cccac0eb42a7cb1a99ea474c0785d6605"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.1.1-1"]
+commit = "002a31e04d8249f8d9a1276fb70913999463edba"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.1.1-2"]
+commit = "2b5775947185fc6bb5df78001ac32c49a833a060"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.1.2-1"]
+commit = "8edd2fd6ee50db040ad855e33af1bacf22f873d1"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2023.1.3-1"]
+commit = "969132bf72b312e677b707de0ec28f3fca2b6e6a"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_driver/2025.0.0-2"]
+commit = "ac6ec2edae56db4c2d2dd93ba1431d1a28f03421"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/1.2.3-1"]
+commit = "df90aebfcfe4ab48789db0b48cd6a4f4571112c0"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2022.1.0-1"]
+commit = "ce1efb01f40cc1c0c9085f1351e432b592c8314c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2022.1.0-2"]
+commit = "a96d0a16038f12f06730fdfe6525be9d5a64137d"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2022.1.1-1"]
+commit = "d46dfd7db035c7e8fdda6d4a9a7f50c4aac50074"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2022.1.2-1"]
+commit = "dd0f6b89f2fee1120b7868263c2a7667f097c0f8"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2022.1.2-2"]
+commit = "ee52ed9f0ce1fdfe9b49ec0f1528852c64392edd"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2022.1.3-1"]
+commit = "d1fa3c339ecd4a7432ec103f365a23689be98288"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2022.1.4-1"]
+commit = "017cba48a93d1802cb0e16e68793fe057fb724d1"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2022.1.4-2"]
+commit = "5588364f9a81483ea0bc0b3ec067f03a3251da61"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.0.0-1"]
+commit = "218322098e3148aab79d323a394312ba5b2a0b54"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.0.0-2"]
+commit = "a797b539a51760b25d853f7fd744b67d816e56ae"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.0.0-3"]
+commit = "9458d308a4504bf0d756f9d28ea5a4377340f444"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.0.1-1"]
+commit = "21da92e9f8049bb252fe9f3a129c83cf01dec9cd"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.0.2-1"]
+commit = "3de68a3dbf64ed412bb909a4c3cd96ef84342dc3"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.0.3-1"]
+commit = "d3c224e44cb1954b91c85ab31b5083edb3657492"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.0.4-1"]
+commit = "ef0032e88250cb33e07114f6a2707ac40bf0b358"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.1.0-1"]
+commit = "e1fe679b76b928da3cc66107c2edeb91c097f5b8"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.1.1-1"]
+commit = "6db6fa600667da081ba79937776a6cb41a2d1c1f"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.1.1-2"]
+commit = "4d9614c395c61c041c5f7d4fdf9cea2a34a44d21"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.1.2-1"]
+commit = "6f43ae6597260575cfd62027d15cbe7238bd1dcb"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2023.1.3-1"]
+commit = "fc999a739bf9479e8c5b083accb042b213ff834f"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_epuck/2025.0.0-2"]
+commit = "1822d7e05594b6fddefd383568d3ce314f67d159"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_husarion/2025.0.0-2"]
+commit = "e69c7fd3e761a3c179db29b4513696247e741f9b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/1.2.3-1"]
+commit = "8ced9ea3a9dbc82b9d5a94320c51a5e171e77dcc"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2022.1.0-1"]
+commit = "a20738ac3187ff128f8f696024fe7e0145b6bb55"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2022.1.0-2"]
+commit = "cc8032cdd3b603f68e0f17db178e9910bfd7c1d1"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2022.1.1-1"]
+commit = "e8f134016425510a6bd566d6c09d4806171a1a2a"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2022.1.2-1"]
+commit = "631e1ed83cc7fb25471d453f288871d94e3a956b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2022.1.2-2"]
+commit = "06e85545936cd45c2f85f07abc403faa039b958f"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2022.1.3-1"]
+commit = "5d7895edacafdbf23eac4952ffaf56b459f0ebb7"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2022.1.4-1"]
+commit = "1a7375de65d38f5d76050e32c69176d296963500"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2022.1.4-2"]
+commit = "ba2b542079e8280639f428f51b8089adc1ff3fd6"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.0.0-1"]
+commit = "19f3ac000f1849bb4fdc0f722d856194a75f1438"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.0.0-2"]
+commit = "228c572fb62e4f62a126067a52b0ed0f0d941189"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.0.0-3"]
+commit = "760f065f9b2e7a7f06b3dee583d561a279ffb5c7"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.0.1-1"]
+commit = "0283cb31bf22eadcdf47e2c2ad5a7b749ea3bbad"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.0.2-1"]
+commit = "cd95d6877f5245a383046a87bc6f79f901905f2a"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.0.3-1"]
+commit = "a5df4beb0a07cd02b93a9f061f30936713f423f5"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.0.4-1"]
+commit = "45703461bc84d7d42f85eeb292da8d036248851b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.1.0-1"]
+commit = "4d6a947c5bfcd914dac3176f32d2510a2e332470"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.1.1-1"]
+commit = "6b080002185cd6687934a3d7c4c3ab676531c6ec"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.1.1-2"]
+commit = "1bf7b490daf21ce900c76a7804cd7b35b906d366"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.1.2-1"]
+commit = "96a1407b96d091d6c2a4f0b6bf4695f2dfcd5760"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2023.1.3-1"]
+commit = "809756f28ec83c15dad2af71d7648eae83f9b642"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_importer/2025.0.0-2"]
+commit = "bfa31bd4f3ebb5ade8ac9fae557b465ebab3bdd7"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/1.2.3-1"]
+commit = "2f7a9e65d5b2e365e6584ef9600583c397ddface"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2022.1.0-1"]
+commit = "aaa1a481666d9dd31655b8e0e5e8855b2b6d8919"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2022.1.0-2"]
+commit = "6e3758a3c3e3d7e323d1618e66d03dcff9ad7a9e"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2022.1.1-1"]
+commit = "e1d2a563ca0f455727cacdd5081f72e4e9838912"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2022.1.2-1"]
+commit = "ae48a4ea503a1bed8f32ad8f5c49e6cfe87e4d00"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2022.1.2-2"]
+commit = "63eb9154aedcbb9fe2990037e5983731cf39fba4"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2022.1.3-1"]
+commit = "31846ed65816dce1dde1e379f8962a343229920c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2022.1.4-1"]
+commit = "f5f846596d0ea5a6a0e7e833d09af9e47305cba4"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2022.1.4-2"]
+commit = "7ce1d0084f245d363c739a35d2605ee6f941f904"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.0.0-1"]
+commit = "e3b36a1231943ed789c75b2df67e7c16b098d3c1"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.0.0-2"]
+commit = "d2d8615c71c89c5211475665fc020017b95cc698"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.0.0-3"]
+commit = "ffe5e30441934073f3e9a9452dc78a164f74e46d"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.0.1-1"]
+commit = "c372f60a698ba938ba6f5b4361d732e7a76e9a40"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.0.2-1"]
+commit = "8c1776586aca3587586e6442c059c6dc04f22073"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.0.3-1"]
+commit = "579070c6a666c19ce9147731e34524df48a1b91a"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.0.4-1"]
+commit = "bc73cb1dd42dbb8ab5ff67dd38e6f48c45c8efd6"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.1.0-1"]
+commit = "43123b7845400fb3ec9a0ab86c8e70624c6b6111"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.1.1-1"]
+commit = "64a0051e114915252a156b251f4187a77011e104"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.1.1-2"]
+commit = "bd000b49061adc2b2e043eb1376b10c5b030c108"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.1.2-1"]
+commit = "c7aaa92d20fc12715b538a07a23603a02bc74854"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2023.1.3-1"]
+commit = "ab0c25e0e9dc720fea89d6481cf6b812987ace9c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_mavic/2025.0.0-2"]
+commit = "5ddf84d3b6a6563ad8413caa06ddbe51fca37246"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/1.2.3-1"]
+commit = "8a80b280b15d89390a6f59affb91597b88952f9b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2022.1.0-1"]
+commit = "80743c2083e1d35a0ce1e00a5307940c27496577"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2022.1.0-2"]
+commit = "399cee82cdde460bb7f687a5132a4d97e3cffab0"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2022.1.1-1"]
+commit = "acc210856139f77aac73ea3775302864ae296a89"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2022.1.2-1"]
+commit = "b96d933b8ae4a13ffd67c99a002444ed8d12e02c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2022.1.2-2"]
+commit = "a0d22acbd267558352541e5fa81fffa9b3a4ab42"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2022.1.3-1"]
+commit = "cd1a090c29c823b39f7eb4a73b3830320acdfdca"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2022.1.4-1"]
+commit = "2ebe6e84baf08715b98be09c38ba9bc701c2475b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2022.1.4-2"]
+commit = "5d585944609e0ba87ab1a3d0e27597d67b54a832"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.0.0-1"]
+commit = "a553e3635a6ab7e2d6d25a0fcade0ef5160f20cc"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.0.0-2"]
+commit = "72321f0b1c4c9e2e084266bf543bbca62d8bd927"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.0.0-3"]
+commit = "ca51e6b315e80d698f72becebbafe046d04373f8"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.0.1-1"]
+commit = "d67273fd38132a7fe263bff4b5dfa9c4bf3a75aa"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.0.2-1"]
+commit = "48cfa7abe2318eb31504fc63cd84987273d37163"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.0.3-1"]
+commit = "e81af8b0bba0733ed05cec38e49b4db68d414b8e"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.0.4-1"]
+commit = "f9f357dc4475c65a27e3989d6a543ece3a7fa0af"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.1.0-1"]
+commit = "3280d2abd76ee1f332764124ef10c62c54309ee1"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.1.1-1"]
+commit = "56ec79ad3082fa0404890f0c3b975e194b94589d"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.1.1-2"]
+commit = "0578353e8c3cf0a11724f54c22311f0b94773c82"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.1.2-1"]
+commit = "309dd9ccc9e99d954af94d11c4a6dc8f8e1096d9"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2023.1.3-1"]
+commit = "dcb56d1c9379001931f1369d9bca9191388dff3c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_msgs/2025.0.0-2"]
+commit = "9ff0448b51eccaadfd83d8e32a0df4af662e7bcb"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/1.2.3-1"]
+commit = "1d229ceaae9fd5e52da5636dd2dc18a422972d68"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2022.1.0-1"]
+commit = "78c25f88b46a8ea3bc35557b2c415cf61cdf249e"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2022.1.0-2"]
+commit = "b9cb201b03cc409b091010525ad75e5d892d123b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2022.1.1-1"]
+commit = "ac60e9099bce0b673cc60d809afbbe02096847fd"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2022.1.2-1"]
+commit = "3e7808fa46373d6d7698a18e155e36db457ae9a1"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2022.1.2-2"]
+commit = "4f9ef76524e810eb7ef5fc23768fba59cc209701"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2022.1.3-1"]
+commit = "563d0db5e93174551d5fdc2da06a21b53107e412"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2022.1.4-1"]
+commit = "e0298f9a6bb75b69e7e2e3769c05f8e0491991c3"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2022.1.4-2"]
+commit = "5659aef2fb6cc53537d1587166cdd4f82a5c96f3"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.0.0-1"]
+commit = "0cd4c1bd63d5dc393982710e4c4c6d4a660a70b8"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.0.0-2"]
+commit = "6bcbeed3c3af39c0fb230271c8b1b300ea7aaaf2"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.0.0-3"]
+commit = "15e24a77428a422ad66eb87b942b2408a3260917"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.0.1-1"]
+commit = "1f0ef2951a3cf476d49c06b31707c5a484d90817"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.0.2-1"]
+commit = "4feec538c1d71c111d97e5c82d58e772f4b4f592"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.0.3-1"]
+commit = "4277ba2f391925a9864dbf7b56c9e2edd59c76d0"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.0.4-1"]
+commit = "cc547428699a233f0c9bcb9d6f0b36ab03c60ffe"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.1.0-1"]
+commit = "46b5eed526d356c5b5855bc38e41dd1597218ca8"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.1.1-1"]
+commit = "41091426a6b168fda7a1b8b40841633299bea61a"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.1.1-2"]
+commit = "2ef88a78680c839b61603c4b8c1056d9cd7a7949"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.1.2-1"]
+commit = "7dd64bfb905999757560a1a0699bdcdea0461613"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2023.1.3-1"]
+commit = "19e960b8b4185a717375358d315b5be2bd6a8a49"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tesla/2025.0.0-2"]
+commit = "b1a17f530079e79969653da5fe2bc544731bc164"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/1.2.3-1"]
+commit = "be4b4c4ace28f3eb5c398de6c109921b16f528e5"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2022.1.0-1"]
+commit = "39a984066e50f15ece0af5e86445f216cde61be1"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2022.1.0-2"]
+commit = "aa743ebcbee357899350ce88410a71b1c6b63bff"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2022.1.1-1"]
+commit = "abaabef59479dcf249e1c21b74de19faf4c9a0dd"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2022.1.2-1"]
+commit = "6eef1f96092e5cc410e21c50df143ade8e1141b6"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2022.1.2-2"]
+commit = "1e7f8f3d298c74418f4c44cb9179bd505168722f"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2022.1.3-1"]
+commit = "5bff4e82539b2084a427f82b70495703f91c1fa2"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2022.1.4-1"]
+commit = "e7488805ea136e3e984ad0e785b379828698cd27"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2022.1.4-2"]
+commit = "a2f24323111ce9a0479afa749fd04f384bf8dd34"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.0.0-1"]
+commit = "bdb12ec6cbf94c7aa0839466bface4dd60e06cf3"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.0.0-2"]
+commit = "50debb7a34519c0b0fdca5aece1c27b18d7eaa99"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.0.0-3"]
+commit = "6e5853dfa95008c80e5106cc8a3c9be162b00b55"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.0.1-1"]
+commit = "80598357b6a4e8a0a447366c42ce83be47588b3c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.0.2-1"]
+commit = "d55e0cc569ade4b8f6c9233d6fcdf33f15eaacac"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.0.3-1"]
+commit = "90fdd40cb4b14b3d0cceb047ca7815f061a62f3e"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.0.4-1"]
+commit = "2a2a8a291c3a99da2027ab717c04e6dff07e7e92"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.1.0-1"]
+commit = "3287aaab61694b591ad55bc4fe28c4879b392676"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.1.1-1"]
+commit = "94217fc81262e80fe12119702c1a58e3ef75bc64"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.1.1-2"]
+commit = "de4358949634131ab7f8db9b20f2b2de16b0cab8"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.1.2-1"]
+commit = "084a1f8e5a015890e216ab4f4686fde369ca4e10"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2023.1.3-1"]
+commit = "c12d8cd1ab19aaa0ed9a4920cb32a194df6d0b33"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tests/2025.0.0-2"]
+commit = "4d16d33a6cb39e5f4b95d1edac50e194a3a3070c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/1.2.3-1"]
+commit = "d6ea5539a3ea3567dd67c959bc04f641b1045304"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2022.1.0-1"]
+commit = "e11b76584457c01dc705645342b285f558337516"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2022.1.0-2"]
+commit = "afb3ae37d28d27b3acf215af65aae774951187cf"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2022.1.1-1"]
+commit = "7a44cf65738d80810040d9b607987c18049b2dd1"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2022.1.2-1"]
+commit = "210bc93232a01e6afdd9f37b91ba50d44b77e121"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2022.1.2-2"]
+commit = "7b3afad94dec65c39f4a1b18a2d7ffe6ac3e4f5f"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2022.1.3-1"]
+commit = "a98e9a34c911e0e48e3c138bdf08935f35c2bdad"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2022.1.4-1"]
+commit = "9b277f21b2e7d012fdc062aa4f744730f71b0550"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2022.1.4-2"]
+commit = "8cb4364282d925f39f0cdd62be8066b9f60c275b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.0.0-1"]
+commit = "cbd3e3d968031a0d5475dc027e962ceb4541f6cd"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.0.0-2"]
+commit = "30e2a333132e7df06f06b1d3704bb00f39cb50d2"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.0.0-3"]
+commit = "88da88cb243312319a4a1b635df0e7f61ed978b9"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.0.1-1"]
+commit = "9062074b29b3b560367c201c30470186bdcab4fa"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.0.2-1"]
+commit = "1393c8b64dcc4fecc5a06eedf8b110f2cdb34c42"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.0.3-1"]
+commit = "d01f878f647f43cec8be7eb8b4b93e5465a09ef5"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.0.4-1"]
+commit = "bfc1ab48b139c698e0d7c4a8cd8b06ba6632d323"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.1.0-1"]
+commit = "c839f9e1303a6955cd3ada6a915e2d2e9c065335"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.1.1-1"]
+commit = "ab51442c52bd72579ccfece3ae4c5c23acc589f1"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.1.1-2"]
+commit = "afdf0408267ddf8c7c63450f791ce333af853807"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.1.2-1"]
+commit = "2292566d8e2ec934ff4ae72c36bd9d483e9691ce"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2023.1.3-1"]
+commit = "219b9684bf688ede5de46f170372f7394764319c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_tiago/2025.0.0-2"]
+commit = "ec1a35a15b93dafe0f104efa46cb31f58272d6ce"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/1.2.3-1"]
+commit = "e773fbd999c9dee145cb1b9f271400327af0a936"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2022.1.0-1"]
+commit = "99bdba55d1007a6ff8b46da866b02fb561566b3e"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2022.1.0-2"]
+commit = "1d87ce8674586add438c1835b0764347afc0f2bb"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2022.1.1-1"]
+commit = "3c3dabe68e489d867d801973f510272c6d6279ca"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2022.1.2-1"]
+commit = "13ddfb0202c150fe8b36c2a39b704f05c5859d42"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2022.1.2-2"]
+commit = "d6d50f6f0f589109ee01c0ac5b963a75b2e5be2e"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2022.1.3-1"]
+commit = "59ab4fd1e00d06107485d4fe51de23e543bafaa6"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2022.1.4-1"]
+commit = "b9118e3b8b9f6c338fafbcec7027afb8e8d2ce47"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2022.1.4-2"]
+commit = "3cd9213338cafd01cbee143b65ed45e7a27e6f77"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.0.0-1"]
+commit = "3a648f4c00de8096dd2ee5894d4ffe5a2c7fb27f"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.0.0-2"]
+commit = "9f7ea2d5b1412999159e90e4ffd232ba9f55e134"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.0.0-3"]
+commit = "dc1194bffb2d49d79dd3a7136313dc06870303fa"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.0.1-1"]
+commit = "4ea08cee09bee2b3efb7a4ba602a1122ac0ef1e8"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.0.2-1"]
+commit = "c4ba5509f2ea52ba3ce7d14695a15ab983f39626"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.0.3-1"]
+commit = "cf56d9c4ecb17b96b93c66a3a16f35b44cb99c8a"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.0.4-1"]
+commit = "c6469d7cd58e9561df47b65e3b7bfc1062864a4e"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.1.0-1"]
+commit = "37b5ca8416e48b418f4a1b2330254dc7f4e2ba1b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.1.1-1"]
+commit = "828cf6c95529dfc4d149d0e47477ac30acbab3df"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.1.1-2"]
+commit = "4b24a0bb4d6e87c2943f1ed835303329504e8f3b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.1.2-1"]
+commit = "dc19aa3dbb75e1e1dd05cfb2f9ded45148559a7d"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2023.1.3-1"]
+commit = "4789016ae90c9e858d25b285b6ba38a413390d5b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_turtlebot/2025.0.0-2"]
+commit = "db5f7dd108d1d92d52676e3cb44d0592574e1e24"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/1.2.3-1"]
+commit = "f2ff0cd524b8bb9a9d4dd111b19bd083246eab54"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2022.1.0-1"]
+commit = "e4796b2ac34212a63ddd391069b28001a6d22bb7"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2022.1.0-2"]
+commit = "fe7ccd66ac76ed74940f4b9120a234048de459d7"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2022.1.1-1"]
+commit = "575b623db84c350c7ab537116ee56de771df54d5"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2022.1.2-1"]
+commit = "c59a7d9a00c823f594232bf8f01e4df642ab8115"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2022.1.2-2"]
+commit = "8a49fdeaa2dbd1e247fb83bfd29395c290b4fa62"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2022.1.3-1"]
+commit = "64db68256780db0c6452f23bdd0f33d84907ae60"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2022.1.4-1"]
+commit = "60588f3e6e2ce9fca0b82953a2466e6dfcc53554"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2022.1.4-2"]
+commit = "3988c5b201ae5525a08f8203e6b7c3163de3fcf7"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.0.0-1"]
+commit = "720521a6d3a9f55d5136cc886ce80deb78e3fcfc"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.0.0-2"]
+commit = "9fa4b5a97ae5b29241a21dc477f1d9b155923c62"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.0.0-3"]
+commit = "969b278703a1431c7617e0f8835da2446a9c243b"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.0.1-1"]
+commit = "6b97c49654f68e2a692d9b887736d66580c4cd2c"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.0.2-1"]
+commit = "47830574d28a45215732e3b2512ac181f822c124"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.0.3-1"]
+commit = "9c93f0b8f702d038c65a9d9c3c6d1d4c9d8fa6b4"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.0.4-1"]
+commit = "c6a746e215f911ecde6ee1c4ae06bb47c99971db"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.1.0-1"]
+commit = "a04b27abe155f795d0e798cee7daef1ce00a6c5e"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.1.1-1"]
+commit = "75870f7fa5095715a567dd6986e0a1a7fc48c845"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.1.1-2"]
+commit = "f4eeebac39c3161d0214ffe710527c32a3768351"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.1.2-1"]
+commit = "a44566689992aee796770029b8001c9d41a362b6"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2023.1.3-1"]
+commit = "57f75143ddd198372ed35b97284e644dc4e1b8b9"
+seen = "2026-12-20"
+
+[tags."release/humble/webots_ros2_universal_robot/2025.0.0-2"]
+commit = "e6bb79831d34b1491aa14d7d1e1842fb79a92b90"
+seen = "2026-12-20"

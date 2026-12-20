@@ -1,0 +1,821 @@
+url = "https://github.com/ros2-gbp/mapviz-release.git"
+
+[tags."release/humble/mapviz/2.2.0-1"]
+commit = "77ada31f85dc86ebc5ecf2e5978f86d101fe868f"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.2.1-1"]
+commit = "90e1b4a522c2c24bd3b4036173aac9f70e31eecd"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.4.0-1"]
+commit = "f3c546d6249f2e2c95fa468377b2a58a95b77988"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.4.1-1"]
+commit = "c93b936c9cfa9d8bd3077bfa89ec0ae9cb2adc14"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.4.2-1"]
+commit = "04ea7b6d9e8eb1eb0187c3b2220dd9a36acc71a2"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.4.3-1"]
+commit = "b21ad64855eec7f6ec5e584959cf240282a909c6"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.4.4-1"]
+commit = "7ba7ce5d8f2fc9136ce5aae21fb0a42cb0b1f98f"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.4.5-1"]
+commit = "fd8c75bb136a821e4c82b894010942c847fc0264"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.4.6-1"]
+commit = "c93d67e574c569d8796abb70e41bc74ffc42ffc7"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.4.7-1"]
+commit = "047c23f1ff12648534c5d31e30785c6d045a1ac0"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.4.8-1"]
+commit = "aec96f144ef2a64cdb3210ee2c9db9e382c22794"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.4.9-1"]
+commit = "97dcefc59497ec735d43a2869d593e00738e2455"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.0-1"]
+commit = "5031f58038382c306bb989c3f6d576683fbdb0b5"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.1-1"]
+commit = "a2ecbcde33e09bce8fc2f5139af71aa9256b64f9"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.10-1"]
+commit = "c424923863f7b2115aadc78dcb4ab46883569651"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.2-1"]
+commit = "98c4a8e80eb3b5757c2b99be13fd870953a845cc"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.3-1"]
+commit = "650c2d5f388cd75cfbe9af1b668ccbc72c5dc12f"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.4-1"]
+commit = "e5df2ae2bb2b976dde9b00c99ff1a401380e6b38"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.5-1"]
+commit = "267f06043ea7bb70d41df9f9d550d73ae32aaded"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.6-1"]
+commit = "4ddc8e98e70f5e06aa251a9a581ea33b85e8365f"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.7-1"]
+commit = "63c25f618e22f0e90b2556480d2711ffb403e134"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.8-1"]
+commit = "81dfd7524202e9eb7786fa0ed8ec44a0248cd163"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.5.9-1"]
+commit = "8cc26c6018b175936ae41f63d45182ea9b599641"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.6.0-1"]
+commit = "4941f790d83017b3b4da2343f2e6aa52a334dd79"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.6.1-1"]
+commit = "0060cf4dd992c0f91e2b5cae449b476abbdd7176"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.6.2-1"]
+commit = "e723a37e6fb76ef961282e8c5ae59a311cc5ed5f"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.6.3-1"]
+commit = "b132c3e64613c74610911fe33e4ec3ae00c9a236"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.6.4-1"]
+commit = "00bab34f82d03d0554765f38fc6170448916b50c"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/2.6.5-1"]
+commit = "b7601b49c26f2a4773341b4c6d87cf18584e82bc"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.0.0-1"]
+commit = "4706d7b1becd9e25157147b1405bcd858777443e"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.0.1-1"]
+commit = "3cd510ff3a001179dbdb9aeb9bbe019d9f2fc01a"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.0.2-1"]
+commit = "b594fc06c18da32632b3d165d23390753e95e7f2"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.0.3-1"]
+commit = "694ba9000af9b0cf6b9af8f80a9393c5b1f06e0c"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.0.4-1"]
+commit = "dd17787f9ca80706fec9e78a1728c3b3e9f6e25a"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.1.0-1"]
+commit = "9c2c7f0346c7e761e263aeabceeb334a43292f4c"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.1.2-1"]
+commit = "5080d3f920f113bb485001161a10a44ce755bc87"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.2.0-1"]
+commit = "d8b31aa9ab1b64c0861ed3d7735d6fc3e896fca1"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.2.1-1"]
+commit = "5effd593b2495d4b3ab8d354a04b566414fe1ee4"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.3.0-1"]
+commit = "e3e8fb5c366bf0948a50d4c765b03b297be4518e"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.3.0-2"]
+commit = "47247bc7a893746a1710c9cf492b1a2847aa2efd"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz/4.3.0-3"]
+commit = "4ecd83da764b1625e94639b10a9297b86ad37169"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.2.0-1"]
+commit = "1762e8d2ee7b6943e7f774bb8517cad964f473a0"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.2.1-1"]
+commit = "281a7c25dcb02528544712ef0d2c1345cae039e0"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.4.0-1"]
+commit = "1fcbbfa746918b8b9fea00ac2c99f1208a2a49fb"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.4.1-1"]
+commit = "d22e99427c44c8032d20f6ee09ce20d8d1542e28"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.4.2-1"]
+commit = "8ac6c042efcfa59bed85612a11ecfa7218086177"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.4.3-1"]
+commit = "8bf310cb3c6534874d6525e7383fe7baa65b0b2d"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.4.4-1"]
+commit = "4993639a9350520d97ee4e9e52c680e30c6f6ca3"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.4.5-1"]
+commit = "f5b9a8d3bfc25555f01eef4ab5e18a9d6f610a7c"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.4.6-1"]
+commit = "0c13642d213dd53f31850180932637a91ed3f4dc"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.4.7-1"]
+commit = "7c02850c69036aabc56f65da1a8943f39fda536c"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.4.8-1"]
+commit = "1e75368dd392430fd47809daef975796d88e763c"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.4.9-1"]
+commit = "6890b443f8bbb246eb1a1460216444628dd1c19e"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.0-1"]
+commit = "98f021511474d9276f749183314191f336bec6a5"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.1-1"]
+commit = "2694ab5406703c344b918990fe088ec583156b31"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.10-1"]
+commit = "0155747738902a8520da3082f431002d0e9df3c0"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.2-1"]
+commit = "1530d53182eab828339dc23dc0ad0c09db7ac3ca"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.3-1"]
+commit = "c534c06fad8af1896c9a53e1efdbe66a2e6e1936"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.4-1"]
+commit = "2bed0f75e3ae149dc3d817a12f048b9baed4bede"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.5-1"]
+commit = "febe28807d78b71c409325dd6ee95c434f86e145"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.6-1"]
+commit = "e7ee03eddb703a4abc7a434a90301a1b3f3b789b"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.7-1"]
+commit = "6af00e2addb6565a02ac4a2137b0215873aee375"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.8-1"]
+commit = "f7788df4a20b213d9a0bcb8428e503b78d3b30ca"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.5.9-1"]
+commit = "780e7b5efb4920275bb9d579e93aeb69c9321f87"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.6.0-1"]
+commit = "3badf041ae352cc39c524512e663adff3a2dbce3"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.6.1-1"]
+commit = "f2921e63fad5ada982176101c40843325dc7e53d"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.6.2-1"]
+commit = "66cde533d79c549ed1eb9acef4af4e53b3876a53"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.6.3-1"]
+commit = "d6e828ab7558277ff4a3e7881a924b0108572afd"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.6.4-1"]
+commit = "568b4818576fe286df5fbaa5e352df4c3732e933"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/2.6.5-1"]
+commit = "1b61131202bf03bbf58042d24a8fa423650879c2"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.0.0-1"]
+commit = "78f7d55d27230df92ec4d145a6a8f55ce9a0f628"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.0.1-1"]
+commit = "4fb0e007adafa536458ca9367d0ad7a9891fea3f"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.0.2-1"]
+commit = "a54362e25a6c611c6b29e398b7424efaa96a305f"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.0.3-1"]
+commit = "f42ff798db28478c4899d89f109f801294d23d7d"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.0.4-1"]
+commit = "cdff5255e41e0043e4bd772a77ad56fe66409656"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.1.0-1"]
+commit = "4ab60e014249df5cfa80bfa1a2f69a756baedb76"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.1.2-1"]
+commit = "d5a91fb93028664f3dd20732c64789a2830d92ce"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.2.0-1"]
+commit = "ae5f94c94d1647fa2d3fa734c4fe306248f87866"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.2.1-1"]
+commit = "f8bd1f1067e3cce9a45b3ceeecb43aaf7e5d6de1"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.3.0-1"]
+commit = "a9a380e8557c783880c324fd5613b6dd7b04b8ef"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.3.0-2"]
+commit = "b47a46c65428964076121d07735eebc7d4dddb95"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_interfaces/4.3.0-3"]
+commit = "d5e4dbd6bebf148c84e9effd8d73f3b7a18855c7"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.2.0-1"]
+commit = "80ebe88e676e41e8245e00ab7955f4f237be06cf"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.2.1-1"]
+commit = "aadaa11ce23e67edcec69d9ce07d7be2b097aee2"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.4.0-1"]
+commit = "34313f114254eda25c5ea934f2f5fb49d5a7b43f"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.4.1-1"]
+commit = "7361319f33c62f783f43b5238eb7c255189ca1ab"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.4.2-1"]
+commit = "65cf9dd346ddae304490ac0ff9728e12b9f3c9e1"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.4.3-1"]
+commit = "5d6b3e95d3ba11c6cc1ae5006de56d489a981e71"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.4.4-1"]
+commit = "3400c5e31625e4961f077c0ec878beff257b82aa"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.4.5-1"]
+commit = "a03aabb74ffec374686e6d1f89ffc3e8726675ca"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.4.6-1"]
+commit = "68982bb46f0210d5beb7b707f2b9caf7a32c3cd2"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.4.7-1"]
+commit = "e09d9ad0f8409e4926ecd019f40a68f97da1b7e8"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.4.8-1"]
+commit = "a6a867f7a3529ac580870268d57ec6de50c756e6"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.4.9-1"]
+commit = "cbf96468bc819844cb9bc52353f00e883bd6fdb4"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.0-1"]
+commit = "1a0af5e566d829c4603ee83c1fef035b54874e9e"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.1-1"]
+commit = "03987265e90eb365028affba87111744b1e4aa08"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.10-1"]
+commit = "155bc78e74fab86da212c7b33e6d8135eb1d4bc1"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.2-1"]
+commit = "536f1a4f3cca504cc6abc9d8d8b1d8f107f6df78"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.3-1"]
+commit = "7aa3117affa5dbff92ac8c01714e57b3f95a6c82"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.4-1"]
+commit = "a4e3d5e02675b2c3726c9471bd6edc8f3d8af9b5"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.5-1"]
+commit = "a10fda699ac578f51adfc7d58a4474cfa082044f"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.6-1"]
+commit = "fd10250d10b42e6bece17466db3a1c1c01bae8ee"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.7-1"]
+commit = "ae4143ecf7e38c105b33121177c0af29043e8ce8"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.8-1"]
+commit = "c93ae73e3a32e72d9d161381b23477f70e885ff5"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.5.9-1"]
+commit = "6f0010b6e9f42d3ac5b20eb046e27323192853e4"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.6.0-1"]
+commit = "ffaa6c5892d07024f7c3890cf606bccaa253d496"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.6.1-1"]
+commit = "1a6f3ae6eb58891147dd5dc6f2cb0404b203f47b"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.6.2-1"]
+commit = "1e3e56baec8ab065e24e489888a3a88385e290fe"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.6.3-1"]
+commit = "3466c54577d5a34772d0cb0eaba674ae093aed0c"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.6.4-1"]
+commit = "223a839050b9f47299649ea5f082893d4335d71c"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/2.6.5-1"]
+commit = "fbb58f3c6e11d642d032bd177589a4f2cedb91df"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.0.0-1"]
+commit = "d88f4a2c2f03b7594b2ca16daf6eeeab41110455"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.0.1-1"]
+commit = "34329d458002aa17fcd54582890e366352c3c707"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.0.2-1"]
+commit = "0cd081bde6ccdaf1bd587bc17990c0a83cf438af"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.0.3-1"]
+commit = "2b4ad8d428b156dc7402c1aa195cfb38fe66255b"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.0.4-1"]
+commit = "54605fef3b0ed48ae177a67782691e2f1359f6a6"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.1.0-1"]
+commit = "2bdbd002b9c572a7ed3bbee562566844250a6dae"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.1.2-1"]
+commit = "7c8a99b63109367d1418cf274ba6a2709671948e"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.2.0-1"]
+commit = "4a86f2ead328b0208019088c178dadbc5ceb306c"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.2.1-1"]
+commit = "91a7709f8e5a6620df0dbe84df46fad02731b95f"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.3.0-1"]
+commit = "31b0178c9c5ba07ad88a4bfddd20231c16fff2a0"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.3.0-2"]
+commit = "ffe1cb2ccffe4f59b4c6e3da74645c517b5f0d45"
+seen = "2026-12-20"
+
+[tags."release/humble/mapviz_plugins/4.3.0-3"]
+commit = "b73fcc016e5d8902bdf1a04659e7b26464e9b6ca"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.2.0-1"]
+commit = "4a2a4e2c0cac33874e7ea44a40c4d674b519fa73"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.2.1-1"]
+commit = "c0146fb82e2967484651ad8de3a2693689d7b531"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.4.0-1"]
+commit = "66c94ba2b0ea0c5f7f1c19ae7f695992fd9959aa"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.4.1-1"]
+commit = "6405d8761f552dd13f76988e521be274ad047271"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.4.2-1"]
+commit = "da88b1c229817b55a4da5902153ddc8c53c8b02e"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.4.3-1"]
+commit = "ea4669b03dbb5476a5c21f3390bb7d295359f1b0"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.4.4-1"]
+commit = "36be97a2c805ef38545a525b642d337a345fe0d8"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.4.5-1"]
+commit = "5edad8ba2a9aa98623a40c3af088babb5f430207"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.4.6-1"]
+commit = "f9089d5108c889224273402c4c90fdad763b5520"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.4.7-1"]
+commit = "d0e26757d946e2aa33d79213d5e8d3280f87b048"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.4.8-1"]
+commit = "31a4d2fb4120c35740b57176da65b2e53b801bc9"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.4.9-1"]
+commit = "b429ae262f7b096420f4720264bc0fabcbd93097"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.0-1"]
+commit = "ef881efb3d58bdb97105f8e7c5c1199cdd7eb00e"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.1-1"]
+commit = "b14b49ea0a3e09f84e97902e8563ed805e99115b"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.10-1"]
+commit = "9eef4bc00aed531560c7456e18095943b0c3d0a0"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.2-1"]
+commit = "f52d875858787825c712df9f9e108ddfc97dc67a"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.3-1"]
+commit = "1c0175692d2551612c5e8dc2557a86dc5071f351"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.4-1"]
+commit = "f8d41c909d1f868412d91ca1355a6a4fefd3b689"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.5-1"]
+commit = "adaa0c946419179a550a3a556845a2779c49a226"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.6-1"]
+commit = "cd7794654ac2a0c10a7680c9d361b278c13a0463"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.7-1"]
+commit = "183ef05505c92421b9b49adf89fc332119c70903"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.8-1"]
+commit = "554a2527e830d3fdc862e0d7c552ddc3d6c531db"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.5.9-1"]
+commit = "71162ee032b4aa4334ef8509d069bc58d0a547c5"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.6.0-1"]
+commit = "4eae5d43d2df3fdf1fd36ccde6362b999d5231f7"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.6.1-1"]
+commit = "0cc2cb942b14df98c93415af501934b2f78fa2d7"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.6.2-1"]
+commit = "bb2c9d89124472835d4ca5b40828fd3a0bdce551"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.6.3-1"]
+commit = "f0166d652cc5f6cf2aa33352aacf2f164ca2e42c"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.6.4-1"]
+commit = "575f1f3e459bcd06477fa17836dad3c191592344"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/2.6.5-1"]
+commit = "b0e5f5e980b3f8ed0e2a38035c1fe52f38087d19"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.0.0-1"]
+commit = "34f097b1dea46156f9c9ea23d5661db35d5d4e7d"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.0.1-1"]
+commit = "8e33f378f939b4de0a34f2d172afd594a7180936"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.0.2-1"]
+commit = "4c9e1724fe91df62a42f59b152b4e52de73ce1af"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.0.3-1"]
+commit = "920f21dc788ba618e6ef7c50c939a6b17c649f22"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.0.4-1"]
+commit = "c0db174070efecc4cd00826fb2cdea4bfe9cf4ee"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.1.0-1"]
+commit = "72b4467d63c74e80116e5e7324d0123a26687b66"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.1.2-1"]
+commit = "a6187e21b545c892aba9e16bcb4f9a4fc87671f5"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.2.0-1"]
+commit = "bd2333ce5023df39f2cde6cc6dcccdc06180fac8"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.2.1-1"]
+commit = "e5b09e43d2a01a1eeb93aa1881575bc850a38c27"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.3.0-1"]
+commit = "443eaab80909e3d4644bc1ff1f0416f470d26be0"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.3.0-2"]
+commit = "113ac63dddb2d93653ce74d8a7b410720cea3d5f"
+seen = "2026-12-20"
+
+[tags."release/humble/multires_image/4.3.0-3"]
+commit = "5abd31cada13eb7349b0ff43bd4221e24c975ce4"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.2.0-1"]
+commit = "dac26703cdfc51624e3ae0528d75f8e975787cd0"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.2.1-1"]
+commit = "86733d71c56e0bb5428dd6137599d3f3713cdceb"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.4.0-1"]
+commit = "ae25cb03be052536afc03272bd027878b535bacd"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.4.1-1"]
+commit = "146f28f7f95190901ed203e83d8f84cfd359da7c"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.4.2-1"]
+commit = "28b42ed635ed57cd3be687580cc8aea1a6db6378"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.4.3-1"]
+commit = "e4dc9fda4c3f46cba55fec16204dd502158e07e3"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.4.4-1"]
+commit = "f3ba1e9908712fd649005907001ae0a1e085cee0"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.4.5-1"]
+commit = "4eabeb49575c69a2d7b95698b9aeba455efea74f"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.4.6-1"]
+commit = "87d7375e00f5677fa2282538000310db93209e09"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.4.7-1"]
+commit = "9421b5337eccb766c792f27bd4a8f14ba5059ad3"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.4.8-1"]
+commit = "54654af2ef1482856d3e9088e316d9a6c70ffb05"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.4.9-1"]
+commit = "9e58d2b3653aa9b886334a66cb1b4545780b0d6b"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.0-1"]
+commit = "144a456d7e51e4c19c30d3e93c33a38c869d7fa9"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.1-1"]
+commit = "86c73e46ab9efad0e94f0316cc804a292168f79d"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.10-1"]
+commit = "f3158fd6ab876b4a939689fb3d53bf4f2a1ba244"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.2-1"]
+commit = "11328db577bbc40b5a5af4159a74f1222e5b579e"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.3-1"]
+commit = "cfbcdd1da6b2f2e7f4a918e32e6f6b1c05caf81d"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.4-1"]
+commit = "00abceb3f9aef39991647b9dddfc35fc6c1def49"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.5-1"]
+commit = "ff13038e92d8032bb7417f1a28db8214f5d2cc20"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.6-1"]
+commit = "1ce661adf330eba845d0cf9ea906f8f54befff79"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.7-1"]
+commit = "d378861297647d4ca07c52bab508de930db08d55"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.8-1"]
+commit = "83f3666cf151fa71b6f91e0babf2d03626641892"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.5.9-1"]
+commit = "ef95877eaa2b400d4cde70ca1e5f994389fe01cf"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.6.0-1"]
+commit = "822c96d0fa6f5dd116ffc4a3777d00693f084b96"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.6.1-1"]
+commit = "af5e7a2f84502cefd88d211c69f6f52effec7879"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.6.2-1"]
+commit = "c390bb413ddc867df77e3d79e599fe48e079eec5"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.6.3-1"]
+commit = "66a76cc763f4f3c8e9e1a538a3b10b950dc654de"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.6.4-1"]
+commit = "a2c53849dfd3d1eef16f98b65d651f0b41cce176"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/2.6.5-1"]
+commit = "9cde9b888269880dc7849234d0355c4a4be99198"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.0.0-1"]
+commit = "c55fd2ee54707c354e7b675006da2471b994db1c"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.0.1-1"]
+commit = "b5f5fe4ec1be3980ef52eca3186d16eb2523e9e2"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.0.2-1"]
+commit = "bd7ca4f9a218baa1e9001f449efb4e038cea219d"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.0.3-1"]
+commit = "e245bffee19cbd422407d7367fd0900fdb4da1df"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.0.4-1"]
+commit = "f7ddab4179411c55b1560f1c8de151ea311faf86"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.1.0-1"]
+commit = "d15c28b6e680fac8963821164d9652f6fa7b9994"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.1.2-1"]
+commit = "a80ccbcee03bc0cf52d87dd94805dba0c1c810e2"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.2.0-1"]
+commit = "1a6599a6eb0ecf68728696b629b3fd4b79081eed"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.2.1-1"]
+commit = "e97717623382fb664f836cef1a348e23b26944d1"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.3.0-1"]
+commit = "e0b8be0538aca3740599b5cb3ed631276d30ee88"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.3.0-2"]
+commit = "d1676910e6148265ad0325984d69b52584197b58"
+seen = "2026-12-20"
+
+[tags."release/humble/tile_map/4.3.0-3"]
+commit = "c9f08be44f3892e992a09654bbfd65ef12deb669"
+seen = "2026-12-20"

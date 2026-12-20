@@ -1,0 +1,229 @@
+url = "https://github.com/ros2-gbp/mavros-release.git"
+
+[tags."release/kilted/libmavconn/2.10.0-1"]
+commit = "778f413d978a61588f4d1baee9df41af94ae31da"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.10.1-1"]
+commit = "0b86f546ac154fd8e03250d65c27b3260a67eae1"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.11.0-1"]
+commit = "e0fab18a81e22e7fbece6dd158f190ac7f440f3a"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.12.0-1"]
+commit = "a6131427f2946f0af3f1af9bee7805b95a7e306c"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.13.0-1"]
+commit = "32f683f82f4a75b0f056f15ef9581cb1f93604e3"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.14.0-1"]
+commit = "f314dee526d101f53d640565ebd3d583dd4a3fce"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.15.0-1"]
+commit = "e79a5b2464c4d2dcb0ffd5614e383ffe9c6ebc05"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.15.1-1"]
+commit = "15d4eb38e94d79ae4e2f3516dd3519d4e513c7b9"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.16.0-1"]
+commit = "159ba0b428942c0bbc7418e99b99a1fbc799f63d"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.17.0-1"]
+commit = "e1f01212cdfe9a33676b8e827aded0d63e8222fa"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.18.0-1"]
+commit = "4fa25d5597fe30d87d02089e85599a442cc6f4a6"
+seen = "2026-12-20"
+
+[tags."release/kilted/libmavconn/2.9.0-2"]
+commit = "68f4bc1d14beeed0d818245e5f091b3fd1178abb"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.10.0-1"]
+commit = "f571ed9aba1e603acf9b27fac0b9c92627a3796e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.10.1-1"]
+commit = "775f65691df99555750c5fa979349c06c49a9b3a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.11.0-1"]
+commit = "ae4236a8f6c67ba463cbb5e866b89b1216a7cb9f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.12.0-1"]
+commit = "ef9a8306bc895071c42a3515c7aad57c4037dc2f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.13.0-1"]
+commit = "e61c69e6cce711520367da83ef7b093654b2c715"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.14.0-1"]
+commit = "14d3bf8daa1518e886e20e37857c447ef3c77608"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.15.0-1"]
+commit = "6820dfebbd6ed82decdd35f05d9ee5e32149b8fa"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.15.1-1"]
+commit = "b974253d61800f5d601087c322becab2dcc805c4"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.16.0-1"]
+commit = "7bdd5c8d3f5a64cdf11ad806c3678229d0f477f9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.17.0-1"]
+commit = "065a7f81480afc2e866f771c15501e16de64cb55"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.18.0-1"]
+commit = "bab95c0ca1083e708905381116eebfae7a692da7"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros/2.9.0-2"]
+commit = "005f10e24cb13dcd3dcdc072f4104b73f6ee49d2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_examples/2.13.0-1"]
+commit = "7d3bf3b5b1b0552bd80e7c4370628b4ca46c558a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_examples/2.14.0-1"]
+commit = "d33dd8975cd7bdfd8904493a3e01b89d86662992"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_examples/2.15.0-1"]
+commit = "57cf42f794eaee8926038fbd4bfa20ead3814e56"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_examples/2.15.1-1"]
+commit = "cf203c22b78c342e885d9dbeb23020d847adcad2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_examples/2.16.0-1"]
+commit = "57206ed2c656fe048608e5011e8c0798707732e8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_examples/2.17.0-1"]
+commit = "7ae7aa0507254299210b759f0f803ee6e39b8d4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_examples/2.18.0-1"]
+commit = "a73214bbbe66ec211c6c673d29822bfff2e40f64"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.10.0-1"]
+commit = "4a7b77077bd211b7727f55f758269be2fc22cad2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.10.1-1"]
+commit = "fab08b2e6dd539b3a4e9527416f729c113f12b62"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.11.0-1"]
+commit = "5fb0097c1b51f160550995d7b2f047dc29522419"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.12.0-1"]
+commit = "0a1ceb892a8227cdf259568d2b081b1211bc55e8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.13.0-1"]
+commit = "614706bc1d9643b0533c35936510aa77b385212d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.14.0-1"]
+commit = "9a55d9fefe69e1f1cd8b65530aa5a657f12a9ec6"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.15.0-1"]
+commit = "65e9a9826b3e63330c8ddbd418a8604bceef37e9"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.15.1-1"]
+commit = "a764de9c13ca3e50aa830e7ef81871a93a6485b8"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.16.0-1"]
+commit = "87a8245be94b72c0ba6e941132888f90d8d0ed49"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.17.0-1"]
+commit = "0c187598e6d9eea3d00cea4da739f2d096a524a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.18.0-1"]
+commit = "b2a3c7d0185efbbe04aa6b9c485b3a33778e89da"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_extras/2.9.0-2"]
+commit = "d624460440d1d267850c75abaccd471e9713dbba"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.10.0-1"]
+commit = "28dd0b6d5f5af2bfc1e6257c8c5ff1a948a2a68b"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.10.1-1"]
+commit = "329d09c34eafe43547e0c91106cae83e21b68654"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.11.0-1"]
+commit = "8c5e333216409986b4c044efef486cc2953ad6da"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.12.0-1"]
+commit = "decdfcacad611920f2f7185dbddf63c60b1a3c07"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.13.0-1"]
+commit = "ad7ea7a81fc498dcfdfd18b4fc96d8364cf84756"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.14.0-1"]
+commit = "4c72e8fbbcb128421fd992c8885f436ca72ee8ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.15.0-1"]
+commit = "dd5ab3012eda7c67f420da898bbaecb3094ca7b1"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.15.1-1"]
+commit = "2dd3590e115b409ea2fcbe27e5ac59de2d74992e"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.16.0-1"]
+commit = "b62f83467d8c87f75290cecf899ebd0d19f2955d"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.17.0-1"]
+commit = "2f7fd28341ed1beae9f139459f9aaf8a974d19e2"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.18.0-1"]
+commit = "5b54107cb55454d57a572daf927791b75a4bcb7f"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_msgs/2.9.0-2"]
+commit = "ddf1851f4726b092595f8c94060e9639b0a28268"
+seen = "2026-12-20"
+
+[tags."release/kilted/mavros_px4_events/2.18.0-1"]
+commit = "dc73b1be310124aa45f73b1ac0d08ccc3fae29df"
+seen = "2026-12-20"
+
+[tags."release/kilted/test_mavros/2.18.0-1"]
+commit = "fee6ad55c8d6ade7ecc4459534ce231d3bfa4c91"
+seen = "2026-12-20"

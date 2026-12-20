@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/executive_smach-release.git"
+
+[tags."release/humble/executive_smach/3.0.2-1"]
+commit = "f506d10203e045690d3993f33b2f9f8a2f2d2174"
+seen = "2026-12-20"
+
+[tags."release/humble/executive_smach/3.0.3-1"]
+commit = "738bfe46089b46925a5a1748cd9fe232e88c722d"
+seen = "2026-12-20"
+
+[tags."release/humble/smach/3.0.2-1"]
+commit = "7018d6bfa52ba20b31370895e4819047929bbfa3"
+seen = "2026-12-20"
+
+[tags."release/humble/smach/3.0.3-1"]
+commit = "5e25d3e1efbb0637c38c943d89e8c1b47ac7c60b"
+seen = "2026-12-20"
+
+[tags."release/humble/smach_msgs/3.0.2-1"]
+commit = "28099d784a61c8d5e6cdf96ea7d0435674fe0c17"
+seen = "2026-12-20"
+
+[tags."release/humble/smach_msgs/3.0.3-1"]
+commit = "c5a24b1f02741fb2082a86ecd4e430fbdd96ff62"
+seen = "2026-12-20"
+
+[tags."release/humble/smach_ros/3.0.2-1"]
+commit = "bdb185727134aea473973dad4c7691f9718810fa"
+seen = "2026-12-20"
+
+[tags."release/humble/smach_ros/3.0.3-1"]
+commit = "8b23163854ec3bdb35a4533132968554470c4005"
+seen = "2026-12-20"

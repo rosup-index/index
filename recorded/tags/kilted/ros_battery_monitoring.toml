@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/ros_battery_monitoring-release.git"
+
+[tags."release/kilted/battery_state_broadcaster/1.0.1-2"]
+commit = "e9d422a904516a6c217d4d20dea5163961352c3d"
+seen = "2026-12-20"
+
+[tags."release/kilted/battery_state_broadcaster/1.0.2-1"]
+commit = "72a1d1bbd713d959913d4a8a111e8b2cf80bdc27"
+seen = "2026-12-20"
+
+[tags."release/kilted/battery_state_broadcaster/1.1.0-1"]
+commit = "374287ed8a8616269e3d613152753370a1d298ca"
+seen = "2026-12-20"
+
+[tags."release/kilted/battery_state_broadcaster/1.2.0-1"]
+commit = "f0448ce6cea9ab5b9965095dee35fcff69fc2999"
+seen = "2026-12-20"
+
+[tags."release/kilted/battery_state_rviz_overlay/1.0.1-2"]
+commit = "203a0ef00a2db6c27b3a94806979eaae34e7659f"
+seen = "2026-12-20"
+
+[tags."release/kilted/battery_state_rviz_overlay/1.0.2-1"]
+commit = "275ceb27ae2ba9b309e7f89d7bf43213d3d4d363"
+seen = "2026-12-20"
+
+[tags."release/kilted/battery_state_rviz_overlay/1.1.0-1"]
+commit = "3edfc7543f6cf92925a164bdf24f563ea1eb01c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/battery_state_rviz_overlay/1.2.0-1"]
+commit = "0f5044fc676d9bd4b42a8f76f660ed3ef1487fe1"
+seen = "2026-12-20"

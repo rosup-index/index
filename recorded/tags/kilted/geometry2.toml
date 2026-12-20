@@ -1,0 +1,785 @@
+url = "https://github.com/ros2-gbp/geometry2-release.git"
+
+[tags."release/kilted/examples_tf2_py/0.40.1-2"]
+commit = "d558d1af3dbf90c465d3c01597cc3431c02bca1c"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.0-1"]
+commit = "619659da8d1184d7a2700919b21eb8593966dbf3"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.1-1"]
+commit = "706fdc52e9243d3067f9d4bed5094f48971a8330"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.10-1"]
+commit = "396197a410884b433ad13cff3d18aba601bb7898"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.2-1"]
+commit = "f2d4df1edc1017b214e17bf13d9a0cbf7ebc2e5e"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.3-1"]
+commit = "1b4c0b21b4187122c7ee01ae19d13d194e7a2856"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.3-2"]
+commit = "cb1da7137980f071ef59b790d2dcf59e8cc8d5fd"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.3-3"]
+commit = "90758170120868a740f95a2ae11a54ba002efd05"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.4-1"]
+commit = "0bde387fe810fe32e94d0480f6866908dc10ea4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.5-1"]
+commit = "d541d07e00bf742826762e086a9b5a9f6a1ddf09"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.6-1"]
+commit = "58135dbf917f68722b6a2731f166c16178523c65"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.7-1"]
+commit = "b7ae7c5c44013eaa6f7ff25d232bbceda791c44e"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.8-1"]
+commit = "491dbdbc71c1e8d12687e143fcbbaa726ca4695e"
+seen = "2026-12-20"
+
+[tags."release/kilted/examples_tf2_py/0.41.9-1"]
+commit = "30170d02b7b3a4d6f9e5f6dbe1cd0d5c21121df2"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.40.1-2"]
+commit = "8e24acb9f1a2a54a8c5e7cdc93cf28c22d312e00"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.0-1"]
+commit = "91b857214acee753689b22ff6dd6beb0d68b21c3"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.1-1"]
+commit = "74ab0bb1f53822a2c3ede129e8d6bd5384f64eba"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.10-1"]
+commit = "ddb00b4813fd2ab655e02946f88d6b5f577195f7"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.2-1"]
+commit = "452af4436153d3d56d5c005478f792cce226b13f"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.3-1"]
+commit = "ea423ec3d432bc4259d5fb83c1bb4f880de9ffc9"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.3-2"]
+commit = "b1dd0c1f443d261e1229b248072d352aabe518e3"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.3-3"]
+commit = "bab2efa93384dda15da680a53c61abee7ff85c81"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.4-1"]
+commit = "6ab2f0bf25a4c813857acaff4c82caa488e91a93"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.5-1"]
+commit = "23d474128aec055973486c98272df4fb6f7980dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.6-1"]
+commit = "3a7e19a5c73d0fc7b9db1de18797fa57ae049972"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.7-1"]
+commit = "6d2171f7287502b7cd0932f9324b07aeb84ff240"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.8-1"]
+commit = "ceb390030bfa181f6cd379a48c29a257752a90a7"
+seen = "2026-12-20"
+
+[tags."release/kilted/geometry2/0.41.9-1"]
+commit = "d3e023023b156145f5121c0b01ae378841192a15"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.40.1-2"]
+commit = "e5ace2725e284896b8b64ff7077ec9031f4195d8"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.0-1"]
+commit = "a59c2349fe59adc0756e521fdcbb4424b245756d"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.1-1"]
+commit = "5c51cd12ee874946dfbebf88681bfddf010e2985"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.10-1"]
+commit = "c09c684788d8b6b839680dea4bde410d055a4e77"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.2-1"]
+commit = "f1eea797558d934e1a6a606578c0341af14c98be"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.3-1"]
+commit = "d82b6a4a1741c77b828e056b6bb65a5010bef144"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.3-2"]
+commit = "b81ba2bc199d35c1d4b684e35c2c3b5903e12e24"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.3-3"]
+commit = "37eedfd82457295e6a25f826f8153aa921a47153"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.4-1"]
+commit = "9c112b4448d5058a6c1e8ebf114255c1a4ca53c9"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.5-1"]
+commit = "0efaa49b28f2b0e9f1c77faee6d785194de14087"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.6-1"]
+commit = "a5884d5851df18b7e4f7ce305dee5b1d93d24126"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.7-1"]
+commit = "64b528e433dd5e1201093f650ebf484768312a93"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.8-1"]
+commit = "5f736daed86e762884c26365b2ad8277f64d3ba5"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2/0.41.9-1"]
+commit = "d0434fabaa55776e4c7cd0389bb6219bb268f613"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.40.1-2"]
+commit = "73a373c2fdab93635a7d18ca5c5e1d947f8cd539"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.0-1"]
+commit = "8df88591fd14dd9c38a65531fb1ebd2cdba569a2"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.1-1"]
+commit = "ffcfb8b8251724d6241d7073d5e86a6811419e75"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.10-1"]
+commit = "9362345825688c73563b6d350d6f00a837fd6e63"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.2-1"]
+commit = "d67e560adec622f3b7176e339049566c57a0486f"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.3-1"]
+commit = "63a2c8160a9184e96b90d423b631954a198e21f4"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.3-2"]
+commit = "b5e898434cc3e885297748c657d04963235fa770"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.3-3"]
+commit = "460da69d6364fa17f0c0cb1cd57dcf5826492526"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.4-1"]
+commit = "0bc37ea870b7961504fddd96e62fa82bd8234686"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.5-1"]
+commit = "5b6e5ac52685f455a47ab5054727e72fb5622c33"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.6-1"]
+commit = "5885b6b42cc4bb889cfa08699d0230cfe4aa74db"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.7-1"]
+commit = "ed4a6204fea789f13cddd1951685096b9ec454f4"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.8-1"]
+commit = "26c1d0f0bed736fdd94ae3614880a6fb7def6b8e"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_bullet/0.41.9-1"]
+commit = "821b8c9d1c1e267751cd6fffeb56013e1765aee7"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.40.1-2"]
+commit = "5144d4dd8f36f2fc6486a3bdd7e016b013f55e61"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.0-1"]
+commit = "0d04f0481fdfa147b8d66ce98167aca9b27d2467"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.1-1"]
+commit = "4ec47c330e660c40730c8be95b0225a1cb97ebdc"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.10-1"]
+commit = "0cdb2e044354346612a44dd4ff3d4e40f857d7c2"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.2-1"]
+commit = "cec08b76cc9594560488796ff4c91da12af91344"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.3-1"]
+commit = "26a73aa3dedc650d72c123a4203669e13d37e7ec"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.3-2"]
+commit = "2c98f4ffe28a0c09cdfb482dc7583846819428a4"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.3-3"]
+commit = "ee83f99a909a1705411b5790e5b00419a83f2841"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.4-1"]
+commit = "d0647a1dff676e206b19bd5139de9f1a3a1cfa8c"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.5-1"]
+commit = "2d0878c04f994b030b4e8ab1f81f4ac56d173a57"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.6-1"]
+commit = "c10a2a7f76a09f662d7d9b940ee9ef6b375795d6"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.7-1"]
+commit = "32fedaab368a62b2fb3fc1e8b8a71d177c16254b"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.8-1"]
+commit = "c58910d1c4ecbcea89ae2bdef95ba4ce75fbe428"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen/0.41.9-1"]
+commit = "511a296ca098af946acdf66d38871f459690ca4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.40.1-2"]
+commit = "ccf157e5957197c1da30423bdcbbc61f7c036bfb"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.0-1"]
+commit = "6e98214e433a2eb16fda231ea4447dd4bb267f87"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.1-1"]
+commit = "6903c8c135dd9b0bec4c1ac2ed3ab43a5e21e3e1"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.10-1"]
+commit = "4db3bb5a521205cf0c4aa789d0cda5dcd653554b"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.2-1"]
+commit = "9853e40aa94451a56ce9500a6c26121163339f26"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.3-1"]
+commit = "9530d24e36ab251fa20d2b486925a6693a6017e4"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.3-2"]
+commit = "32f8fd0683fdcdecf737adcec186354d609ef432"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.3-3"]
+commit = "d3b7466672d3f252101c28fad5480d0ff4ccb8b4"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.4-1"]
+commit = "c652babf9fd40e310b1bc7465fcc51549814376a"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.5-1"]
+commit = "38d3bce3131c25997e5228544d8071d7b49ab27d"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.6-1"]
+commit = "ba7e1634040519406ee36301f72046d0fbc7c4e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.7-1"]
+commit = "d317b765109e3c4b4079c476a0ccc36e349471f7"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.8-1"]
+commit = "82065ef8aa8f99f1cdc8e95f41ca8c7503ea0430"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_eigen_kdl/0.41.9-1"]
+commit = "d970d8152b2f384f4adecb1f085b8c8e0b2ee882"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.40.1-2"]
+commit = "be3903f92e75de5a202bb96a87d5beaaf6e36860"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.0-1"]
+commit = "d22503d521fe3105a2155bd83ffe4a1d8e097d33"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.1-1"]
+commit = "d7c62a73840c1ecb49302931da110522f4d7b13b"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.10-1"]
+commit = "4cb0e980aefccf921d2a55f2eecbc35278fd8947"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.2-1"]
+commit = "b7072d515dfa36c47185bcceabfd4ff8eb81f644"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.3-1"]
+commit = "ddd4750e14089c3b76264eabdce9b9874fcb98d0"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.3-2"]
+commit = "97f29ec66b20ab39188bab13c456df8c9db39fd3"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.3-3"]
+commit = "afbed622ba42cd4e4cf9dc755e4dd9a8ea895e26"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.4-1"]
+commit = "9ebbd60e692dae8ed3e1ab354d1575951e9c7444"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.5-1"]
+commit = "a309cace6ec606621699accc74ac298eb5b2868c"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.6-1"]
+commit = "ad4ae1448f8279e27104c57f1e9cb4ca8ff57c93"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.7-1"]
+commit = "af83b67766685dabbacc3182d37d7749180f67cc"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.8-1"]
+commit = "0206d4b85bd9c6c0fbf7cbebb3374c66b228cb5e"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_geometry_msgs/0.41.9-1"]
+commit = "27edb4109ebced34a6f2a5fde4c5fd570f91bd92"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.40.1-2"]
+commit = "ebfb978d877173eec5ebf2ec8cdc628b0048d2f7"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.0-1"]
+commit = "76cd8c3126bf3aeab8782ad0d1d604f8f39427ea"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.1-1"]
+commit = "4edd51c46e7f9dbb18b17c089ad6bd2f7ed96911"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.10-1"]
+commit = "3aa77081ed3b44f104d650236fc0e297cdb87f40"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.2-1"]
+commit = "ab778553879b4d86005ef4a43c9d11eb822ebdc8"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.3-1"]
+commit = "d5281d83898a574de4299162fa285cecd88bacb2"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.3-2"]
+commit = "e115812d52e9c9152e7db32a6c516d106889a38b"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.3-3"]
+commit = "23d571c1e56de8963e2a601dc8b56f615ec0f1cf"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.4-1"]
+commit = "29692408ac0363886122fd4cbad35ba64828ed3b"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.5-1"]
+commit = "a9b2a5d6f251c4fd0fb6ae46fd41feaf16d90c1c"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.6-1"]
+commit = "ce16a49240b2651c9287bf8780ef352326203cef"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.7-1"]
+commit = "cc3afae70feff013831c558cef06a9e8194a6f2a"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.8-1"]
+commit = "f2595ed28c61b2fd33649d22821bbd0a533eeabb"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_kdl/0.41.9-1"]
+commit = "01cdb9b69f8f5eea7486808dda457fed3445973e"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.40.1-2"]
+commit = "f70f15628c470a92c7a18e7936b0ebefd8f33c17"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.0-1"]
+commit = "acb5b7a02f445cdfb0a435f9b7e4c13f875c5bc8"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.1-1"]
+commit = "6bbddcb0e2e540e1d05ee72144796151704c0379"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.10-1"]
+commit = "9814d01d7b1521e618d0b1042ea55557e5b05c5d"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.2-1"]
+commit = "4d38ba7bebf724d318df19279e0088f91fcc6a40"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.3-1"]
+commit = "d313400bc51f292bcf307092bf73d7b54f0fcc24"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.3-2"]
+commit = "6dd615e5ac3fb26413c7be42b9ff40c6eacaa4ea"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.3-3"]
+commit = "a556830289eccae1b6853eb7fa4894e1d71b10fe"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.4-1"]
+commit = "e1393a2ff55a4b2c9cb5f08e31e103bd6c69b15a"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.5-1"]
+commit = "ec91d48ec8e86fdffcf569c5e75e40af851d71eb"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.6-1"]
+commit = "01342d2cc1b37794f60e7a11a3e6ecff8c5d3d35"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.7-1"]
+commit = "a672d8bb68159dc5a4a015333fd6ac99e74af797"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.8-1"]
+commit = "2cd5f44e5f244d6344f4f3ba52e6555dc4976c56"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_msgs/0.41.9-1"]
+commit = "6683866eb96ad2d75d48fb69f1ebe3bcc5dd13ce"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.40.1-2"]
+commit = "40567c9c59fafd56ec566eaf0a34398cd04fdf21"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.0-1"]
+commit = "6ef552e8f25412e3b076fa72f042ebc83bff7934"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.1-1"]
+commit = "b93f3f2d7e52e7fa7e06a748b8aa53008596d1c4"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.10-1"]
+commit = "785afbc71847ca2d1f265375c3aa2d75a0a0d4ed"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.2-1"]
+commit = "ad90b9eb990303ef3482f61f078be63db740d277"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.3-1"]
+commit = "47af7c628c2796cf6611fd8647c334db8fe30e0f"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.3-2"]
+commit = "52bc3847c2b215fe5110820da06b83698fe78af5"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.3-3"]
+commit = "7ded62dce37c608491c9e588d8b104960dbe3737"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.4-1"]
+commit = "820c69b6a7ca8f40469f4eacb58c25b9cfa1939a"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.5-1"]
+commit = "7354952250b857917bbcb0b3cef5442a1a9b6635"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.6-1"]
+commit = "9c46374ba9bfa5df2842f7cc0e7b8bbca7aaaf81"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.7-1"]
+commit = "bf69c2df44a8f4532a3777ade27bbb2ac22b86d3"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.8-1"]
+commit = "6381f2ef7e55c517514816865c56de664b9da73a"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_py/0.41.9-1"]
+commit = "844ab14760d29032c9cf123f970287e230aa3db8"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.40.1-2"]
+commit = "6f61cfa6b808a138a861740b3767660442cdebaa"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.0-1"]
+commit = "a6c89a3af7e52c4ae0263ddab639941b7b6bbb36"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.1-1"]
+commit = "1cf2838defa17ba90b6f2e5dd00cf7bb2631b353"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.10-1"]
+commit = "0da53077d710a57cb2e555129bcc618289f8e338"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.2-1"]
+commit = "259e6d5185bdaade8edd05028d482721f0728cb6"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.3-1"]
+commit = "ef82d0d1c9162d525f1f6d7bc2e82c1180269959"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.3-2"]
+commit = "6e331b6802988e8a8d4ee1b9ecafa5261c1bb550"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.3-3"]
+commit = "728375d2eab3381b343a17e65c3c3d1f4bde0fca"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.4-1"]
+commit = "76a91d7eaf370f1b1d2932a2ad0d440abe3c9739"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.5-1"]
+commit = "0557b9044d875a0680b3213c83061293c1552cfb"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.6-1"]
+commit = "0c8373fe0fb6e8a4feb57dfc3cb50c22ebc021c3"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.7-1"]
+commit = "58f8f6da2932e46008dbf40ab923862711f0a0b5"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.8-1"]
+commit = "3f530ffe8ec671f588247fe62befb855f0e38987"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros/0.41.9-1"]
+commit = "6d888c205a9f3f4d5d4b9d4deb36927051be46c3"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.40.1-2"]
+commit = "f375e802d9113138ff3a4eaf6edf0fbe53dac6e8"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.0-1"]
+commit = "8b2ecc01e537cef1e8c84ef16891cc0f05cf0085"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.1-1"]
+commit = "a8782b1fc1cfd1ec1f1a9434e1e649213c12685f"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.10-1"]
+commit = "6c9758bdd2c80e0175acf7f59893bbf674d84d2a"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.2-1"]
+commit = "279ab998d6a9bf1b608d464ba7ce7910259e2282"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.3-1"]
+commit = "25036a3d9bb6c91c7d95f17e5c9d2257867540a4"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.3-2"]
+commit = "064db52037383ce4041841bd063e5498f0845638"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.3-3"]
+commit = "e63b57d252c33a0669864dc7e0cbb993bd0e40bd"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.4-1"]
+commit = "d9a775c70f3b2d4c2a89e1506fca85e78be3a1a3"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.5-1"]
+commit = "c1ff221cb8eaecd31238780975de8180169838a1"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.6-1"]
+commit = "fc2f662341d4d1ea50bfee945409c26d8a237e9e"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.7-1"]
+commit = "63b57c8c6ca85a3b4c180117a6f258b9fabd83b2"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.8-1"]
+commit = "e68818a914ae5bb757201e487fa25a223e1dd655"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_ros_py/0.41.9-1"]
+commit = "bd6cd043e5a60a9b9e0b4f893a91de6ff2904009"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.40.1-2"]
+commit = "228293c49ca724925ace7f141b73855ffe3b506e"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.0-1"]
+commit = "19656fa95296da9edd231745e937760c514ff127"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.1-1"]
+commit = "c664046b1b9dd6e73857453375a36084657ee8a3"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.10-1"]
+commit = "97fd368cb7a1370ed36305a38a199aeb3d2b5a42"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.2-1"]
+commit = "4c9495a054f03c1097767362025035d9340739c5"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.3-1"]
+commit = "3006263ffb2bb3ebaa4a07e927c7a710dd2e4ddc"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.3-2"]
+commit = "b2265bfb1866b4cd8e83a19ce92a7da5d159ff5e"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.3-3"]
+commit = "a8bdef2de3c2f18f1797a3346bd0201094c6258b"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.4-1"]
+commit = "60f5f6a774e209979756c42daede1dcdcfdcd973"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.5-1"]
+commit = "d68e4fa0112ef86d619880e66791aae6b99bcb43"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.6-1"]
+commit = "3d80a8da2a2c298a13e566ddb184d3100ce554c8"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.7-1"]
+commit = "691d1e4833659a8733d01f569a00b3522de56f47"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.8-1"]
+commit = "17c35002eb291a3199fb1d2619c939524786daff"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_sensor_msgs/0.41.9-1"]
+commit = "60cd866afea43098a8cd839af2f15ebe03016725"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.40.1-2"]
+commit = "87a9060a2cfcae67a212ffe24fe2e662ec2bf546"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.0-1"]
+commit = "3631b798bfe886bea586f3c3dfe6c3c133e6ec57"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.1-1"]
+commit = "6e522f75f11143546a0a5382fb1f7bcc7b5fcca8"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.10-1"]
+commit = "c06ec32217ae726b92301819f691c6c10e2068bb"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.2-1"]
+commit = "a10ea13dc0ec60ff8d115858199baa5cf6d8860b"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.3-1"]
+commit = "ee5b51f1734410e4b3121d148df1d946c217d4bc"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.3-2"]
+commit = "3e8e8daf39215889a82a85a1abe50a178048af96"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.3-3"]
+commit = "28c2caf888e767bee5aa56bedca72776891e357f"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.4-1"]
+commit = "970094eca8c97ac6b2685d4e030aac11e2ae220b"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.5-1"]
+commit = "37230e21c0eb8d2b05c13e5937d2390c9f3923a7"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.6-1"]
+commit = "5a92fd91964bf3d2fdbb6b8b5f33b655414eec80"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.7-1"]
+commit = "423aac4e51131d9fd9739292f8e1e8ea086a53b3"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.8-1"]
+commit = "3b73c541d419942ca511fbaf5f5d892c1e0f8ffd"
+seen = "2026-12-20"
+
+[tags."release/kilted/tf2_tools/0.41.9-1"]
+commit = "4b5f6a6eb0b5456e16213e459415d3800ab4a8d2"
+seen = "2026-12-20"

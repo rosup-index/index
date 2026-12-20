@@ -1,0 +1,157 @@
+url = "https://github.com/ros2-gbp/rtabmap_ros-release.git"
+
+[tags."release/rolling/rtabmap_conversions/0.22.1-1"]
+commit = "ecee4f8f97d443d8b4dfaf1ba217aeaba1e87959"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_conversions/0.23.13-1"]
+commit = "17e0f627d29c25358e6a02bf42c131b40c1ee1d2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_conversions/0.23.13-2"]
+commit = "b2785278941023176799da6810cf818c72bf617e"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_demos/0.22.1-1"]
+commit = "f393b1028e467ff5cb026484e06ca81b5bf55c8b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_demos/0.23.13-1"]
+commit = "d42180ceec0f6bd693e7a021b078992bd0400907"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_demos/0.23.13-2"]
+commit = "62243d8ba8263c13148656a0d7d5c625d46dcc26"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_examples/0.22.1-1"]
+commit = "d28a235da6509d6a81dd35f5b39aee154e7b94e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_examples/0.23.13-1"]
+commit = "f212cca757abd5cd9a4cec7ea3a92937f6570bfc"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_examples/0.23.13-2"]
+commit = "9cdec5a3a5ebaec58b2348ef8d65f2fcfc445fec"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_launch/0.22.1-1"]
+commit = "03427ef26c5a5ab533dd8ccd1db76431df9c6481"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_launch/0.23.13-1"]
+commit = "d4cbe5fc033520ddc8835cef71cc683000efe3a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_launch/0.23.13-2"]
+commit = "d7fce187af1fb7ae6f0ab96b8c26655a85fdfc9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_msgs/0.22.1-1"]
+commit = "7413d414454e030e8e82c97ce7356149f004cff6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_msgs/0.23.13-1"]
+commit = "a79e673622ac350b4b8accf374cbc793b53ac5c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_msgs/0.23.13-2"]
+commit = "0148cae93ba94f868a24c0fd9ca6cd8c9b544a8a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_odom/0.22.1-1"]
+commit = "2311fbe1cf384607b1850ef1950f4072ccbc768b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_odom/0.23.13-1"]
+commit = "f0b07ffb19a0412f24e050628e68df7c9916cfbd"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_odom/0.23.13-2"]
+commit = "6a20f6cf2101b604e6c45ee2525d38ed3f529b9b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_python/0.22.1-1"]
+commit = "54a0d809bdbf457252af2b3766e032a7adb33d66"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_python/0.23.13-1"]
+commit = "78fa2e449a1ae3ccef51d1433a1a6ad466f899b6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_python/0.23.13-2"]
+commit = "a45a2df96d370226aa0d9629b9024aef1b2673e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_ros/0.22.1-1"]
+commit = "6d13164c30f4b1ecf26807b52b46b5aa139356a2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_ros/0.23.13-1"]
+commit = "bb62dfa492e1001e0e2e90e8be9804a81ea81c8f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_ros/0.23.13-2"]
+commit = "5826571609e41d885a3667eb924827543eb5bb71"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_rviz_plugins/0.22.1-1"]
+commit = "0ec8a063a1da3395f024970aafb3f022d9be74f4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_rviz_plugins/0.23.13-1"]
+commit = "2677c95203fc39dd0f98948d57529b34196c7f7a"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_rviz_plugins/0.23.13-2"]
+commit = "d6a72aaef4ebd7cc935e3a379339994541310cd8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_slam/0.22.1-1"]
+commit = "33df932abcc50688f313d5a3583e7a7179e9a7a4"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_slam/0.23.13-1"]
+commit = "46d0dd686d12d833a543a2b26e36cad4f29d56ca"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_slam/0.23.13-2"]
+commit = "e6e3e79124c3c0b00b01bfe600bbc6d32806ed84"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_sync/0.22.1-1"]
+commit = "33fc9af759ba4029a43f77134169571a803e1322"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_sync/0.23.13-1"]
+commit = "0be523399688037cdb74dfe204e94ef84ac93f4f"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_sync/0.23.13-2"]
+commit = "8d777d40cc532d763a664f6212644d90e54a87b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_util/0.22.1-1"]
+commit = "6f8661327cc2b562bbe8fc50a27b7f4e6be81763"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_util/0.23.13-1"]
+commit = "478a2a8414d65e69269b244f5e331c3bd214837d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_util/0.23.13-2"]
+commit = "428a7c6eda0eb776f0aa1145c331ede8f664d6bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_viz/0.22.1-1"]
+commit = "f2c6329e7e09ef2e1893958386f4a9bca885605b"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_viz/0.23.13-1"]
+commit = "eec4f5ee7863df402381c84df4678da155451268"
+seen = "2026-12-20"
+
+[tags."release/rolling/rtabmap_viz/0.23.13-2"]
+commit = "44e6d733062c562f4eec8ddc2930e4b9c410fe86"
+seen = "2026-12-20"

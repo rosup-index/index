@@ -1,0 +1,289 @@
+url = "https://github.com/ros2-gbp/turtlebot3-release.git"
+
+[tags."release/humble/turtlebot3/2.2.8-1"]
+commit = "18f52d4cc74824ea8e6f2312b2f26c82b97fee3b"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3/2.2.9-1"]
+commit = "fdd8453037693429f113c12a8388a23eb2acb8e3"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3/2.3.1-1"]
+commit = "207bd765348dca0a59402c88c224f270c5bc7c6a"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3/2.3.2-1"]
+commit = "859790bb525b27decb2a4b4db8e17a93f6775d85"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3/2.3.3-1"]
+commit = "a9592ffea7a491a6a901fbba576f14463059c999"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3/2.3.6-1"]
+commit = "6fd2fbf3ed840c4aa4f07818e29437a2f02598b8"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3/2.3.7-1"]
+commit = "1f3d65db79db5117cdc7b4c68f97ac36b2c267cf"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3/2.4.0-1"]
+commit = "f38aed11073592c398c99e5def7111051bcf2f34"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3/2.4.1-1"]
+commit = "bb2179b95fa317d72d9666c41ab02e7fea64011b"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_bringup/2.2.8-1"]
+commit = "f204ac4c4a63dd320f90365714e1b9560731d88f"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_bringup/2.2.9-1"]
+commit = "66065e9b67e977583d0c14330474bf2afde651ac"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_bringup/2.3.1-1"]
+commit = "96ec154769886f48e21bb267a548f070260971fa"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_bringup/2.3.2-1"]
+commit = "355afe3e2d894a6c7bd2d57e3592ecdb3d78c83e"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_bringup/2.3.3-1"]
+commit = "8095038de64042827e8db0fe53473d8aa197e621"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_bringup/2.3.6-1"]
+commit = "c97fe9b54615eb8c3d7efde5576fd9355e3521ec"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_bringup/2.3.7-1"]
+commit = "87845c6979cdd9f73a0c504b2e95564f16f32824"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_bringup/2.4.0-1"]
+commit = "ed48a4384216f4b37690dcfb88acccbc2354d159"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_bringup/2.4.1-1"]
+commit = "3851c1404aacb917810e73f4dccaf86534d78f98"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_cartographer/2.2.8-1"]
+commit = "18f4a03ee2ddfe7adc3dc052652d1f2eb6364e8f"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_cartographer/2.2.9-1"]
+commit = "b0a95effd646a690c9b133b2b04dde6baa5041bd"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_cartographer/2.3.1-1"]
+commit = "db0314863c211a9ac142f85e9cd2fd512ade8e7e"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_cartographer/2.3.2-1"]
+commit = "5ad3bcfbccf684404d92305bdaac62d2c25455d6"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_cartographer/2.3.3-1"]
+commit = "b2a9ca47d78f25b09faa7b720385cb9e2284c6b8"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_cartographer/2.3.6-1"]
+commit = "c038491614fd845633c48cde58143052cbff22b4"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_cartographer/2.3.7-1"]
+commit = "008b6d91dc60ef61d22939d3684ec730f9598ddd"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_cartographer/2.4.0-1"]
+commit = "df826f3572e1bd37695ddbfd47d574d8e8b12e0c"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_cartographer/2.4.1-1"]
+commit = "86cf7d2cbd09bbd5543ee825825b9fa5cea29edb"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_description/2.2.8-1"]
+commit = "d839f7a826276ca0266ab70a811498578c9cdefb"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_description/2.2.9-1"]
+commit = "58b54e2792be77abb2083671180d9798d98d88e1"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_description/2.3.1-1"]
+commit = "7ada125db2cb41212afd865ea62d77b6a2415e2f"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_description/2.3.2-1"]
+commit = "1f898e1e0aae8c2edc84cc494e2eb2ba950bdf4d"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_description/2.3.3-1"]
+commit = "d708c717863c6b2edd70742918579ab178df5f57"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_description/2.3.6-1"]
+commit = "6baf22d6c41a72e60c7b65c136cbd860797bc0de"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_description/2.3.7-1"]
+commit = "428d58a726d59fed5b9f0582265227a0aa488eb1"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_description/2.4.0-1"]
+commit = "4bcc3e07d0b2568a6d226e5b51350ddc057e9fab"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_description/2.4.1-1"]
+commit = "50acd552a565595f27eb4687020023a622c05ae4"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_example/2.2.8-1"]
+commit = "a565266455675beb800d83a583041385040065bc"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_example/2.2.9-1"]
+commit = "f3635b0372e903ac059e2feb7a8b662bd81ec3b3"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_example/2.3.1-1"]
+commit = "fd3a137a6c9ac6fa10c16d01bf44a15bf850dff7"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_example/2.3.2-1"]
+commit = "8519072f509990ba401357b40f2293af8fa1d1a7"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_example/2.3.3-1"]
+commit = "8d66c769ac8bd3d206e404deec81832c5620a73b"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_example/2.3.6-1"]
+commit = "246ff658ec33f157b8418eb6b0bc7876716ed922"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_example/2.3.7-1"]
+commit = "4f015e06c5ca6bc1869b15fe66119e3980290706"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_example/2.4.0-1"]
+commit = "42dc582984a41d6d15a24e455406092962f4e48d"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_example/2.4.1-1"]
+commit = "44f1c0b63ee6a059ecd33ef7317e22cf168432fb"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_navigation2/2.2.8-1"]
+commit = "7c149537a07bfa65fb3d698980cae9681d18e2db"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_navigation2/2.2.9-1"]
+commit = "d78780441951b5213b8f9879e7cc5272f8f2e880"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_navigation2/2.3.1-1"]
+commit = "9741780b9a6a8d38f9bb26bc3da8fe1ee9410ba3"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_navigation2/2.3.2-1"]
+commit = "617528a2c83d3b6327c72dd1c4da9ab3a6153e31"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_navigation2/2.3.3-1"]
+commit = "9c7cb924746134c640fcc55e111e666565b5e130"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_navigation2/2.3.6-1"]
+commit = "9a8bd528bf1b3b9db1c018f586b622215073fc47"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_navigation2/2.3.7-1"]
+commit = "886fc470bb6aba87fc268a29bd15aaaedd52e04f"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_navigation2/2.4.0-1"]
+commit = "bd135d14c99156cfa3b7626149061c2968c6a2e4"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_navigation2/2.4.1-1"]
+commit = "153596a47ce14a8f4f4a9dba6f91b54782f0d53d"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_node/2.2.8-1"]
+commit = "d14b13065c6442aba4f63a7ae7fe441a49a1e5a6"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_node/2.2.9-1"]
+commit = "f89cbd10a505236ccf8d90e824c6f79856824987"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_node/2.3.1-1"]
+commit = "52f6673651b6d9103521371b23f0af1cbde479cf"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_node/2.3.2-1"]
+commit = "7b9b13e514af4246c3acc180cd191eca5899db65"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_node/2.3.3-1"]
+commit = "9fb3e5e3c3a66295d5576c8a7ec4d0142b3e68c6"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_node/2.3.6-1"]
+commit = "82688eac151ff41831e24a36ccb928480c06e3ab"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_node/2.3.7-1"]
+commit = "d8eea9ae0870e7dea0ea064082f49919d1b701f0"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_node/2.4.0-1"]
+commit = "838aab0dcf1b780d4ff4431c70ec6cbdb7e8b2a7"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_node/2.4.1-1"]
+commit = "bbfab864033e8ee1103070f49705d32f782e56d9"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_teleop/2.2.8-1"]
+commit = "58d43801e62ea6543736fdcde819ed8623d6da11"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_teleop/2.2.9-1"]
+commit = "c49a12289d69e7d1d144d90de01a8bf4e6aaee9c"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_teleop/2.3.1-1"]
+commit = "27d0a16227ba387ad38b83105a3a5c6774094aa1"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_teleop/2.3.2-1"]
+commit = "10b2c934c8e5f7734fbc6d30a0cd2821d56f8d08"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_teleop/2.3.3-1"]
+commit = "96a3d2f88f47609e3b558d69c4d9e60e0de43dfe"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_teleop/2.3.6-1"]
+commit = "ed12bcfd923ba08f3b3a1080c9ff4b5290f08db1"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_teleop/2.3.7-1"]
+commit = "7c36577209294e028934de924f32b3291b64f853"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_teleop/2.4.0-1"]
+commit = "d5b2242ec1d1690d2050e404a499558f555a22fe"
+seen = "2026-12-20"
+
+[tags."release/humble/turtlebot3_teleop/2.4.1-1"]
+commit = "921d03e16ab81c3d6ad007a18c67ffdb1a78d4ab"
+seen = "2026-12-20"

@@ -1,0 +1,121 @@
+url = "https://github.com/ros2-gbp/realsense-ros-release.git"
+
+[tags."release/kilted/realsense2_camera/4.56.4-1"]
+commit = "207f204195f5f957d3a3628b29c0c24b70f8e081"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera/4.56.4-2"]
+commit = "1c31132799e1caad1327b3a59345021efed9ab52"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera/4.56.4-3"]
+commit = "c3242b9ecc5f36ba7fa084667de4efab64cadeb9"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera/4.57.7-1"]
+commit = "a628b0cdeacfb80b03405f2549d4f680716739c6"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera/4.58.1-1"]
+commit = "7cac2ff740aa09240f92b33889b4b1f60cad84dd"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera/4.58.2-1"]
+commit = "3d1e7c3e98d678ae90f233c51cf5fa389a95b63e"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera/4.58.3-1"]
+commit = "d8498d8699b31c4658d116ada84abfd6f109b42d"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera/4.58.4-1"]
+commit = "204cff3b011c21633aad44fbaad776f73c9d38e6"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera/4.59.1-1"]
+commit = "673b7e5c1f9b0bf3994c5de04e66f071e52608e7"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera/4.59.2-1"]
+commit = "18377bd64c1c48fb031160b0b0abb1394e26613c"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera_msgs/4.56.4-1"]
+commit = "86946e71d69ba35e276f3e80e516083cd21e6fb4"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera_msgs/4.56.4-2"]
+commit = "9a09048891f1aaa62e14960fc7909e0e60495540"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera_msgs/4.56.4-3"]
+commit = "97bd68dd164e80742914351187977fc1e36f4a3e"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera_msgs/4.57.7-1"]
+commit = "be372d57032505cc8b2c22a3d6c41ac8a3c28f99"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera_msgs/4.58.1-1"]
+commit = "e457a3ded975ea131211f06209ceaa733e3aaa7a"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera_msgs/4.58.2-1"]
+commit = "85e521c20ada80eed9aa4a21938942a12c8f6146"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera_msgs/4.58.3-1"]
+commit = "de45c76dd73ee1763a478ee07a796f3552240465"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera_msgs/4.58.4-1"]
+commit = "0e91ee39acd57e070d289d657e6ea8f163f5b3d9"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera_msgs/4.59.1-1"]
+commit = "b6e1a3c15d3f42b58ebcb961921ef803f1862fb1"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_camera_msgs/4.59.2-1"]
+commit = "7a88fb13c8555cf2892ba64b68e6c7c9b21d435b"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_description/4.56.4-1"]
+commit = "29ea4003d4b3474c83976aa1d88ecbb1b8c93892"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_description/4.56.4-2"]
+commit = "29df14bb1243f270f1b612cdd7dae038102f5643"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_description/4.56.4-3"]
+commit = "9e227e2ff166bd84b0f47e67a64dd10d1496cb4a"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_description/4.57.7-1"]
+commit = "4ffdc99ca4cb71f6025698d93655e3909d979a7b"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_description/4.58.1-1"]
+commit = "f60bd92e0591c28d6febe88dcb4a8028540af827"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_description/4.58.2-1"]
+commit = "f8f3a1da67efccb4432d18f0f8ac0d0b62c61f3d"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_description/4.58.3-1"]
+commit = "65bc35d1870b70f14a1f74958b428588acc87fb0"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_description/4.58.4-1"]
+commit = "6b2ce59c1eab45ae036b5f3b6b7c940f09122cc2"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_description/4.59.1-1"]
+commit = "19093cbb53f31b4f6ed537d386e3271eb2b009f3"
+seen = "2026-12-20"
+
+[tags."release/kilted/realsense2_description/4.59.2-1"]
+commit = "4c0f8e44b6b8957bda1233c6af1ae36ffcb65fea"
+seen = "2026-12-20"

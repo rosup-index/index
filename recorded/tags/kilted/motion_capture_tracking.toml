@@ -1,0 +1,9 @@
+url = "https://github.com/ros2-gbp/motion_capture_tracking-release.git"
+
+[tags."release/kilted/motion_capture_tracking/1.0.3-3"]
+commit = "b4d285e8c858f5442ce77349c00ca2888cc5149b"
+seen = "2026-12-20"
+
+[tags."release/kilted/motion_capture_tracking_interfaces/1.0.3-3"]
+commit = "e97a17bf169d4e8e1b2a40a12049892e53c3aea9"
+seen = "2026-12-20"

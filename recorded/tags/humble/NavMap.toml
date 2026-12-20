@@ -1,0 +1,49 @@
+url = "https://github.com/EasyNavigation/NavMap-release.git"
+
+[tags."release/humble/navmap_core/0.6.0-1"]
+commit = "36140481bb1f0c7b7ccc3664e607b68470ce9797"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_core/0.7.0-1"]
+commit = "1968a626d8dd084c16bd5b89493e6f0858170bb5"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_examples/0.6.0-1"]
+commit = "b3465f15d0a14b54ea251b7aa2afd995309922dd"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_examples/0.7.0-1"]
+commit = "c076da694f04e61504aa02d2b6114e02eb27554e"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_ros/0.6.0-1"]
+commit = "2337ef21de81f5125c99e63ed854c6aeb78a7d23"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_ros/0.7.0-1"]
+commit = "d527b4f585bf28d601218fdd0aa9ca38416a2797"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_ros_interfaces/0.6.0-1"]
+commit = "bac7d4b3bbc099f25a0b589406c72c0c377a238f"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_ros_interfaces/0.7.0-1"]
+commit = "285cc95c9a954f7c3bdf068ce7b252acc0bb00ed"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_rviz_plugin/0.6.0-1"]
+commit = "2bc778abc699056b9090b221776df5c26657ea65"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_rviz_plugin/0.7.0-1"]
+commit = "db788a6defcb6ff60b4b36bf7dc1e1a4d8d0fbb6"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_tools/0.6.0-1"]
+commit = "91f731e4f9079f259c94474db9a4033ea5464633"
+seen = "2026-12-20"
+
+[tags."release/humble/navmap_tools/0.7.0-1"]
+commit = "f3bc4a3f8fff9eadf7a993a588ccb289ce192ec1"
+seen = "2026-12-20"

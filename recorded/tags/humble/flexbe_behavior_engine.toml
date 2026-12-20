@@ -1,0 +1,145 @@
+url = "https://github.com/ros2-gbp/flexbe_behavior_engine-release.git"
+
+[tags."release/humble/flexbe_behavior_engine/2.3.2-1"]
+commit = "5dbce851e5eeb78542174547518b5e834686299c"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_behavior_engine/2.3.3-1"]
+commit = "7a55d76e6ec1f504deecb55fe5eced3b7efe22cc"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_behavior_engine/2.3.4-1"]
+commit = "e7945ab62d8f3475843879750b7b632371b35f5d"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_behavior_engine/2.3.5-1"]
+commit = "7742a0846527765a4073d67161c20c3b9ef36006"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_core/2.3.2-1"]
+commit = "bfa6ce0593f671483e1f3d20e3eee3f4143fe86f"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_core/2.3.3-1"]
+commit = "b396a84970fcd94b045bffcb10b50021d121f0e0"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_core/2.3.4-1"]
+commit = "0b596ebac9563522d4da9ca79e9dd59fd3e437f8"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_core/2.3.5-1"]
+commit = "c48851e9148661b8345787a60d3943e9fe81ca05"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_input/2.3.2-1"]
+commit = "0dfe6821c50fffe253b06511228242d2d0a65e5f"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_input/2.3.3-1"]
+commit = "80640a0286b06ed2bdde255d5b82ea9fbe87eddc"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_input/2.3.4-1"]
+commit = "cabffe2ff400fd65ce410c1bf6e2fb7f1b1274b2"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_input/2.3.5-1"]
+commit = "953d14794a4175f566e7cc23de1253b09fddfcc5"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_mirror/2.3.2-1"]
+commit = "3702885ee9ed27c620ac98ed03aeaa6716a3554d"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_mirror/2.3.3-1"]
+commit = "bd822834facad8927ef4e58d1d149f610fd078bc"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_mirror/2.3.4-1"]
+commit = "d2f7f9237f9e6047a98ed68b4befe7d5c7e11991"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_mirror/2.3.5-1"]
+commit = "5bb05f361ae1d8bf34069dd12344036a73f8fa6a"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_msgs/2.3.2-1"]
+commit = "79cd39523def002575b91d6a34f49a4d82573cc9"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_msgs/2.3.3-1"]
+commit = "8ff49958aebe8980cbb2a5e03739f09b69f607e6"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_msgs/2.3.4-1"]
+commit = "518c4c3602994c22d9c37afd50b51a9b75cc08c1"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_msgs/2.3.5-1"]
+commit = "efd657918e781ccea59c225438c299c90643c08e"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_onboard/2.3.2-1"]
+commit = "53cb69457bdaf1059f719bf97428b00b634387de"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_onboard/2.3.3-1"]
+commit = "bb9c218448a82b78cdc9ae30b22e8e67e151c52a"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_onboard/2.3.4-1"]
+commit = "bced7e89ed8a11fb6a908d960433512d4abbdebd"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_onboard/2.3.5-1"]
+commit = "e5b7692945ff50aa61bcd521be40e24fb79efd91"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_states/2.3.2-1"]
+commit = "216460e34e720bf5e842c5c513dffcdf0f4b92e7"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_states/2.3.3-1"]
+commit = "3d978903e698e537f91c1485a4bf6672c5448248"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_states/2.3.4-1"]
+commit = "e5b48ddd01990e064add20ef38637596de2140e0"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_states/2.3.5-1"]
+commit = "226b364efbf26aa67256c5ba54939189993839fd"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_testing/2.3.2-1"]
+commit = "cac4a70045dee14ff3863b9035415a402064283e"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_testing/2.3.3-1"]
+commit = "de8e9b605366766fe0be53b89eb9efcff673db64"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_testing/2.3.4-1"]
+commit = "cbdbebdeb46c45f62db6a4e44041b7f985f6ab55"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_testing/2.3.5-1"]
+commit = "e6c001d60ece282397749530b30b555ad6dd9051"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_widget/2.3.2-1"]
+commit = "796e0ef4f1a8a755793158722bbfd10aa61f8408"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_widget/2.3.3-1"]
+commit = "75c0cee54ece16a9c187f7f0deb3b087bb21a19f"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_widget/2.3.4-1"]
+commit = "24ee687e50ab4580bd1483304d24c0aaf6229b9f"
+seen = "2026-12-20"
+
+[tags."release/humble/flexbe_widget/2.3.5-1"]
+commit = "3669168e6e5b012d9e0c3e2fb558cd9e7a67494b"
+seen = "2026-12-20"

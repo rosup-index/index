@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/topic_tools-release.git"
+
+[tags."release/humble/topic_tools/1.0.0-2"]
+commit = "ca2c1902003887086e61524b4b53a546093609a5"
+seen = "2026-12-20"
+
+[tags."release/humble/topic_tools/1.1.1-1"]
+commit = "552a2a3a7a2f2e1f454a750b31e44ca36a52bc7c"
+seen = "2026-12-20"
+
+[tags."release/humble/topic_tools/1.1.2-1"]
+commit = "30e6741677a485720de5bcc93ae332eb783f53c1"
+seen = "2026-12-20"
+
+[tags."release/humble/topic_tools_interfaces/1.0.0-2"]
+commit = "678b24b9eb245202d11160bbdff09ac1c4d7daf6"
+seen = "2026-12-20"
+
+[tags."release/humble/topic_tools_interfaces/1.1.1-1"]
+commit = "79ad6f29fc30a3a99b5144114db5a7378ae370c9"
+seen = "2026-12-20"
+
+[tags."release/humble/topic_tools_interfaces/1.1.2-1"]
+commit = "83b4799e7169a404e2a0fba469207583af6605a3"
+seen = "2026-12-20"

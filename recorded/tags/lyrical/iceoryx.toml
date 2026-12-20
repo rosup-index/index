@@ -1,0 +1,33 @@
+url = "https://github.com/ros2-gbp/iceoryx-release.git"
+
+[tags."release/lyrical/iceoryx_binding_c/2.0.5-7"]
+commit = "ab5ce46325d92c6dd7f8fd1ff6976a0a77ef7b66"
+seen = "2026-12-20"
+
+[tags."release/lyrical/iceoryx_binding_c/2.0.6-1"]
+commit = "bb9e13558cb39807fb3d05aba03c0d3e8f5bb5ed"
+seen = "2026-12-20"
+
+[tags."release/lyrical/iceoryx_hoofs/2.0.5-7"]
+commit = "32bed328cd8fe5cc4ffa47da2d4c0133818cab7d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/iceoryx_hoofs/2.0.6-1"]
+commit = "095e4a43fdfd64409e8b1eaf63ba417c407ef065"
+seen = "2026-12-20"
+
+[tags."release/lyrical/iceoryx_introspection/2.0.5-7"]
+commit = "f1234f123c42fbacbee4d098843302f738162758"
+seen = "2026-12-20"
+
+[tags."release/lyrical/iceoryx_introspection/2.0.6-1"]
+commit = "d54c2bf22df2a56db3c979f4cf2c5f4f039e70e0"
+seen = "2026-12-20"
+
+[tags."release/lyrical/iceoryx_posh/2.0.5-7"]
+commit = "93fa4390a99a550e9ed69203d0fe946bc6b04ce8"
+seen = "2026-12-20"
+
+[tags."release/lyrical/iceoryx_posh/2.0.6-1"]
+commit = "5eefc15a968ac6aea6faa8f7c61d15abff29b2c4"
+seen = "2026-12-20"

@@ -1,0 +1,65 @@
+url = "https://github.com/ros2-gbp/rqml-release.git"
+
+[tags."release/rolling/rqml/3.26.40-1"]
+commit = "147d660e79284963de62fee25f868e4cbbe5301d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml/3.26.41-1"]
+commit = "262f8c885f71f59fc6007e20f29972258512c462"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml/3.26.42-1"]
+commit = "905637b7295183534fae8a635a3d8c02fa0b1ac2"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml/3.26.42-2"]
+commit = "fdd52a5e21db56c49b02d4f6a899665aa541b441"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_core/3.26.40-1"]
+commit = "cb68cb47cbd1e7c4e5ba4a5e26b1444d387437c6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_core/3.26.41-1"]
+commit = "d63b39cf6be1822e82b88d82d29879b028878f29"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_core/3.26.42-1"]
+commit = "34c68a9e6fabfb9be0b5000c502951fb3c670a51"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_core/3.26.42-2"]
+commit = "b91dc85d56f2b0b1a7d157db35aa60c517980db6"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_default_plugins/3.26.40-1"]
+commit = "b14c6b9c2bfb59a471d94b9c6c62c0cf479969ad"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_default_plugins/3.26.41-1"]
+commit = "d25d7780c089bd8653e8ba01f196c327f0a93d47"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_default_plugins/3.26.42-1"]
+commit = "e82470a5533fdfd4afcb5a306e83145553aef4d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_default_plugins/3.26.42-2"]
+commit = "fc61c4c0c0b5aacfe41aa7c9f6f370ce82745203"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_plugin_example/3.26.40-1"]
+commit = "84b5d49f340e52b4552d258ca0866973a76c7a92"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_plugin_example/3.26.41-1"]
+commit = "40b1a10c68e791b57976955fe83bec6a4f91ed4d"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_plugin_example/3.26.42-1"]
+commit = "55f009eac95b31804d30ba46683d9dd256b963bf"
+seen = "2026-12-20"
+
+[tags."release/rolling/rqml_plugin_example/3.26.42-2"]
+commit = "0b4b601fac77204efc4a72c3bd04fca70708cbba"
+seen = "2026-12-20"

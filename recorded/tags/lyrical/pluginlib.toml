@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/pluginlib-release.git"
+
+[tags."release/lyrical/pluginlib/5.8.4-3"]
+commit = "1762af75daeb81c5950efb2ac21f9f1750f4f2e9"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pluginlib/5.8.5-1"]
+commit = "2e7a3b5a1d56c0a55e39cb31b304dc87e14a7ab3"
+seen = "2026-12-20"
+
+[tags."release/lyrical/pluginlib/5.8.6-1"]
+commit = "d1f6a33e91de80a922195ffcde2b95dd3f638a5b"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2plugin/5.8.4-3"]
+commit = "842896e57223f87f9093daaee4735647005f182d"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2plugin/5.8.5-1"]
+commit = "e556d6dc7bf023ada6593f339230bcfbaee3a670"
+seen = "2026-12-20"
+
+[tags."release/lyrical/ros2plugin/5.8.6-1"]
+commit = "e246df653040d0449a478dc4408907a10114af82"
+seen = "2026-12-20"

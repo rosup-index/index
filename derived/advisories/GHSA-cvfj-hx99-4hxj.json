@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-cvfj-hx99-4hxj",
+  "modified": "2026-12-02T11:09:57Z",
+  "published": "2026-12-02T11:09:57Z",
+  "summary": "Malicious service definition can hang, exhaust the memory of, or crash a connecting client",
+  "details": "Notes: All packages are listed because they ship the core library, which parses and verifies service definitions.\nThe divide by zero (third item below) crashes the Python binding; the other issues affect clients in every language.\nThe `RobotRaconteurGen` code generator is affected when run on an untrusted service definition file. The Debian/Ubuntu\npackages `robotraconteur` and `python3-robotraconteur` are built from the same source and are affected. The affected\ncode is in every release tag checked, back to v0.9.0 (2019).\n\nThe Go module links the core statically: its `scripts/build_native.sh` builds a pinned core commit (d8a4b228, 1.3.0 plus\ntwo later commits, in both 0.1.0 and 0.1.1). Go 0.1.2 pins core 1.3.2. To keep using an older Go release, rebuild its\nnative libraries against the fixed core with `RR_GIT_REF=v1.3.2 scripts/build_native.sh`.\n\n\n## Severity\n\n**Medium, CVSS 3.1 6.5** `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H`\n\n- UI:R: the victim is a client that connects to a service the attacker controls (or that is impersonated). Every\n  client pulls the service definitions from the service when it connects, whether it uses generated or dynamic\n  stubs.\n- A:H: the client process hangs, runs out of memory or crashes.\n\n## Weaknesses\n\n- CWE-407: Inefficient Algorithmic Complexity\n- CWE-674: Uncontrolled Recursion\n- CWE-369: Divide By Zero\n\n## Description\n\nWhen a client connects, it pulls the service definitions (robdef text) from the service and parses and verifies them\nbefore it creates its stubs. The parser and verifier assumed well-formed definitions and could be made to use\nunbounded time, memory or stack:\n\n- **Exponential verification.** The verifier walked the `implements` tree, struct constants, pods and namedarrays once\n  per path through the type graph, with no record of the types already checked. A chain of N types where each type\n  uses the earlier ones twice takes 2^N steps, and for `implements` also builds 2^N tree nodes. A definition of\n  673 bytes with 20 chained struct constants took 8 seconds to verify, and each further constant doubles the time. A\n  chain of 40 objects with `implements` used over 6 GB of memory within two minutes.\n- **Recursive list parsing.** Member parameter and modifier lists were parsed by a function that called itself once\n  per list element, with one pass over the rest of the line per call. A member line of about 160 kB with 80000\n  modifiers overflowed the stack and crashed the client.\n- **Namedarray element count of zero.** A namedarray with a field such as `double[0]`, or with nested fixed arrays\n  whose element count wraps to zero, was accepted with an element count of 0. The Python binding divides by that\n  count when it unpacks a namedarray, which crashes the client process.\n- **Quadratic uniqueness checks.** Names and values were checked for duplicates by comparing every entry with every\n  other entry, so a definition with hundreds of thousands of names costs the client minutes of CPU time.\n\nWho can trigger it: a service that a client connects to, or anyone who can supply a service definition file to\n`RobotRaconteurGen` or to `RegisterServiceType` at run time.\n\n## Workarounds\n\n- Connect only to trusted services, over TLS connections that verify the server's identity.\n- Do not run `RobotRaconteurGen` on, or register at run time, service definitions from untrusted sources.\n\n## Fix\n\n1.3.2 verifies each type once (cycle detection is unchanged) and returns only the directly implemented objects from\n`get_implements`; parses parameter and modifier lists with a loop that matches one element at a time; rejects\nnamedarray fields of length zero and element counts that overflow, with a `ServiceDefinitionException`; and uses sets\nfor the uniqueness checks. A related fix stops every parameter of a member from keeping a copy of the whole member\nline, which otherwise grows quadratically with the number of parameters.\n\nFix commits:\n\n- [`5ee0dc9b87`](https://github.com/robotraconteur/robotraconteur/commit/5ee0dc9b87f8c778c7fcb694f822e9eab9d4ad16) \"Verify each service definition type once instead of once per path\"\n- [`918ad3c41e`](https://github.com/robotraconteur/robotraconteur/commit/918ad3c41e816036bad9c19165a53f01a2087e1a) \"Parse member parameter and modifier lists with a loop\"\n- [`5d403f4c7b`](https://github.com/robotraconteur/robotraconteur/commit/5d403f4c7bfb8dd7e2c36d0d70d848f8f4335d8a) \"Reject namedarrays with an element count of zero\"\n- [`b6582f7c90`](https://github.com/robotraconteur/robotraconteur/commit/b6582f7c90ff3425eab63693f91dc3302c5dbeb3) \"Use sets for the service definition uniqueness checks\"\n- [`32e6785d2e`](https://github.com/robotraconteur/robotraconteur/commit/32e6785d2efb0b2522b1f0a911b9aa5287a192f3) \"Keep the parse location of service definition members, and only the type text in TypeDefinition\" (related)\n\n\n## Credits\n\nDiscovered during AI scanning using Claude Opus 5.5 and Claude Fable 5.2.\n\n## References\n\n- Tracking issue: https://github.com/robotraconteur/robotraconteur/issues/513\n- Pull request: https://github.com/robotraconteur/robotraconteur/pull/511\n- Release notes: https://github.com/robotraconteur/robotraconteur/releases/tag/v1.3.2",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "ROS:rolling",
+        "name": "robotraconteur"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "0.1.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/robotraconteur/robotraconteur/security/advisories/GHSA-cvfj-hx99-4hxj"
+    }
+  ]
+}

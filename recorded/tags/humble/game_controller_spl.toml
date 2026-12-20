@@ -1,0 +1,129 @@
+url = "https://github.com/ros2-gbp/game_controller_spl-release.git"
+
+[tags."release/humble/game_controller_spl/2.1.0-1"]
+commit = "1340cd67a3bed74f8305ee2c8d4cb80806cb0fff"
+seen = "2026-12-20"
+
+[tags."release/humble/game_controller_spl/2.2.0-1"]
+commit = "12c28a52535030faf40dd5d38e24cbf5f7120686"
+seen = "2026-12-20"
+
+[tags."release/humble/game_controller_spl/2.2.0-2"]
+commit = "e407267e4624a360b22cb12237fe2620f4e3ee2b"
+seen = "2026-12-20"
+
+[tags."release/humble/game_controller_spl_interfaces/2.1.0-1"]
+commit = "24ea8e5854c9cb298e688f2f57d798ba16dca193"
+seen = "2026-12-20"
+
+[tags."release/humble/game_controller_spl_interfaces/2.2.0-1"]
+commit = "a2e9b70b8ee480b564d7d5a5986c91523c41bbdb"
+seen = "2026-12-20"
+
+[tags."release/humble/game_controller_spl_interfaces/2.2.0-2"]
+commit = "a95ab3b74c387b88ebcb2a6fcec35a5dd4b6abed"
+seen = "2026-12-20"
+
+[tags."release/humble/gc_spl/2.1.0-1"]
+commit = "355e02f1f360fbb5abe9604378aaa6ecd2b8c415"
+seen = "2026-12-20"
+
+[tags."release/humble/gc_spl/2.2.0-1"]
+commit = "2c557f85114e4d02eb448a3c1f17e856bda54f75"
+seen = "2026-12-20"
+
+[tags."release/humble/gc_spl/2.2.0-2"]
+commit = "c0e133fd7984cdb6e2e3939c0f90abccc7423d88"
+seen = "2026-12-20"
+
+[tags."release/humble/gc_spl_2022/2.0.0-1"]
+commit = "d78ec5d9696061f23b0aab069ae85a230d62fbed"
+seen = "2026-12-20"
+
+[tags."release/humble/gc_spl_2022/2.1.0-1"]
+commit = "01e536e831329ebcf3a63b44c153838b0765bf1b"
+seen = "2026-12-20"
+
+[tags."release/humble/gc_spl_2022/2.2.0-1"]
+commit = "6cd69919416e590b38ecbf7f683bc413c940c03a"
+seen = "2026-12-20"
+
+[tags."release/humble/gc_spl_2022/2.2.0-2"]
+commit = "4047f8ef002de3648da73b744cd71107f646bcd2"
+seen = "2026-12-20"
+
+[tags."release/humble/gc_spl_interfaces/2.1.0-1"]
+commit = "8ec7d3862cc0381cd09c06b0c8a7b33be38acfa8"
+seen = "2026-12-20"
+
+[tags."release/humble/gc_spl_interfaces/2.2.0-1"]
+commit = "b80e20f62c99e993de09664fd5d43bd88bd41b5c"
+seen = "2026-12-20"
+
+[tags."release/humble/gc_spl_interfaces/2.2.0-2"]
+commit = "c4b19a63d813d91e2a34f51373328b0073da6f2e"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcd_spl_14/2.0.0-1"]
+commit = "0aeecf8bce7fb60d20a903ea7df04c78345b5d2a"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcd_spl_14/2.1.0-1"]
+commit = "ef475377629e95f42e6d34845aeb93b1655981a7"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcd_spl_14/2.2.0-1"]
+commit = "b12b0c1095ca776e60be8f0e0880af61f998317d"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcd_spl_14/2.2.0-2"]
+commit = "bb1a46a9d270e2e5f0d75c0aedfc27d8ba141917"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcd_spl_14_conversion/2.0.0-1"]
+commit = "1e582bb404e4fded7d08ebea6473ff131aba4ce7"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcd_spl_14_conversion/2.1.0-1"]
+commit = "357a3e2a68d482c95957dee95f13d687d0a57388"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcd_spl_14_conversion/2.2.0-1"]
+commit = "13ba923ecacdca228fed8375a9c0ad6aa4686d6a"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcd_spl_14_conversion/2.2.0-2"]
+commit = "0270227fc629a1d53e5cb96f9a407d2e04e22672"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcrd_spl_4/2.0.0-1"]
+commit = "99b0256b1171e79403c65d4c078bf491b2994560"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcrd_spl_4/2.1.0-1"]
+commit = "25c1cd38109723ec17cdbcc1245b02366ea7443e"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcrd_spl_4/2.2.0-1"]
+commit = "576c01b276881c172bc9f48d4bf6dd25cebe30f6"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcrd_spl_4/2.2.0-2"]
+commit = "7fef4dfcaf63a39d9ac2ab9023f16c2ecebefd0f"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcrd_spl_4_conversion/2.0.0-1"]
+commit = "211cbf00bacbba628c098c79f0dd5a8ce95c1eda"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcrd_spl_4_conversion/2.1.0-1"]
+commit = "a65669a3d34fcede49a97314dc05151bb336416f"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcrd_spl_4_conversion/2.2.0-1"]
+commit = "605fc27f09be80b3e5db03b5b23f81ed37d38c96"
+seen = "2026-12-20"
+
+[tags."release/humble/rcgcrd_spl_4_conversion/2.2.0-2"]
+commit = "bc9f3efef8dd5f2475522dd1a14429712a5ab0a5"
+seen = "2026-12-20"

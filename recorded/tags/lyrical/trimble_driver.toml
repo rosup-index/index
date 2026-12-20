@@ -1,0 +1,25 @@
+url = "https://github.com/ros2-gbp/trimble_driver_ros-release.git"
+
+[tags."release/lyrical/trimble_driver/0.2.0-1"]
+commit = "e4e502f6bbc12ed1b985009d7525fcd7d2eae602"
+seen = "2026-12-20"
+
+[tags."release/lyrical/trimble_driver/0.2.0-2"]
+commit = "83566e0d9060240112023fdeda76bf11dc3c0b43"
+seen = "2026-12-20"
+
+[tags."release/lyrical/trimble_gsof_msgs/0.2.0-1"]
+commit = "af6916d640cfb48eebe2380b21fcafcf743e4457"
+seen = "2026-12-20"
+
+[tags."release/lyrical/trimble_gsof_msgs/0.2.0-2"]
+commit = "26498e210d22c87322bddd196130d2c186cc22d6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/trimble_interfaces/0.2.0-1"]
+commit = "b0d98f1f7fef35e76b3353ac8047b9c1eef590a6"
+seen = "2026-12-20"
+
+[tags."release/lyrical/trimble_interfaces/0.2.0-2"]
+commit = "08fb0260ef81c12cb704f6148e9d4b548d2856ae"
+seen = "2026-12-20"

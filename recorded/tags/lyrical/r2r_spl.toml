@@ -1,0 +1,13 @@
+url = "https://github.com/ros2-gbp/r2r_spl-release.git"
+
+[tags."release/lyrical/r2r_spl_7/3.0.1-5"]
+commit = "78a74eea7ca8fafd6282342e11ffc1cb62ee5b12"
+seen = "2026-12-20"
+
+[tags."release/lyrical/splsm_7/3.0.1-5"]
+commit = "2fe706d5b0e99dea532a5459412a4ed7bd412120"
+seen = "2026-12-20"
+
+[tags."release/lyrical/splsm_7_conversion/3.0.1-5"]
+commit = "14eeedfb6b7e7e7a2b427b90c9c4c6486a252e79"
+seen = "2026-12-20"

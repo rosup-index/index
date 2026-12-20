@@ -1,0 +1,517 @@
+url = "https://github.com/ros2-gbp/mola_state_estimation-release.git"
+
+[tags."release/rolling/mola_georeferencing/2.0.0-1"]
+commit = "5034800e35c8c27026a90b341a5f0cc3ef15fe71"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/2.1.0-1"]
+commit = "08a9d5faea679b3835397f55c0f813d5657b8650"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/2.2.0-1"]
+commit = "712141d44167ab324348defea5139a6eb0349966"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/2.2.0-2"]
+commit = "ce2616f148cbc00b431c15265918cd71be6e4055"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/2.3.0-1"]
+commit = "f6272d9f30333018d46f3f26b4ec7c1c2a57f6a0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/2.4.0-1"]
+commit = "739a90eae7229681bec54f9e267c22c0b444c51d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/2.4.1-1"]
+commit = "b8631781e1064e5c7230e127f590b7f2a5ae60ea"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/2.4.2-1"]
+commit = "92559edcd7ec7fa7161b065480b487a450432ef0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.0.0-1"]
+commit = "fd4dc0273fec617200fb5959c9264b627bb545d8"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.0.1-1"]
+commit = "8501551ce39204be3ea92e98a108f4f88fb1ed99"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.0.2-1"]
+commit = "61ce1d055345e31e41b6d572d2ef596b538ed898"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.0.3-1"]
+commit = "5068bf1ec212b590c7e918cfff3cbaaddb1f739b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.0.4-1"]
+commit = "5723014fb63af48b555d876e849bbfdec12b6202"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.1.0-1"]
+commit = "32b8619eb537a81e1c74d8626d02942d41f25c6c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.2.0-1"]
+commit = "a5416c30db380c74fa624e909b7352cbb1c88d7d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.3.0-1"]
+commit = "25fddce11123df24c060d0b280bbe31e8bc7002f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.4.0-1"]
+commit = "0274a8c383cf80501d9ed0d467ef63bd30fe8b7c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.5.0-1"]
+commit = "5dced4271f28d1e42bc6359e57aa7174a1e8347b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_georeferencing/3.6.0-1"]
+commit = "de605cedb4a434c2b24e102abc6cb6501c304b88"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/2.0.0-1"]
+commit = "d27d5d10a214a405a274b224bb3b413801a6b0c5"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/2.1.0-1"]
+commit = "575eaefe1f517f90636f48993db18c668c498f4c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/2.2.0-1"]
+commit = "8d5d57a7fc953bbd29411afd1ec973b630a6b3fe"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/2.2.0-2"]
+commit = "5c8454fad95024f3817e21d7e62537076caa7366"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/2.3.0-1"]
+commit = "0abdb521d5f489e58b797e8e3d9f116a4984843b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/2.4.0-1"]
+commit = "3ef02d756dc7eaa8e27853252ab63181764cb92f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/2.4.1-1"]
+commit = "674689d3ac52a528ee46734841a8faef4cb66918"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/2.4.2-1"]
+commit = "dc0c7150a625884e3761cdc630c1356e55d0eb1b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.0.0-1"]
+commit = "d20c05a3e5cf5bbaaf1959d482291784bf6cb6f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.0.1-1"]
+commit = "dad030db771803e6291577746526a25bf32cd229"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.0.2-1"]
+commit = "8f246124ca3cc8ecf88aa8ebdd55479c0b5800d4"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.0.3-1"]
+commit = "fa35c9f306960572db17583b8fa6f88e62431b0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.0.4-1"]
+commit = "fca09f8ce4b1346b803acef3fb19709ec498e025"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.1.0-1"]
+commit = "b84e68ba344994aa3b532f620aa017e0704a8e98"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.2.0-1"]
+commit = "0faed3e67684741614850fa6d170dbba7b66e5ff"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.3.0-1"]
+commit = "03d84d0b6c58175a2107b80550d67956bbc84bce"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.4.0-1"]
+commit = "40dcd905c5c654251e025db189681a3af91a8ac4"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.5.0-1"]
+commit = "e6e8718532cd0cf8406ad017372122eb7fe241f0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_gtsam_factors/3.6.0-1"]
+commit = "be13d308f9712eda7f49443386e003fa2a85cb6b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_imu_preintegration/1.10.0-1"]
+commit = "e216449a1f03371b2a9b03973c7d51eee393297b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_imu_preintegration/1.6.0-1"]
+commit = "01d7656c339f0d4aee62657ac5c53f2f205770e8"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_imu_preintegration/1.6.1-1"]
+commit = "f64bc75f8ee1c4b1ee90894c80d3feb08749aef7"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_imu_preintegration/1.7.0-1"]
+commit = "0b80e4467bc57921cb36c02648b0df0f789d4b87"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_imu_preintegration/1.8.0-1"]
+commit = "051c84f69f9eab0fe80aedd11a4d370ce7b0dbfe"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_imu_preintegration/1.8.1-1"]
+commit = "44bd48e48d2020574ba81b2059e2885fd0c24709"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_imu_preintegration/1.9.0-1"]
+commit = "0fab052362aabe9035f5a7c7f8e4dcdd374f8ef6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/1.10.0-1"]
+commit = "011b5b08ce9ed53181222d1395dd5a3c832e1fee"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/1.11.0-1"]
+commit = "eef179e699cbae5b23466e2f9c0666cb57c5dd66"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/1.11.1-1"]
+commit = "aa6f9a3d112e8ba5f71770dffb2c96a2e383a1b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/1.6.0-1"]
+commit = "c8b8759ef666ccb2f4fddf99da56041bcc993183"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/1.6.1-1"]
+commit = "526ac91fc8dd73e041264b3a6993d4e7462be1d9"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/1.7.0-1"]
+commit = "20dce4c117ba8caff2e2745e62aeef5d16a9c8b0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/1.8.0-1"]
+commit = "1107a108c9de33943f566d54b97a020cec3a4c5f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/1.8.1-1"]
+commit = "d7f0d8da1333fa8afb6bc4f0bb4e2c29919fd894"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/1.9.0-1"]
+commit = "6039c627faf32a37ae612967f072184d844529a5"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/2.0.0-1"]
+commit = "f8aa27b3ad10892c98376e7059cac78d3ab57e18"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/2.1.0-1"]
+commit = "1258f4e701f1d33f98c8ff6ac1300d75b785d997"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/2.2.0-1"]
+commit = "ca8155299877c173aad18a7696cd3a7cc761c841"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/2.2.0-2"]
+commit = "e36cb7680e093fbab9e6d9f6b24b9af5b407ccd7"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/2.3.0-1"]
+commit = "e78dc58f08260981a0b61d13a48779a260369959"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/2.4.0-1"]
+commit = "97ddc77b2e1b5e8760f4f2070a62bbc30c4bf556"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/2.4.1-1"]
+commit = "a1ccc29688aeceecf8a7dfb315302ce9c392ffb6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/2.4.2-1"]
+commit = "8ec6f488fa490681782a489ff96c27e2bb2bdd44"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.0.0-1"]
+commit = "dee25e558a641851e9e50995d61087062fb50f85"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.0.1-1"]
+commit = "846cebff77e5cc1da9a08fca1cae799865f975f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.0.2-1"]
+commit = "befdddc94d5a92158240bea2b2737f8b46a3b980"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.0.3-1"]
+commit = "bc357ae5835d56e4156f4cc742ee99590061caad"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.0.4-1"]
+commit = "cb74c101757fa964a4aa023b4b61ee68125fdab8"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.1.0-1"]
+commit = "79ec14d42c2e47f49b624de4b5b4889333250e5c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.2.0-1"]
+commit = "b6f5f1ab605142e446f5663adc906984bf8e5863"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.3.0-1"]
+commit = "fa9ab71bdfa2a8fb756f8afd22618dde55bdcde2"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.4.0-1"]
+commit = "2b7285aa3b18b7e71e3484cac5758ee88e145ffb"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.5.0-1"]
+commit = "607cb62a49548a1c57629e17ca85d2cc54ee019e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation/3.6.0-1"]
+commit = "af8d38e429b37000a8b6a683af6eeb6bfb00d2ba"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/1.10.0-1"]
+commit = "e0918cbd12a3d47f5fd1864d046f1823b3da7ffc"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/1.11.0-1"]
+commit = "0b15e73e623556f556afc19ed2b84afce4e9e5b8"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/1.11.1-1"]
+commit = "53718b28ce08d1ca14d99d4a0a157f0fb2182e7f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/1.6.0-1"]
+commit = "f89709c0bfdbe8bf590ad55d7e8032fca011cc22"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/1.6.1-1"]
+commit = "6371c62d2787f6c7992a0e3c817fc31237885d19"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/1.7.0-1"]
+commit = "638c1f0dbc2d15ba48783e035c9a7f9fabaf929f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/1.8.0-1"]
+commit = "a4f9cabc6c8403466de0de7e810581f856634ffd"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/1.8.1-1"]
+commit = "9da8ea23fb0cc1e2531ccf5de093d4ec0b0a1ba0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/1.9.0-1"]
+commit = "72ee2075a079dbd33bc038f3749d9ff65eef9b67"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/2.0.0-1"]
+commit = "04baba114d7840c2e457626ff493815b4849d5a7"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/2.1.0-1"]
+commit = "b3d84f25a50e8c5d76c8729125914cb0f205089e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/2.2.0-1"]
+commit = "8f3864692377fecb539a5f56f20e74e0f47fc0e9"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/2.2.0-2"]
+commit = "5570c46d7a6e4bc85a53167b33a3e7d707eb88cf"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/2.3.0-1"]
+commit = "8d154f9290832f637df49c6498b732bfc4e1b373"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/2.4.0-1"]
+commit = "370657548453c2fc06c51ad1f029703b73aa6d87"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/2.4.1-1"]
+commit = "302ab60421a3ac61bd3ffa2e6a12bdb349ae632b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/2.4.2-1"]
+commit = "fc1cd9be7c4ea4bfdd34ed7e64a17297edc81a92"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.0.0-1"]
+commit = "66c0d98a9578c48df4a93f158b1f31797a21da9e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.0.1-1"]
+commit = "dd7d11d6afe7bb4895668826b32bb37a5de2483e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.0.2-1"]
+commit = "b84259c4aeb452e2d5fd975805e61c9f3434742e"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.0.3-1"]
+commit = "f0ee8e20c624eb43e05f56736279699fce566031"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.0.4-1"]
+commit = "d1d0cfca07eed09c0f54e47e20f5c470de71c2e0"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.1.0-1"]
+commit = "e21cbec00ceeb5aefd90ca38ddad1a8945a40760"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.2.0-1"]
+commit = "e471817f5e1f1c23b2f34074a20dfee08d575fb4"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.3.0-1"]
+commit = "d6cd7ac59423d96f8171ac55c11010d1461ea490"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.4.0-1"]
+commit = "5f4015231446d5af6f574acbb0a756c43ebb49c3"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.5.0-1"]
+commit = "4090ca217cc60138f38a7a631bc7a66e11bfe7ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_simple/3.6.0-1"]
+commit = "cc51b183fa64e1d8d18852a0ed933758e03195ec"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/1.10.0-1"]
+commit = "6e2b4642fb7d53ec5ac893ce7eac79462db2a0ed"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/1.11.0-1"]
+commit = "4e8f5860c22e23c6953662374100f479702ab98a"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/1.11.1-1"]
+commit = "1f37dc0f1531001cb2db68b3af7f8a8d8a0056bd"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/1.6.0-1"]
+commit = "651f3e1c2dc03d08a9a50212b67d50f9cf4007f9"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/1.6.1-1"]
+commit = "cfd9f7a0ba4bc40c1238e9b957359d204f73b41d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/1.7.0-1"]
+commit = "d469aabb72f9855eb66ef30682478127b55905cb"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/1.8.0-1"]
+commit = "87c2d597bdadc9d80f98620bfa7055569dc62d1f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/1.8.1-1"]
+commit = "eb96ef5bd3c7b36367385750fcf9c032121bdf0b"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/1.9.0-1"]
+commit = "5787a859d038855b81bb545877814c33593f0312"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/2.0.0-1"]
+commit = "561f15ee5f4d7475334b97448aa93a8c28aceb36"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/2.1.0-1"]
+commit = "5b4e447a563d58750d0a9be4539ff56069150b70"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/2.2.0-1"]
+commit = "868e9014a3d21c46d756aa7f01ad818f51214e14"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/2.2.0-2"]
+commit = "50028105b352eb7b99b0d7a88bfbbb628fe9c978"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/2.3.0-1"]
+commit = "c0a3e7240baaf1d61bd1fcd04104609372c7ebcc"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/2.4.0-1"]
+commit = "59cfd4baa0bb65ab539e764fb5d23e46d1aa3446"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/2.4.1-1"]
+commit = "95ef39283773d68b1fd5e1830766b4efd05e03a1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/2.4.2-1"]
+commit = "e097142d0a33420c27b1451a383c7109c077767f"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.0.0-1"]
+commit = "e289a1a117bb56ff48e31bad5ab0dd46ab5938cc"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.0.1-1"]
+commit = "ffbd646582240a03f4b302a78bd7d8279d18931d"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.0.2-1"]
+commit = "d8a0ef7aec141cbbc19ab1717cb4633e1e2c91fd"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.0.3-1"]
+commit = "7d0c4d8522b1e4a59912936ca8a0759dfa91ddc9"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.0.4-1"]
+commit = "d538f6bb2d98d5d81e91e17793d9da7529fc52b1"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.1.0-1"]
+commit = "8f884c99c1994ddbf2bb1270cfb904e46f89f4be"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.2.0-1"]
+commit = "cad5bd89aec090b896251580ae7b9da19ff1e264"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.3.0-1"]
+commit = "b7ce0c8ddd9708f1ea6fe0de69b20189390d694c"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.4.0-1"]
+commit = "24d1327549df7fb02ac867b2fd3b77c0cddd59f6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.5.0-1"]
+commit = "deecc5d807a82225fa3a02900a1653d6b35b2fc6"
+seen = "2026-12-20"
+
+[tags."release/rolling/mola_state_estimation_smoother/3.6.0-1"]
+commit = "341eee04f94b014eea4ebc92ec1c91fc56da3f41"
+seen = "2026-12-20"
