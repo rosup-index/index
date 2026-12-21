@@ -40,6 +40,10 @@ seen = "2026-12-20"
 commit = "046a2f036bb73b719a94d913556863625adbc46b"
 seen = "2026-12-20"
 
+[tags."release/humble/mrpt_generic_sensor/0.5.1-1"]
+commit = "365dcfb3afb05a11d35dc8e66c2bf29b50cb5119"
+seen = "2026-12-21"
+
 [tags."release/humble/mrpt_sensor_bumblebee_stereo/0.1.0-1"]
 commit = "97f7f81ce5b5bb7f3aed20af8cf3ee65f68ee3cf"
 seen = "2026-12-20"
@@ -79,6 +83,10 @@ seen = "2026-12-20"
 [tags."release/humble/mrpt_sensor_bumblebee_stereo/0.5.0-1"]
 commit = "956bfc436ce23888f310b821e4c9f3636495b5e4"
 seen = "2026-12-20"
+
+[tags."release/humble/mrpt_sensor_bumblebee_stereo/0.5.1-1"]
+commit = "a4e9a772fdfdfa2fee0188d1dc26af997af6fdfb"
+seen = "2026-12-21"
 
 [tags."release/humble/mrpt_sensor_gnns_nmea/0.1.0-1"]
 commit = "6fd51218e3dc5f5c8a68b6a845c4c4397229857a"
@@ -120,6 +128,10 @@ seen = "2026-12-20"
 commit = "814938361a079eed40eb5795d61c579371a44aa6"
 seen = "2026-12-20"
 
+[tags."release/humble/mrpt_sensor_gnss_nmea/0.5.1-1"]
+commit = "9400e6e05d1193a156e13e6e89ce5b8de8332a03"
+seen = "2026-12-21"
+
 [tags."release/humble/mrpt_sensor_gnss_novatel/0.2.1-1"]
 commit = "84c65436732716d3a1d1644c2ecc235572a617b1"
 seen = "2026-12-20"
@@ -151,6 +163,10 @@ seen = "2026-12-20"
 [tags."release/humble/mrpt_sensor_gnss_novatel/0.5.0-1"]
 commit = "0b9f7446f5a119d7ed96319850dc89a1a1035958"
 seen = "2026-12-20"
+
+[tags."release/humble/mrpt_sensor_gnss_novatel/0.5.1-1"]
+commit = "c98aea8e590c93dd451dd1ab2c5b5887475c6cca"
+seen = "2026-12-21"
 
 [tags."release/humble/mrpt_sensor_imu_taobotics/0.2.0-1"]
 commit = "3de70ebde8bebb59c9f073ac66df364d0b138127"
@@ -187,6 +203,10 @@ seen = "2026-12-20"
 [tags."release/humble/mrpt_sensor_imu_taobotics/0.5.0-1"]
 commit = "45987db9501d3465b13876ab60f60603039e4929"
 seen = "2026-12-20"
+
+[tags."release/humble/mrpt_sensor_imu_taobotics/0.5.1-1"]
+commit = "1b294ef50f541f76efcb4e1210a971354a72928b"
+seen = "2026-12-21"
 
 [tags."release/humble/mrpt_sensorlib/0.1.0-1"]
 commit = "dda56c849c893be98628fe494c9a90c3fc3607be"
@@ -228,6 +248,10 @@ seen = "2026-12-20"
 commit = "e180a717e9b6949c7157e119c99f3301cda73846"
 seen = "2026-12-20"
 
+[tags."release/humble/mrpt_sensorlib/0.5.1-1"]
+commit = "01c40784feed96e8713c89cbb70775eb012b7db2"
+seen = "2026-12-21"
+
 [tags."release/humble/mrpt_sensors/0.1.0-1"]
 commit = "45e8cce6e51179cf048ff11bb8a1d7bf86129a89"
 seen = "2026-12-20"
@@ -268,6 +292,10 @@ seen = "2026-12-20"
 commit = "f5ea460707433b75e63cacc3e42b3b93ff6660b5"
 seen = "2026-12-20"
 
+[tags."release/humble/mrpt_sensors/0.5.1-1"]
+commit = "b38586e9a0cb35c9b8f59137570d6e32da174da3"
+seen = "2026-12-21"
+
 [tags."release/humble/novatel_oem6_msgs/0.3.0-1"]
 commit = "0bb3c3d9ace87be069ee6b0283c98988bde8574e"
 seen = "2026-12-20"
@@ -283,3 +311,7 @@ seen = "2026-12-20"
 [tags."release/humble/novatel_oem6_msgs/0.5.0-1"]
 commit = "ec3e3858213401d9cd91bb8a7e1852e830751639"
 seen = "2026-12-20"
+
+[tags."release/humble/novatel_oem6_msgs/0.5.1-1"]
+commit = "8127e3a408327ef2e0b440886d8dedad1b455af1"
+seen = "2026-12-21"

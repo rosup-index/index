@@ -16,6 +16,10 @@ seen = "2026-12-20"
 commit = "9589ead9214299e2c3a446a9495e0654262e290c"
 seen = "2026-12-20"
 
+[tags."release/lyrical/robstride_driver/0.4.0-1"]
+commit = "842595efc3bed5f816685b5dba7b79be1385f360"
+seen = "2026-12-21"
+
 [tags."release/lyrical/robstride_examples/0.1.1-1"]
 commit = "3f0a9f2387b8780ae18e9705a6cea037272e8312"
 seen = "2026-12-20"
@@ -31,6 +35,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/robstride_examples/0.3.0-1"]
 commit = "1408c49bc8b42acafe8d989a202c0f8d302864e6"
 seen = "2026-12-20"
+
+[tags."release/lyrical/robstride_examples/0.4.0-1"]
+commit = "91811748d46d25120f91bd3fd438860877c018c8"
+seen = "2026-12-21"
 
 [tags."release/lyrical/robstride_ros2/0.1.1-1"]
 commit = "eacc9e5d899d62668b7a6ea26b84a89ab76adefc"
@@ -48,6 +56,10 @@ seen = "2026-12-20"
 commit = "479dae23b53e2d1ca175e951e6d2aae8910f93c6"
 seen = "2026-12-20"
 
+[tags."release/lyrical/robstride_ros2/0.4.0-1"]
+commit = "038b2565c3cc0f784f9f3ec204a2ca2253c0eeba"
+seen = "2026-12-21"
+
 [tags."release/lyrical/robstride_ros2_control/0.1.1-1"]
 commit = "77b381277a2acbcd6e9ec70ba03162f010116166"
 seen = "2026-12-20"
@@ -63,3 +75,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/robstride_ros2_control/0.3.0-1"]
 commit = "870ff10ae44bf6baff3bc65cbe3e6af20a85cc56"
 seen = "2026-12-20"
+
+[tags."release/lyrical/robstride_ros2_control/0.4.0-1"]
+commit = "8cf6bd2f4faa3a9cffd9a4716f28444eb9bc0948"
+seen = "2026-12-21"

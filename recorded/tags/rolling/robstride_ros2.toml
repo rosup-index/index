@@ -16,6 +16,10 @@ seen = "2026-12-20"
 commit = "0d58a02b5df258b114e1ab6c752846191f6b6db3"
 seen = "2026-12-20"
 
+[tags."release/rolling/robstride_driver/0.4.0-1"]
+commit = "436c349944fb770e5ceacc1195fe45b98bc60801"
+seen = "2026-12-21"
+
 [tags."release/rolling/robstride_examples/0.1.1-1"]
 commit = "a4afa905cc3cc91daa9329122e7fb6ec735c00cc"
 seen = "2026-12-20"
@@ -31,6 +35,10 @@ seen = "2026-12-20"
 [tags."release/rolling/robstride_examples/0.3.0-1"]
 commit = "83adde33f204b751fc68501eee69b2000fe28f9b"
 seen = "2026-12-20"
+
+[tags."release/rolling/robstride_examples/0.4.0-1"]
+commit = "a348ffb39131555efa70525fd45437a622c6b89a"
+seen = "2026-12-21"
 
 [tags."release/rolling/robstride_ros2/0.1.1-1"]
 commit = "30512185468ef44a9650c9c677b3b7b19981b4b2"
@@ -48,6 +56,10 @@ seen = "2026-12-20"
 commit = "19bdf8865e9fa8448789a6232194aa6439c4702f"
 seen = "2026-12-20"
 
+[tags."release/rolling/robstride_ros2/0.4.0-1"]
+commit = "ed665e0cf8b99ac202b6a6a396348c4702dacd18"
+seen = "2026-12-21"
+
 [tags."release/rolling/robstride_ros2_control/0.1.1-1"]
 commit = "a019703486653c9e6705aafa87ede28868e22053"
 seen = "2026-12-20"
@@ -63,3 +75,7 @@ seen = "2026-12-20"
 [tags."release/rolling/robstride_ros2_control/0.3.0-1"]
 commit = "9170602fbe1015d0995909fd2dccc0c1cf698c23"
 seen = "2026-12-20"
+
+[tags."release/rolling/robstride_ros2_control/0.4.0-1"]
+commit = "d88c4a3abe0cc6a818b8b0d1bc13584422e4b447"
+seen = "2026-12-21"

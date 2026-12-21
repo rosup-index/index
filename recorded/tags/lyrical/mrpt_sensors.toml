@@ -20,6 +20,10 @@ seen = "2026-12-20"
 commit = "975e3828575394dcf3ed0aaa7adf14a0a1d8b7d7"
 seen = "2026-12-20"
 
+[tags."release/lyrical/mrpt_generic_sensor/0.5.1-1"]
+commit = "dd1ec3cabe9bce08b0c601150c88a76ebe9856cc"
+seen = "2026-12-21"
+
 [tags."release/lyrical/mrpt_sensor_bumblebee_stereo/0.2.4-3"]
 commit = "32d59ac3753cef8c31c6bd9cd93a122621f2bfa3"
 seen = "2026-12-20"
@@ -39,6 +43,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/mrpt_sensor_bumblebee_stereo/0.5.0-1"]
 commit = "9b422fc8618404a800f037329e3279a98259bc67"
 seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_sensor_bumblebee_stereo/0.5.1-1"]
+commit = "c6936550e781e9f873996cc8e9f41c598c3b459d"
+seen = "2026-12-21"
 
 [tags."release/lyrical/mrpt_sensor_gnss_nmea/0.2.4-3"]
 commit = "3c528b7b2393a7c654d4da4f57ec004fb5dd562b"
@@ -60,6 +68,10 @@ seen = "2026-12-20"
 commit = "4c823c33a386b16a38b68bf40a9c64e7960453d9"
 seen = "2026-12-20"
 
+[tags."release/lyrical/mrpt_sensor_gnss_nmea/0.5.1-1"]
+commit = "6ecea03364c208dbd02ddaafe8dc8b8cb307f64d"
+seen = "2026-12-21"
+
 [tags."release/lyrical/mrpt_sensor_gnss_novatel/0.2.4-3"]
 commit = "fc8f8c22b6f5de227c227af3939254de64ac77d6"
 seen = "2026-12-20"
@@ -79,6 +91,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/mrpt_sensor_gnss_novatel/0.5.0-1"]
 commit = "6ce4118bffc6f9214c09cb30d7f6f712738706b3"
 seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_sensor_gnss_novatel/0.5.1-1"]
+commit = "3a828d2647a1b5f9bbb145752cc36c07730469f5"
+seen = "2026-12-21"
 
 [tags."release/lyrical/mrpt_sensor_imu_taobotics/0.2.4-3"]
 commit = "d6bf7c1a6f25efe9b3981d139b14352924d4653b"
@@ -100,6 +116,10 @@ seen = "2026-12-20"
 commit = "b85448bf1ebfd9c6c7bbcc337add3a0b4cc70323"
 seen = "2026-12-20"
 
+[tags."release/lyrical/mrpt_sensor_imu_taobotics/0.5.1-1"]
+commit = "35b19e8fc66d0d7be560f8d2dd4b19ea2c0c5811"
+seen = "2026-12-21"
+
 [tags."release/lyrical/mrpt_sensorlib/0.2.4-3"]
 commit = "039f2f4d9f00e38042e2c469f676e8478f8951b9"
 seen = "2026-12-20"
@@ -119,6 +139,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/mrpt_sensorlib/0.5.0-1"]
 commit = "08e417316e02c603e2af0b79676d46adc07d7eca"
 seen = "2026-12-20"
+
+[tags."release/lyrical/mrpt_sensorlib/0.5.1-1"]
+commit = "1052988f830a241b624b95b1eb2f75bf200d00d5"
+seen = "2026-12-21"
 
 [tags."release/lyrical/mrpt_sensors/0.2.4-3"]
 commit = "fbbd48155eebf6cbae100c930d5dee60ad44cf68"
@@ -140,6 +164,10 @@ seen = "2026-12-20"
 commit = "685d689c01fba762eed5b502622833bea76ca2f5"
 seen = "2026-12-20"
 
+[tags."release/lyrical/mrpt_sensors/0.5.1-1"]
+commit = "b6e4fcecbc8d46f91cd1bf7b1004fed7e5ee924e"
+seen = "2026-12-21"
+
 [tags."release/lyrical/novatel_oem6_msgs/0.3.0-1"]
 commit = "8128499883bcf653260b14822f32757894d59a1e"
 seen = "2026-12-20"
@@ -155,3 +183,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/novatel_oem6_msgs/0.5.0-1"]
 commit = "3303fffabf5f4cd0c62fd142de09c34edc2da565"
 seen = "2026-12-20"
+
+[tags."release/lyrical/novatel_oem6_msgs/0.5.1-1"]
+commit = "b54e42b9d6aad1f2a5f2b59864c85ba2f6d1b6db"
+seen = "2026-12-21"

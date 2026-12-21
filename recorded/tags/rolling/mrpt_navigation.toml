@@ -20,6 +20,10 @@ seen = "2026-12-20"
 commit = "bf635fe7e9e4c1eaf21e86c71261c28e431885ca"
 seen = "2026-12-20"
 
+[tags."release/rolling/mrpt_map_server/2.10.1-1"]
+commit = "1d04b72993f950b8177ce7c6c415decf38d02514"
+seen = "2026-12-21"
+
 [tags."release/rolling/mrpt_map_server/2.2.0-1"]
 commit = "6fc8ea7bc4990404fb17b7fad496e1df27389016"
 seen = "2026-12-20"
@@ -99,6 +103,10 @@ seen = "2026-12-20"
 [tags."release/rolling/mrpt_msgs_bridge/2.10.0-1"]
 commit = "a27f525dd118444318110ff8e4fef98e998c07d2"
 seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_msgs_bridge/2.10.1-1"]
+commit = "68eb36f12752d1b5048da4ffe07d462034e5c277"
+seen = "2026-12-21"
 
 [tags."release/rolling/mrpt_msgs_bridge/2.2.0-1"]
 commit = "e19ae4511fd0a60df605daa5fc353b17a544250b"
@@ -180,6 +188,10 @@ seen = "2026-12-20"
 commit = "fcc0f926b7c2815e9918dfe87a3f9d1a828a3364"
 seen = "2026-12-20"
 
+[tags."release/rolling/mrpt_nav_interfaces/2.10.1-1"]
+commit = "2993f01bf73091fddfb4d658dfa4c20459811144"
+seen = "2026-12-21"
+
 [tags."release/rolling/mrpt_nav_interfaces/2.2.0-1"]
 commit = "a12c99010f1733221da18760d6e932b4bf61899e"
 seen = "2026-12-20"
@@ -259,6 +271,10 @@ seen = "2026-12-20"
 [tags."release/rolling/mrpt_navigation/2.10.0-1"]
 commit = "7c0f9d92af7d55d69ac5a248a99ab27d6df4de42"
 seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_navigation/2.10.1-1"]
+commit = "eb556dc50adff6d7f03b8e3df447231e376b4685"
+seen = "2026-12-21"
 
 [tags."release/rolling/mrpt_navigation/2.2.0-1"]
 commit = "cd9118b5527b309b0b12ee8651efc040735464d5"
@@ -340,6 +356,10 @@ seen = "2026-12-20"
 commit = "a507158b329dd3a93f8d6418663143671c6eaf84"
 seen = "2026-12-20"
 
+[tags."release/rolling/mrpt_pf_localization/2.10.1-1"]
+commit = "50169c91e02d20b7e598c54057543761e75faf03"
+seen = "2026-12-21"
+
 [tags."release/rolling/mrpt_pf_localization/2.2.0-1"]
 commit = "72596b003632000e90c66197a846749ca66e1f58"
 seen = "2026-12-20"
@@ -419,6 +439,10 @@ seen = "2026-12-20"
 [tags."release/rolling/mrpt_pointcloud_pipeline/2.10.0-1"]
 commit = "9035938ba93e1a309b71f9275215d8eb08f9b065"
 seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_pointcloud_pipeline/2.10.1-1"]
+commit = "182ce7a12e4645bd9849d75fa50033d7ad09435a"
+seen = "2026-12-21"
 
 [tags."release/rolling/mrpt_pointcloud_pipeline/2.2.0-1"]
 commit = "6b2cfe400b113f847a3cd303847b785c41e7e1a8"
@@ -536,6 +560,10 @@ seen = "2026-12-20"
 commit = "2abe58ef2cd4d700f18e984f7b256e8f25d47f67"
 seen = "2026-12-20"
 
+[tags."release/rolling/mrpt_reactivenav2d/2.10.1-1"]
+commit = "8a3e011ae522da7a8846e93d1d41745dbf13d7fc"
+seen = "2026-12-21"
+
 [tags."release/rolling/mrpt_reactivenav2d/2.2.0-1"]
 commit = "c3c584383b2415fe46900ad278de7da163f8c96e"
 seen = "2026-12-20"
@@ -612,6 +640,10 @@ seen = "2026-12-20"
 commit = "603d052ef5129b36af1df045fe111b776685320a"
 seen = "2026-12-20"
 
+[tags."release/rolling/mrpt_tps_astar_planner/2.10.1-1"]
+commit = "e31c670cc4595d0456e19441e7f3d3e629447a22"
+seen = "2026-12-21"
+
 [tags."release/rolling/mrpt_tps_astar_planner/2.2.0-1"]
 commit = "14431e55f4e2e38bb958601accffaedb9f05a7ad"
 seen = "2026-12-20"
@@ -676,6 +708,10 @@ seen = "2026-12-20"
 commit = "0754f6afbf9be7ff9da23550c378198bbc416ea3"
 seen = "2026-12-20"
 
+[tags."release/rolling/mrpt_trajectory_follower/2.10.1-1"]
+commit = "93183592579ea349d59703d0d36e4b1ad75c3c6c"
+seen = "2026-12-21"
+
 [tags."release/rolling/mrpt_trajectory_follower/2.6.0-1"]
 commit = "b0f623c80fbdc4b7ef48fa487b77113466dbc607"
 seen = "2026-12-20"
@@ -715,6 +751,10 @@ seen = "2026-12-20"
 [tags."release/rolling/mrpt_tutorials/2.10.0-1"]
 commit = "1ccc440774961d92f8dbc271a2bd96905c2015d8"
 seen = "2026-12-20"
+
+[tags."release/rolling/mrpt_tutorials/2.10.1-1"]
+commit = "c686c832a35643135e7f4b0a76d5fb447e03595a"
+seen = "2026-12-21"
 
 [tags."release/rolling/mrpt_tutorials/2.2.0-1"]
 commit = "1542d4cfe1747be7218d29c454b4ea01b72739c1"

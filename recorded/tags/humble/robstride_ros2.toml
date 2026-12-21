@@ -16,6 +16,10 @@ seen = "2026-12-20"
 commit = "463f312ebfb2ab9644e2ed524094fb7204bff32f"
 seen = "2026-12-20"
 
+[tags."release/humble/robstride_driver/0.4.0-1"]
+commit = "a5e4db67cf00bb244e3f3c6515fb0f49d4e03d6b"
+seen = "2026-12-21"
+
 [tags."release/humble/robstride_examples/0.1.0-1"]
 commit = "d64f1d949bfb2752896163573fdde775e6929e3c"
 seen = "2026-12-20"
@@ -31,6 +35,10 @@ seen = "2026-12-20"
 [tags."release/humble/robstride_examples/0.3.0-1"]
 commit = "214afd26e02d43aa613d48d6325c4c301c20fb66"
 seen = "2026-12-20"
+
+[tags."release/humble/robstride_examples/0.4.0-1"]
+commit = "9ddc8751e7cc471704d6da602c717996e543fea8"
+seen = "2026-12-21"
 
 [tags."release/humble/robstride_ros2/0.1.0-1"]
 commit = "7fa5f2c95420bb3f47b0c8a035ac62baf8a34fb9"
@@ -48,6 +56,10 @@ seen = "2026-12-20"
 commit = "898f77641f14c2844e0efc4511dac541118f7603"
 seen = "2026-12-20"
 
+[tags."release/humble/robstride_ros2/0.4.0-1"]
+commit = "94c754b28cf57825595377d1c1560aaae08492ea"
+seen = "2026-12-21"
+
 [tags."release/humble/robstride_ros2_control/0.1.0-1"]
 commit = "190836962c8131b796db84dc6a5bb66f2a41f5b5"
 seen = "2026-12-20"
@@ -63,3 +75,7 @@ seen = "2026-12-20"
 [tags."release/humble/robstride_ros2_control/0.3.0-1"]
 commit = "a151f75d31a37da5dcaa52d858dd37bf976a127c"
 seen = "2026-12-20"
+
+[tags."release/humble/robstride_ros2_control/0.4.0-1"]
+commit = "66abec72a86822c1501fd9e701d010644a0970c6"
+seen = "2026-12-21"

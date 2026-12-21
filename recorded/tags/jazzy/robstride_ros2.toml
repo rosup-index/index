@@ -16,6 +16,10 @@ seen = "2026-12-20"
 commit = "bee40e7a654afe0a9ed89b901d5d30add29f614e"
 seen = "2026-12-20"
 
+[tags."release/jazzy/robstride_driver/0.4.0-1"]
+commit = "f1725e22dceacff7fc8c76a4ea354246fd13f7a8"
+seen = "2026-12-21"
+
 [tags."release/jazzy/robstride_examples/0.1.0-1"]
 commit = "b0b434b3d9f46cdae46155f9f8ce45007b1c584c"
 seen = "2026-12-20"
@@ -31,6 +35,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/robstride_examples/0.3.0-1"]
 commit = "060ddc5f98e3b1420566bd9559c292a203cc70b1"
 seen = "2026-12-20"
+
+[tags."release/jazzy/robstride_examples/0.4.0-1"]
+commit = "6246f73713442ee8579c6637f8d485f40bc93eb0"
+seen = "2026-12-21"
 
 [tags."release/jazzy/robstride_ros2/0.1.0-1"]
 commit = "1c5636a3972cdce6409789d9d3aea916fac61df5"
@@ -48,6 +56,10 @@ seen = "2026-12-20"
 commit = "574927f36dd03073750621439c6418fd3c65f0ea"
 seen = "2026-12-20"
 
+[tags."release/jazzy/robstride_ros2/0.4.0-1"]
+commit = "099e712ca9ffb7689522fb1ef6c1ed1873b65f5f"
+seen = "2026-12-21"
+
 [tags."release/jazzy/robstride_ros2_control/0.1.0-1"]
 commit = "a953cf231a372b64b91f20fa75743883eb7b4cd7"
 seen = "2026-12-20"
@@ -63,3 +75,7 @@ seen = "2026-12-20"
 [tags."release/jazzy/robstride_ros2_control/0.3.0-1"]
 commit = "96d7706aeb34fca6fbeb54b0338cf29d8dd34801"
 seen = "2026-12-20"
+
+[tags."release/jazzy/robstride_ros2_control/0.4.0-1"]
+commit = "a11ff004c941bf8d2ec467e1b10986bad31bf5eb"
+seen = "2026-12-21"

@@ -24,6 +24,10 @@ seen = "2026-12-20"
 commit = "27a4a5e9bdfcd85167d21f8bb6bcaf5f7069559a"
 seen = "2026-12-20"
 
+[tags."release/humble/mrpt_map_server/2.10.1-1"]
+commit = "821b0704cb093304a6eee60062572cc0268eda9a"
+seen = "2026-12-21"
+
 [tags."release/humble/mrpt_map_server/2.2.0-1"]
 commit = "bb7880cd811b4deb3f28050ee8c3ffd8cd95a638"
 seen = "2026-12-20"
@@ -91,6 +95,10 @@ seen = "2026-12-20"
 [tags."release/humble/mrpt_msgs_bridge/2.10.0-1"]
 commit = "9dae4a526eda3e528f68cf89f231d52724d9c887"
 seen = "2026-12-20"
+
+[tags."release/humble/mrpt_msgs_bridge/2.10.1-1"]
+commit = "e2cc13086f9c38d062caaf3c7280678ab0fb8132"
+seen = "2026-12-21"
 
 [tags."release/humble/mrpt_msgs_bridge/2.2.0-1"]
 commit = "c13aeaa4c4fdd77ae9419a2d34f4d54067ef4d90"
@@ -160,6 +168,10 @@ seen = "2026-12-20"
 commit = "c047bb27ad721b15bac8b2ebd24e69ea9319d917"
 seen = "2026-12-20"
 
+[tags."release/humble/mrpt_nav_interfaces/2.10.1-1"]
+commit = "1e2abd264afa4895e3ef820870e41628da60da5f"
+seen = "2026-12-21"
+
 [tags."release/humble/mrpt_nav_interfaces/2.2.0-1"]
 commit = "f586cca62d36ab16a5eab295407e30d5138ee299"
 seen = "2026-12-20"
@@ -227,6 +239,10 @@ seen = "2026-12-20"
 [tags."release/humble/mrpt_navigation/2.10.0-1"]
 commit = "a779075e6209feabf1685272bb41283b6bc7d8f3"
 seen = "2026-12-20"
+
+[tags."release/humble/mrpt_navigation/2.10.1-1"]
+commit = "30ec7aa9420a511409e12fb96e321b9619bd4189"
+seen = "2026-12-21"
 
 [tags."release/humble/mrpt_navigation/2.2.0-1"]
 commit = "eb5239913456e27cdd0912912570a170aef6cc6d"
@@ -296,6 +312,10 @@ seen = "2026-12-20"
 commit = "882300f403ddcfb239113ae3a38e1a9b6648c4dd"
 seen = "2026-12-20"
 
+[tags."release/humble/mrpt_pf_localization/2.10.1-1"]
+commit = "448f3c4e30e7080c3143b8182ba537354260ac50"
+seen = "2026-12-21"
+
 [tags."release/humble/mrpt_pf_localization/2.2.0-1"]
 commit = "b86a0780d5f2356e786a454518c57047c2b003f2"
 seen = "2026-12-20"
@@ -363,6 +383,10 @@ seen = "2026-12-20"
 [tags."release/humble/mrpt_pointcloud_pipeline/2.10.0-1"]
 commit = "ea58ec371f5abcd913700984c3067d28109ff27f"
 seen = "2026-12-20"
+
+[tags."release/humble/mrpt_pointcloud_pipeline/2.10.1-1"]
+commit = "3375a3ee481ab3d5fc9ec2d93d215778d00b1c60"
+seen = "2026-12-21"
 
 [tags."release/humble/mrpt_pointcloud_pipeline/2.2.0-1"]
 commit = "44fbfd6fdc4c4cb5a2209d15d3402f3bc75436cc"
@@ -464,6 +488,10 @@ seen = "2026-12-20"
 commit = "ee5b739444bd337281a3c2de12c2d1a3cfeb5f5d"
 seen = "2026-12-20"
 
+[tags."release/humble/mrpt_reactivenav2d/2.10.1-1"]
+commit = "6f93c7a0872bd129b824a346867db450e4675a65"
+seen = "2026-12-21"
+
 [tags."release/humble/mrpt_reactivenav2d/2.2.0-1"]
 commit = "ce82a2299204a8b5b3b693841178c86d58ba4f31"
 seen = "2026-12-20"
@@ -524,6 +552,10 @@ seen = "2026-12-20"
 commit = "49f593d6f0c092f48dabf3b44e20ae7cf78c4a16"
 seen = "2026-12-20"
 
+[tags."release/humble/mrpt_tps_astar_planner/2.10.1-1"]
+commit = "5d8ad1b03fe394650b97a52241ebb683e5b26c9c"
+seen = "2026-12-21"
+
 [tags."release/humble/mrpt_tps_astar_planner/2.2.0-1"]
 commit = "1bdc61c0b53398b14350e35abdf703e7d7dcf755"
 seen = "2026-12-20"
@@ -572,6 +604,10 @@ seen = "2026-12-20"
 commit = "726e664da054c7d223bc3b2c80efb7f2f557f532"
 seen = "2026-12-20"
 
+[tags."release/humble/mrpt_trajectory_follower/2.10.1-1"]
+commit = "a99c429002d4e266a8c6911028451892d1f3cfed"
+seen = "2026-12-21"
+
 [tags."release/humble/mrpt_trajectory_follower/2.6.0-1"]
 commit = "16084325bb07c15f4aff5d64757300f99cee0210"
 seen = "2026-12-20"
@@ -611,6 +647,10 @@ seen = "2026-12-20"
 [tags."release/humble/mrpt_tutorials/2.10.0-1"]
 commit = "8e71b668069dddaed98f1b2e11cd03f07249c437"
 seen = "2026-12-20"
+
+[tags."release/humble/mrpt_tutorials/2.10.1-1"]
+commit = "3f6eb6dae516958506bfbd6a9c26e7b4a682450c"
+seen = "2026-12-21"
 
 [tags."release/humble/mrpt_tutorials/2.2.0-1"]
 commit = "c62bd91300a17e4029762cec7c9ec8ad0922dec1"
