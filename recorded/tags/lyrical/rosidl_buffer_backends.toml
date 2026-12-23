@@ -12,6 +12,14 @@ seen = "2026-12-20"
 commit = "acfef40aa549978aea03fac3ed5d104cd39b8de2"
 seen = "2026-12-20"
 
+[tags."release/lyrical/cuda_buffer/0.1.3-1"]
+commit = "f9c731a6aa27213312d4a603eef4e0c490f51e06"
+seen = "2026-12-23"
+
+[tags."release/lyrical/cuda_buffer/0.1.3-2"]
+commit = "55530a4f33b8f6c1fc981890a1b28220719b53c0"
+seen = "2026-12-23"
+
 [tags."release/lyrical/cuda_buffer_backend/0.1.0-1"]
 commit = "492c4660929722437dcbb08a406dbf394a707a8c"
 seen = "2026-12-20"
@@ -23,6 +31,14 @@ seen = "2026-12-20"
 [tags."release/lyrical/cuda_buffer_backend/0.1.2-1"]
 commit = "7534e7d1f71b74dac79c65a69e79e5d2d5f7534b"
 seen = "2026-12-20"
+
+[tags."release/lyrical/cuda_buffer_backend/0.1.3-1"]
+commit = "a8140985e350cda6e2feb7c370924f2b995428a0"
+seen = "2026-12-23"
+
+[tags."release/lyrical/cuda_buffer_backend/0.1.3-2"]
+commit = "cf392ab2739b728591016ecc906223135ed78166"
+seen = "2026-12-23"
 
 [tags."release/lyrical/cuda_buffer_backend_msgs/0.1.0-1"]
 commit = "988fb1ef2093c8340ef38d0a4fb2c13c1fce3260"
@@ -36,6 +52,70 @@ seen = "2026-12-20"
 commit = "67d8c8691e090008f0da0932fd194ae579034865"
 seen = "2026-12-20"
 
+[tags."release/lyrical/cuda_buffer_backend_msgs/0.1.3-1"]
+commit = "21137bd4914a33fe8a132ea8b014366fe4d7e90d"
+seen = "2026-12-23"
+
+[tags."release/lyrical/cuda_buffer_backend_msgs/0.1.3-2"]
+commit = "ba35afbe6138a0323a192ea87d6b211cce0d6b97"
+seen = "2026-12-23"
+
+[tags."release/lyrical/cuda_buffer_py/0.1.3-1"]
+commit = "e536dea1226b80d8321f48746ca9db0016cb9928"
+seen = "2026-12-23"
+
+[tags."release/lyrical/cuda_buffer_py/0.1.3-2"]
+commit = "a9b6e2beb811d7d03ba51061ff5a5ffc46a48103"
+seen = "2026-12-23"
+
+[tags."release/lyrical/executorch_conversions/0.1.3-1"]
+commit = "c45018fe5514cfb46c6cf08b304a0265ac5b09e0"
+seen = "2026-12-23"
+
+[tags."release/lyrical/executorch_conversions/0.1.3-2"]
+commit = "59757e835a03ccfea58150125509e09268c3feb6"
+seen = "2026-12-23"
+
+[tags."release/lyrical/executorch_conversions_cpu/0.1.3-1"]
+commit = "7fc31709606e683763abde718b4fa46a605ee0b7"
+seen = "2026-12-23"
+
+[tags."release/lyrical/executorch_conversions_cpu/0.1.3-2"]
+commit = "5eaeeaad47563985930e3f9efa2da1c79eb7e423"
+seen = "2026-12-23"
+
+[tags."release/lyrical/executorch_conversions_cuda/0.1.3-1"]
+commit = "57c80ff8f05651cfb29a624d1045b0118d2ece90"
+seen = "2026-12-23"
+
+[tags."release/lyrical/executorch_conversions_cuda/0.1.3-2"]
+commit = "4016df6870da6075d75dc0e373efe34e4e2cafe0"
+seen = "2026-12-23"
+
+[tags."release/lyrical/executorch_cuda_vendor/0.1.3-1"]
+commit = "2d4137629d7c5eead33ab19a349aff6c3bbfbf5c"
+seen = "2026-12-23"
+
+[tags."release/lyrical/executorch_cuda_vendor/0.1.3-2"]
+commit = "827059d99cd876d3afd6b1eb998279f0464487cc"
+seen = "2026-12-23"
+
+[tags."release/lyrical/executorch_vendor/0.1.3-1"]
+commit = "930b04da3006cc9cd9f4edcc85cdf40379c9ae8c"
+seen = "2026-12-23"
+
+[tags."release/lyrical/executorch_vendor/0.1.3-2"]
+commit = "8560121017265f256263fc09b181598aa318c783"
+seen = "2026-12-23"
+
+[tags."release/lyrical/libtorch_cuda_vendor/0.1.3-1"]
+commit = "e3332c7ef07fd0a07efcd54c767e68d089e55c8f"
+seen = "2026-12-23"
+
+[tags."release/lyrical/libtorch_cuda_vendor/0.1.3-2"]
+commit = "fd25ce8413a03d8881b07613c6797535978b024e"
+seen = "2026-12-23"
+
 [tags."release/lyrical/libtorch_vendor/0.1.0-1"]
 commit = "af527f9e1e91b2806345297f7148821b5a894b72"
 seen = "2026-12-20"
@@ -47,6 +127,62 @@ seen = "2026-12-20"
 [tags."release/lyrical/libtorch_vendor/0.1.2-1"]
 commit = "bd04ac622f8ca467f0a28a0170e700d1abc818c0"
 seen = "2026-12-20"
+
+[tags."release/lyrical/libtorch_vendor/0.1.3-1"]
+commit = "00b61d3314a5cb773ebf619be45a460946d6e800"
+seen = "2026-12-23"
+
+[tags."release/lyrical/libtorch_vendor/0.1.3-2"]
+commit = "0d73b2aa555ec90fc1c345b35b95e8a5a27e2893"
+seen = "2026-12-23"
+
+[tags."release/lyrical/python3_torch_cuda_vendor/0.1.3-1"]
+commit = "f87137abf82892d2b15a8d7e211ae5f12f543037"
+seen = "2026-12-23"
+
+[tags."release/lyrical/python3_torch_cuda_vendor/0.1.3-2"]
+commit = "88b7dd85967efcdac3e18fb2cec06ba65cf6b17f"
+seen = "2026-12-23"
+
+[tags."release/lyrical/python3_torch_vendor/0.1.3-1"]
+commit = "5c0e43e96528867fc13d4d5d7ac67557f9718a98"
+seen = "2026-12-23"
+
+[tags."release/lyrical/python3_torch_vendor/0.1.3-2"]
+commit = "a241cea99809cdde4a020f770c8a69b89c4246da"
+seen = "2026-12-23"
+
+[tags."release/lyrical/qc_buffer/0.1.3-1"]
+commit = "17ff366fe73fb73e18a5a4e2abe14a63b5adea16"
+seen = "2026-12-23"
+
+[tags."release/lyrical/qc_buffer/0.1.3-2"]
+commit = "1753c7f82de5594271b0c432272ca47d517f27cb"
+seen = "2026-12-23"
+
+[tags."release/lyrical/qc_buffer_backend/0.1.3-1"]
+commit = "f0b9dc415420e5641ea68508b30001c1078c3cf6"
+seen = "2026-12-23"
+
+[tags."release/lyrical/qc_buffer_backend/0.1.3-2"]
+commit = "440858d31142ae4c606800b26b1f0acf050ef60b"
+seen = "2026-12-23"
+
+[tags."release/lyrical/qc_buffer_backend_msgs/0.1.3-1"]
+commit = "446c67b8953b4f8ec769a2a47b102a4a85d5dfa8"
+seen = "2026-12-23"
+
+[tags."release/lyrical/qc_buffer_backend_msgs/0.1.3-2"]
+commit = "a2a22ed7e157bbc19bd88dc824dd229832118882"
+seen = "2026-12-23"
+
+[tags."release/lyrical/qc_buffer_tutorial/0.1.3-1"]
+commit = "76a3ddeed90d2a09f58283b71aefe9bd91b4ed71"
+seen = "2026-12-23"
+
+[tags."release/lyrical/qc_buffer_tutorial/0.1.3-2"]
+commit = "10ab3cb3cb97440b30b5b710a0cda055daa23abd"
+seen = "2026-12-23"
 
 [tags."release/lyrical/tensor_msgs/0.1.0-1"]
 commit = "205fe7c302f43a3edf8fd084d7128f2fddc7f235"
@@ -60,6 +196,14 @@ seen = "2026-12-20"
 commit = "55624cdf0c2edb879c5b82e0eb32806a41cfeb84"
 seen = "2026-12-20"
 
+[tags."release/lyrical/tensor_msgs/0.1.3-1"]
+commit = "019092a087f1de103a1953838e6699aeadd33c94"
+seen = "2026-12-23"
+
+[tags."release/lyrical/tensor_msgs/0.1.3-2"]
+commit = "448452ee73716a60791e177a1d02cd0e41aed8ab"
+seen = "2026-12-23"
+
 [tags."release/lyrical/torch_conversions/0.1.0-1"]
 commit = "dc4c8bf945798807f296a6f6b27f059a0e97ffb6"
 seen = "2026-12-20"
@@ -71,3 +215,51 @@ seen = "2026-12-20"
 [tags."release/lyrical/torch_conversions/0.1.2-1"]
 commit = "98027f448d2ff08cb455065b938a5c8a78599501"
 seen = "2026-12-20"
+
+[tags."release/lyrical/torch_conversions/0.1.3-1"]
+commit = "35006613b2945e358278e41a52ab1928b4e38ae2"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions/0.1.3-2"]
+commit = "62dfa6e6f51b82bed79373793ebb8d2ebc1a43c5"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions_cpu/0.1.3-1"]
+commit = "36a2352831b99fe2c4267404abb2698925874026"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions_cpu/0.1.3-2"]
+commit = "b9ba8150fbbbf4b1f8ec64593c51fa50b7482f8a"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions_cuda/0.1.3-1"]
+commit = "dd8742f7a7c355c1bd408dda63f7215bcdd6f3e5"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions_cuda/0.1.3-2"]
+commit = "e45dff1ae88441542d5dcba91e44c93a60c65454"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions_py/0.1.3-1"]
+commit = "25f95edfaeb414028276de573b88b42fd3840eb5"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions_py/0.1.3-2"]
+commit = "d5b5f73639b971b7f262993a78774192db7e0ae1"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions_py_cpu/0.1.3-1"]
+commit = "5a3387841a78c9031d70d9ceb862765fd59c0b82"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions_py_cpu/0.1.3-2"]
+commit = "c1c22aa3919f45a692ef59b50df473e741718aca"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions_py_cuda/0.1.3-1"]
+commit = "c99f9ab5ced43cb6afc7a483860a4577cf9289dc"
+seen = "2026-12-23"
+
+[tags."release/lyrical/torch_conversions_py_cuda/0.1.3-2"]
+commit = "c954e16844ce0b317c60b7a3f0010162dbe5730f"
+seen = "2026-12-23"
