@@ -160,6 +160,10 @@ seen = "2026-12-20"
 commit = "4bb2d163d4b14051039aafbcd4dcfb1bdb1d2f50"
 seen = "2026-12-20"
 
+[tags."release/rolling/launch/3.11.1-1"]
+commit = "055de44f91ae1e65841ccea90ab2f042154ae5d3"
+seen = "2026-12-24"
+
 [tags."release/rolling/launch/3.2.0-1"]
 commit = "e899f8fd00da6a9f5fb7dca116be45aa14926919"
 seen = "2026-12-20"
@@ -371,6 +375,10 @@ seen = "2026-12-20"
 [tags."release/rolling/launch_pytest/3.11.0-1"]
 commit = "ccb413d1e4946545296cfae305fc6283c00569d5"
 seen = "2026-12-20"
+
+[tags."release/rolling/launch_pytest/3.11.1-1"]
+commit = "08f9d49f0c0619914de202621bebabb31fa48715"
+seen = "2026-12-24"
 
 [tags."release/rolling/launch_pytest/3.2.0-1"]
 commit = "725fe28de119ca8ce77faaf1d181ba4f7f0040aa"
@@ -628,6 +636,10 @@ seen = "2026-12-20"
 commit = "b7c2d80d2ce978879a3f9dddfb06573975a3e6de"
 seen = "2026-12-20"
 
+[tags."release/rolling/launch_testing/3.11.1-1"]
+commit = "910b7fef14f897e8a3a8c94b16ec84d3ba28160c"
+seen = "2026-12-24"
+
 [tags."release/rolling/launch_testing/3.2.0-1"]
 commit = "80f963ff3e81cb9b5283d6f18cf91985a2ebba70"
 seen = "2026-12-20"
@@ -883,6 +895,10 @@ seen = "2026-12-20"
 [tags."release/rolling/launch_testing_ament_cmake/3.11.0-1"]
 commit = "fe7d1998b559bb46535e29dcfae827a071e401ec"
 seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_ament_cmake/3.11.1-1"]
+commit = "d2a99b9b8a6561618ec55b96d9c089cf8d986cda"
+seen = "2026-12-24"
 
 [tags."release/rolling/launch_testing_ament_cmake/3.2.0-1"]
 commit = "3075f90c4cded8fbe4f3e81344733c24d248ffba"
@@ -1140,6 +1156,10 @@ seen = "2026-12-20"
 commit = "739c0bb370ee6d897604e5475a69ed93818d5417"
 seen = "2026-12-20"
 
+[tags."release/rolling/launch_xml/3.11.1-1"]
+commit = "fd761323b088a9f5320d74be7a1ee661488b270b"
+seen = "2026-12-24"
+
 [tags."release/rolling/launch_xml/3.2.0-1"]
 commit = "680365c1aa7ab62d2408f16aec1c4d60178824a5"
 seen = "2026-12-20"
@@ -1395,6 +1415,10 @@ seen = "2026-12-20"
 [tags."release/rolling/launch_yaml/3.11.0-1"]
 commit = "31dd06b3fb27cb23cbad74f0b80f19dd0058199e"
 seen = "2026-12-20"
+
+[tags."release/rolling/launch_yaml/3.11.1-1"]
+commit = "64fff46a2755edf87d8964b9faef2680a19d88c9"
+seen = "2026-12-24"
 
 [tags."release/rolling/launch_yaml/3.2.0-1"]
 commit = "1354099c90c35d2246019419b7d08603a5ef930b"

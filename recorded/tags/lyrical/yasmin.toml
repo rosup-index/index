@@ -32,6 +32,10 @@ seen = "2026-12-20"
 commit = "770181c61533981d21e3e5825cda684a0b42aa52"
 seen = "2026-12-20"
 
+[tags."release/lyrical/yasmin/6.1.5-1"]
+commit = "4bed74315a11e949377e939eba3f18a722417f47"
+seen = "2026-12-24"
+
 [tags."release/lyrical/yasmin_cli/5.0.0-3"]
 commit = "a6ebbde324cb31198a2c6a08c61a61aae2804cff"
 seen = "2026-12-20"
@@ -63,6 +67,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/yasmin_cli/6.1.4-1"]
 commit = "fbb5596350c450de49671972e3d094b6e5f3c64e"
 seen = "2026-12-20"
+
+[tags."release/lyrical/yasmin_cli/6.1.5-1"]
+commit = "cc49c8cc99a358b20475307d850302855df86891"
+seen = "2026-12-24"
 
 [tags."release/lyrical/yasmin_demos/5.0.0-3"]
 commit = "e2c48ff7db89d532e5a39d8d4572b34991573403"
@@ -96,6 +104,10 @@ seen = "2026-12-20"
 commit = "44aee7102aad2fce1aa91e23e404aeee3ad690d4"
 seen = "2026-12-20"
 
+[tags."release/lyrical/yasmin_demos/6.1.5-1"]
+commit = "2f2c93a0efb9e972e969321796d5e5ce751322b7"
+seen = "2026-12-24"
+
 [tags."release/lyrical/yasmin_editor/5.0.0-3"]
 commit = "a25e4ba08ec4a0d54ab3780b168e17634be7b4ee"
 seen = "2026-12-20"
@@ -127,6 +139,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/yasmin_editor/6.1.4-1"]
 commit = "96ad40201aa15375ff9a8aff6f137c2f8a92cbed"
 seen = "2026-12-20"
+
+[tags."release/lyrical/yasmin_editor/6.1.5-1"]
+commit = "a42d5451aa6ca19bcf57e71ce1b04d27f54396ca"
+seen = "2026-12-24"
 
 [tags."release/lyrical/yasmin_factory/5.0.0-3"]
 commit = "ac67f9b82e798444778912666f8b1f611fa97378"
@@ -160,6 +176,10 @@ seen = "2026-12-20"
 commit = "0e61e3297bbd4576ae779b3b5f8b7d06f8e9c00c"
 seen = "2026-12-20"
 
+[tags."release/lyrical/yasmin_factory/6.1.5-1"]
+commit = "d40c577c3a53a44ea10a589bb72a3b010b10e5ab"
+seen = "2026-12-24"
+
 [tags."release/lyrical/yasmin_msgs/5.0.0-3"]
 commit = "f421e43e9a17224732df943b998eca20060deb17"
 seen = "2026-12-20"
@@ -191,6 +211,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/yasmin_msgs/6.1.4-1"]
 commit = "95f737a5022005652ed03afed45dea27af0679f4"
 seen = "2026-12-20"
+
+[tags."release/lyrical/yasmin_msgs/6.1.5-1"]
+commit = "2560b37325d024313a0a9cfea3d7eaaa55eb471d"
+seen = "2026-12-24"
 
 [tags."release/lyrical/yasmin_pcl/5.0.0-3"]
 commit = "4faabb670812e8db2462f10d845576c70759f92b"
@@ -224,6 +248,10 @@ seen = "2026-12-20"
 commit = "0c4a803f69bffdee8b670aeef7f37c2650dca8b9"
 seen = "2026-12-20"
 
+[tags."release/lyrical/yasmin_pcl/6.1.5-1"]
+commit = "4fb312df0ba462c68ab87f3fc0be2c629d24716d"
+seen = "2026-12-24"
+
 [tags."release/lyrical/yasmin_plugins_manager/5.0.0-3"]
 commit = "06a8747cd2098e33daad5e19b1bdeb22a81dc106"
 seen = "2026-12-20"
@@ -255,6 +283,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/yasmin_plugins_manager/6.1.4-1"]
 commit = "2ad5629a7dc866eb38e66252283d10420867c036"
 seen = "2026-12-20"
+
+[tags."release/lyrical/yasmin_plugins_manager/6.1.5-1"]
+commit = "9472d23f29f02f52d067c9990584f09c81a8a31d"
+seen = "2026-12-24"
 
 [tags."release/lyrical/yasmin_ros/5.0.0-3"]
 commit = "53c96d350066d29c6e744c9d16b500c5a228bc2e"
@@ -288,6 +320,10 @@ seen = "2026-12-20"
 commit = "552dccef35bf95dd0740f286390c3428055de2df"
 seen = "2026-12-20"
 
+[tags."release/lyrical/yasmin_ros/6.1.5-1"]
+commit = "0ef0a417923d1cd0df6d91223c3d1691dfd4a6c7"
+seen = "2026-12-24"
+
 [tags."release/lyrical/yasmin_viewer/5.0.0-3"]
 commit = "7652e2b828060c526850fa58145ab52b8416b0d1"
 seen = "2026-12-20"
@@ -319,3 +355,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/yasmin_viewer/6.1.4-1"]
 commit = "5101c826f8dc49855b0245e34704faaf8cc22991"
 seen = "2026-12-20"
+
+[tags."release/lyrical/yasmin_viewer/6.1.5-1"]
+commit = "7a55e5e2da176dd0e2f0875d612f84406aec7a28"
+seen = "2026-12-24"

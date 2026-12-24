@@ -244,6 +244,10 @@ seen = "2026-12-20"
 commit = "777d7e77fd35ce4fdbc0d222f316824e08950ae6"
 seen = "2026-12-20"
 
+[tags."release/rolling/rmw_implementation/3.2.5-1"]
+commit = "1035e0219d7411796faa3000e8dc8a6487275cb8"
+seen = "2026-12-24"
+
 [tags."release/rolling/test_rmw_implementation/2.0.0-1"]
 commit = "4ef70e426ec71436c897832dee1ad884841f2288"
 seen = "2026-12-20"

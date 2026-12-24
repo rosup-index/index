@@ -272,6 +272,10 @@ seen = "2026-12-20"
 commit = "e765bdd013b184fa2d27faf3b4f3f143003d00bd"
 seen = "2026-12-20"
 
+[tags."release/rolling/common_interfaces/5.12.0-1"]
+commit = "588d3b0bf19b8b4b652da3a928a9dc5176aecdde"
+seen = "2026-12-24"
+
 [tags."release/rolling/common_interfaces/5.2.0-1"]
 commit = "7c3b57f01a7610b068afc67bf835f5d5c2025fd4"
 seen = "2026-12-20"
@@ -479,6 +483,10 @@ seen = "2026-12-20"
 [tags."release/rolling/diagnostic_msgs/5.11.0-1"]
 commit = "3e2139d7e6ed69539f63905169d98d460d096d9d"
 seen = "2026-12-20"
+
+[tags."release/rolling/diagnostic_msgs/5.12.0-1"]
+commit = "da74e456be070af5cff2e8fb1a54f23698de49ce"
+seen = "2026-12-24"
 
 [tags."release/rolling/diagnostic_msgs/5.2.0-1"]
 commit = "82dc79598a77af99f1a9b25d8683a5b9e3faf626"
@@ -688,6 +696,10 @@ seen = "2026-12-20"
 commit = "b61b1a2550c9f9d9967bb24ec95003d034b6ef04"
 seen = "2026-12-20"
 
+[tags."release/rolling/geometry_msgs/5.12.0-1"]
+commit = "db157cbf1e4113475d9a9783a19ff4249866de06"
+seen = "2026-12-24"
+
 [tags."release/rolling/geometry_msgs/5.2.0-1"]
 commit = "af83a871740cb9094dbbe73ddae7bb41efd934b8"
 seen = "2026-12-20"
@@ -895,6 +907,10 @@ seen = "2026-12-20"
 [tags."release/rolling/nav_msgs/5.11.0-1"]
 commit = "8f8d69873ad046a5eb239486337b8764202dcc90"
 seen = "2026-12-20"
+
+[tags."release/rolling/nav_msgs/5.12.0-1"]
+commit = "0f534a076cc28f79ab946fb41c7d6f1a4fc484b0"
+seen = "2026-12-24"
 
 [tags."release/rolling/nav_msgs/5.2.0-1"]
 commit = "9bc1fc7c9045f184b370bef31cc1e6bb11df3beb"
@@ -1104,6 +1120,10 @@ seen = "2026-12-20"
 commit = "9dad53fcd4fcfeacd871c1d7a19ea74c14b9688b"
 seen = "2026-12-20"
 
+[tags."release/rolling/sensor_msgs/5.12.0-1"]
+commit = "6c9a48e8b492c0ff907e9354863498b24b4ad968"
+seen = "2026-12-24"
+
 [tags."release/rolling/sensor_msgs/5.2.0-1"]
 commit = "761adf2e80260723251d1db63200573ce16b3556"
 seen = "2026-12-20"
@@ -1303,6 +1323,10 @@ seen = "2026-12-20"
 [tags."release/rolling/sensor_msgs_py/5.11.0-1"]
 commit = "485afdc642c2251ef6f9adeb11e26f6cccb5a3d9"
 seen = "2026-12-20"
+
+[tags."release/rolling/sensor_msgs_py/5.12.0-1"]
+commit = "b12c6593aa1002998b513a4a0740d1a4e3f59dfb"
+seen = "2026-12-24"
 
 [tags."release/rolling/sensor_msgs_py/5.2.0-1"]
 commit = "0852ceb56e8307a31dd5e1abf673921e6eb50522"
@@ -1512,6 +1536,10 @@ seen = "2026-12-20"
 commit = "02c0d513f1e745ad67be10c69ea5b78d9798b9f4"
 seen = "2026-12-20"
 
+[tags."release/rolling/shape_msgs/5.12.0-1"]
+commit = "8967a4920fed1b7280076ac75b842972ee95a4b4"
+seen = "2026-12-24"
+
 [tags."release/rolling/shape_msgs/5.2.0-1"]
 commit = "e3f2d4cf7886a564dc41124b20e9a0a481c21ce9"
 seen = "2026-12-20"
@@ -1719,6 +1747,10 @@ seen = "2026-12-20"
 [tags."release/rolling/std_msgs/5.11.0-1"]
 commit = "7168b4769c2836ea9f1b03357cccbfe55b8b94fc"
 seen = "2026-12-20"
+
+[tags."release/rolling/std_msgs/5.12.0-1"]
+commit = "36aaef2155735fb1dca325eeaac8c926f5082806"
+seen = "2026-12-24"
 
 [tags."release/rolling/std_msgs/5.2.0-1"]
 commit = "87f641adf07dbb5757a41dd00d3dc567ff5a91c6"
@@ -1928,6 +1960,10 @@ seen = "2026-12-20"
 commit = "c700f4f156e3cd2921c81136badc869d42a09259"
 seen = "2026-12-20"
 
+[tags."release/rolling/std_srvs/5.12.0-1"]
+commit = "6d165cfabba06b658150737e4ea2ce66a7240016"
+seen = "2026-12-24"
+
 [tags."release/rolling/std_srvs/5.2.0-1"]
 commit = "bc736fbc04f0eb0cee035d05415fab2cd6f2cff8"
 seen = "2026-12-20"
@@ -2135,6 +2171,10 @@ seen = "2026-12-20"
 [tags."release/rolling/stereo_msgs/5.11.0-1"]
 commit = "16eed5ea5370087b04b78b80ba8b76183ce2931e"
 seen = "2026-12-20"
+
+[tags."release/rolling/stereo_msgs/5.12.0-1"]
+commit = "dc895f1632e93f990798f4d1557dc30ff7d3cca6"
+seen = "2026-12-24"
 
 [tags."release/rolling/stereo_msgs/5.2.0-1"]
 commit = "300184682e07d5e0cb7c083bc3db6734047b0913"
@@ -2344,6 +2384,10 @@ seen = "2026-12-20"
 commit = "de598a5d6cfd090c5e487d3dafa4c0aff2950b42"
 seen = "2026-12-20"
 
+[tags."release/rolling/trajectory_msgs/5.12.0-1"]
+commit = "81d11663dcb6c245788ff1b168d033cfb3b39238"
+seen = "2026-12-24"
+
 [tags."release/rolling/trajectory_msgs/5.2.0-1"]
 commit = "69a4fce771fc45b9e689be0460b4be96fcc5e141"
 seen = "2026-12-20"
@@ -2551,6 +2595,10 @@ seen = "2026-12-20"
 [tags."release/rolling/visualization_msgs/5.11.0-1"]
 commit = "bd415778cdcae804f894ae5bb408b1f724509e0d"
 seen = "2026-12-20"
+
+[tags."release/rolling/visualization_msgs/5.12.0-1"]
+commit = "59831aeaac6ce5396d70b34b5c06a17b13341a18"
+seen = "2026-12-24"
 
 [tags."release/rolling/visualization_msgs/5.2.0-1"]
 commit = "2eebff32364448f47ea6676aef939ade0b521d57"

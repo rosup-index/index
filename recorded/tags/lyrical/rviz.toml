@@ -36,6 +36,10 @@ seen = "2026-12-20"
 commit = "2f3faee31dcebf82f83802a19f7ddc8ec42f2ec9"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rviz2/15.3.3-1"]
+commit = "e1489a5e0da0ab809ffd06bba9f7bbdd9d481d5f"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rviz_common/15.2.2-3"]
 commit = "c7ad27a1fb4304531bec82a82af26d0794f4132b"
 seen = "2026-12-20"
@@ -71,6 +75,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rviz_common/15.3.2-1"]
 commit = "06cf87519707b58b8de76b738b9567c592cb5c31"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_common/15.3.3-1"]
+commit = "d30d4c5c924a397f708f0ea769eac71362fd3e30"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rviz_default_plugins/15.2.2-3"]
 commit = "d4101dc10f38e07ae447286e60a05f0426c7f856"
@@ -108,6 +116,10 @@ seen = "2026-12-20"
 commit = "ffda22e612b4def8d846bb91867f1fa33d8793e4"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rviz_default_plugins/15.3.3-1"]
+commit = "ccf1065647489d33f8b13fb455349aee5e762f2d"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rviz_ogre_vendor/15.2.2-3"]
 commit = "f84ac9655dafc61cc0fd411d1052eb1b6395be13"
 seen = "2026-12-20"
@@ -143,6 +155,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rviz_ogre_vendor/15.3.2-1"]
 commit = "3ddf792c3e90b9758b6301f8bb4cbe3e51a65541"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_ogre_vendor/15.3.3-1"]
+commit = "58a7c7be870a21831a21c2c16a1bea753b63eac3"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rviz_rendering/15.2.2-3"]
 commit = "e3e0c1c049c4b7fef519fc4852af2e8a4143730e"
@@ -180,6 +196,10 @@ seen = "2026-12-20"
 commit = "ea855b4aa9dbd1d9206d018c9dd38183d5f5495e"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rviz_rendering/15.3.3-1"]
+commit = "c355d3f220b32f5f8f6c521ea5863d77328e5563"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rviz_rendering_tests/15.2.2-3"]
 commit = "bd1208e74f273bd3a75c4f74bc8242e49096ab15"
 seen = "2026-12-20"
@@ -216,6 +236,10 @@ seen = "2026-12-20"
 commit = "2963403abd199ccf1b09ad6b06da141c8a2a871c"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rviz_rendering_tests/15.3.3-1"]
+commit = "12bcad087978e5ab4b13532bf4e92c0ad25ff5da"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rviz_visual_testing_framework/15.2.2-3"]
 commit = "f5a0703ffa3b1e193e05ba12ad96b78f46035b51"
 seen = "2026-12-20"
@@ -251,3 +275,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/rviz_visual_testing_framework/15.3.2-1"]
 commit = "2c987c8192ab919ab0e8e6906da324e82a8ce202"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rviz_visual_testing_framework/15.3.3-1"]
+commit = "91511bfb1d2766444ad3e64052dd7f734d34e3d1"
+seen = "2026-12-24"

@@ -120,6 +120,10 @@ seen = "2026-12-20"
 commit = "a208b85c3ff07f5ecdb0ab38e2300477e760e793"
 seen = "2026-12-20"
 
+[tags."release/rolling/rclpy/11.1.1-1"]
+commit = "72bc57485a0c244fb0d7b569f133b3e27186b3c4"
+seen = "2026-12-24"
+
 [tags."release/rolling/rclpy/2.0.0-1"]
 commit = "b71b8fd71db79e0b261b829f717ebbb3d44e3b54"
 seen = "2026-12-20"

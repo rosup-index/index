@@ -16,6 +16,10 @@ seen = "2026-12-20"
 commit = "7de7c78b61610076b31cd6837335d29e901eaf60"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rcl/10.4.7-1"]
+commit = "fc9fa7142345b370d47092d771f9598471164de1"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rcl_action/10.4.3-3"]
 commit = "0ad59551c0a0fd9611b7f3c102ab5467488843a2"
 seen = "2026-12-20"
@@ -31,6 +35,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rcl_action/10.4.6-1"]
 commit = "1f193a315358d6bf5a9db4b47801b10474123d87"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_action/10.4.7-1"]
+commit = "32275e1b4171be60abbc49334e53287a0b6d4d32"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rcl_lifecycle/10.4.3-3"]
 commit = "c064a080b50afa34d3336e050ae27e696dc5295d"
@@ -48,6 +56,10 @@ seen = "2026-12-20"
 commit = "82ae346d17d9e02fd7efeadb0a88980dd02c9c7d"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rcl_lifecycle/10.4.7-1"]
+commit = "f349327a0e87a5ce921eed4506ce12f0aad60e26"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rcl_yaml_param_parser/10.4.3-3"]
 commit = "f96677d0ac785a14673251ce51201597ec91483f"
 seen = "2026-12-20"
@@ -63,3 +75,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/rcl_yaml_param_parser/10.4.6-1"]
 commit = "f3091797362e977eefe2e11a651645e2661f5162"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rcl_yaml_param_parser/10.4.7-1"]
+commit = "0c5c2d500ae24d4f048637ccc66028e9e7d02f7f"
+seen = "2026-12-24"

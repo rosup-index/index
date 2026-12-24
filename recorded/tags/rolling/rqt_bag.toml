@@ -140,6 +140,10 @@ seen = "2026-12-20"
 commit = "52cfe29fdb9b1858af9a5f92076e5505b0d558dd"
 seen = "2026-12-20"
 
+[tags."release/rolling/rqt_bag/2.4.0-1"]
+commit = "02a2fe1bb0f52a4ddb42bfed25c44df42aa07067"
+seen = "2026-12-24"
+
 [tags."release/rolling/rqt_bag_plugins/1.0.0-1"]
 commit = "bcf7b5f25a9ffb5a081a46b02e1d4f7679a45ba0"
 seen = "2026-12-20"
@@ -279,3 +283,7 @@ seen = "2026-12-20"
 [tags."release/rolling/rqt_bag_plugins/2.3.7-1"]
 commit = "6de35ebac5d6fdc7c14c508a28e491ce8dced4b1"
 seen = "2026-12-20"
+
+[tags."release/rolling/rqt_bag_plugins/2.4.0-1"]
+commit = "2beb4105c25743bb62c886936783e0ccf328b642"
+seen = "2026-12-24"

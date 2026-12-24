@@ -204,6 +204,10 @@ seen = "2026-12-20"
 commit = "ca8167414dd51e9d6dfe0bb98b2384253038a6bf"
 seen = "2026-12-20"
 
+[tags."release/rolling/rosidl_typesupport_fastrtps_c/3.10.4-1"]
+commit = "0a4c3211f15ad3c0bc64e521775d1809894d66dd"
+seen = "2026-12-24"
+
 [tags."release/rolling/rosidl_typesupport_fastrtps_c/3.2.0-1"]
 commit = "e6234205e90a863cad32e5b800afdfb82b784f91"
 seen = "2026-12-20"
@@ -367,6 +371,10 @@ seen = "2026-12-20"
 [tags."release/rolling/rosidl_typesupport_fastrtps_cpp/3.10.3-1"]
 commit = "e39b085eb309c57c3b93e9e775c2ac68fab6cc4f"
 seen = "2026-12-20"
+
+[tags."release/rolling/rosidl_typesupport_fastrtps_cpp/3.10.4-1"]
+commit = "d9446ed4aaa8f5f04fdbe88c49bfd6db075a192f"
+seen = "2026-12-24"
 
 [tags."release/rolling/rosidl_typesupport_fastrtps_cpp/3.2.0-1"]
 commit = "13ef9899f52ace871498d9cc58b75acace34c329"

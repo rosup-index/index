@@ -16,6 +16,10 @@ seen = "2026-12-20"
 commit = "93ae0c1706e99a49b1d618b37ab5e5a13e81f59f"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosidl_adapter/5.2.4-1"]
+commit = "0dc94a31b1786daed1b3598b3fc2bde766f356b8"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosidl_buffer/5.2.0-3"]
 commit = "8f453c5422342a8af871d16bfa6e9651930004a9"
 seen = "2026-12-20"
@@ -31,6 +35,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosidl_buffer/5.2.3-1"]
 commit = "ce05f8c8149e65cbf311a977ff11200355a9b84c"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosidl_buffer/5.2.4-1"]
+commit = "99f30a79b89571cd436da7c0c8ea316e7b2e02f0"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosidl_buffer_backend/5.2.0-3"]
 commit = "fdc0aa3cdcc471d1b5c35ecc80c553c14aeec03e"
@@ -48,6 +56,10 @@ seen = "2026-12-20"
 commit = "10f8d45e49985ae2e7713ed0c4199fb64155f5c8"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosidl_buffer_backend/5.2.4-1"]
+commit = "16adec859bfd7387fc268350cab44d8fdfbcfe4e"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosidl_buffer_backend_registry/5.2.0-3"]
 commit = "a6f409a6ada8a23a335ce1fd9c897ec3d067a721"
 seen = "2026-12-20"
@@ -63,6 +75,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosidl_buffer_backend_registry/5.2.3-1"]
 commit = "5e8a9d994bd41d4a76e38535b66e384ace65a5d0"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosidl_buffer_backend_registry/5.2.4-1"]
+commit = "06172c20bb0dc1df81b679cac7b6e20be58f2214"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosidl_buffer_py/5.2.0-3"]
 commit = "70581e907c8a32d977b723d158563403afc9ea1e"
@@ -80,6 +96,10 @@ seen = "2026-12-20"
 commit = "a77725d08399a1724c40947abafb652c8dd8ff3a"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosidl_buffer_py/5.2.4-1"]
+commit = "80e29681d475c5a64cf9f38ddebbcae2598dade8"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosidl_cli/5.2.0-3"]
 commit = "63e7eeeb672fbe90efaa21d4f189d1e67b46648f"
 seen = "2026-12-20"
@@ -95,6 +115,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosidl_cli/5.2.3-1"]
 commit = "01d5067b2aaf69e406fd6a0797db9103a1c56369"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosidl_cli/5.2.4-1"]
+commit = "8c7263e231833896f3492b06e08d8d7bb0d79295"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosidl_cmake/5.2.0-3"]
 commit = "9653fc2891f1293f66b4e51d24d5c94da73c39d6"
@@ -112,6 +136,10 @@ seen = "2026-12-20"
 commit = "51a1420a9e2b5bfb8c08dbc74e845614bfb6cd74"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosidl_cmake/5.2.4-1"]
+commit = "207fcd572a12d961da20163980bbdb156a04ef7c"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosidl_generator_c/5.2.0-3"]
 commit = "1b3d1818ff4f5973b60a71b2dc9643a3f1398264"
 seen = "2026-12-20"
@@ -127,6 +155,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosidl_generator_c/5.2.3-1"]
 commit = "38b8fce5bb9785dbbbb67193d5ebebb31a0c9de0"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosidl_generator_c/5.2.4-1"]
+commit = "af5a3c59204a65bdbf1692550efe42faac2b5159"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosidl_generator_cpp/5.2.0-3"]
 commit = "f9d7980346f892bbc38809e8d11d0826b12e1400"
@@ -144,6 +176,10 @@ seen = "2026-12-20"
 commit = "a11b60e4a415d3cbb1f77401893f2e19aff8c748"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosidl_generator_cpp/5.2.4-1"]
+commit = "5ce05fe23a619f5eb5c57e4eafaf9d9979cf4d12"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosidl_generator_type_description/5.2.0-3"]
 commit = "9bf5df9e9671789b8fc286c51a3e8e159186bd99"
 seen = "2026-12-20"
@@ -159,6 +195,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosidl_generator_type_description/5.2.3-1"]
 commit = "4204406c333f930e80934ef3ccc7d08c5dcaa000"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosidl_generator_type_description/5.2.4-1"]
+commit = "43a5f04204be9b5ae61345e00983b991ec3508c8"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosidl_parser/5.2.0-3"]
 commit = "6d10d0b9b6059b68f46f65a4bf0e15cb7972997a"
@@ -176,6 +216,10 @@ seen = "2026-12-20"
 commit = "9f3d733f74decc28a482d36d6724be9ab8ce6b1d"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosidl_parser/5.2.4-1"]
+commit = "7b5c3fb14ebbf444ec21ff7ad97efd5f1883a787"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosidl_pycommon/5.2.0-3"]
 commit = "105de5cae778a5850b8208bc684ac46b7f1f2f62"
 seen = "2026-12-20"
@@ -191,6 +235,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosidl_pycommon/5.2.3-1"]
 commit = "a8fd8d4fa5bcff9750604e822cc2bce2d19bc153"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosidl_pycommon/5.2.4-1"]
+commit = "b4b14e9bf65a2352af2b25247076669add222af7"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosidl_runtime_c/5.2.0-3"]
 commit = "90e668c045800e1b450fe96169e75c4e7badd9ba"
@@ -208,6 +256,10 @@ seen = "2026-12-20"
 commit = "43184902632d300e7b81db8a06f2811b932b05e5"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosidl_runtime_c/5.2.4-1"]
+commit = "fd91536cdfe926e9199a2bbf4a06d7386a0cbf65"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosidl_runtime_cpp/5.2.0-3"]
 commit = "3122299bc7ad32f55cf27a5702026a36d6134a1c"
 seen = "2026-12-20"
@@ -223,6 +275,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosidl_runtime_cpp/5.2.3-1"]
 commit = "7c8dbe2f4775891a446067315521b10e5a1dc6a0"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosidl_runtime_cpp/5.2.4-1"]
+commit = "9f985cc4f0128e59a1712d314c02c4202956a761"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosidl_typesupport_interface/5.2.0-3"]
 commit = "02819387432d3db96961161a532ee7b554c8e859"
@@ -240,6 +296,10 @@ seen = "2026-12-20"
 commit = "f7e989ec3f65ad0054aea2a3a5846fdcef528134"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosidl_typesupport_interface/5.2.4-1"]
+commit = "d3d31cd9cea3b22604907e8c66519ef78c4b22ad"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosidl_typesupport_introspection_c/5.2.0-3"]
 commit = "70c07e3e0be8820aad10a59334a6ce42148c87e6"
 seen = "2026-12-20"
@@ -256,6 +316,10 @@ seen = "2026-12-20"
 commit = "b7004f9d9ede1e9c9b083a99980e9865fe495386"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosidl_typesupport_introspection_c/5.2.4-1"]
+commit = "3dd1e35bf88008d7efeae244da84e2565d8a08ec"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosidl_typesupport_introspection_cpp/5.2.0-3"]
 commit = "e8852964f1748922872d15e4e623f24609795643"
 seen = "2026-12-20"
@@ -271,3 +335,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosidl_typesupport_introspection_cpp/5.2.3-1"]
 commit = "c936f96a1dfb7bd1786fa5f45959c0d7f5fe686a"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosidl_typesupport_introspection_cpp/5.2.4-1"]
+commit = "99e826e2af006d89cadc0101814c4c953569c485"
+seen = "2026-12-24"

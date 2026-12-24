@@ -140,6 +140,10 @@ seen = "2026-12-20"
 commit = "6156ea15be674989d331fb5a299d2c55dc704be3"
 seen = "2026-12-20"
 
+[tags."release/rolling/rqt/2.1.0-1"]
+commit = "80bf1d55ffadea94c34a8d12b5b6de12706ce7fc"
+seen = "2026-12-24"
+
 [tags."release/rolling/rqt_gui/1.0.6-2"]
 commit = "39bb87a09e455264a976df565467cec91aa593a8"
 seen = "2026-12-20"
@@ -279,6 +283,10 @@ seen = "2026-12-20"
 [tags."release/rolling/rqt_gui/2.0.5-1"]
 commit = "8c040553e8325b0b19266dfc45223a513dc63f43"
 seen = "2026-12-20"
+
+[tags."release/rolling/rqt_gui/2.1.0-1"]
+commit = "b9c07321f3a72a5150cf372682df9289e276ae69"
+seen = "2026-12-24"
 
 [tags."release/rolling/rqt_gui_cpp/1.0.6-2"]
 commit = "2b2eda628fb0198ec2b955f4b1d19a6ebe4cf51e"
@@ -420,6 +428,10 @@ seen = "2026-12-20"
 commit = "ccd937488035d9ed4854dc3d241883cfef5c18a1"
 seen = "2026-12-20"
 
+[tags."release/rolling/rqt_gui_cpp/2.1.0-1"]
+commit = "cf0ef9c0bf508da265996bfa32b9f16aafb79af2"
+seen = "2026-12-24"
+
 [tags."release/rolling/rqt_gui_py/1.0.6-2"]
 commit = "536d0e05e47cab9389bfc46c556d841d1fe03dc0"
 seen = "2026-12-20"
@@ -560,6 +572,10 @@ seen = "2026-12-20"
 commit = "f90a3dc79451062598e9218941af77de61b2d8d4"
 seen = "2026-12-20"
 
+[tags."release/rolling/rqt_gui_py/2.1.0-1"]
+commit = "a2c4915658b71d9b4a7b5af6b66eee2936767866"
+seen = "2026-12-24"
+
 [tags."release/rolling/rqt_py_common/1.0.6-2"]
 commit = "5e9a0bc968fabc3fadd13bf922c53f16efdb476d"
 seen = "2026-12-20"
@@ -699,3 +715,7 @@ seen = "2026-12-20"
 [tags."release/rolling/rqt_py_common/2.0.5-1"]
 commit = "aa94f64521db58ca77e81ce6532079061ca89dac"
 seen = "2026-12-20"
+
+[tags."release/rolling/rqt_py_common/2.1.0-1"]
+commit = "9d115c059ce58fcfa0618917ef9ddbcd8097fc5f"
+seen = "2026-12-24"

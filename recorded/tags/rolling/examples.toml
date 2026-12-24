@@ -124,6 +124,10 @@ seen = "2026-12-20"
 commit = "deba0cae62a73deee6f25d606fcef67e21c34e0f"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclcpp_async_client/0.23.0-1"]
+commit = "e66afe7dcde4c853722509e6f49c6bafd3a18c5d"
+seen = "2026-12-24"
+
 [tags."release/rolling/examples_rclcpp_cbg_executor/0.10.3-1"]
 commit = "b8e0d2df18432dc789587e6cbe9b5f4035403162"
 seen = "2026-12-20"
@@ -267,6 +271,14 @@ seen = "2026-12-20"
 [tags."release/rolling/examples_rclcpp_cbg_executor/0.22.1-1"]
 commit = "bb410ebe60f1ff50e408dc3f4c77ebbbcabe9907"
 seen = "2026-12-20"
+
+[tags."release/rolling/examples_rclcpp_cbg_executor/0.23.0-1"]
+commit = "112576f37bb0679c72e44146492a905fda20f42c"
+seen = "2026-12-24"
+
+[tags."release/rolling/examples_rclcpp_deferred_service/0.23.0-1"]
+commit = "850ea340a3cb9b61789651d36f999ec96f737565"
+seen = "2026-12-24"
 
 [tags."release/rolling/examples_rclcpp_minimal_action_client/0.10.0-1"]
 commit = "695c3e770cf02592f68f2dc91204e240d195c39b"
@@ -423,6 +435,10 @@ seen = "2026-12-20"
 [tags."release/rolling/examples_rclcpp_minimal_action_client/0.22.1-1"]
 commit = "9ff43b75d2d3cd4066636522b4ee22d89854166e"
 seen = "2026-12-20"
+
+[tags."release/rolling/examples_rclcpp_minimal_action_client/0.23.0-1"]
+commit = "ba63c26684506c58588d9504ff16bd833ccce69b"
+seen = "2026-12-24"
 
 [tags."release/rolling/examples_rclcpp_minimal_action_client/0.9.2-2"]
 commit = "85ac6dc6c3c6e49f15c5484215f828e2be705188"
@@ -584,6 +600,10 @@ seen = "2026-12-20"
 commit = "4672d5757d38852a2f191f55fc54d54aa9c8f738"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclcpp_minimal_action_server/0.23.0-1"]
+commit = "124d0517cf3d8237d97ee260f0b0067e7c7c6580"
+seen = "2026-12-24"
+
 [tags."release/rolling/examples_rclcpp_minimal_action_server/0.9.2-2"]
 commit = "504b67f66f18f70d391e007e120ef7417a06921f"
 seen = "2026-12-20"
@@ -743,6 +763,10 @@ seen = "2026-12-20"
 [tags."release/rolling/examples_rclcpp_minimal_client/0.22.1-1"]
 commit = "8ce5df2cae137fc330bcfbb0c0aa9f9d891ad2a0"
 seen = "2026-12-20"
+
+[tags."release/rolling/examples_rclcpp_minimal_client/0.23.0-1"]
+commit = "3b2dc8b1cbedc2c47422fcf6e3ff252bbad0ecc7"
+seen = "2026-12-24"
 
 [tags."release/rolling/examples_rclcpp_minimal_client/0.9.2-2"]
 commit = "6d0dac5b885ec71d49d2326690ef13d9798204b6"
@@ -904,6 +928,10 @@ seen = "2026-12-20"
 commit = "d53e136b6e58b621059f8652bed737fabca47f1c"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclcpp_minimal_composition/0.23.0-1"]
+commit = "b7c6e855573677ee863e331aeda88d240c3684c2"
+seen = "2026-12-24"
+
 [tags."release/rolling/examples_rclcpp_minimal_composition/0.9.2-2"]
 commit = "82c986b6e2650442faa8dc2e87fa372b1ae0b6b6"
 seen = "2026-12-20"
@@ -1063,6 +1091,10 @@ seen = "2026-12-20"
 [tags."release/rolling/examples_rclcpp_minimal_publisher/0.22.1-1"]
 commit = "01d0d318645918bcdd76d1c4869c7961e6c3b552"
 seen = "2026-12-20"
+
+[tags."release/rolling/examples_rclcpp_minimal_publisher/0.23.0-1"]
+commit = "d7766e6c6bcec9649b57483e206a4c3f78f5d13a"
+seen = "2026-12-24"
 
 [tags."release/rolling/examples_rclcpp_minimal_publisher/0.9.2-2"]
 commit = "a9a24bac44618be07409d61529e29d963188a036"
@@ -1224,6 +1256,10 @@ seen = "2026-12-20"
 commit = "96cc0fff971bc2968d6cd682bc2203d3c3f60320"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclcpp_minimal_service/0.23.0-1"]
+commit = "e78cf48f59c53ea7a13d3c6058ef672d81c51a1e"
+seen = "2026-12-24"
+
 [tags."release/rolling/examples_rclcpp_minimal_service/0.9.2-2"]
 commit = "9b9a9e0139a61869abf6b9787a9690121265d8ca"
 seen = "2026-12-20"
@@ -1383,6 +1419,10 @@ seen = "2026-12-20"
 [tags."release/rolling/examples_rclcpp_minimal_subscriber/0.22.1-1"]
 commit = "512021f08dc54eb8da0101640fd43621198acf4c"
 seen = "2026-12-20"
+
+[tags."release/rolling/examples_rclcpp_minimal_subscriber/0.23.0-1"]
+commit = "0b59f74e92e4dc6b0387361d1e1bf938c3c0e7bc"
+seen = "2026-12-24"
 
 [tags."release/rolling/examples_rclcpp_minimal_subscriber/0.9.2-2"]
 commit = "5cc53342881a473b78d5b11e8411a4005f60faa4"
@@ -1544,6 +1584,10 @@ seen = "2026-12-20"
 commit = "4de66d684540016a5161b2717b3fef71ed2dfce4"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclcpp_minimal_timer/0.23.0-1"]
+commit = "ffa7bf9bfff4da13b15b21798220fd918bc419ec"
+seen = "2026-12-24"
+
 [tags."release/rolling/examples_rclcpp_minimal_timer/0.9.2-2"]
 commit = "96231a34a8ac71dcd29da68ad66889dc4f7564fc"
 seen = "2026-12-20"
@@ -1704,6 +1748,10 @@ seen = "2026-12-20"
 commit = "a2e4537f3c1608fa428021fcca444719c9b57117"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclcpp_multithreaded_executor/0.23.0-1"]
+commit = "0971d65e9ea0f38630d266594df00e31ecb6ad37"
+seen = "2026-12-24"
+
 [tags."release/rolling/examples_rclcpp_multithreaded_executor/0.9.2-2"]
 commit = "caf9e9cfcc3148a2fb27092f2a96fa65adf01625"
 seen = "2026-12-20"
@@ -1835,6 +1883,10 @@ seen = "2026-12-20"
 [tags."release/rolling/examples_rclcpp_wait_set/0.22.1-1"]
 commit = "2923cd769ed9552da7fbbf1014eb3b38c2469ac2"
 seen = "2026-12-20"
+
+[tags."release/rolling/examples_rclcpp_wait_set/0.23.0-1"]
+commit = "b864157b30413e5cc5557ca3b9b0bca9ed5cd354"
+seen = "2026-12-24"
 
 [tags."release/rolling/examples_rclpy_executors/0.10.0-1"]
 commit = "34dcaa670c69181235d07aeed3220c555c3e118a"
@@ -1991,6 +2043,10 @@ seen = "2026-12-20"
 [tags."release/rolling/examples_rclpy_executors/0.22.1-1"]
 commit = "b17bf5729835fe76603cfa404572b15e37b68af3"
 seen = "2026-12-20"
+
+[tags."release/rolling/examples_rclpy_executors/0.23.0-1"]
+commit = "a5e72dba4a1522c7770bb4f9e583ab0176cbf98e"
+seen = "2026-12-24"
 
 [tags."release/rolling/examples_rclpy_executors/0.9.2-2"]
 commit = "28c0a4d207e18cfa318e2cfc520067c7470683ec"
@@ -2152,6 +2208,10 @@ seen = "2026-12-20"
 commit = "2ea85f32413808df2a6bed57b4c9b0b744615e28"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclpy_guard_conditions/0.23.0-1"]
+commit = "aa9a9ddf437b4820fd9b15f512b9f4ff0b8bf106"
+seen = "2026-12-24"
+
 [tags."release/rolling/examples_rclpy_minimal_action_client/0.10.0-1"]
 commit = "43c7dfbff40f0c739329b1ff5ed96dc914a8604f"
 seen = "2026-12-20"
@@ -2307,6 +2367,10 @@ seen = "2026-12-20"
 [tags."release/rolling/examples_rclpy_minimal_action_client/0.22.1-1"]
 commit = "e9a1b4652b488f9153b5e8904d12c44f7660ca73"
 seen = "2026-12-20"
+
+[tags."release/rolling/examples_rclpy_minimal_action_client/0.23.0-1"]
+commit = "6aa689fdd763d05f25787fdb82def3385d1d4ac7"
+seen = "2026-12-24"
 
 [tags."release/rolling/examples_rclpy_minimal_action_client/0.9.2-2"]
 commit = "69465c73b1063dab2643b2de316243160d1d89ff"
@@ -2468,6 +2532,10 @@ seen = "2026-12-20"
 commit = "7b1efb8114e06b617e7c404f6185877f02644765"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclpy_minimal_action_server/0.23.0-1"]
+commit = "3926a47897f48932efafc52cb36c7dc536be0e1f"
+seen = "2026-12-24"
+
 [tags."release/rolling/examples_rclpy_minimal_action_server/0.9.2-2"]
 commit = "a9d07cb05ea76f0f32b567a61a56a222a1970cf2"
 seen = "2026-12-20"
@@ -2627,6 +2695,10 @@ seen = "2026-12-20"
 [tags."release/rolling/examples_rclpy_minimal_client/0.22.1-1"]
 commit = "ff6b8c2a1e30dcf065c3fd363ab711cef95ddcec"
 seen = "2026-12-20"
+
+[tags."release/rolling/examples_rclpy_minimal_client/0.23.0-1"]
+commit = "90aceadd717333c0f59392bf6fb7c5254b367517"
+seen = "2026-12-24"
 
 [tags."release/rolling/examples_rclpy_minimal_client/0.9.2-2"]
 commit = "c7243203a93ef6610a592c00b01854090b20dd80"
@@ -2788,6 +2860,10 @@ seen = "2026-12-20"
 commit = "5198e4d180bf93816b431a8a128f2d8c541ff8dd"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclpy_minimal_publisher/0.23.0-1"]
+commit = "6cec7d4fae926f02e5ca7bdb60761975685a0c94"
+seen = "2026-12-24"
+
 [tags."release/rolling/examples_rclpy_minimal_publisher/0.9.2-2"]
 commit = "0f292d2407a5b3115cce0bbd3b8be8be4965340e"
 seen = "2026-12-20"
@@ -2947,6 +3023,10 @@ seen = "2026-12-20"
 [tags."release/rolling/examples_rclpy_minimal_service/0.22.1-1"]
 commit = "8603c493924118df0bbc1481dc8449bb5bf22242"
 seen = "2026-12-20"
+
+[tags."release/rolling/examples_rclpy_minimal_service/0.23.0-1"]
+commit = "a787ddd8012ae7748f84b5a7b34a84c07793b068"
+seen = "2026-12-24"
 
 [tags."release/rolling/examples_rclpy_minimal_service/0.9.2-2"]
 commit = "d9b5c3a1cf4c25242468f17b6e965b4531fcca8f"
@@ -3108,6 +3188,10 @@ seen = "2026-12-20"
 commit = "da9b8dc585e93056721811de667ce3f7891944f6"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclpy_minimal_subscriber/0.23.0-1"]
+commit = "ff83a207c12c73e0947667146373762da5334619"
+seen = "2026-12-24"
+
 [tags."release/rolling/examples_rclpy_minimal_subscriber/0.9.2-2"]
 commit = "8e60797ec524a680d795591c8c56623ea3ecccf3"
 seen = "2026-12-20"
@@ -3256,6 +3340,10 @@ seen = "2026-12-20"
 commit = "fa2a571d4037cc32faed4d9eaaaa2f7e961e818f"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_rclpy_pointcloud_publisher/0.23.0-1"]
+commit = "5d308c8a7d83c553362dfbc9de7c501449f1f4cf"
+seen = "2026-12-24"
+
 [tags."release/rolling/launch_testing_examples/0.13.0-1"]
 commit = "d1f53f75a42bd5b5250cfa6b694db346e2bc62fe"
 seen = "2026-12-20"
@@ -3379,3 +3467,7 @@ seen = "2026-12-20"
 [tags."release/rolling/launch_testing_examples/0.22.1-1"]
 commit = "f661b6e62a1a12cacc20131a04f75854afe51986"
 seen = "2026-12-20"
+
+[tags."release/rolling/launch_testing_examples/0.23.0-1"]
+commit = "e8921809d7d5ef528dd8752b2ccffc1c9988daca"
+seen = "2026-12-24"

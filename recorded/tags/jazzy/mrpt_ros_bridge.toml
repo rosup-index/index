@@ -72,6 +72,10 @@ seen = "2026-12-20"
 commit = "d3c821c6632d376d685550e7984b182c5a965fc6"
 seen = "2026-12-20"
 
+[tags."release/jazzy/mrpt_libros_bridge/4.3.1-1"]
+commit = "e1d6471e07b7ea57775226796fe0f371421994d2"
+seen = "2026-12-24"
+
 [tags."release/jazzy/rawlog2rosbag/4.2.0-1"]
 commit = "3e83c3a1453066d8fa03f4a81b845c29292e7b87"
 seen = "2026-12-20"
@@ -79,6 +83,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/rawlog2rosbag/4.3.0-1"]
 commit = "d877c4e4584d8f46ead6c80b9c01f957451d876d"
 seen = "2026-12-20"
+
+[tags."release/jazzy/rawlog2rosbag/4.3.1-1"]
+commit = "85084e9a8f524b293e1d2a88c8e6b671bc5f26c4"
+seen = "2026-12-24"
 
 [tags."release/jazzy/rosbag2rawlog/3.0.0-1"]
 commit = "5b26f370169e1dae656b878b84459c1f6a25efaf"
@@ -151,3 +159,7 @@ seen = "2026-12-20"
 [tags."release/jazzy/rosbag2rawlog/4.3.0-1"]
 commit = "048cb674151a450792fe0edc6e31ad26cecd66dc"
 seen = "2026-12-20"
+
+[tags."release/jazzy/rosbag2rawlog/4.3.1-1"]
+commit = "611943063e1c873c22c19b4015ca824eec5904ea"
+seen = "2026-12-24"

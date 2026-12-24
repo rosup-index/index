@@ -24,6 +24,10 @@ seen = "2026-12-20"
 commit = "1034f5b0d55e66997f424b8ea3ebc30cda32f718"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rqt_bag/2.2.8-1"]
+commit = "19f2c8ff26477483bc56734d90b52398490e506c"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rqt_bag_plugins/2.2.2-3"]
 commit = "19a78de9656e874cfe51521a4aeb428d9b7d4d2c"
 seen = "2026-12-20"
@@ -47,3 +51,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/rqt_bag_plugins/2.2.7-1"]
 commit = "56c3cc21bfc12d43549d99c23718b0a67cd1290f"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rqt_bag_plugins/2.2.8-1"]
+commit = "ccddcb183169b0a164b475e1e0ec08a964f6b711"
+seen = "2026-12-24"

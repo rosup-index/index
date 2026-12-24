@@ -16,6 +16,10 @@ seen = "2026-12-20"
 commit = "5106137b6da2b6a06856fce1fc29a02752446cdb"
 seen = "2026-12-20"
 
+[tags."release/lyrical/qt_dotgraph/2.11.3-1"]
+commit = "0a80fd74fb12516dbe713a5deac90d3b83dd5656"
+seen = "2026-12-24"
+
 [tags."release/lyrical/qt_gui/2.10.7-3"]
 commit = "8c9228bb3ad8d7c0ef0d8e454f1472b1e963cd4c"
 seen = "2026-12-20"
@@ -31,6 +35,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/qt_gui/2.11.2-1"]
 commit = "2b2865e28fb09352bcf12a4c541c3af09f19e653"
 seen = "2026-12-20"
+
+[tags."release/lyrical/qt_gui/2.11.3-1"]
+commit = "9ccadb4d021e617a4a39d3eaabac24522e9ed7b1"
+seen = "2026-12-24"
 
 [tags."release/lyrical/qt_gui_app/2.10.7-3"]
 commit = "956be7fb55486ce4df612df8f568ee0d7a44c1d6"
@@ -48,6 +56,10 @@ seen = "2026-12-20"
 commit = "52d44b6b48c82a7bbbf96b326b5039c5f9ebc138"
 seen = "2026-12-20"
 
+[tags."release/lyrical/qt_gui_app/2.11.3-1"]
+commit = "b69dd1f2ba15f42d029e24d794b543bf5cfca22a"
+seen = "2026-12-24"
+
 [tags."release/lyrical/qt_gui_core/2.10.7-3"]
 commit = "d6c6f65b67a57b0233a0e7192cc6af9190634b09"
 seen = "2026-12-20"
@@ -63,6 +75,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/qt_gui_core/2.11.2-1"]
 commit = "2d088c3350bf8acd5662ad5d546f9a0f1982e925"
 seen = "2026-12-20"
+
+[tags."release/lyrical/qt_gui_core/2.11.3-1"]
+commit = "b06db72c0ec4640965fd90a4fb522e8d36a1ae15"
+seen = "2026-12-24"
 
 [tags."release/lyrical/qt_gui_cpp/2.10.7-3"]
 commit = "ff6f32c515aa344666a0bde23bc35da75d51876c"
@@ -80,6 +96,10 @@ seen = "2026-12-20"
 commit = "1f3bd1cf249fb47d4c389bf504b642d8f943b57f"
 seen = "2026-12-20"
 
+[tags."release/lyrical/qt_gui_cpp/2.11.3-1"]
+commit = "69884a6e42748e2c9c07388047a1e5cfd723d5ef"
+seen = "2026-12-24"
+
 [tags."release/lyrical/qt_gui_py_common/2.10.7-3"]
 commit = "351e09ce5e6060e19345b75cce4cff35479166f9"
 seen = "2026-12-20"
@@ -95,3 +115,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/qt_gui_py_common/2.11.2-1"]
 commit = "7e80ad0b871e1d7e56e185cc6b6cdf253ee0f116"
 seen = "2026-12-20"
+
+[tags."release/lyrical/qt_gui_py_common/2.11.3-1"]
+commit = "e8ff936d2a5f01cfd8cabf888aacfff23dff9341"
+seen = "2026-12-24"

@@ -36,6 +36,10 @@ seen = "2026-12-20"
 commit = "e4a505f0829e5b554821447b507f20769c48c7e9"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rclcpp/32.0.8-1"]
+commit = "687d538ea58e4acb0aff3b0d202db1763de3e437"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rclcpp_action/31.0.3-3"]
 commit = "46a5469e2976bfb3508a98254da0ba83d28a1872"
 seen = "2026-12-20"
@@ -71,6 +75,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rclcpp_action/32.0.7-1"]
 commit = "3fe0fdd5dd3be695258a32f66a5c45cbdb679c6b"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_action/32.0.8-1"]
+commit = "63d5d987392671a7a833283745f24a4164448247"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rclcpp_components/31.0.3-3"]
 commit = "0fc6f8d190274b3a2ca0ba87c00b8c365c1951ba"
@@ -108,6 +116,10 @@ seen = "2026-12-20"
 commit = "07cf2d98c32846f60788134a3e7f80e93a25ee39"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rclcpp_components/32.0.8-1"]
+commit = "6a9beeb124fc798b646d67d67fcfd1d9d61dfa5a"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rclcpp_lifecycle/31.0.3-3"]
 commit = "415cdb709d07f642d8eb532bfc4ab147e1006dd8"
 seen = "2026-12-20"
@@ -143,3 +155,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/rclcpp_lifecycle/32.0.7-1"]
 commit = "3058e81a41c377c41487a8d98fc122a140aa878d"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rclcpp_lifecycle/32.0.8-1"]
+commit = "87d8111950c8fc438c1384ad948deb90b427a219"
+seen = "2026-12-24"

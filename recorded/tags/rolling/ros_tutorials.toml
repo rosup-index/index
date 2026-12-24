@@ -72,6 +72,10 @@ seen = "2026-12-20"
 commit = "00730ab86977044273b0e600f575b738dd93ec60"
 seen = "2026-12-20"
 
+[tags."release/rolling/turtlesim/1.11.5-1"]
+commit = "dd5a871088fd6660781db1a47eec6f05d4ef2e70"
+seen = "2026-12-24"
+
 [tags."release/rolling/turtlesim/1.2.4-2"]
 commit = "0cf6a8980e3e4139a1422ae2b05bb3e269fddd70"
 seen = "2026-12-20"
@@ -243,6 +247,10 @@ seen = "2026-12-20"
 [tags."release/rolling/turtlesim_msgs/1.11.4-1"]
 commit = "0f70ec32701a772b08a9e7e58042ac1d75febfb1"
 seen = "2026-12-20"
+
+[tags."release/rolling/turtlesim_msgs/1.11.5-1"]
+commit = "e7d832ac18f5eefe581cf26d422a8968004777f5"
+seen = "2026-12-24"
 
 [tags."release/rolling/turtlesim_msgs/1.9.2-1"]
 commit = "32803185ffaa1712359144f154fa283c7ee22ee9"

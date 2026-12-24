@@ -320,6 +320,10 @@ seen = "2026-12-20"
 commit = "5c6e286a30dd169053c76a658cc63bdc0bc1b555"
 seen = "2026-12-20"
 
+[tags."release/rolling/rmw_fastrtps_cpp/9.6.4-1"]
+commit = "159cf21bdf30666e74552951986e3f9ff2346a51"
+seen = "2026-12-24"
+
 [tags."release/rolling/rmw_fastrtps_dynamic_cpp/1.0.1-2"]
 commit = "5357da91559db4f2b388eaf4c3cfe6a860274bd8"
 seen = "2026-12-20"

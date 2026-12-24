@@ -312,6 +312,10 @@ seen = "2026-12-20"
 commit = "98b432c837590264602423389f9818bdcc5a28db"
 seen = "2026-12-20"
 
+[tags."release/rolling/examples_tf2_py/0.48.0-1"]
+commit = "62a0410643e41f2cb83a3903942ecba96c196010"
+seen = "2026-12-24"
+
 [tags."release/rolling/geometry2/0.13.4-2"]
 commit = "4483f1b19f85f86c9ed838826a60e66bb6e088f5"
 seen = "2026-12-20"
@@ -623,6 +627,10 @@ seen = "2026-12-20"
 [tags."release/rolling/geometry2/0.47.0-1"]
 commit = "e8b8ac55a1d1e0744c5e7808260a6e54c2f3dd83"
 seen = "2026-12-20"
+
+[tags."release/rolling/geometry2/0.48.0-1"]
+commit = "20918ddbfd878fa45ad16fe739b91b55fc42b060"
+seen = "2026-12-24"
 
 [tags."release/rolling/tf2/0.13.4-2"]
 commit = "7c91cc53ea97311ca816712127bd3f7d8a4545ea"
@@ -936,6 +944,10 @@ seen = "2026-12-20"
 commit = "fc1dfe3f50fbf050ab727ea7957c45bf1022e336"
 seen = "2026-12-20"
 
+[tags."release/rolling/tf2/0.48.0-1"]
+commit = "02b35a5343d5fd3581c44ee97155e005418f60e3"
+seen = "2026-12-24"
+
 [tags."release/rolling/tf2_bullet/0.13.4-2"]
 commit = "e21e6fd00b744ecbd3e6205378b92ac9ec6f3883"
 seen = "2026-12-20"
@@ -1247,6 +1259,10 @@ seen = "2026-12-20"
 [tags."release/rolling/tf2_bullet/0.47.0-1"]
 commit = "a47eea78ed6b58267e885fbaacfa0fec73c633b2"
 seen = "2026-12-20"
+
+[tags."release/rolling/tf2_bullet/0.48.0-1"]
+commit = "15df9e9c05d009d23074d54f6b77c24394cfc34e"
+seen = "2026-12-24"
 
 [tags."release/rolling/tf2_eigen/0.13.4-2"]
 commit = "635abf043e6b794fb12f807e0a7737727ea289c5"
@@ -1560,6 +1576,10 @@ seen = "2026-12-20"
 commit = "ccc0d14cffdbf888ed67f79787fb4384eb51bb55"
 seen = "2026-12-20"
 
+[tags."release/rolling/tf2_eigen/0.48.0-1"]
+commit = "5d9ef57020bb1389c807643236d67bda754286bb"
+seen = "2026-12-24"
+
 [tags."release/rolling/tf2_eigen_kdl/0.15.0-1"]
 commit = "05bb368268d21af56d67f740552cb2ffd72fa65c"
 seen = "2026-12-20"
@@ -1859,6 +1879,10 @@ seen = "2026-12-20"
 [tags."release/rolling/tf2_eigen_kdl/0.47.0-1"]
 commit = "91b601d5c76c34fb72cedb79de19948fcd8d4fa4"
 seen = "2026-12-20"
+
+[tags."release/rolling/tf2_eigen_kdl/0.48.0-1"]
+commit = "3f326d9b21d61ac9fbababcdfc0a463d3d2fd6fb"
+seen = "2026-12-24"
 
 [tags."release/rolling/tf2_geometry_msgs/0.13.4-2"]
 commit = "a72b52fd5ae395234d49728b18d88ca0eef60ebf"
@@ -2172,6 +2196,10 @@ seen = "2026-12-20"
 commit = "326600332a64ac113d46d753576dcfd4bd703481"
 seen = "2026-12-20"
 
+[tags."release/rolling/tf2_geometry_msgs/0.48.0-1"]
+commit = "294d9e5f03fb1c959629735ece8aaafeb0812ecc"
+seen = "2026-12-24"
+
 [tags."release/rolling/tf2_kdl/0.13.4-2"]
 commit = "9ae70893e348c49e975c2f83ad30330a50880484"
 seen = "2026-12-20"
@@ -2483,6 +2511,14 @@ seen = "2026-12-20"
 [tags."release/rolling/tf2_kdl/0.47.0-1"]
 commit = "18492cb7756df87c2bc0956832e64be454d795fb"
 seen = "2026-12-20"
+
+[tags."release/rolling/tf2_kdl/0.48.0-1"]
+commit = "6d75aead880cb39e426439c3d97cb0732b542daf"
+seen = "2026-12-24"
+
+[tags."release/rolling/tf2_kdl_py/0.48.0-1"]
+commit = "a8118dda45e51ebc80ed0d7d3678c2698c56f999"
+seen = "2026-12-24"
 
 [tags."release/rolling/tf2_msgs/0.13.4-2"]
 commit = "e6dd22d84460f037d40acf7b1fc1ca5ed1534c46"
@@ -2796,6 +2832,10 @@ seen = "2026-12-20"
 commit = "c0f140b87d78cb631ab3843c28bafc35325c5faf"
 seen = "2026-12-20"
 
+[tags."release/rolling/tf2_msgs/0.48.0-1"]
+commit = "7288658ca60831929a4ccd33b4ba45cb0e562f43"
+seen = "2026-12-24"
+
 [tags."release/rolling/tf2_py/0.13.4-2"]
 commit = "3d1c5314d6dd1b70fcef3e0efd8fa4727e91d322"
 seen = "2026-12-20"
@@ -3107,6 +3147,10 @@ seen = "2026-12-20"
 [tags."release/rolling/tf2_py/0.47.0-1"]
 commit = "66db3443e4fc9caa7235afb20baee263c306d5db"
 seen = "2026-12-20"
+
+[tags."release/rolling/tf2_py/0.48.0-1"]
+commit = "ed610d9f85995d5ae895555e3fce89282bd40822"
+seen = "2026-12-24"
 
 [tags."release/rolling/tf2_ros/0.13.4-2"]
 commit = "07f69032ee37f931db9d7ab31e38627be5108e3b"
@@ -3420,6 +3464,10 @@ seen = "2026-12-20"
 commit = "c985f86efc295f7daab59b254172c8d27e6ff462"
 seen = "2026-12-20"
 
+[tags."release/rolling/tf2_ros/0.48.0-1"]
+commit = "583ffc60b9f164a178ecbdae1165cb855b6755db"
+seen = "2026-12-24"
+
 [tags."release/rolling/tf2_ros_py/0.14.0-1"]
 commit = "97ff0ecbacd25b96c85d2d2e63bfffdda0a0f5f9"
 seen = "2026-12-20"
@@ -3727,6 +3775,10 @@ seen = "2026-12-20"
 [tags."release/rolling/tf2_ros_py/0.47.0-1"]
 commit = "f0c7b41200b797dd467e7bd07938b4ed35eb6564"
 seen = "2026-12-20"
+
+[tags."release/rolling/tf2_ros_py/0.48.0-1"]
+commit = "11e5b13c110fc0ba4aaf72cdce0b9cda3e4441b9"
+seen = "2026-12-24"
 
 [tags."release/rolling/tf2_sensor_msgs/0.13.4-2"]
 commit = "36efff6ee51e3d7fdb0bf61f369bc9a1e4ab1218"
@@ -4040,6 +4092,10 @@ seen = "2026-12-20"
 commit = "00625785a64d8d572ed3c63614556563f90e8578"
 seen = "2026-12-20"
 
+[tags."release/rolling/tf2_sensor_msgs/0.48.0-1"]
+commit = "94d105c0067c2811c9020cbd9b2dec66f5948f0c"
+seen = "2026-12-24"
+
 [tags."release/rolling/tf2_tools/0.13.4-2"]
 commit = "0321e60dfb06ab4f970b0aecea9945e12847236b"
 seen = "2026-12-20"
@@ -4351,3 +4407,7 @@ seen = "2026-12-20"
 [tags."release/rolling/tf2_tools/0.47.0-1"]
 commit = "c6f3478978155aa7c3ae2a3823e7b83e7ecc17e8"
 seen = "2026-12-20"
+
+[tags."release/rolling/tf2_tools/0.48.0-1"]
+commit = "815f787c7e4b85d1e08a8249a3b55f4c6f47dd19"
+seen = "2026-12-24"

@@ -248,6 +248,10 @@ seen = "2026-12-20"
 commit = "081a37c48bbd5a55c6d77e30f5d7c59a5d0bd9a5"
 seen = "2026-12-20"
 
+[tags."release/rolling/ros2action/0.44.0-1"]
+commit = "b9f80a8cd58ea34587ecb1ab816d3b77751e96e8"
+seen = "2026-12-24"
+
 [tags."release/rolling/ros2action/0.9.5-2"]
 commit = "d9360a64c0c6bc09ee70567d2cfa46e5600afdf0"
 seen = "2026-12-20"
@@ -500,6 +504,10 @@ seen = "2026-12-20"
 commit = "f5405b4e7ea543cb4559447e34b2f9b106517031"
 seen = "2026-12-20"
 
+[tags."release/rolling/ros2cli/0.44.0-1"]
+commit = "69663d81bc20a5161a96d8a0be5605bdd4e8764b"
+seen = "2026-12-24"
+
 [tags."release/rolling/ros2cli/0.9.5-2"]
 commit = "0ab568946a3dc8f736a7d44c170373dd6d24a911"
 seen = "2026-12-20"
@@ -743,6 +751,10 @@ seen = "2026-12-20"
 [tags."release/rolling/ros2cli_test_interfaces/0.43.0-1"]
 commit = "f6642718795994ca94994957f4012d52792e878e"
 seen = "2026-12-20"
+
+[tags."release/rolling/ros2cli_test_interfaces/0.44.0-1"]
+commit = "208a9f887a2fccff32e1cbf753c19938acb4cc53"
+seen = "2026-12-24"
 
 [tags."release/rolling/ros2component/0.10.0-1"]
 commit = "2f56abeb46b5173231486a3a4e7b82d562814a45"
@@ -991,6 +1003,10 @@ seen = "2026-12-20"
 [tags."release/rolling/ros2component/0.43.0-1"]
 commit = "bac102ab1fb2a2b7830291c0202e97d15f598e51"
 seen = "2026-12-20"
+
+[tags."release/rolling/ros2component/0.44.0-1"]
+commit = "67b2defbb77e393fd2209d2a08a757503d90f098"
+seen = "2026-12-24"
 
 [tags."release/rolling/ros2component/0.9.5-2"]
 commit = "5187af0cc6089d37871d5e3e51ba9f86efafe661"
@@ -1244,6 +1260,10 @@ seen = "2026-12-20"
 commit = "4c2234fcb3ff55bb4bd72e1cf348f44d9d0ce1c9"
 seen = "2026-12-20"
 
+[tags."release/rolling/ros2doctor/0.44.0-1"]
+commit = "75dd545dec5eb0917cd676fe071102ffd6fda216"
+seen = "2026-12-24"
+
 [tags."release/rolling/ros2doctor/0.9.5-2"]
 commit = "e8a043a81ee286876c3e50067f8917f0bc32ec43"
 seen = "2026-12-20"
@@ -1495,6 +1515,10 @@ seen = "2026-12-20"
 [tags."release/rolling/ros2interface/0.43.0-1"]
 commit = "17cd5a133458f10c077e45180c7601daf2159b3c"
 seen = "2026-12-20"
+
+[tags."release/rolling/ros2interface/0.44.0-1"]
+commit = "5f9bcff708628f0fc9746cb04b8211587b4527c2"
+seen = "2026-12-24"
 
 [tags."release/rolling/ros2interface/0.9.5-2"]
 commit = "0f3c8b97555dde45438a77c4a8bb98df77ac91b9"
@@ -1748,6 +1772,10 @@ seen = "2026-12-20"
 commit = "ac02ac240924bf8b0f9f959d2670da1dcbc59b3a"
 seen = "2026-12-20"
 
+[tags."release/rolling/ros2lifecycle/0.44.0-1"]
+commit = "8fc3c6fcaf4b3a2a13464767565dda20a88468bf"
+seen = "2026-12-24"
+
 [tags."release/rolling/ros2lifecycle/0.9.5-2"]
 commit = "78fcd21ebd400647817f767124c73d2dbb94dd4c"
 seen = "2026-12-20"
@@ -2000,6 +2028,10 @@ seen = "2026-12-20"
 commit = "8d79e36399805a9a099c41a07ecce787ca2985c7"
 seen = "2026-12-20"
 
+[tags."release/rolling/ros2lifecycle_test_fixtures/0.44.0-1"]
+commit = "cf4e75d954bba16889b51624614d44ef79ab9374"
+seen = "2026-12-24"
+
 [tags."release/rolling/ros2lifecycle_test_fixtures/0.9.5-2"]
 commit = "7b683f799619e3ecd2986870f67690f69faa3fb5"
 seen = "2026-12-20"
@@ -2019,6 +2051,10 @@ seen = "2026-12-20"
 [tags."release/rolling/ros2log/0.43.0-1"]
 commit = "0a1d43379c449f6faf23863f548424f8f20d0eb7"
 seen = "2026-12-20"
+
+[tags."release/rolling/ros2log/0.44.0-1"]
+commit = "e3eb960daa237e6cce8fb745e6d81e169202f1cd"
+seen = "2026-12-24"
 
 [tags."release/rolling/ros2multicast/0.10.0-1"]
 commit = "a28006e46c66d514a3ffb1dc8fbb163efef87305"
@@ -2267,6 +2303,10 @@ seen = "2026-12-20"
 [tags."release/rolling/ros2multicast/0.43.0-1"]
 commit = "fcdf6fee7ad93b889da300c668f3c442dd987dd9"
 seen = "2026-12-20"
+
+[tags."release/rolling/ros2multicast/0.44.0-1"]
+commit = "34d6bfd6a2b74d21ce1aafeae63ffef387ef7d8d"
+seen = "2026-12-24"
 
 [tags."release/rolling/ros2multicast/0.9.5-2"]
 commit = "4ae2972028076b8669545f29baeb497a6b7dee6a"
@@ -2520,6 +2560,10 @@ seen = "2026-12-20"
 commit = "5cd83edcd93db94c2eb16799ce97353488fbaec1"
 seen = "2026-12-20"
 
+[tags."release/rolling/ros2node/0.44.0-1"]
+commit = "da3e4a4c41c642b8f842bc9e0b67f3641f64e4c4"
+seen = "2026-12-24"
+
 [tags."release/rolling/ros2node/0.9.5-2"]
 commit = "0f105f72419179864d8928d80f025198785c5044"
 seen = "2026-12-20"
@@ -2771,6 +2815,10 @@ seen = "2026-12-20"
 [tags."release/rolling/ros2param/0.43.0-1"]
 commit = "596687defba0bf5bac6ad9df3ae2b98889ba307c"
 seen = "2026-12-20"
+
+[tags."release/rolling/ros2param/0.44.0-1"]
+commit = "4b4668732744e034708e7a4b77091fc9fbcdc27d"
+seen = "2026-12-24"
 
 [tags."release/rolling/ros2param/0.9.5-2"]
 commit = "c6206e3d92f8aa0fe264b96598d28ced65c4da24"
@@ -3024,6 +3072,10 @@ seen = "2026-12-20"
 commit = "3b2eef8a248b19c76bc9dac5fa063ca1ee2ccff5"
 seen = "2026-12-20"
 
+[tags."release/rolling/ros2pkg/0.44.0-1"]
+commit = "8293a828591f17374244b514bd88d864c7f51e47"
+seen = "2026-12-24"
+
 [tags."release/rolling/ros2pkg/0.9.5-2"]
 commit = "1ff00b30d3377f7107fec19752271b5cfa69ebc8"
 seen = "2026-12-20"
@@ -3275,6 +3327,10 @@ seen = "2026-12-20"
 [tags."release/rolling/ros2run/0.43.0-1"]
 commit = "07a4063033d998c8f240df381a5d4a1b540d91c1"
 seen = "2026-12-20"
+
+[tags."release/rolling/ros2run/0.44.0-1"]
+commit = "0a661433555a5fa2219fbfb5e669f3d8e46df6ab"
+seen = "2026-12-24"
 
 [tags."release/rolling/ros2run/0.9.5-2"]
 commit = "e61d0168b5003313fc12276152355b94018c7ce2"
@@ -3528,6 +3584,10 @@ seen = "2026-12-20"
 commit = "fca3f0f8df75accd7c9899e736bd107c89aa3bbe"
 seen = "2026-12-20"
 
+[tags."release/rolling/ros2service/0.44.0-1"]
+commit = "e9e644b1658871315c921fa2dbe4937cf4062ee1"
+seen = "2026-12-24"
+
 [tags."release/rolling/ros2service/0.9.5-2"]
 commit = "a9fa8dfcd042f36933f9cc3a0b74112f363a7da4"
 seen = "2026-12-20"
@@ -3779,6 +3839,10 @@ seen = "2026-12-20"
 [tags."release/rolling/ros2topic/0.43.0-1"]
 commit = "4cd166e6d005bd51634bfeb28bb91c61d6cefafb"
 seen = "2026-12-20"
+
+[tags."release/rolling/ros2topic/0.44.0-1"]
+commit = "58db61eef56c64859c1398f4ec71421fcb3e52a0"
+seen = "2026-12-24"
 
 [tags."release/rolling/ros2topic/0.9.5-2"]
 commit = "e7164e946efb889a600d9307a9157553789f42ef"

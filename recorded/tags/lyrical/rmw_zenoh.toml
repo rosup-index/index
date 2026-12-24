@@ -1,5 +1,9 @@
 url = "https://github.com/ros2-gbp/rmw_zenoh-release.git"
 
+[tags."release/lyrical/rmw_zenoh_cpp/0.10.10-1"]
+commit = "86609352d93395c936f95722f2c215db2b4d9f23"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rmw_zenoh_cpp/0.10.3-3"]
 commit = "7003fd695c0b212fc74f5505e047c0058d8a6ee4"
 seen = "2026-12-20"
@@ -28,6 +32,10 @@ seen = "2026-12-20"
 commit = "6fbfac84a822d325dac86abe46d6e9d49332db63"
 seen = "2026-12-20"
 
+[tags."release/lyrical/zenoh_cpp_vendor/0.10.10-1"]
+commit = "785cbc2b059fd2ba8e0d62854ea0289515d8ada5"
+seen = "2026-12-24"
+
 [tags."release/lyrical/zenoh_cpp_vendor/0.10.3-3"]
 commit = "8ae0dfceb869fa3cc5c90f21b4d4ad05895112a5"
 seen = "2026-12-20"
@@ -55,6 +63,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/zenoh_cpp_vendor/0.10.9-1"]
 commit = "bc581419461aef998430d651a09ce849a2ae2fab"
 seen = "2026-12-20"
+
+[tags."release/lyrical/zenoh_security_tools/0.10.10-1"]
+commit = "def72c2a272fcabd646d853f4e1696c44f286de9"
+seen = "2026-12-24"
 
 [tags."release/lyrical/zenoh_security_tools/0.10.3-3"]
 commit = "609c19435541019c358b61a0c6d1e89343e5e9cd"

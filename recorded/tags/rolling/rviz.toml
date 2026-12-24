@@ -340,6 +340,10 @@ seen = "2026-12-20"
 commit = "700f4a34943adad6ad1e006d6d14dda5afeddeb2"
 seen = "2026-12-20"
 
+[tags."release/rolling/rviz2/17.2.0-1"]
+commit = "cc8484f790f6c36d86ba883b02202ac212dff978"
+seen = "2026-12-24"
+
 [tags."release/rolling/rviz2/8.1.1-2"]
 commit = "e3d235309adddd1d623fb664d483adfd9ab29667"
 seen = "2026-12-20"
@@ -1068,6 +1072,10 @@ seen = "2026-12-20"
 commit = "6a75f1a3be80ab080d1991e8fc6c6d2fc77eb757"
 seen = "2026-12-20"
 
+[tags."release/rolling/rviz_common/17.2.0-1"]
+commit = "2a51d768b966b8a9be005033a14bd35325ed2ece"
+seen = "2026-12-24"
+
 [tags."release/rolling/rviz_common/8.1.1-2"]
 commit = "b836bb022e3e27fb544c1e7f8ab0b07b82e83c98"
 seen = "2026-12-20"
@@ -1475,6 +1483,10 @@ seen = "2026-12-20"
 [tags."release/rolling/rviz_default_plugins/17.1.0-1"]
 commit = "ce66794b9def1a4e3ae8400889962cb4ed131919"
 seen = "2026-12-20"
+
+[tags."release/rolling/rviz_default_plugins/17.2.0-1"]
+commit = "baf28f37bbaebbd3a106c363ee53ef32427958f7"
+seen = "2026-12-24"
 
 [tags."release/rolling/rviz_default_plugins/8.1.1-2"]
 commit = "126fc12fcc87ab54f672627dcfa83bb36a31fdb6"
@@ -1884,6 +1896,10 @@ seen = "2026-12-20"
 commit = "a9c739c02ac15e010f4504a4bc1ead6917d3e8f7"
 seen = "2026-12-20"
 
+[tags."release/rolling/rviz_ogre_vendor/17.2.0-1"]
+commit = "e74e085d929c80cbba8b7aed74aa87bb742338a7"
+seen = "2026-12-24"
+
 [tags."release/rolling/rviz_ogre_vendor/8.1.1-2"]
 commit = "9e2ad9c4e005be361abf88c592e05a461376808a"
 seen = "2026-12-20"
@@ -2292,6 +2308,10 @@ seen = "2026-12-20"
 commit = "21377eb88e07c137ba5ad5cb01d3522ad4db82c6"
 seen = "2026-12-20"
 
+[tags."release/rolling/rviz_rendering/17.2.0-1"]
+commit = "510ea88b5ed770400ab63bdf5cb6808ae8e2503f"
+seen = "2026-12-24"
+
 [tags."release/rolling/rviz_rendering/8.1.1-2"]
 commit = "ce583f92b17cbeab95720379b4785aee757d4186"
 seen = "2026-12-20"
@@ -2699,6 +2719,10 @@ seen = "2026-12-20"
 [tags."release/rolling/rviz_rendering_tests/17.1.0-1"]
 commit = "20604e33d020adf937cb61fb9d26575d0369dda8"
 seen = "2026-12-20"
+
+[tags."release/rolling/rviz_rendering_tests/17.2.0-1"]
+commit = "9c4ee822cda02aa71d594fe4c8a9e12f5bbdf843"
+seen = "2026-12-24"
 
 [tags."release/rolling/rviz_rendering_tests/8.1.1-2"]
 commit = "0f45925ec36ccac6f40e3377636bb7f5dff10fec"
@@ -3187,6 +3211,10 @@ seen = "2026-12-20"
 [tags."release/rolling/rviz_visual_testing_framework/17.1.0-1"]
 commit = "7d03f96bb70e1e21219dcfa6ed5328aefceb0e57"
 seen = "2026-12-20"
+
+[tags."release/rolling/rviz_visual_testing_framework/17.2.0-1"]
+commit = "333fe045dd17472b5453f20c47c3756dbf4b7174"
+seen = "2026-12-24"
 
 [tags."release/rolling/rviz_visual_testing_framework/8.1.1-2"]
 commit = "b6e5f8f4cb17e9b6a3a29e01147761a1f4e30c99"

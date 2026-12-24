@@ -1,8 +1,11 @@
 {
   "schema_version": "1.6.0",
   "id": "GHSA-gw49-rmg5-6f5f",
-  "modified": "2026-08-13T11:19:39Z",
+  "modified": "2026-12-23T16:47:38Z",
   "published": "2026-08-13T11:19:39Z",
+  "aliases": [
+    "CVE-2026-158928"
+  ],
   "summary": "rosbridge_suite (rosapi): params_glob=\"[]\" deny-all hardening control fails open, allowing full parameter access",
   "details": "### Impact\r\nThe rosapi package in rosbridge_suite exposes a params_glob operator setting that is documented to restrict which ROS parameters can be read, written, checked for existence, deleted, or enumerated over the rosbridge WebSocket protocol. The documentation states that setting params_glob:=\"[]\" (an empty list) \"filters out everything,\" i.e. denies all parameter access — the most restrictive configuration available.\r\n\r\nIn the current implementation, the five parameter-access guard checks in rosapi's parameter service handlers test the configured glob list for Python truthiness (if params_glob ...). Because an empty list [] is falsy in Python, this check is skipped entirely whenever params_glob is set to \"[]\", and all parameter access is silently permitted — the exact opposite of the documented and configured behavior. An operator who explicitly locks down parameter access via this control receives no protection at all.\r\n\r\n### Workarounds\r\nUsers can set params glob to a non-empty list with a single, non-existent parameter name, e.g. `[\"fake_node:fake_param\"]`\r\n\r\n",
   "affected": [

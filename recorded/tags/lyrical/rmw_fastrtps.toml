@@ -12,6 +12,10 @@ seen = "2026-12-20"
 commit = "3facb31ab58d1fd523ac6ce362d1d3cedc6ea6a9"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rmw_fastrtps_cpp/9.4.13-1"]
+commit = "5250c0fb2335bc1fe5a443e1b1bc6df07fa368cf"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rmw_fastrtps_cpp/9.4.7-3"]
 commit = "e83cbf6c9586604341d33b7246edb1c2178f8533"
 seen = "2026-12-20"
@@ -36,6 +40,10 @@ seen = "2026-12-20"
 commit = "9ab5b8b2d7d51161806197e1940b921b405bb669"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rmw_fastrtps_dynamic_cpp/9.4.13-1"]
+commit = "d14e000bd89bdd06a35e1827ee209f7b8e1bc3fd"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rmw_fastrtps_dynamic_cpp/9.4.7-3"]
 commit = "a870d6bc582e7f72191cce8d0cd661200833d1a3"
 seen = "2026-12-20"
@@ -59,6 +67,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rmw_fastrtps_shared_cpp/9.4.12-1"]
 commit = "dc2429413bca3e54695f305df00e8ff28ae60c47"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rmw_fastrtps_shared_cpp/9.4.13-1"]
+commit = "f88be968b13357a33d60d5b1911b17c770712e04"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rmw_fastrtps_shared_cpp/9.4.7-3"]
 commit = "463113f68e16ee01f70c16f4c59502d1bde1b3e9"

@@ -96,6 +96,10 @@ seen = "2026-12-20"
 commit = "2c6136c861f6b630e95b9464a3f0b8c47f95d2eb"
 seen = "2026-12-20"
 
+[tags."release/humble/yasmin/6.1.5-1"]
+commit = "77e6f94eab6aed61792c5e644e1bb00667e60f4f"
+seen = "2026-12-24"
+
 [tags."release/humble/yasmin_cli/5.0.0-1"]
 commit = "a036a6a2d5714343b68e12002fe5fd58bf79b940"
 seen = "2026-12-20"
@@ -119,6 +123,10 @@ seen = "2026-12-20"
 [tags."release/humble/yasmin_cli/6.1.4-1"]
 commit = "d8f603ded9a9f4b77db3ee9219db885d6c517669"
 seen = "2026-12-20"
+
+[tags."release/humble/yasmin_cli/6.1.5-1"]
+commit = "232cd9be09bef1e73b6e2c929e638b8cf0c158c6"
+seen = "2026-12-24"
 
 [tags."release/humble/yasmin_demos/3.0.2-1"]
 commit = "62208a9aaa35e0863a8c5bf8d0454b7f5a5cb98e"
@@ -216,6 +224,10 @@ seen = "2026-12-20"
 commit = "0408e45e4cd273dfa3d61616ee61e4cb18a94c8a"
 seen = "2026-12-20"
 
+[tags."release/humble/yasmin_demos/6.1.5-1"]
+commit = "ac4f51f4a979cce33e844ea4bd52526178fb4540"
+seen = "2026-12-24"
+
 [tags."release/humble/yasmin_editor/4.0.0-1"]
 commit = "07d2bad98809cf6223fcdd00b34b5423a0f66fa6"
 seen = "2026-12-20"
@@ -272,6 +284,10 @@ seen = "2026-12-20"
 commit = "2188ec9a1bc649cd15bbe41fa203ddd363fd351d"
 seen = "2026-12-20"
 
+[tags."release/humble/yasmin_editor/6.1.5-1"]
+commit = "88d4a36e39dd9ae9fd217076de3e837e97963b66"
+seen = "2026-12-24"
+
 [tags."release/humble/yasmin_factory/4.0.0-1"]
 commit = "5cea879fd99254eccdf4ea5001a245c01419fc7d"
 seen = "2026-12-20"
@@ -327,6 +343,10 @@ seen = "2026-12-20"
 [tags."release/humble/yasmin_factory/6.1.4-1"]
 commit = "67a670588f3ce5b224294b9247a8a601d31e7677"
 seen = "2026-12-20"
+
+[tags."release/humble/yasmin_factory/6.1.5-1"]
+commit = "f81a0b84664c3fabacb32c371e40fdc08ed09e0a"
+seen = "2026-12-24"
 
 [tags."release/humble/yasmin_msgs/3.0.2-1"]
 commit = "86623b9654f254342e2735b95a2fc73352554954"
@@ -424,6 +444,10 @@ seen = "2026-12-20"
 commit = "18907563d7d326c2aa70144a0f9cdbda0e9bf76b"
 seen = "2026-12-20"
 
+[tags."release/humble/yasmin_msgs/6.1.5-1"]
+commit = "7412665a165802c8ee384273b91c66bbc6169362"
+seen = "2026-12-24"
+
 [tags."release/humble/yasmin_pcl/5.0.0-1"]
 commit = "89b059855b940bc40f1f7d0cf91fe7ae73ce969e"
 seen = "2026-12-20"
@@ -448,6 +472,10 @@ seen = "2026-12-20"
 commit = "62379b18559adcc5890a8551523375af5fdda492"
 seen = "2026-12-20"
 
+[tags."release/humble/yasmin_pcl/6.1.5-1"]
+commit = "36ede93594771fe97923db9e3653ce79917df8c2"
+seen = "2026-12-24"
+
 [tags."release/humble/yasmin_plugins_manager/5.0.0-1"]
 commit = "38a811f4f671bf1a4938aff7d43563472cccf30d"
 seen = "2026-12-20"
@@ -471,6 +499,10 @@ seen = "2026-12-20"
 [tags."release/humble/yasmin_plugins_manager/6.1.4-1"]
 commit = "25f25d534794b60f9ecd199760ab46cc311c2db5"
 seen = "2026-12-20"
+
+[tags."release/humble/yasmin_plugins_manager/6.1.5-1"]
+commit = "64ff6392e7bf912f4b63bf54f08f3b04776010aa"
+seen = "2026-12-24"
 
 [tags."release/humble/yasmin_ros/3.0.2-1"]
 commit = "ef7588840a7bf6a08ce39fee37bdec9353eb6ce3"
@@ -568,6 +600,10 @@ seen = "2026-12-20"
 commit = "e207d6a93f3cc9376b360a22024ac7ae0f6b2617"
 seen = "2026-12-20"
 
+[tags."release/humble/yasmin_ros/6.1.5-1"]
+commit = "412b4244016f04184c2737a82436052369b4a553"
+seen = "2026-12-24"
+
 [tags."release/humble/yasmin_viewer/3.0.2-1"]
 commit = "7cb2c82bda622e680343f9d466f3c5e7eb9f0b11"
 seen = "2026-12-20"
@@ -663,3 +699,7 @@ seen = "2026-12-20"
 [tags."release/humble/yasmin_viewer/6.1.4-1"]
 commit = "160b85f3318494bbf7edcc9ab9e1813fbe53b733"
 seen = "2026-12-20"
+
+[tags."release/humble/yasmin_viewer/6.1.5-1"]
+commit = "5e72ea4facb9278571a535dfb7f8622d2f0fce0f"
+seen = "2026-12-24"

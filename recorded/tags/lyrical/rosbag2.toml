@@ -20,6 +20,10 @@ seen = "2026-12-20"
 commit = "47542db5dff756de53b4e14793aa95761123f13a"
 seen = "2026-12-20"
 
+[tags."release/lyrical/lz4_cmake_module/0.33.6-1"]
+commit = "a6c7a1d3336d520ecda0274a67f2b506b76f2c5b"
+seen = "2026-12-24"
+
 [tags."release/lyrical/mcap_vendor/0.33.1-3"]
 commit = "8f2134ca6d01c226043bc0b1e398d50d17eee540"
 seen = "2026-12-20"
@@ -39,6 +43,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/mcap_vendor/0.33.5-1"]
 commit = "eb79e9fd7957e2ea5c929ff95be0a30beca9a77c"
 seen = "2026-12-20"
+
+[tags."release/lyrical/mcap_vendor/0.33.6-1"]
+commit = "36880b029bbf3526a8f95acf50b06a9c6a128fb4"
+seen = "2026-12-24"
 
 [tags."release/lyrical/ros2bag/0.33.1-3"]
 commit = "23035fa9493a520d69e65d52466f896ae70cdd43"
@@ -60,6 +68,10 @@ seen = "2026-12-20"
 commit = "9ffcbfd19a2ed4676c07c7800ebed7e0d046f245"
 seen = "2026-12-20"
 
+[tags."release/lyrical/ros2bag/0.33.6-1"]
+commit = "c17b8ca360bc253bc6a834198980420896e7c6c9"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosbag2/0.33.1-3"]
 commit = "530db04638fa82d2a57476ac82ab333fc97a1e5e"
 seen = "2026-12-20"
@@ -79,6 +91,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosbag2/0.33.5-1"]
 commit = "39ec9d613cde3585ba53eeef26e43ddefa8b73ee"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2/0.33.6-1"]
+commit = "649d84cd40fb4be8b147b6ae184ba924291f30f8"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosbag2_compression/0.33.1-3"]
 commit = "3ca969e3f64e87244e788624ead0126c0a0edd93"
@@ -100,6 +116,10 @@ seen = "2026-12-20"
 commit = "ad673dc5b9063afc68749fa90026edea52046b63"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosbag2_compression/0.33.6-1"]
+commit = "0cd417e1ab4192984c877dbf5bd22e3c4b2ff758"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosbag2_compression_zstd/0.33.1-3"]
 commit = "d52c03fb3bfa3f1e8bb47db84fee30acf71dfa20"
 seen = "2026-12-20"
@@ -119,6 +139,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosbag2_compression_zstd/0.33.5-1"]
 commit = "2e060f4e8e1cf3cf6207b998c9ee5aeaa834a078"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2_compression_zstd/0.33.6-1"]
+commit = "731ff3933edf8eb7b3323a7891b14ceb709b7809"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosbag2_cpp/0.33.1-3"]
 commit = "6c9819bfd2fcd8f19071898e40af7767a610f27b"
@@ -140,6 +164,10 @@ seen = "2026-12-20"
 commit = "b819f81156fb8a752d4e99292bae5c15ca15edca"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosbag2_cpp/0.33.6-1"]
+commit = "b30629e4ac70e14127da892b3398009892c5f815"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosbag2_examples_cpp/0.33.1-3"]
 commit = "005b210f654ecdc0ac45b7879fc504141f754bcf"
 seen = "2026-12-20"
@@ -159,6 +187,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosbag2_examples_cpp/0.33.5-1"]
 commit = "b70eb2bdb4cee8ccffb8bb3c689813466626dfba"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2_examples_cpp/0.33.6-1"]
+commit = "7d653943c0ba3d235902d8600bd15d7774ad8004"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosbag2_examples_py/0.33.1-3"]
 commit = "ee819c5f890c33b77f8e29d0a12f059e8ec01c6c"
@@ -180,6 +212,10 @@ seen = "2026-12-20"
 commit = "ecc5308d4dd7389894b657a9568759962fdf6ee9"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosbag2_examples_py/0.33.6-1"]
+commit = "ec3493f63eaa669ac3ef0045d5b4c83a285d772d"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosbag2_interfaces/0.33.1-3"]
 commit = "3d15a9d79f6a37079e250dcb9fc67f8093080e4c"
 seen = "2026-12-20"
@@ -199,6 +235,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosbag2_interfaces/0.33.5-1"]
 commit = "93403cfaece862075634d965f14ad719f5220bc3"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2_interfaces/0.33.6-1"]
+commit = "0e966caa18ca2fedf660459bf9f16177d258ff13"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosbag2_performance_benchmarking/0.33.1-3"]
 commit = "25c77c0a4f52c64d78080f989115a3658bc92140"
@@ -220,6 +260,10 @@ seen = "2026-12-20"
 commit = "2e6cb770961da4bbfe2c2b35da753361cb65fbc3"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosbag2_performance_benchmarking/0.33.6-1"]
+commit = "a202afba8d7378bbeeb51401c5f6424adc8847b2"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosbag2_performance_benchmarking_msgs/0.33.1-3"]
 commit = "87eb37b16b8d56cb803f0f8ee39e951cd9b8c9ad"
 seen = "2026-12-20"
@@ -239,6 +283,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosbag2_performance_benchmarking_msgs/0.33.5-1"]
 commit = "3bc9fbbaca051c5b72088c89b505eeadf230c30e"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2_performance_benchmarking_msgs/0.33.6-1"]
+commit = "2c22b70ffdd85895ee732727c42b322325c3f667"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosbag2_py/0.33.1-3"]
 commit = "71d12c2ac39793478374594a1936360092d190c2"
@@ -260,6 +308,10 @@ seen = "2026-12-20"
 commit = "e593b8c3dcb3dc3d53490a1d1ca7de4f2e17b692"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosbag2_py/0.33.6-1"]
+commit = "615f86b17b3ec930072e36222441f1203aa76469"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosbag2_storage/0.33.1-3"]
 commit = "225880c040d872142664024d8846e5bb178f125e"
 seen = "2026-12-20"
@@ -279,6 +331,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosbag2_storage/0.33.5-1"]
 commit = "ae6f44e4ff8a10abc4eb725d560ff18e200649a7"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2_storage/0.33.6-1"]
+commit = "cfd53fb79094d15289b32a7b2775d0bf6778b442"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosbag2_storage_default_plugins/0.33.1-3"]
 commit = "8371c9236865e4d9ce112f664e9a02a6ddcf090c"
@@ -300,6 +356,10 @@ seen = "2026-12-20"
 commit = "6ae00d03d69feb10460031cfcd71e34387ad5c65"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosbag2_storage_default_plugins/0.33.6-1"]
+commit = "9fce8294147b7f24ee9437dcd3073c9404148d00"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosbag2_storage_mcap/0.33.1-3"]
 commit = "ef5ccbbd912c558c4fa41bb0dea31ef5d583ad76"
 seen = "2026-12-20"
@@ -319,6 +379,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosbag2_storage_mcap/0.33.5-1"]
 commit = "e4d40c35edbbbf9e762dbef4d051d21df62b9e2d"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2_storage_mcap/0.33.6-1"]
+commit = "539aab66b2adbc51f38402be1bbe19f32e1f25ca"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosbag2_storage_sqlite3/0.33.1-3"]
 commit = "0dc152d303adb1f9d70bf64eb89bf494de9388d6"
@@ -340,6 +404,10 @@ seen = "2026-12-20"
 commit = "e415c085ae09b55f52ae54138cdc396435ea26e1"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosbag2_storage_sqlite3/0.33.6-1"]
+commit = "b674b13451f20577e84346bbe0ac949683c189d1"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosbag2_test_common/0.33.1-3"]
 commit = "00ea4a5c5923c9f92a5c5d2bd90bf351ec046c5a"
 seen = "2026-12-20"
@@ -359,6 +427,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosbag2_test_common/0.33.5-1"]
 commit = "ae20a1abb97ff313c9e6688e43f698d75fb9bd15"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2_test_common/0.33.6-1"]
+commit = "65f0bce852e06d92b13392e5f2d942638d324f5c"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosbag2_test_msgdefs/0.33.1-3"]
 commit = "2d133343bf224e9df6bad027b4c6c0864efe4a25"
@@ -380,6 +452,10 @@ seen = "2026-12-20"
 commit = "8878cf6d3bc0a2ffa06030c5736a0eeac2c3a470"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosbag2_test_msgdefs/0.33.6-1"]
+commit = "2c4f8cac2ee83b0344686bff039c4b1079227fe9"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rosbag2_tests/0.33.1-3"]
 commit = "ebbe0f5523f637a4e6dd35c8392647e3b33c2a04"
 seen = "2026-12-20"
@@ -399,6 +475,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosbag2_tests/0.33.5-1"]
 commit = "b01d8b71df85fdd5042a08ddc1fc39366d30a74a"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2_tests/0.33.6-1"]
+commit = "d658c9a26b6dfec7411cef9d600da56e63522459"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosbag2_transport/0.33.1-3"]
 commit = "ad895f130407e14585e05c8bc6b155bb9c864935"
@@ -420,6 +500,10 @@ seen = "2026-12-20"
 commit = "103ee476de21ddb2567176b1149db72da418975d"
 seen = "2026-12-20"
 
+[tags."release/lyrical/rosbag2_transport/0.33.6-1"]
+commit = "7fda86aea5101309a521713ec2312e7c9375b7f4"
+seen = "2026-12-24"
+
 [tags."release/lyrical/zstd_cmake_module/0.33.1-3"]
 commit = "38ad5c8b0c654ee0972cac907862750dacacfd02"
 seen = "2026-12-20"
@@ -439,3 +523,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/zstd_cmake_module/0.33.5-1"]
 commit = "95d20283e7da79e35a192682fcc8f567a646b667"
 seen = "2026-12-20"
+
+[tags."release/lyrical/zstd_cmake_module/0.33.6-1"]
+commit = "bc3841fd5bcf3cfa2e2d419f7c732187092a6e3d"
+seen = "2026-12-24"

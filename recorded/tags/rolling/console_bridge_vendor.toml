@@ -4,6 +4,10 @@ url = "https://github.com/ros2-gbp/console_bridge_vendor-release.git"
 commit = "2103a8efd9020af238442796af821df58f645e06"
 seen = "2026-12-20"
 
+[tags."release/rolling/console_bridge_vendor/1.10.1-1"]
+commit = "4c523b42a4682950eaef5d83901a4d8556701950"
+seen = "2026-12-24"
+
 [tags."release/rolling/console_bridge_vendor/1.2.1-2"]
 commit = "ec9a52f75146200f5e3f62718b22f44072e7a4cf"
 seen = "2026-12-20"

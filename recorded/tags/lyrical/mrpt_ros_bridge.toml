@@ -28,6 +28,10 @@ seen = "2026-12-20"
 commit = "35ef9a0089e1ab9710bb4a10dbe345ebcb798281"
 seen = "2026-12-20"
 
+[tags."release/lyrical/mrpt_libros_bridge/4.3.1-1"]
+commit = "6df27c9f8c59a15e77deaad66adc14519b64cb11"
+seen = "2026-12-24"
+
 [tags."release/lyrical/rawlog2rosbag/4.2.0-1"]
 commit = "d997bf2ce642e9d4d3ebd62b2082212c6a3b0b11"
 seen = "2026-12-20"
@@ -35,6 +39,10 @@ seen = "2026-12-20"
 [tags."release/lyrical/rawlog2rosbag/4.3.0-1"]
 commit = "3ab79487725d9d7b27f957197e78b55b0f06daeb"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rawlog2rosbag/4.3.1-1"]
+commit = "66f477b79f5dead1dbf88f17b34d88baa9f52b4e"
+seen = "2026-12-24"
 
 [tags."release/lyrical/rosbag2rawlog/3.5.2-3"]
 commit = "9cc4cf4abdbf3b070753f8ccb0d6eb9465af4418"
@@ -63,3 +71,7 @@ seen = "2026-12-20"
 [tags."release/lyrical/rosbag2rawlog/4.3.0-1"]
 commit = "2a74169b0dfe8cb1c3b2b23cd5625181235728f4"
 seen = "2026-12-20"
+
+[tags."release/lyrical/rosbag2rawlog/4.3.1-1"]
+commit = "79c05ee21e0e16e57ab0a1b53db324b764bc4f7d"
+seen = "2026-12-24"

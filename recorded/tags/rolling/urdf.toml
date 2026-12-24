@@ -56,6 +56,10 @@ seen = "2026-12-20"
 commit = "cad4636102f660e5ff2ff5d3cfed7d21ec2b4f26"
 seen = "2026-12-20"
 
+[tags."release/rolling/urdf/2.16.0-1"]
+commit = "15df3ecd3e4209cb4880a2437d02e378d97c9020"
+seen = "2026-12-24"
+
 [tags."release/rolling/urdf/2.4.0-2"]
 commit = "7d1557ce7c0b378c24474cb7330010833bf0ec27"
 seen = "2026-12-20"
@@ -163,6 +167,10 @@ seen = "2026-12-20"
 [tags."release/rolling/urdf_parser_plugin/2.15.0-1"]
 commit = "c97cd173f7cf3ce54cae6184b7188705f8ac07a9"
 seen = "2026-12-20"
+
+[tags."release/rolling/urdf_parser_plugin/2.16.0-1"]
+commit = "2eaf94f281d1256915c63610706e421ea13f7142"
+seen = "2026-12-24"
 
 [tags."release/rolling/urdf_parser_plugin/2.5.0-1"]
 commit = "5ce8e06aa5dd7ab51458399d4beec1a30133d78c"

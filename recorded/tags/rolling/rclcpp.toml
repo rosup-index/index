@@ -340,6 +340,10 @@ seen = "2026-12-20"
 commit = "baec4c8b79fefbeb63954fec98c90bf27f65efd6"
 seen = "2026-12-20"
 
+[tags."release/rolling/rclcpp/33.3.0-1"]
+commit = "3a384e25dbe76ca794d5be94358a36e0813a8e84"
+seen = "2026-12-24"
+
 [tags."release/rolling/rclcpp/4.0.0-1"]
 commit = "f8a8fa4cb8f7937e811e043b2073db483ab91d83"
 seen = "2026-12-20"
@@ -743,6 +747,10 @@ seen = "2026-12-20"
 [tags."release/rolling/rclcpp_action/33.2.2-1"]
 commit = "8e79c154416768ed31e7c38d94f995e4ae6df0da"
 seen = "2026-12-20"
+
+[tags."release/rolling/rclcpp_action/33.3.0-1"]
+commit = "575fe31b6bd17727185c3cd83a4241535b7a5ff6"
+seen = "2026-12-24"
 
 [tags."release/rolling/rclcpp_action/4.0.0-1"]
 commit = "daa08d890748a13ff379869fbd98bd3419ac859a"
@@ -1148,6 +1156,10 @@ seen = "2026-12-20"
 commit = "da4d101f1dc4b047a61d53cda243b489ef488ed2"
 seen = "2026-12-20"
 
+[tags."release/rolling/rclcpp_components/33.3.0-1"]
+commit = "9782adef77dae37b37215b5621b5e814a8989114"
+seen = "2026-12-24"
+
 [tags."release/rolling/rclcpp_components/4.0.0-1"]
 commit = "7fbb368e94d1ae4c20ac52cea9d1c42c9de089e2"
 seen = "2026-12-20"
@@ -1551,6 +1563,10 @@ seen = "2026-12-20"
 [tags."release/rolling/rclcpp_lifecycle/33.2.2-1"]
 commit = "20dfc3be42f95cede95f08b6c026d95748e77def"
 seen = "2026-12-20"
+
+[tags."release/rolling/rclcpp_lifecycle/33.3.0-1"]
+commit = "436608b674e931410aefb6390fd3e0a1ec8176f1"
+seen = "2026-12-24"
 
 [tags."release/rolling/rclcpp_lifecycle/4.0.0-1"]
 commit = "aaa91258442692b68806ad738e27fc32fc9ed747"

@@ -24,6 +24,10 @@ seen = "2026-12-20"
 commit = "15d3d436de4584da808daa1e63984eb89bc475c0"
 seen = "2026-12-20"
 
+[tags."release/rolling/rcl_logging_implementation/3.5.3-1"]
+commit = "3c3225869a8c29020296b7137516689db6d2979c"
+seen = "2026-12-24"
+
 [tags."release/rolling/rcl_logging_interface/2.0.0-1"]
 commit = "eeb1c6ab070c36877a4389279a8ef55b1dd6f149"
 seen = "2026-12-20"
@@ -167,6 +171,10 @@ seen = "2026-12-20"
 [tags."release/rolling/rcl_logging_interface/3.5.2-1"]
 commit = "3f579ac716c823832e8e414ae8c8f89cdb81407d"
 seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_interface/3.5.3-1"]
+commit = "d81b6d2785d174fd602211aeb93d874331859765"
+seen = "2026-12-24"
 
 [tags."release/rolling/rcl_logging_log4cxx/1.0.0-2"]
 commit = "8c0840f1d79411e9532619d4ddb16e5aff62333a"
@@ -340,6 +348,10 @@ seen = "2026-12-20"
 commit = "3737fc672c16be19e8b03e6c663cb74fbd9fd4c5"
 seen = "2026-12-20"
 
+[tags."release/rolling/rcl_logging_noop/3.5.3-1"]
+commit = "6b92a273cfb564eb93f27dbaccd66805075fd73a"
+seen = "2026-12-24"
+
 [tags."release/rolling/rcl_logging_spdlog/1.0.0-2"]
 commit = "89e0b4d0a8c715ef688b6238e956a5016ba1ffe3"
 seen = "2026-12-20"
@@ -487,3 +499,7 @@ seen = "2026-12-20"
 [tags."release/rolling/rcl_logging_spdlog/3.5.2-1"]
 commit = "ab1bf802860c99a8986cbd509dfec050d1a8a769"
 seen = "2026-12-20"
+
+[tags."release/rolling/rcl_logging_spdlog/3.5.3-1"]
+commit = "ecc661be5b8f309192d55402d2559a1bee2bb315"
+seen = "2026-12-24"

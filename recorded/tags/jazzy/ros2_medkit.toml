@@ -12,6 +12,10 @@ seen = "2026-12-20"
 commit = "d9d81ab8d680b20583a9d79e3b81edb7c014a016"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2_medkit_action_status_bridge/0.8.0-1"]
+commit = "3bcc44249a61f8235d9fb1fd09d04eda0ba713ad"
+seen = "2026-12-24"
+
 [tags."release/jazzy/ros2_medkit_beacon_common/0.4.0-1"]
 commit = "c9666d238f39db3332427a140e37f1cac0d5d2b5"
 seen = "2026-12-20"
@@ -32,6 +36,10 @@ seen = "2026-12-20"
 commit = "78fafccf588c596acf60ca41c48c3812ee811a41"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2_medkit_beacon_common/0.8.0-1"]
+commit = "494b8bb4895ac4f7c68e5d09ef2c8a36bc5f0d6c"
+seen = "2026-12-24"
+
 [tags."release/jazzy/ros2_medkit_cmake/0.4.0-1"]
 commit = "f125084f716ba365751af9d262b671e1b8f91d6f"
 seen = "2026-12-20"
@@ -51,6 +59,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/ros2_medkit_cmake/0.7.2-1"]
 commit = "d2d1846318a0617295f520b3974bf46aed74fe42"
 seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_medkit_cmake/0.8.0-1"]
+commit = "0a99fe783831001ef5f51889f0a56869fcca2b68"
+seen = "2026-12-24"
 
 [tags."release/jazzy/ros2_medkit_diagnostic_bridge/0.3.0-3"]
 commit = "c031b7149a3e541ebb5a5486f19ed01d9ec18e27"
@@ -80,6 +92,10 @@ seen = "2026-12-20"
 commit = "8111d5d3f3dd6726fdbdddfd15bb51d5d75e4e48"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2_medkit_diagnostic_bridge/0.8.0-1"]
+commit = "9a0be61bd1b448b1b9a7cb61ac2cb90898c286a4"
+seen = "2026-12-24"
+
 [tags."release/jazzy/ros2_medkit_fault_detection/0.7.1-1"]
 commit = "f46155cc6006e7a25aaf1bf89cf44867da51a3a7"
 seen = "2026-12-20"
@@ -87,6 +103,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/ros2_medkit_fault_detection/0.7.2-1"]
 commit = "e504a9d5d2c4e6ed784acc540ff189983eba4034"
 seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_medkit_fault_detection/0.8.0-1"]
+commit = "8263bbfaff8e5893a0a8e8acf5fbc92845c69bba"
+seen = "2026-12-24"
 
 [tags."release/jazzy/ros2_medkit_fault_manager/0.3.0-3"]
 commit = "6568565467055eb46566e29ec06cbb13726d07be"
@@ -116,6 +136,10 @@ seen = "2026-12-20"
 commit = "a54ae81a4f4fd34722a1d03dc25dcc2de2821ede"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2_medkit_fault_manager/0.8.0-1"]
+commit = "4fe0259321b37c1b68bbb9a1d96e36e267d5bb77"
+seen = "2026-12-24"
+
 [tags."release/jazzy/ros2_medkit_fault_reporter/0.3.0-3"]
 commit = "988a3750f034e41cd6ba1732829dabb3d61459b6"
 seen = "2026-12-20"
@@ -143,6 +167,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/ros2_medkit_fault_reporter/0.7.2-1"]
 commit = "d694ed050fcad44dcfff89c0b0810064b6cc684a"
 seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_medkit_fault_reporter/0.8.0-1"]
+commit = "23cf45153f241cbe620812c26db2299e759319d9"
+seen = "2026-12-24"
 
 [tags."release/jazzy/ros2_medkit_gateway/0.3.0-3"]
 commit = "b79f520856162d57a6054542a3f35b08ad56e3d2"
@@ -172,6 +200,10 @@ seen = "2026-12-20"
 commit = "fbfcf538dd378bc98de4569b226fde8a73162c80"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2_medkit_gateway/0.8.0-1"]
+commit = "7d673c6af05278f225c59b8446a5ca345e0a530d"
+seen = "2026-12-24"
+
 [tags."release/jazzy/ros2_medkit_graph_provider/0.4.0-1"]
 commit = "45dff50f92d7a08bba9018d62220c134fc77a327"
 seen = "2026-12-20"
@@ -191,6 +223,14 @@ seen = "2026-12-20"
 [tags."release/jazzy/ros2_medkit_graph_provider/0.7.2-1"]
 commit = "9ecea3b101d19ed4c7a96e7b98995bd88726936b"
 seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_medkit_graph_provider/0.8.0-1"]
+commit = "2abc30e722ecb5a66479f3ebe4d5e54d2400e4b5"
+seen = "2026-12-24"
+
+[tags."release/jazzy/ros2_medkit_husarion_ugv/0.8.0-1"]
+commit = "22a0dfb433b9df77ea587127aae4198f8c64d3e4"
+seen = "2026-12-24"
 
 [tags."release/jazzy/ros2_medkit_integration_tests/0.3.0-3"]
 commit = "638d37d66ccda4e1e73886e24e45738080926508"
@@ -220,6 +260,14 @@ seen = "2026-12-20"
 commit = "4cec73b01da605047497b0a395ef3feb28cb64db"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2_medkit_integration_tests/0.8.0-1"]
+commit = "7d2a2e7c3899cdfcecd4d32687a53b054940be04"
+seen = "2026-12-24"
+
+[tags."release/jazzy/ros2_medkit_lerobot/0.8.0-1"]
+commit = "a8178aab8b5b7a5bc83d0430e69437ee3485632b"
+seen = "2026-12-24"
+
 [tags."release/jazzy/ros2_medkit_linux_introspection/0.4.0-1"]
 commit = "61cc9ed711e43dac1b68651a7171b4ed4ec75272"
 seen = "2026-12-20"
@@ -240,6 +288,10 @@ seen = "2026-12-20"
 commit = "ccb08f1447067b697706b8d0655ca4b7d5ea73f2"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2_medkit_linux_introspection/0.8.0-1"]
+commit = "a77e71f1af9f42a75dc455903261695bf2366239"
+seen = "2026-12-24"
+
 [tags."release/jazzy/ros2_medkit_log_bridge/0.6.0-1"]
 commit = "f4c6d84010fbf477e696c4d91e03e551def719ea"
 seen = "2026-12-20"
@@ -251,6 +303,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/ros2_medkit_log_bridge/0.7.2-1"]
 commit = "dc298c3a02533b3882684d42281367d41f0f64e9"
 seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_medkit_log_bridge/0.8.0-1"]
+commit = "ff828e7d9a0828ce3d946d7174816231cf41624e"
+seen = "2026-12-24"
 
 [tags."release/jazzy/ros2_medkit_msgs/0.3.0-3"]
 commit = "46a45d77d58b0632e04b81b89875ef96e5c549f6"
@@ -280,6 +336,10 @@ seen = "2026-12-20"
 commit = "8786f3216239f9325f34baaaead08d0e2f079159"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2_medkit_msgs/0.8.0-1"]
+commit = "5edfe9c3d949c5b0f922067f3c83a2904c564ce4"
+seen = "2026-12-24"
+
 [tags."release/jazzy/ros2_medkit_param_beacon/0.4.0-1"]
 commit = "57083276cb32167d970e8c3885f1dfe301747467"
 seen = "2026-12-20"
@@ -299,6 +359,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/ros2_medkit_param_beacon/0.7.2-1"]
 commit = "a2bb360538f010e2dcd9d6f473de8a0ed3ac2503"
 seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_medkit_param_beacon/0.8.0-1"]
+commit = "4422e50e5ad17504fe71809075b7ba84f9df16d1"
+seen = "2026-12-24"
 
 [tags."release/jazzy/ros2_medkit_serialization/0.3.0-3"]
 commit = "7451ff63e322d43fecb28485cb3a008dffa38a3d"
@@ -328,6 +392,10 @@ seen = "2026-12-20"
 commit = "3cbf23c6c4b22e79e32b1dff988f87933998bd27"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2_medkit_serialization/0.8.0-1"]
+commit = "ffa4fdab0ebad41427954f6504641de015d06250"
+seen = "2026-12-24"
+
 [tags."release/jazzy/ros2_medkit_sovd_service_interface/0.5.0-1"]
 commit = "7beca0da10fd6304705b983c40ad5ed5e52fa475"
 seen = "2026-12-20"
@@ -343,6 +411,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/ros2_medkit_sovd_service_interface/0.7.2-1"]
 commit = "ef90e0930a0fc21a96b4ff8979adfdaa1222ab84"
 seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_medkit_sovd_service_interface/0.8.0-1"]
+commit = "2c52ec2bf7e4dde5ea9535ea0a3991bce0179db3"
+seen = "2026-12-24"
 
 [tags."release/jazzy/ros2_medkit_topic_beacon/0.4.0-1"]
 commit = "cfd1b5f61e74580dbca0bc9377ed11c6d5070905"
@@ -363,3 +435,7 @@ seen = "2026-12-20"
 [tags."release/jazzy/ros2_medkit_topic_beacon/0.7.2-1"]
 commit = "6f75993d0f05686523a562e25550ff5d79b726a6"
 seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_medkit_topic_beacon/0.8.0-1"]
+commit = "bc945612f312ded80114dd763b73c05dcbc53039"
+seen = "2026-12-24"
