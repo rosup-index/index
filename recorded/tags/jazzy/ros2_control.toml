@@ -196,6 +196,10 @@ seen = "2026-12-20"
 commit = "733a1cd46da6b49a4e986aeb2a963c7a2ff64b7a"
 seen = "2026-12-20"
 
+[tags."release/jazzy/controller_interface/4.51.0-1"]
+commit = "681504109f7626b697480182394e5b9beae2d856"
+seen = "2026-12-25"
+
 [tags."release/jazzy/controller_interface/4.8.0-2"]
 commit = "8db42274e08c7cb52693c3739979f793452d69f5"
 seen = "2026-12-20"
@@ -395,6 +399,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/controller_manager/4.50.0-1"]
 commit = "a1c60f17bb613ed819f39ddeba3bd49150cf643d"
 seen = "2026-12-20"
+
+[tags."release/jazzy/controller_manager/4.51.0-1"]
+commit = "8b52739b155fbd3a67558d0b9a1af95865b74f7d"
+seen = "2026-12-25"
 
 [tags."release/jazzy/controller_manager/4.8.0-2"]
 commit = "e8196a03dfdf0a28d257a4cf1d2db72ace5c278a"
@@ -596,6 +604,10 @@ seen = "2026-12-20"
 commit = "aa840baac2b5bd9988db426dc3be459f32881dd6"
 seen = "2026-12-20"
 
+[tags."release/jazzy/controller_manager_msgs/4.51.0-1"]
+commit = "c91465f4f09679724fb61a97106c187e730239f6"
+seen = "2026-12-25"
+
 [tags."release/jazzy/controller_manager_msgs/4.8.0-2"]
 commit = "23f9d94530f09bf42913cdb78ec7db6841961148"
 seen = "2026-12-20"
@@ -795,6 +807,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/hardware_interface/4.50.0-1"]
 commit = "a1c72a9c05fc49514087ce086218bf4b33beb46c"
 seen = "2026-12-20"
+
+[tags."release/jazzy/hardware_interface/4.51.0-1"]
+commit = "888e9505c50abf7fe3fb397503af9ec1b49e3426"
+seen = "2026-12-25"
 
 [tags."release/jazzy/hardware_interface/4.8.0-2"]
 commit = "8875e17a61dc452edd26d9d7f34414ed52f6a7bd"
@@ -996,6 +1012,10 @@ seen = "2026-12-20"
 commit = "763a9f63aba6094363aacff5f5a331e0e05f52bc"
 seen = "2026-12-20"
 
+[tags."release/jazzy/hardware_interface_testing/4.51.0-1"]
+commit = "e89386d176725e25465e480e90df9b85e970732c"
+seen = "2026-12-25"
+
 [tags."release/jazzy/hardware_interface_testing/4.8.0-2"]
 commit = "dece46fc10d9e122a59ff63837285cad34d3349b"
 seen = "2026-12-20"
@@ -1195,6 +1215,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/joint_limits/4.50.0-1"]
 commit = "948964765e223bcae6e29d88431356e0a28e3153"
 seen = "2026-12-20"
+
+[tags."release/jazzy/joint_limits/4.51.0-1"]
+commit = "f0c608f0aac6f7d8143c157d719cc4a8e975f3eb"
+seen = "2026-12-25"
 
 [tags."release/jazzy/joint_limits/4.8.0-2"]
 commit = "b5bb3c48cb9b90d231528db71f67e41615578404"
@@ -1396,6 +1420,10 @@ seen = "2026-12-20"
 commit = "c5399fcd1f01afb2f1885995fea1c50963919cb0"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2_control/4.51.0-1"]
+commit = "1a6f209bb2f2b52a6d9b5249e5bfd06a214f3d10"
+seen = "2026-12-25"
+
 [tags."release/jazzy/ros2_control/4.8.0-2"]
 commit = "efa13ee95c01353afda357c20a0adbb6010f4e6b"
 seen = "2026-12-20"
@@ -1595,6 +1623,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/ros2_control_test_assets/4.50.0-1"]
 commit = "f3ee6ec0c3f293f501122df955c8a9b7fa45c15b"
 seen = "2026-12-20"
+
+[tags."release/jazzy/ros2_control_test_assets/4.51.0-1"]
+commit = "1901325cae29636fc4036ff02692c1da98c4ab36"
+seen = "2026-12-25"
 
 [tags."release/jazzy/ros2_control_test_assets/4.8.0-2"]
 commit = "74fbc7e290556e44e70c78bccc15866819ec7351"
@@ -1796,6 +1828,10 @@ seen = "2026-12-20"
 commit = "6cd06ba9f1dff55d59c5e4f59dc9db14b054c1e0"
 seen = "2026-12-20"
 
+[tags."release/jazzy/ros2controlcli/4.51.0-1"]
+commit = "a58ceb2e9331805bf13116cd9d86ae83ddfd6c52"
+seen = "2026-12-25"
+
 [tags."release/jazzy/ros2controlcli/4.8.0-2"]
 commit = "c0682a89679d654b19e35960820172fb188b0c44"
 seen = "2026-12-20"
@@ -1996,6 +2032,10 @@ seen = "2026-12-20"
 commit = "3d504c6479165b5a2a06ef46eaaf7e2c87169f89"
 seen = "2026-12-20"
 
+[tags."release/jazzy/rqt_controller_manager/4.51.0-1"]
+commit = "ebdef32dabbf0bf31d7449abd238ab2ea10b17d7"
+seen = "2026-12-25"
+
 [tags."release/jazzy/rqt_controller_manager/4.8.0-2"]
 commit = "2578567b3c57d142882b33b7c82afea0f4ae6c9c"
 seen = "2026-12-20"
@@ -2195,6 +2235,10 @@ seen = "2026-12-20"
 [tags."release/jazzy/transmission_interface/4.50.0-1"]
 commit = "ff36d726500bdec5caf883bd66ad260afd48b5f9"
 seen = "2026-12-20"
+
+[tags."release/jazzy/transmission_interface/4.51.0-1"]
+commit = "60f0b6332f05c2d7e32d1d532055a65610496b0f"
+seen = "2026-12-25"
 
 [tags."release/jazzy/transmission_interface/4.8.0-2"]
 commit = "5e051d916b55415c478e88eddbc7ddbc569cafa8"

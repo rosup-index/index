@@ -244,6 +244,10 @@ seen = "2026-12-20"
 commit = "74c13ddaf13922c6e1475dfb815548ee1e14f4d1"
 seen = "2026-12-20"
 
+[tags."release/humble/controller_interface/2.55.0-1"]
+commit = "eeb9fabbba93915e15323847de61920fcdb73193"
+seen = "2026-12-25"
+
 [tags."release/humble/controller_interface/2.9.0-1"]
 commit = "5800aeb1b98d1f940dc97922d6a22adb59422859"
 seen = "2026-12-20"
@@ -491,6 +495,10 @@ seen = "2026-12-20"
 [tags."release/humble/controller_manager/2.54.4-1"]
 commit = "9cd3d5e1e9fa51693b4d4667fe20dc850467a820"
 seen = "2026-12-20"
+
+[tags."release/humble/controller_manager/2.55.0-1"]
+commit = "5aed5a4d8e81af18fff40c51117beaf3a9bdc016"
+seen = "2026-12-25"
 
 [tags."release/humble/controller_manager/2.9.0-1"]
 commit = "d85fa9d641b9796aba9efe51464c04adf5c082f6"
@@ -740,6 +748,10 @@ seen = "2026-12-20"
 commit = "d2bc3659a5d7dda638f01b0ee7d1cdd80ff4756c"
 seen = "2026-12-20"
 
+[tags."release/humble/controller_manager_msgs/2.55.0-1"]
+commit = "4e981222742db2d99b844722781582fe3a9d66cf"
+seen = "2026-12-25"
+
 [tags."release/humble/controller_manager_msgs/2.9.0-1"]
 commit = "55ce944e9ed5e36a88a1a8c0da7ba55f1f41e8fc"
 seen = "2026-12-20"
@@ -988,6 +1000,10 @@ seen = "2026-12-20"
 commit = "d7db0f22f7a8dd38b7236e95587fd0e715429954"
 seen = "2026-12-20"
 
+[tags."release/humble/hardware_interface/2.55.0-1"]
+commit = "1bf18164b801b42feee5978eba52bbf81f96cefe"
+seen = "2026-12-25"
+
 [tags."release/humble/hardware_interface/2.9.0-1"]
 commit = "0c7e919d6dd9089b7edcd0d6867f6902085c4bbc"
 seen = "2026-12-20"
@@ -1091,6 +1107,10 @@ seen = "2026-12-20"
 [tags."release/humble/hardware_interface_testing/2.54.4-1"]
 commit = "af3a15a7a5222672ed8a9d6b94f0caf0c6262a70"
 seen = "2026-12-20"
+
+[tags."release/humble/hardware_interface_testing/2.55.0-1"]
+commit = "f4f76610f8d1a0544a4579c40ce024e0cd7cdbb4"
+seen = "2026-12-25"
 
 [tags."release/humble/joint_limits/2.12.0-1"]
 commit = "f6ae71c7f8e13a0d8988ef40a4ebb9ad6e7d0117"
@@ -1323,6 +1343,10 @@ seen = "2026-12-20"
 [tags."release/humble/joint_limits/2.54.4-1"]
 commit = "5330cfa20be235aeeeb7f5f9214fd2006d58dd83"
 seen = "2026-12-20"
+
+[tags."release/humble/joint_limits/2.55.0-1"]
+commit = "66e3495842514329a20060bce384b7182660c1a4"
+seen = "2026-12-25"
 
 [tags."release/humble/ros2_control/2.10.0-1"]
 commit = "2c7946efd91f868186f1f22e066368801bf5be45"
@@ -1567,6 +1591,10 @@ seen = "2026-12-20"
 [tags."release/humble/ros2_control/2.54.4-1"]
 commit = "41e6b65d81c4742df74783ed11a460afab8ebcef"
 seen = "2026-12-20"
+
+[tags."release/humble/ros2_control/2.55.0-1"]
+commit = "c6220ac845a1047e97372234ec6eaf38ddfd819f"
+seen = "2026-12-25"
 
 [tags."release/humble/ros2_control/2.9.0-1"]
 commit = "4d0a29c0ad708b4b0a1cfbaa830337a04c9cb145"
@@ -1816,6 +1844,10 @@ seen = "2026-12-20"
 commit = "a71df2b93200fe66bcf96434e8578ae16128837d"
 seen = "2026-12-20"
 
+[tags."release/humble/ros2_control_test_assets/2.55.0-1"]
+commit = "98366ed646a7c5426fe23784f46c5f6d54052fbe"
+seen = "2026-12-25"
+
 [tags."release/humble/ros2_control_test_assets/2.9.0-1"]
 commit = "4991742b6b7f0593da62af6111da7c7d969f8425"
 seen = "2026-12-20"
@@ -2064,6 +2096,10 @@ seen = "2026-12-20"
 commit = "329dbfc562dc89645f690e726bed03d492b741dd"
 seen = "2026-12-20"
 
+[tags."release/humble/ros2controlcli/2.55.0-1"]
+commit = "b38e82ae85e2db32b71c70f67a66337267cf5453"
+seen = "2026-12-25"
+
 [tags."release/humble/ros2controlcli/2.9.0-1"]
 commit = "f00be06b69e0497a48d46175e3227e4b0d04a72f"
 seen = "2026-12-20"
@@ -2279,6 +2315,10 @@ seen = "2026-12-20"
 [tags."release/humble/rqt_controller_manager/2.54.4-1"]
 commit = "9708455fb530aae769776c2db17d06d0a64abed6"
 seen = "2026-12-20"
+
+[tags."release/humble/rqt_controller_manager/2.55.0-1"]
+commit = "c516ecf6f94e8ce09db2f963ea7647f39aeaa550"
+seen = "2026-12-25"
 
 [tags."release/humble/transmission_interface/2.10.0-1"]
 commit = "46799f8a7ca11ab1b9607ee5a2557c2d896fd186"
@@ -2523,6 +2563,10 @@ seen = "2026-12-20"
 [tags."release/humble/transmission_interface/2.54.4-1"]
 commit = "bb8b99e4bc06ce56f1bc6349590205c580d97837"
 seen = "2026-12-20"
+
+[tags."release/humble/transmission_interface/2.55.0-1"]
+commit = "7ef913df8e314f5fc4f53c03a0cf091c6e6bf97e"
+seen = "2026-12-25"
 
 [tags."release/humble/transmission_interface/2.9.0-1"]
 commit = "5d594657219b040422678a62ab6b392497211810"
