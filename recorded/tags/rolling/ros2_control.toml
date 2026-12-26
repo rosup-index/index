@@ -424,6 +424,10 @@ seen = "2026-12-20"
 commit = "9dded46ea207bdbb742259b10ba876c4e9a7ea24"
 seen = "2026-12-20"
 
+[tags."release/rolling/controller_interface/6.15.0-1"]
+commit = "d9d3ae47e5227aa6778822a4b448ec5e58a15e81"
+seen = "2026-12-26"
+
 [tags."release/rolling/controller_interface/6.2.0-1"]
 commit = "8fec264814e08521b174d2ab856258f2861e9407"
 seen = "2026-12-20"
@@ -899,6 +903,10 @@ seen = "2026-12-20"
 [tags."release/rolling/controller_manager/6.14.0-1"]
 commit = "dd37e60aece397eb34698e0d4d59f87997cde66c"
 seen = "2026-12-20"
+
+[tags."release/rolling/controller_manager/6.15.0-1"]
+commit = "7acba4a2e89226d3e948562f1979ef6fb7af0720"
+seen = "2026-12-26"
 
 [tags."release/rolling/controller_manager/6.2.0-1"]
 commit = "e334768dbdf6dd9dba2c7ec3c00164ddd150ca8d"
@@ -1376,6 +1384,10 @@ seen = "2026-12-20"
 commit = "18a953acd4d666121c2a3d63953479313ecf7f49"
 seen = "2026-12-20"
 
+[tags."release/rolling/controller_manager_msgs/6.15.0-1"]
+commit = "c57dc3e539d399cef8a9600e3fcede1f5eb88074"
+seen = "2026-12-26"
+
 [tags."release/rolling/controller_manager_msgs/6.2.0-1"]
 commit = "aa0e18e797a468d1b01fd656951c1780ca3cedf4"
 seen = "2026-12-20"
@@ -1427,6 +1439,10 @@ seen = "2026-12-20"
 [tags."release/rolling/controller_manager_msgs/6.9.0-1"]
 commit = "81bcdb187b6502c1a6069b25e3a88341f998a065"
 seen = "2026-12-20"
+
+[tags."release/rolling/controller_manager_testing/6.15.0-1"]
+commit = "7ca1330e25e3049e5dd45939202b8958f741ff35"
+seen = "2026-12-26"
 
 [tags."release/rolling/hardware_interface/0.1.4-1"]
 commit = "bbeb85fd756a757d251fa0890bbb6743920fd685"
@@ -1852,6 +1868,10 @@ seen = "2026-12-20"
 commit = "46b83535508633bb8b289c626631b3f0aec8743d"
 seen = "2026-12-20"
 
+[tags."release/rolling/hardware_interface/6.15.0-1"]
+commit = "65ab93bdbcb26a93e35bd766e62a0747c48ffb6c"
+seen = "2026-12-26"
+
 [tags."release/rolling/hardware_interface/6.2.0-1"]
 commit = "6a09f6752f7a4d24ffc800d426b143b6a0cc3713"
 seen = "2026-12-20"
@@ -2091,6 +2111,10 @@ seen = "2026-12-20"
 [tags."release/rolling/hardware_interface_testing/6.14.0-1"]
 commit = "797743af4c5ab876fc1c6ef884d3cd80d3935d52"
 seen = "2026-12-20"
+
+[tags."release/rolling/hardware_interface_testing/6.15.0-1"]
+commit = "cf80caa2b371c1160a50215ee2b96a39294c41e6"
+seen = "2026-12-26"
 
 [tags."release/rolling/hardware_interface_testing/6.2.0-1"]
 commit = "2561edd9a62d9cfd2cf492e7c54fe57dd242e69c"
@@ -2483,6 +2507,10 @@ seen = "2026-12-20"
 [tags."release/rolling/joint_limits/6.14.0-1"]
 commit = "df4c599791649b3300efaeabbb293eb79006016c"
 seen = "2026-12-20"
+
+[tags."release/rolling/joint_limits/6.15.0-1"]
+commit = "c6f6cab19c43c6a57dc0fcf875d01a3da081f8cd"
+seen = "2026-12-26"
 
 [tags."release/rolling/joint_limits/6.2.0-1"]
 commit = "bd74aa88048066bdb1f97faffa49f93021ffbfef"
@@ -2960,6 +2988,10 @@ seen = "2026-12-20"
 commit = "3b7cd5ec2a3c6db956460f6cef7ba0884d7ee318"
 seen = "2026-12-20"
 
+[tags."release/rolling/ros2_control/6.15.0-1"]
+commit = "9da2fb174ce5e466a74630055a428ffb261095f0"
+seen = "2026-12-26"
+
 [tags."release/rolling/ros2_control/6.2.0-1"]
 commit = "98daaf276c8666ff49b5d2ba1a17b8b137cb09ff"
 seen = "2026-12-20"
@@ -3435,6 +3467,10 @@ seen = "2026-12-20"
 [tags."release/rolling/ros2_control_test_assets/6.14.0-1"]
 commit = "0718f1b6f0d5aea17cdae2ddc6fab479126c264d"
 seen = "2026-12-20"
+
+[tags."release/rolling/ros2_control_test_assets/6.15.0-1"]
+commit = "b1857b2cabf2862d4401d2546651263dfec82997"
+seen = "2026-12-26"
 
 [tags."release/rolling/ros2_control_test_assets/6.2.0-1"]
 commit = "6b1f080977b8c6955801d35810bf771cd18c327f"
@@ -3912,6 +3948,10 @@ seen = "2026-12-20"
 commit = "bb44bd1662dbe4acb83c98a6355d104f36810a30"
 seen = "2026-12-20"
 
+[tags."release/rolling/ros2controlcli/6.15.0-1"]
+commit = "43bea3cd800ba527a0880af79d0e705dac72d7ec"
+seen = "2026-12-26"
+
 [tags."release/rolling/ros2controlcli/6.2.0-1"]
 commit = "b3bd22a3bc5ef25b0847a6c086abe489828bb74c"
 seen = "2026-12-20"
@@ -4267,6 +4307,10 @@ seen = "2026-12-20"
 [tags."release/rolling/rqt_controller_manager/6.14.0-1"]
 commit = "4d79fff7dd45828afb22b218d737d5a87ab6a0ab"
 seen = "2026-12-20"
+
+[tags."release/rolling/rqt_controller_manager/6.15.0-1"]
+commit = "2ccfc6acfba38e4ebd96c0a66612ff835d1891ee"
+seen = "2026-12-26"
 
 [tags."release/rolling/rqt_controller_manager/6.2.0-1"]
 commit = "4d15c8ce61f5c51b5aeef48a7c2f3ebc18a73f54"
@@ -4743,6 +4787,10 @@ seen = "2026-12-20"
 [tags."release/rolling/transmission_interface/6.14.0-1"]
 commit = "ef5b179e56663723f2d01db42491ef9ca6e01c9e"
 seen = "2026-12-20"
+
+[tags."release/rolling/transmission_interface/6.15.0-1"]
+commit = "50397fe00ce77bb670f786f0b54054358354bf77"
+seen = "2026-12-26"
 
 [tags."release/rolling/transmission_interface/6.2.0-1"]
 commit = "a06c3787107164327a5a5b991fbb1424135b5c05"
